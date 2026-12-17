@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC095",
+  "versao": "bcc-2012-1",
+  "nome": "Estágio Supervisionado",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 0,
+  "chPratica": 210,
+  "chTotal": 210,
+  "nucleoFormacao": "Tecnológica / Profissional",
+  "preRequisitosTexto": "Aprovação em todas as disciplinas do 1º ao 5º período (ficha da disciplina; PPC 2010-2, Normas de Estágio, art. 3º).",
+  "coRequisitosTexto": "Não há (ficha da disciplina).",
+  "ementa": null,
+  "objetivos": null,
+  "programa": null,
+  "bibliografiaBasica": null,
+  "bibliografiaComplementar": null,
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": null,
+  "observacoesColeta": "Ficha: FACOM, '6º ao 8º período', obrigatória, 00/210/210. A Tabela 1 do PPC 2010-2 traz só o total (210 h), período 'sexto ao oitavo' e pré-requisito 'Livre'; o art. 3º das Normas de Estágio do PPC (p. 86 do PDF) exige aprovação do 1º ao 5º período, como a ficha. A Tabela 7 do PPC traz 180 h (divergência interna; adotadas a ficha e a Tabela 1). Período 8 na grade, como o Período Ideal do relatório SIE de oferta 2026-1 e 2026-2.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gbc095-estagio-supervisionado.pdf",
+    "documento": "Ficha de disciplina GBC095, BCC Currículo 2012-1 (página oficial de fichas)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

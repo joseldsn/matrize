@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39015",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Projeto de Interfaces de Sistemas Web",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Apresentar e discutir o processo de criação de interfaces para sistemas Web; Introdução ao Design Web com\nHTML e CSS; Processo de construção de interfaces e páginas Web; Metáforas e Storyboards; Arquitetura da\nInformação; Marcação e estruturação de páginas com HTML; Layout e Design com CSS; Aplicações de\nEstilos e Técnicas CSS; Projetando com esquemas de cores; Design envolvendo elementos dinâmicos com\nJavaScript; Transições, Transformações e Animações; Técnicas de Design Centrado no Usuário; Personas;\nProjeto da Navegação; Acessibilidade; Usabilidade; Ferramentas, frameworks e padrões Web.",
+  "objetivos": "Fornecer subsídios conceituais, métodos e técnicas para a concepção de interfaces de sistemas Web. Abordar\nconhecimentos de design gráfico, organização do conteúdo, criação de metáforas, projeto centrado no\nusuário, técnicas e tecnologias relacionadas. Capacitar o aluno a entender todas as etapas básicas envolvidas\nno projeto de interfaces de sistemas para Web. Desenvolver no aluno senso crítico sobre o design gráfico e\ndesenvolvimento de interfaces, considerando conceitos envolvidos no processo e as tendências tecnológicas\nenvolvidas.",
+  "programa": "Introdução ao Design Web\nHTML e CSS\nPassos para a construção de páginas web\nMetáforas e Storyboards\nArquitetura da Informação\nMarcação e estruturação de páginas com HTML\nElementos básicos: Imagens, Gráficos, Hyperlinks, Tabelas, Formulários\nLayout e Design\nFormatação Visual\nAplicações de Estilos e Técnicas CSS\nEstilizando elementos das páginas: Links, Listas e Barras de Navegação, Formulários e Tabelas,\nTexto, planos de fundo\nPosicionamento e flutuação\nTrabalhando com caixas\nProblemas típicos com CSS\nProjetando com esquemas de cores\nPaletas de cores\nCores e Planos de Fundo\nDesign com elementos dinâmicos\nJavaScript\nTransições, Transformações e Animações\nDesign Centrado no Usuário\nPersonas\nProjeto da Navegação\nAcessibilidade\nUsabilidade\nFerramentas, frameworks e padrões Web",
+  "bibliografiaBasica": "WATRALL, E.; SIARTO, J. Use a Cabeça! Web Design. [S. l.]: Alta Books, 2009.\nROBBINS, J. N. Aprendendo Web Design. 3. ed. [S. l.]: Bookman, 2010.\nBUDD, A.; MOLL, C.; COLLISON, S. Criando Páginas Web com Css Soluções Avançadas\npara Padrões Web. [S. l.]: Prentice Hall, 2006.",
+  "bibliografiaComplementar": "COOPER, A.; REIMANN, R.; CRONIN, D. About Face 3: the essentials of interaction design. 3.\ned. Indianapolis: Wiley, 2007.\nDUCKETT, J. HTML and CSS: Design and Build Websites. Indianopolis: Wiley, 2011.\nJOHNSON, J. Designing with the Mind in Mind: simple guide to understanding user interface\ndesign rules. Burlington: Morgan Kaufmann, 2010.\nGOODWIN, K.; COOPER, A. Designing for the Digital Age: how to create human-centered\nproducts and services. Indianapolis: Wiley, 2009.\nMORVILLE, P.; ROSENFELD, L. Information Architecture for the World Wide Web:\ndesigning large-scale web sites. 3. ed. Sebastopol: O’Reilly Media, 2006.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Grafia conferida na imagem escaneada em 2026-10-20 e restaurada onde a coleta ou a camada de OCR a tinham mudado: 'O'Reilly' por 'O’Reilly'. Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'Prentice Bali' por 'Prentice Hall'; 'DUCICETT' por 'DUCKETT'; 'design mies.' por 'design rules.'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39015_-_projetos-de-interfaces-de-sistemas-web.pdf",
+    "documento": "Ficha de componente curricular FACOM39015, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

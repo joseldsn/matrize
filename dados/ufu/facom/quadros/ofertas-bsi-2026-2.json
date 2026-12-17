@@ -1,0 +1,828 @@
+{
+  "curso": "bsi-udi",
+  "periodo": {
+    "ano": 2026,
+    "semestre": 2
+  },
+  "documento": "Horários 2026/2 do BSI, currículos novo e antigo, com as turmas da planilha do SIE (FACOM/UFU, agosto de 2026)",
+  "campus": "Campus Santa Mônica",
+  "modalidade": null,
+  "fontes": [
+    {
+      "id": "quadro-novo",
+      "url": "https://facom.ufu.br/system/files/conteudo/horarios_2026-2_curriculo_novo_v1_1.pdf",
+      "documento": "Horários 2026/2 do BSI, currículo novo (FACOM/UFU, v1.1, 11/08/2026)",
+      "sha256": "9f82b532592be2c2738db5159f0477d35789b246d5351c18b15b5880041f819d",
+      "bytes": 813695,
+      "dataDocumento": "2026-08-11",
+      "coletadoEm": "2026-10-09"
+    },
+    {
+      "id": "quadro-antigo",
+      "url": "https://facom.ufu.br/system/files/conteudo/horarios_2026-2_curriculo_antigo_v1_1.pdf",
+      "documento": "Horários 2026/2 do BSI, currículo antigo (FACOM/UFU, v1.1, 11/08/2026)",
+      "sha256": "9d0bc449b0a13058203f0ad33a6524a0fe8266c098783819ac271dd17cedb2e8",
+      "bytes": 588994,
+      "dataDocumento": "2026-08-11",
+      "coletadoEm": "2026-10-09"
+    },
+    {
+      "id": "sie",
+      "url": "https://facom.ufu.br/system/files/conteudo/11.02.03.99.02_oferta_de_disciplinas_ufu_por_curso.xlsx",
+      "documento": "Oferta de disciplinas UFU por curso, BSI 2026/2 (SIE, relatório 11.02.03.99.02, 12/08/2026)",
+      "sha256": "be14309253f13314f63a0586537166a4f79e252f2c4375b33a3b1506686dc6ec",
+      "bytes": 12037,
+      "dataDocumento": "2026-08-12",
+      "coletadoEm": "2026-10-09"
+    }
+  ],
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "criterio": "Uma oferta por turma da planilha do SIE (57 turmas; a linha 21 repete a FACOM32401 S), com código, turma e docente de lá. O horário vem dos quadros da coordenação, lidos três vezes: a grade da semana e a tabela de cada disciplina do quadro novo e a tabela de equivalências do quadro antigo. Vale o horário em que duas leituras concordam. Aulas seguidas com intervalo de até 20 min viram um bloco, como na tabela do quadro. Prática e teoria não se distinguem (HorarioAula não tem tipo) e os quadros não trazem sala. Disciplina do currículo antigo sem turma própria não ganha oferta: o aluno do currículo antigo cursa a do novo pela equivalência.",
+  "divergencias": [
+    "FACOM32101 S: a grade e a tabela do quadro novo dizem sexta 20:50–22:30; o quadro antigo diz terça. Vale sexta.",
+    "FACOM32105 S: a grade do quadro novo e o quadro antigo dizem quarta 20:50–22:30 e sexta 19:00–20:40; a tabela do quadro novo diz quarta 19:00–20:40 e sexta 19:00–20:40, o que chocaria com a FACOM32104 (quarta 19:00–20:40). Vale a grade.",
+    "FACOM32105 EXTRA: a grade de turmas extras e o quadro antigo dizem quarta 20:50–22:30 e sexta 19:00–20:40; a tabela do quadro novo diz terça 19:00–20:40 e quarta 20:50–22:30. Vale a grade.",
+    "FACOM32705 S: a grade e a tabela do quadro novo dizem segunda 19:00–20:40 e quinta 20:50–22:30; o quadro antigo diz quarta no lugar de quinta. Vale quinta.",
+    "FACOM32501 S: sábado 14:50–16:30, fora das aulas de 50 min da UFU; a grade e a tabela dizem 16:30.",
+    "Erros de digitação do quadro novo, conferidos pela planilha do SIE: GSI064 é GSI055 (grade do sábado, p. 8); FACOM32802 é FAGEN32802 (p. 8); a FACOM32703 da p. 8 é a FACOM32803 (Projeto de Graduação II); 'AS' é a turma SA (FACOM32102, quinta 19:50); 'Optativa I' é a GSI059; a aula rotulada 19:00-20:00 (p. 2 e p. 4) é a de 19:00–19:50.",
+    "Turma extra: o quadro escreve EX em todas; o SIE usa EXTRA na FACIC39102, FACOM32105 e FACOM32303 e EX na FACOM32305, FAGEN31102 e FAGEN39050. Vale o código do SIE.",
+    "Estágio (FACOM32801 e GSI085): o SIE usa o nome do orientador como código da turma (Alexsandro); fica em maiúsculas, como na importação de PDF da coordenação.",
+    "O quadro novo sugere a GBC235 do BCC na sexta 14:00–18:30; o quadro do BCC e o relatório do SIE dizem 14:50–18:30. A turma é do BCC e já está no período 2026/2 do BCC.",
+    "Aulas conjuntas que a tela do período mostra como conflito de professor (não impede publicar): FACOM32102 SA e SB na terça 19:00–20:40, que a grade escreve SA/SB na mesma célula; FACOM31701 S (currículo antigo) e FACOM32703 S (novo) na sexta 19:00–19:50, com o mesmo professor."
+  ],
+  "ofertas": [
+    {
+      "codigo": "FACIC39102",
+      "nome": "Contabilidade e Análise de Demonstrativos Financeiros",
+      "turma": "EXTRA",
+      "professor": "Jéssica Rayse de Melo Silva",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEGUNDA", "inicio": "19:00", "fim": "22:30" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 1
+    },
+    {
+      "codigo": "FACIC39102",
+      "nome": "Contabilidade e Análise de Demonstrativos Financeiros",
+      "turma": "S",
+      "professor": "Reiner Alves Botinha",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEGUNDA", "inicio": "19:00", "fim": "22:30" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 1
+    },
+    {
+      "codigo": "FACOM31701",
+      "nome": "Trabalho de Conclusão de Curso 1",
+      "turma": "S",
+      "professor": "Rafael Dias Araújo",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEXTA", "inicio": "19:00", "fim": "19:50" }
+      ],
+      "fonte": "quadro-antigo",
+      "pagina": 4
+    },
+    {
+      "codigo": "FACOM31802",
+      "nome": "Trabalho de Conclusão de Curso 2",
+      "turma": "S",
+      "professor": "Ronaldo Castro de Oliveira",
+      "sala": null,
+      "observacoes": "Matrícula por e-mail à coordenação (bsiudi@ufu.br), com o orientador em cópia.",
+      "horarios": [],
+      "fonte": "quadro-antigo",
+      "pagina": 4
+    },
+    {
+      "codigo": "FACOM32101",
+      "nome": "Informática e Sociedade",
+      "turma": "S",
+      "professor": "Shigueo Nomura",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEXTA", "inicio": "20:50", "fim": "22:30" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 1
+    },
+    {
+      "codigo": "FACOM32102",
+      "nome": "Algoritmos e Programação I",
+      "turma": "SA",
+      "professor": "Ana Cláudia Martinez",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "TERCA", "inicio": "19:00", "fim": "20:40" },
+        { "dia": "QUINTA", "inicio": "19:00", "fim": "20:40" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 1
+    },
+    {
+      "codigo": "FACOM32102",
+      "nome": "Algoritmos e Programação I",
+      "turma": "SB",
+      "professor": "Ana Cláudia Martinez",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "TERCA", "inicio": "19:00", "fim": "20:40" },
+        { "dia": "QUINTA", "inicio": "20:50", "fim": "22:30" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 1
+    },
+    {
+      "codigo": "FACOM32104",
+      "nome": "Introdução aos Sistemas de Informação",
+      "turma": "S",
+      "professor": "Cláudio Camargo Rodrigues",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "QUARTA", "inicio": "19:00", "fim": "20:40" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 1
+    },
+    {
+      "codigo": "FACOM32105",
+      "nome": "Lógica para Computação",
+      "turma": "EXTRA",
+      "professor": "Luiz Gustavo Almeida Martins",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "QUARTA", "inicio": "20:50", "fim": "22:30" },
+        { "dia": "SEXTA", "inicio": "19:00", "fim": "20:40" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 1
+    },
+    {
+      "codigo": "FACOM32105",
+      "nome": "Lógica para Computação",
+      "turma": "S",
+      "professor": "Henrique Coelho Fernandes",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "QUARTA", "inicio": "20:50", "fim": "22:30" },
+        { "dia": "SEXTA", "inicio": "19:00", "fim": "20:40" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 1
+    },
+    {
+      "codigo": "FACOM32201",
+      "nome": "Algoritmos e Programação II",
+      "turma": "S",
+      "professor": "Thiago Pirola Ribeiro",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "TERCA", "inicio": "19:00", "fim": "20:40" },
+        { "dia": "QUINTA", "inicio": "20:50", "fim": "22:30" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 2
+    },
+    {
+      "codigo": "FACOM32301",
+      "nome": "Atividades Curriculares de Extensão: Informática e Sociedade",
+      "turma": "S",
+      "professor": "Fernanda Maria da Cunha Santos",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SABADO", "inicio": "13:10", "fim": "14:50" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 3
+    },
+    {
+      "codigo": "FACOM32302",
+      "nome": "Estrutura de Dados I",
+      "turma": "S",
+      "professor": "Daniel Antonio Furtado",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "TERCA", "inicio": "19:00", "fim": "20:40" },
+        { "dia": "QUINTA", "inicio": "20:50", "fim": "22:30" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 3
+    },
+    {
+      "codigo": "FACOM32303",
+      "nome": "Arquitetura e Organização de Computadores",
+      "turma": "EXTRA",
+      "professor": "Renan Gonçalves Cattelan",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "TERCA", "inicio": "20:50", "fim": "22:30" },
+        { "dia": "SEXTA", "inicio": "19:00", "fim": "20:40" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 3
+    },
+    {
+      "codigo": "FACOM32303",
+      "nome": "Arquitetura e Organização de Computadores",
+      "turma": "S",
+      "professor": "Renato de Aquino Lopes",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "TERCA", "inicio": "20:50", "fim": "22:30" },
+        { "dia": "SEXTA", "inicio": "19:00", "fim": "20:40" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 3
+    },
+    {
+      "codigo": "FACOM32304",
+      "nome": "Banco de Dados II",
+      "turma": "S",
+      "professor": "Anderson Rodrigues dos Santos",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEGUNDA", "inicio": "19:00", "fim": "20:40" },
+        { "dia": "QUARTA", "inicio": "20:50", "fim": "22:30" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 5
+    },
+    {
+      "codigo": "FACOM32305",
+      "nome": "Programação Orientada a Objetos",
+      "turma": "EX",
+      "professor": "Jose Gustavo de Souza Paiva",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "QUARTA", "inicio": "19:00", "fim": "20:40" },
+        { "dia": "SEXTA", "inicio": "20:50", "fim": "22:30" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 3
+    },
+    {
+      "codigo": "FACOM32305",
+      "nome": "Programação Orientada a Objetos",
+      "turma": "S",
+      "professor": "Roberto Júnio Silva Caetano",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "QUARTA", "inicio": "19:00", "fim": "20:40" },
+        { "dia": "SEXTA", "inicio": "20:50", "fim": "22:30" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 3
+    },
+    {
+      "codigo": "FACOM32401",
+      "nome": "Banco de Dados I",
+      "turma": "S",
+      "professor": "Ilmerio Reis da Silva",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEGUNDA", "inicio": "19:00", "fim": "20:40" },
+        { "dia": "QUARTA", "inicio": "20:50", "fim": "22:30" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 4
+    },
+    {
+      "codigo": "FACOM32402",
+      "nome": "Estrutura de Dados II",
+      "turma": "S",
+      "professor": "Renato Aparecido Pimentel da Silva",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "TERCA", "inicio": "19:00", "fim": "20:40" },
+        { "dia": "QUINTA", "inicio": "20:50", "fim": "22:30" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 4
+    },
+    {
+      "codigo": "FACOM32403",
+      "nome": "Processo de Desenvolvimento de Software",
+      "turma": "S",
+      "professor": "Fabíola Souza Fernandes Pereira",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "QUARTA", "inicio": "19:00", "fim": "20:40" },
+        { "dia": "SEXTA", "inicio": "20:50", "fim": "22:30" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 4
+    },
+    {
+      "codigo": "FACOM32404",
+      "nome": "Sistemas Operacionais",
+      "turma": "S",
+      "professor": "Paulo Rodolfo da Silva Leite Coelho",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "TERCA", "inicio": "20:50", "fim": "22:30" },
+        { "dia": "SEXTA", "inicio": "19:00", "fim": "20:40" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 4
+    },
+    {
+      "codigo": "FACOM32501",
+      "nome": "Atividades Curriculares de Extensão: Popularização de Ciência e Tecnologia",
+      "turma": "S",
+      "professor": "Fernanda Maria da Cunha Santos",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SABADO", "inicio": "14:50", "fim": "16:30" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 5
+    },
+    {
+      "codigo": "FACOM32502",
+      "nome": "Gestão da Qualidade de Software",
+      "turma": "S",
+      "professor": "Luiz Cláudio Theodoro",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "TERCA", "inicio": "19:00", "fim": "20:40" },
+        { "dia": "QUINTA", "inicio": "20:50", "fim": "22:30" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 5
+    },
+    {
+      "codigo": "FACOM32503",
+      "nome": "Programação para Dispositivos Móveis",
+      "turma": "S",
+      "professor": "Cláudio Camargo Rodrigues",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "TERCA", "inicio": "20:50", "fim": "22:30" },
+        { "dia": "SEXTA", "inicio": "19:00", "fim": "20:40" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 5
+    },
+    {
+      "codigo": "FACOM32504",
+      "nome": "Redes de Computadores",
+      "turma": "S",
+      "professor": "Thiago Pirola Ribeiro",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEGUNDA", "inicio": "20:50", "fim": "22:30" },
+        { "dia": "QUINTA", "inicio": "19:00", "fim": "20:40" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 5
+    },
+    {
+      "codigo": "FACOM32601",
+      "nome": "Atividades Curriculares de Extensão: Transformação Digital na Sociedade",
+      "turma": "S",
+      "professor": "Fernanda Maria da Cunha Santos",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SABADO", "inicio": "16:50", "fim": "18:30" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 6
+    },
+    {
+      "codigo": "FACOM32602",
+      "nome": "Ciência de Dados I",
+      "turma": "S",
+      "professor": "Elaine Ribeiro de Faria Paiva",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEGUNDA", "inicio": "20:50", "fim": "22:30" },
+        { "dia": "QUINTA", "inicio": "19:00", "fim": "20:40" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 6
+    },
+    {
+      "codigo": "FACOM32603",
+      "nome": "Desenvolvimento Web I",
+      "turma": "S",
+      "professor": "João Henrique de Souza Pereira",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "TERCA", "inicio": "20:50", "fim": "22:30" },
+        { "dia": "SEXTA", "inicio": "19:00", "fim": "20:40" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 6
+    },
+    {
+      "codigo": "FACOM32604",
+      "nome": "Gerência de Projetos em TI",
+      "turma": "S",
+      "professor": "Ronaldo Castro de Oliveira",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "QUARTA", "inicio": "19:00", "fim": "20:40" },
+        { "dia": "QUINTA", "inicio": "20:50", "fim": "22:30" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 6
+    },
+    {
+      "codigo": "FACOM32605",
+      "nome": "Organização e Recuperação da Informação",
+      "turma": "S",
+      "professor": "Renato Aparecido Pimentel da Silva",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEGUNDA", "inicio": "19:00", "fim": "20:40" },
+        { "dia": "QUARTA", "inicio": "20:50", "fim": "22:30" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 6
+    },
+    {
+      "codigo": "FACOM32606",
+      "nome": "Sistemas Distribuídos",
+      "turma": "S",
+      "professor": "Rivalino Matias Junior",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "TERCA", "inicio": "19:00", "fim": "20:40" },
+        { "dia": "SEXTA", "inicio": "20:50", "fim": "22:30" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 6
+    },
+    {
+      "codigo": "FACOM32701",
+      "nome": "Ciência de Dados II",
+      "turma": "S",
+      "professor": "Marcelo Zanchetta do Nascimento",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEGUNDA", "inicio": "20:50", "fim": "22:30" },
+        { "dia": "QUINTA", "inicio": "19:00", "fim": "20:40" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 7
+    },
+    {
+      "codigo": "FACOM32702",
+      "nome": "Desenvolvimento Web II",
+      "turma": "S",
+      "professor": "Daniel Antonio Furtado",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "TERCA", "inicio": "20:50", "fim": "22:30" },
+        { "dia": "QUARTA", "inicio": "19:00", "fim": "20:40" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 7
+    },
+    {
+      "codigo": "FACOM32703",
+      "nome": "Projeto de Graduação I",
+      "turma": "S",
+      "professor": "Rafael Dias Araújo",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEXTA", "inicio": "19:00", "fim": "19:50" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 7
+    },
+    {
+      "codigo": "FACOM32704",
+      "nome": "Interação Humano-Computador",
+      "turma": "S",
+      "professor": "Christiane Regina Soares Brasil",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "TERCA", "inicio": "19:00", "fim": "20:40" },
+        { "dia": "QUARTA", "inicio": "20:50", "fim": "22:30" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 7
+    },
+    {
+      "codigo": "FACOM32705",
+      "nome": "Pesquisa Operacional",
+      "turma": "S",
+      "professor": "Eduardo Cassiano da Silva",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEGUNDA", "inicio": "19:00", "fim": "20:40" },
+        { "dia": "QUINTA", "inicio": "20:50", "fim": "22:30" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 7
+    },
+    {
+      "codigo": "FACOM32801",
+      "nome": "Estágio Curricular",
+      "turma": "ALEXSANDRO",
+      "professor": "Alexsandro Santos Soares",
+      "sala": null,
+      "observacoes": "Matrícula pela secretaria de estágio (estagio@facom.ufu.br).",
+      "horarios": [],
+      "fonte": "sie",
+      "pagina": null
+    },
+    {
+      "codigo": "FACOM32803",
+      "nome": "Projeto de Graduação II",
+      "turma": "S",
+      "professor": "Ronaldo Castro de Oliveira",
+      "sala": null,
+      "observacoes": "Matrícula por e-mail à coordenação (bsiudi@ufu.br), com o orientador em cópia.",
+      "horarios": [],
+      "fonte": "quadro-novo",
+      "pagina": 8
+    },
+    {
+      "codigo": "FACOM32804",
+      "nome": "Segurança da Informação",
+      "turma": "S",
+      "professor": "Ivan da Silva Sendin",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "TERCA", "inicio": "20:50", "fim": "22:30" },
+        { "dia": "QUARTA", "inicio": "19:00", "fim": "20:40" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 8
+    },
+    {
+      "codigo": "FADIR39802",
+      "nome": "Direito",
+      "turma": "S",
+      "professor": "Renato Costa Dias",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEXTA", "inicio": "19:50", "fim": "22:30" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 8
+    },
+    {
+      "codigo": "FAGEN31102",
+      "nome": "Fundamentos de Marketing",
+      "turma": "EX",
+      "professor": "Sany Karla Machado",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "TERCA", "inicio": "20:50", "fim": "22:30" },
+        { "dia": "QUARTA", "inicio": "19:00", "fim": "20:40" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 2
+    },
+    {
+      "codigo": "FAGEN31102",
+      "nome": "Fundamentos de Marketing",
+      "turma": "S",
+      "professor": "Raul de Freitas Balbino",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "TERCA", "inicio": "20:50", "fim": "22:30" },
+        { "dia": "QUARTA", "inicio": "19:00", "fim": "20:40" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 2
+    },
+    {
+      "codigo": "FAGEN32802",
+      "nome": "Inovação e Gestão do Conhecimento",
+      "turma": "S",
+      "professor": "Luis Carlos Padrão",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEGUNDA", "inicio": "20:50", "fim": "22:30" },
+        { "dia": "QUINTA", "inicio": "19:00", "fim": "20:40" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 8
+    },
+    {
+      "codigo": "FAGEN39050",
+      "nome": "Empreendedorismo",
+      "turma": "EX",
+      "professor": "Diego Batista Silva Carvalho",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "QUARTA", "inicio": "20:50", "fim": "22:30" },
+        { "dia": "QUINTA", "inicio": "19:00", "fim": "20:40" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 3
+    },
+    {
+      "codigo": "FAGEN39050",
+      "nome": "Empreendedorismo",
+      "turma": "S",
+      "professor": "Frederico Rafael Vargas Rocha",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "QUARTA", "inicio": "20:50", "fim": "22:30" },
+        { "dia": "QUINTA", "inicio": "19:00", "fim": "20:40" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 3
+    },
+    {
+      "codigo": "FAGEN39531",
+      "nome": "Gestão Empresarial",
+      "turma": "S",
+      "professor": "Eduardo De Carli",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEGUNDA", "inicio": "20:50", "fim": "22:30" },
+        { "dia": "SEXTA", "inicio": "19:00", "fim": "20:40" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 2
+    },
+    {
+      "codigo": "FAMAT31022",
+      "nome": "Álgebra Linear",
+      "turma": "S",
+      "professor": "Otoniel Nogueira da Silva",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEGUNDA", "inicio": "19:00", "fim": "21:40" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 3
+    },
+    {
+      "codigo": "FAMAT32401",
+      "nome": "Matemática para Ciência da Computação",
+      "turma": "S",
+      "professor": "Augusto Tannús Silva",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEGUNDA", "inicio": "20:50", "fim": "22:30" },
+        { "dia": "QUINTA", "inicio": "19:00", "fim": "20:40" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 4
+    },
+    {
+      "codigo": "FAMAT39214",
+      "nome": "Cálculo I",
+      "turma": "S",
+      "professor": "Leodan Acuña Torres",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEGUNDA", "inicio": "19:00", "fim": "20:40" },
+        { "dia": "QUARTA", "inicio": "20:50", "fim": "22:30" },
+        { "dia": "QUINTA", "inicio": "19:00", "fim": "20:40" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 2
+    },
+    {
+      "codigo": "FAMAT39505",
+      "nome": "Estatística",
+      "turma": "S",
+      "professor": null,
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "QUARTA", "inicio": "19:00", "fim": "20:40" },
+        { "dia": "SEXTA", "inicio": "20:50", "fim": "22:30" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 5
+    },
+    {
+      "codigo": "GSI020",
+      "nome": "Programação Orientada a Objetos 2",
+      "turma": "S",
+      "professor": "João Henrique de Souza Pereira",
+      "sala": null,
+      "observacoes": "Última oferta para o currículo antigo.",
+      "horarios": [
+        { "dia": "TERCA", "inicio": "19:00", "fim": "20:40" },
+        { "dia": "QUINTA", "inicio": "20:50", "fim": "22:30" }
+      ],
+      "fonte": "quadro-antigo",
+      "pagina": 2
+    },
+    {
+      "codigo": "GSI031",
+      "nome": "Economia",
+      "turma": "S",
+      "professor": "Matheus Rissa Peroni Ribeiro",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEXTA", "inicio": "19:50", "fim": "22:30" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 7
+    },
+    {
+      "codigo": "GSI034",
+      "nome": "Projeto e Desenvolvimento de Sistemas de Informação 1",
+      "turma": "S",
+      "professor": "João Henrique de Souza Pereira",
+      "sala": null,
+      "observacoes": "Última oferta para o currículo antigo.",
+      "horarios": [
+        { "dia": "SEGUNDA", "inicio": "19:00", "fim": "22:30" }
+      ],
+      "fonte": "quadro-antigo",
+      "pagina": 4
+    },
+    {
+      "codigo": "GSI055",
+      "nome": "Mineração de Dados",
+      "turma": "S",
+      "professor": "Leandro Nogueira Couto",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SABADO", "inicio": "08:00", "fim": "11:30" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 8
+    },
+    {
+      "codigo": "GSI059",
+      "nome": "Programação Paralela e Distribuída",
+      "turma": "S",
+      "professor": "Gilberto Medeiros Nakamura",
+      "sala": null,
+      "observacoes": null,
+      "horarios": [
+        { "dia": "TERCA", "inicio": "19:00", "fim": "20:40" },
+        { "dia": "QUARTA", "inicio": "20:50", "fim": "22:30" }
+      ],
+      "fonte": "quadro-novo",
+      "pagina": 8
+    },
+    {
+      "codigo": "GSI085",
+      "nome": "Estágio Curricular",
+      "turma": "ALEXSANDRO",
+      "professor": "Alexsandro Santos Soares",
+      "sala": null,
+      "observacoes": "Matrícula pela secretaria de estágio (estagio@facom.ufu.br).",
+      "horarios": [],
+      "fonte": "sie",
+      "pagina": null
+    }
+  ]
+}

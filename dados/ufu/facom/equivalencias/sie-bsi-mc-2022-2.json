@@ -1,0 +1,677 @@
+{
+  "cursoOrigem": "bsi-mc",
+  "itens": [
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33101"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI502"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2022-2.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-montecarmelo/fichas-de-disciplinas",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2022-2, equivalências de FACOM33101, Bloco 01 (p. 1). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-mc-2022-2.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33102"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI503"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2022-2.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-montecarmelo/fichas-de-disciplinas",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2022-2, equivalências de FACOM33102, Bloco 01 (p. 2). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-mc-2022-2.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FAMAT39114"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "FAMAT33205"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2022-2.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-montecarmelo/fichas-de-disciplinas",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2022-2, equivalências de FAMAT39114, Bloco 01 (p. 2). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-mc-2022-2.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33201"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI508"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2022-2.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-montecarmelo/fichas-de-disciplinas",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2022-2, equivalências de FACOM33201, Bloco 01 (p. 3). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-mc-2022-2.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33203"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI510"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2022-2.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-montecarmelo/fichas-de-disciplinas",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2022-2, equivalências de FACOM33203, Bloco 01 (p. 4). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-mc-2022-2.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FAMAT39210"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI506"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2022-2.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-montecarmelo/fichas-de-disciplinas",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2022-2, equivalências de FAMAT39210, Bloco 01 (p. 4). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-mc-2022-2.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "IERI39202"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "IEUFU39601"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2022-2.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-montecarmelo/fichas-de-disciplinas",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2022-2, equivalências de IERI39202, Bloco 01 (p. 5). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-mc-2022-2.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33303"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI514"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2022-2.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-montecarmelo/fichas-de-disciplinas",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2022-2, equivalências de FACOM33303, Bloco 01 (p. 5). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-mc-2022-2.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33304"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI520"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2022-2.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-montecarmelo/fichas-de-disciplinas",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2022-2, equivalências de FACOM33304, Bloco 01 (p. 5). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-mc-2022-2.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33306"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI526"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2022-2.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-montecarmelo/fichas-de-disciplinas",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2022-2, equivalências de FACOM33306, Bloco 01 (p. 6). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-mc-2022-2.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33307"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI511"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2022-2.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-montecarmelo/fichas-de-disciplinas",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2022-2, equivalências de FACOM33307, Bloco 01 (p. 6). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-mc-2022-2.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33404"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI519"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2022-2.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-montecarmelo/fichas-de-disciplinas",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2022-2, equivalências de FACOM33404, Bloco 01 (p. 7). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-mc-2022-2.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33405"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "FACOM39004"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2022-2.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-montecarmelo/fichas-de-disciplinas",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2022-2, equivalências de FACOM33405, Bloco 01 (p. 8). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-mc-2022-2.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33406"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI523"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2022-2.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-montecarmelo/fichas-de-disciplinas",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2022-2, equivalências de FACOM33406, Bloco 01 (p. 8). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-mc-2022-2.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33407"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI512"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2022-2.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-montecarmelo/fichas-de-disciplinas",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2022-2, equivalências de FACOM33407, Bloco 01 (p. 8). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-mc-2022-2.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33408"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI516"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2022-2.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-montecarmelo/fichas-de-disciplinas",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2022-2, equivalências de FACOM33408, Bloco 01 (p. 9). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-mc-2022-2.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33504"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI556"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2022-2.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-montecarmelo/fichas-de-disciplinas",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2022-2, equivalências de FACOM33504, Bloco 01 (p. 9). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-mc-2022-2.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33505"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI522"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2022-2.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-montecarmelo/fichas-de-disciplinas",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2022-2, equivalências de FACOM33505, Bloco 01 (p. 10). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-mc-2022-2.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33506"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "FACOM33401"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2022-2.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-montecarmelo/fichas-de-disciplinas",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2022-2, equivalências de FACOM33506, Bloco 01 (p. 10). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-mc-2022-2.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33507"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI524"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2022-2.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-montecarmelo/fichas-de-disciplinas",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2022-2, equivalências de FACOM33507, Bloco 01 (p. 10). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-mc-2022-2.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FAGEN33508"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI525"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2022-2.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-montecarmelo/fichas-de-disciplinas",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2022-2, equivalências de FAGEN33508, Bloco 01 (p. 11). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-mc-2022-2.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33601"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI534"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2022-2.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-montecarmelo/fichas-de-disciplinas",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2022-2, equivalências de FACOM33601, Bloco 01 (p. 12). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-mc-2022-2.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33602"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI521"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2022-2.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-montecarmelo/fichas-de-disciplinas",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2022-2, equivalências de FACOM33602, Bloco 01 (p. 12). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-mc-2022-2.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33606"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI530"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2022-2.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-montecarmelo/fichas-de-disciplinas",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2022-2, equivalências de FACOM33606, Bloco 01 (p. 13). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-mc-2022-2.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33604"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI533"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2022-2.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-montecarmelo/fichas-de-disciplinas",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2022-2, equivalências de FACOM33604, Bloco 01 (p. 13). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-mc-2022-2.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "IERI39702"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "IEUFU39602"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2022-2.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-montecarmelo/fichas-de-disciplinas",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2022-2, equivalências de IERI39702, Bloco 01 (p. 14). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-mc-2022-2.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33701"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "FACOM31703"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2022-2.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-montecarmelo/fichas-de-disciplinas",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2022-2, equivalências de FACOM33701, Bloco 01 (p. 28). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-mc-2022-2.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33605"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI541"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2022-2.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-montecarmelo/fichas-de-disciplinas",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2022-2, equivalências de FACOM33605, Bloco 01 (p. 28). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-mc-2022-2.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    }
+  ]
+}

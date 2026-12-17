@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI551",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Inteligência Artificial",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Introdução a Inteligência Artificial; Solução de Problemas: Busca, Busca Informada; Representação\ndo Conhecimento; Sistemas de Raciocínio Lógico; Aprendizagem; Tópicos Recentes em Inteligência\nArtificial.",
+  "objetivos": "Apresentar os fundamentos da Inteligência Artificial Simbólica e suas aplicações práticas.",
+  "programa": "1. Introdução à IA.\n• Visões da IA.\n• Definições.\n• Histórico.\n• Problemas Abordados pela IA.\n• IA versus Programação Convencional.\n• Subdivisões da IA: simbólico, conexionista, evolutivo, swarm, etc.\n• Principais paradigmas (visão geral).\n2. Linguagens de Programação.\n• Linguagens mais utilizadas.\n3. Representação do Conhecimento.\n3.1 Estados\n• Espaço de Estados.\n• Estratégias de Busca.\n• Jogos e Planejamento.\n3.2. Lógica.\n• Sistema de Raciocínio Lógico\n• Sistema de programação em lógica\n3.3 Regras\n• Regras de Produção.\n3.4. Casos\n• Estrutura do Caso.\n• Raciocínio Baseado em casos.\n• Exemplos de Aplicação.\n3.5 Outros formalismos: redes semânticas, frames, etc.\n4. Sistemas Baseados em Conhecimento e Sistemas Especialistas\n• Estrutura Básica.\n• Linguagens e Ambientes para desenvolvimento de SE.\n• Mecanismo de Inferência: encadeamentos progressivo e regressivo.\n• Resolução de Conflitos.\n5. Conhecimento e Raciocínio com a Introdução de Incerteza;\n6. Aprendizagem\n• Aprendizagem Supervisionada\n• Aprendizagem por Reforço;\n7. Tópicos Recentes em Inteligência Artificial.",
+  "bibliografiaBasica": "MITCHELL, T. M. Machine Learning. [S. l.]: McGraw-Hill, 1997.\nPOOLE, D. L.; MACKWORTH, A. K. Artificial Intelligence: foundations of\ncomputational agents. [S. l.]: Cambridge University Press, 2010.\nRUSSEL, S.; NORVIG, P. Artificial Intelligence: A Modern Approach. 3. ed. [S. l.]:\nPrentice Hall, 2009.",
+  "bibliografiaComplementar": "BISHOP, C. M. Pattern Recognition and Machine Learning. [S. l.]: Springer, 2007.\nFLACH, P. Machine Learning: the art and science of algorithms that make sense of data. [S. l.]:\nCambridge University Press, 2012.\nFLOREANO, D.; MATTIUSSI, C. Bio-Inspired Artificial Intelligence: theories, methods, and\ntechnologies. [S. l.]: The MIT Press, 2008.\nLUCCI, S.; KOPEC, D. Artificial Intelligence in the 21st Century. [S. l.]: Mercury Learning &\nInformation, 2012.\nMOHRI, M.; ROSTAMIZADEH, A.; TALWALKAR, A. Foundations of Machine Learning. [S.\nl.]: The MIT Press, 2012.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Correções pontuais de OCR conferidas na imagem: 'A ~ em Approach' por 'A Modern Approach'. Grafia conferida na imagem escaneada em 2026-10-20 e restaurada onde a coleta ou a camada de OCR a tinham mudado: forma de '[S. l.]' como na imagem, que a coleta tinha uniformizado: '[S.' e 'l.]' em linhas separadas (1x). Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'swann' por 'swarm'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi551-inteligencia-artificial.pdf",
+    "documento": "Ficha de componente curricular GSI551, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

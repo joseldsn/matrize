@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI575",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Tópicos Especiais de Inteligência Artificial",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Abordagem de tópicos genéricos e/ou específicos sobre Inteligência Artificial, conforme aprovação do\nColegiado de Curso.",
+  "objetivos": "Aplicação de técnicas de Inteligência Artificial para resolver problemas práticos complexos.",
+  "programa": "1. Inteligência Artificial Aplicada aos Jogos\n2. Inteligência Artificial Aplicada à Criptografia\n3. Inteligência Artificial Aplicada à Educação\n4. Inteligência Artificial Aplicada à automação de Sistemas\n5. Inteligência Artificial Aplicada ao Processamento de Linguagem Natural.",
+  "bibliografiaBasica": "GOLDBERG, D. E. Genetic Algorithms in Search, Optimization and Machine Learning.\nReading, Mass.: Addison-Wesley, 1989.\nMITCHELL, T. Machine Learning. New York: McGraw-Hill, 1997.\nRUSSELL, S. J.; NORVIG, P. Inteligência Artificial. 2. ed. Rio de Janeiro: Campus, 2004.",
+  "bibliografiaComplementar": "BITTENCOURT, G. Inteligência Artificial: ferramentas e teorias. 3. ed. Florianópolis: UFSC, 2006.\nBRACHMAN, R. J. Knowledge Representation and Reasoning. Amsterdam: Elsevier, 2004.\nHAYKIN, S. S. Redes Neurais: princípios e prática. 2. ed. Porto Alegre: Bookman, 2001.\nJENSEN, F. V.; NIELSEN, T. D. Bayesian Networks and Decision Graphs. 2. ed. New York: Springer,\n2007.\nLUGER, G. F. AI Algorithms, Data Structures, and Idioms in Prolog, Lisp, and Java. Boston, MA:\nAddison-Wesley, 2009.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'BRACHM.AN' por 'BRACHMAN'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi575-topicos-especiais-em-inteligencia-artificial.pdf",
+    "documento": "Ficha de componente curricular GSI575, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

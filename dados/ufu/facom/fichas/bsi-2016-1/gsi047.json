@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI047",
+  "versao": "bsi-2016-1",
+  "nome": "Criptografia",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Segurança e Criptografia – Conceitos Básicos. JCE (Java Cryptographic Extension) Aplicação e Uso. Algoritimos Simétricos. Algoritmos Assimétricos. Message Authentication Codes. Funções Hash. Certificados X509.",
+  "objetivos": "• Conhecer os principais serviços relacionados com a segurança da informação e sua implentação através de técnicas de criptografia\n• Utilizar na prática algoritmos simétricos e assimétricos\n• Conhecer e implementar serviços de segurança",
+  "programa": "1. Introdução\n2. Serviços de Segurança\n3. Algoritmos Simétricos\n4. Algoritmos Assimétricos\n5. Message Authentication Codes (MAC)\n6. Funções Hash\n7. Java Cryptographic Extension\n7.1. Conceitos e Provedores\n7.2. Engines\n7.3. Cifradores\n7.4. Representação de Chaves\n7.5. Geração de Chaves\n7.6. Certificados X509 – Armazenamento e Representação\n8. Implentação Serviços de Segurança utilizando JCA",
+  "bibliografiaBasica": "Weiss, James. Java Cryptography Extensions: Practical Guide for Programmers (The Practical Guides). Morgan Kaufmann, 2004\nStallings, W. Cryptography and Network Security: Principles and Practice. Prentice-Hall, 2002.",
+  "bibliografiaComplementar": "Ferguson, N.; Schneier, B. Practical Cryptography. Wiley Publishing, 2003.\nKnudsen, Jonathan B. Java Cryptography. O’reilly, 1998",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, quadro de optativas sugeridas da Formação Tecnológica, pp. 23 e 24); a ficha não tem esse campo. A ementa do Anexo 1 do PPC 2016-1 (p. 53) tem outra redação; adotada a da ficha.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi047-criptografia.pdf",
+    "documento": "Ficha de disciplina GSI047 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

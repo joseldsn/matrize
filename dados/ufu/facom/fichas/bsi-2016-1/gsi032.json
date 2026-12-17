@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI032",
+  "versao": "bsi-2016-1",
+  "nome": "Fundamentos de Marketing",
+  "unidadeOfertante": "FAGEN",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Gerencial",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Definição e conceituação de Marketing.\nDefinição e conceituação de Administração Mercadológica.\nComposto Mercadológico.\nO ambiente de Marketing.\nFunções de Marketing.\nSegmentação de Mercado.\nO comportamento do consumidor institucional e final.",
+  "objetivos": "Propiciar ao aluno o conhecimento do conceito de marketing, estimulando o seu raciocínio no sentido de entender toda sua filosofia mercadológica, possibilitando-o entender os principais variáveis mercadológicos envolvidos, bem como os seus conceitos pertinentes.",
+  "programa": "1- Introdução à Mercadologia\n1.1- Apresentação do conceito de Marketing\n1.2- Apresentação do filme “Descomplicando o Marketing”\n1.3- Discussão sobre o filme para abertura de idéias e reflexões pertinentes\n1.4- Definição do conceito de Marketing, sua evolução e estudo de caso\n1.5- Apresentação do Marketing X Vendas\n1.6- Apresentação do conceito de Miopia em Marketing\n1.7- Discussão, mediante estudo de texto: O Marketing cria hábitos de consumo?\n2- O processo do planejamento e análise do ambiente de Marketing\n2.1- Identificação dos públicos da empresa e suas relações\n2.2- Definição do conceito de oportunidade de mercado e apresentação das classes de crescimento\n2.3- Apresentação dos 4Ps\n2.4- Apresentação dos 4As\n3- Segmentação de Mercado:\n3.1- Conceito de Segmentação de Mercado\n3.2- Objetivos de mercado\n3.3- Exigências para uma segmentação eficaz\n3.4- Procedimento e bases para a segmentação de mercado\n4- Comportamento do Consumidor e do Comprador Organizacional:\n4.1- Modelos de Comportamento do Consumidor\n4.2- Estágios do processo de compra\n4.3- Comportamento do comprador organizacional",
+  "bibliografiaBasica": "KOTLER, Philip. Administração de Marketing. 5ª ed. (tradução da 9ª ed. norte-americana) São Paulo: Atlas, 2008.\nCOBRA, Marcos - Administração de Marketing. São Paulo: Atlas, 1997.\nKOTLER, Philip & ARMSTRONG, Gary - Princípios de Marketing. Rio de Janeiro: PHB, 1996",
+  "bibliografiaComplementar": "CHURCHILL, JR., Gilbert A. e PETER, J. Paul. Marketing: criando valor para os clientes. São Paulo: Saraiva, 2005.\nLAS CASAS, Alexandre Luzzi. Administração de marketing. São Paulo: Atlas, 2006.\nDIAS, Sérgio Roberto. Gestão de Marketing. 1 ed. São Paulo: Saraiva, 2003.\nTAKAHASHI, Sérgio e TAKAHASHI, Vânia Passarini. Gestão de inovação de produtos. São Paulo: Campus, 2007.\nURDAN, Flávio Torres e URDAN, André Torres. Gestão do composto de marketing. São Paulo: Atlas. 2005.\nMcCARTHY, E Jerome & PERREAULT JR., Willian - Marketing Essencial. São Paulo: Atlas, 1997.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Unidade impressa na ficha: \"FACULDADE DE GESTÃO DE NEGÓCIOS\" (sigla FAGEN). Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, p. 24); a ficha não tem esse campo. A ementa do Anexo 1 do PPC 2016-1 (p. 56) tem outra redação; adotada a da ficha.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi032-fundamentos-de-marketing.pdf",
+    "documento": "Ficha de disciplina GSI032 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

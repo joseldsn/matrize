@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI055",
+  "versao": "bsi-2022-2",
+  "nome": "Mineração de Dados",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Introdução e motivação ao processo de descoberta de conhecimento em bases de dados (KDD). Etapas\ndo processo de KDD. Técnicas de pré-processamento dos dados. Tarefas, algoritmos e paradigmas de\nmineração de dados: associações, classificação, agrupamentos, detecção de outliers. Pós-processamento\ndos resultados: análise, interpretação e visualização. Ferramentas de mineração de dados.",
+  "objetivos": "Os objetivos da disciplina são:\nIntroduzir o aluno às principais tarefas e técnicas de Mineração de Dados.\nHabilitar o aluno a aplicar ferramentas de Mineração de Dados em problemas práticos.\nHabilitar o aluno a implementar suas próprias ferramentas de Mineração de Dados.",
+  "programa": "1. Introdução\nO que é Mineração de Dados - o que é Descoberta de Conhecimento (KDD).\nAs fases do processo de KDD: pré-processamento dos dados (limpeza, transformação, seleção de\natributos), mineração dos dados, pós-processamento dos resultados (análise, interpretação,\nvisualização) .\nPrincipais tarefas de mineração de dados.\n2. Preparação dos Dados\nSumarização dos dados: medindo a tendência central e a dispersão dos dados.\nLimpeza dos dados: valores ausentes, tratamento de ruídos.\nIntegração e transformação dos dados.\nRedução dos dados: seleção de atributos, redução de dimensionalidade.\nDiscretização e normalização.\n3. Associação\nMineração de regras de associação – algoritmo Apriori e variantes.\nMineração de Sequências – algoritmos GSP e Prefix-Span.\n4. Classificação\nO que é um classificador.\nÁrvore de Decisão\nClassificadores baseados nos vizinhos mais próximos (KNN).\nClassificadores baseados em redes bayesianas de crença.\nClassificadores baseados em redes neurais.\nAvaliação de desempenho: métodos Holdout, Cross-Validation e Bootstrap.\nTécnicas de classificação para classes não-balanceadas: métricas alternativas, precisão, recall, curva\nROC.\n5. Agrupamentos (clusters)\nDiferentes tipos de clusters : bem separados, baseados em centróides, baseados em grafos,\nbaseados em densidade.\nDiferentes tipos de agrupamento: por particionamento, hierárquico, exclusivos, fuzzy, com\njustaposição, completas, parciais.\nMétodo K-Means e K-Medóides - análise de desempenho e complexidade.\nMétodo hierárquico aglomerativo - análise de desempenho e complexidade.\nMétodo DBSCAN - análise de desempenho e complexidade.\n6. Análise de Clusters\nMedidas: coesão, separação, SSE, coeficiente de silhueta.\nTécnicas para determinar o número correto de clusters.\nTécnicas para determinar a tendência de clusters nos dados.\n7. Detecção de Anomalias (Outliers)\nIntrodução: causas de anomalias.\nTécnicas para detecção de anomalias: estatísticas e baseadas em proximidade.\n8. Pós-Processamento: análise, interpretação e visualização.\n9. Aplicações: utilização de ferramentas de mineração de dados.",
+  "bibliografiaBasica": "FACELI, K.; LORENA, A. C.; GAMA, J.; CARVALHO, A. C. P. L. F. Inteligência artificial: uma abordagem\nde aprendizado de máquina. Rio de Janeiro: LTC, 2011. 396 p.\nTAN, P. Introdução ao Data mining: mineração de dados. Rio de Janeiro: Ciência Moderna, 2009.\nZAKI, M. J.; MEIRA, W. Data Mining and Analysis: fundamental concepts and algorithms.\nMassachusetts: Cambridge University Press, 2014. 562 p.",
+  "bibliografiaComplementar": "AGGARWAL C. C.; REDDY C. K. Data Clustering: Algorithms and Applications. [S. l.]: CRC Press, 2014.\nv. 1.\nBISHOP, C. M. Pattern Recognition and Machine Learning. New York: Springer, 2007. v.1. 738p.\nCHAKRABARTI, S. Mining the Web: Analysis of Hypertext and Semi Structured Data, Morgan\nKaufmann, 2002.\nHAN, J.; KAMBER, M. Data Mining: Concepts and Techniques, 2a. ed., Morgan Kaufmann, 2006.\nTAN, P.; STEINBACH, M.; KUMAR, V. Introduction to Data Mining, Addison-Wesley, 2005.\nTHEODORIDIS, S.; KOUTROUMBAS, K. Pattern Recognition. 4th ed. Amsterdam: Academic, 2009.\nWITTEN, I. H.; FRANK, E. Data Mining: Practical Machine Learning Tools and Techniques, 2nd ed.\nBoston: Morgan Kaufmann, 2005.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi055-mineracao_de_dados.pdf",
+    "documento": "Ficha de componente curricular GSI055 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI068",
+  "versao": "bsi-2022-2",
+  "nome": "Tópicos de Informática na Educação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Abordagem de tópicos genéricos e/ou específicos sobre informática na educação, conforme aprovação\ndo Colegiado de Curso.",
+  "objetivos": "Promover um estudo sobre os fundamentos da informática na educação, discutir e analisar recursos\ntecnológicos e softwares educativos. Realizar pesquisa sobre metodologias e técnicas para avaliar e\ndesenvolver sistemas aplicados à educação.",
+  "programa": "Os tópicos de interesse da disciplina incluem os itens a seguir (não restringindo-se aos mesmos):\n• Ambientes interativos de aprendizagem\n• Aprendizagem colaborativa apoiada por computadores\n• Aspectos sociais de informática na educação\n• Avaliação de software educativo\n• Computadores na educação especial: fatores de acessibilidade\n• Comunidades virtuais de aprendizagem\n• Escolas e laboratórios virtuais\n• Informática no currículo escolar\n• Jogos educativos\n• Linguagens e ferramentas de autoria\n• Políticas para informática na educação\n• Software livre e suas aplicações na escola\n• Qualidade de interação em software educativo e ambientes de aprendizagem\n• Hipermídias adaptativas aplicadas à educação\n• Suporte computacional à aprendizagem organizacional\n• Realidade virtual na educação\n• Simuladores e jogos educativos",
+  "bibliografiaBasica": "MENEZES, E. C. P. Informática e educação inclusiva: discutindo limites e possibilidades. Santa Maria:\nEditora UFSM, 2006.\nMORAES, M. C. O paradigma educacional emergente. 9. ed. São Paulo; Campinas: Papirus, 2002.\nOLIVEIRA, C. C. Ambientes informatizados de aprendizagem: produção e avaliação de software\neducativo. São Paulo; Campinas: Papirus, 2001.",
+  "bibliografiaComplementar": "MENDES A. J.; PEREIRA, I.; COSTA, R. (eds.). Computers and education: towards educational change and\ninnovation. London: Springer, 2008.\nRAIÇA, D. (org.). Tecnologias para a educação inclusiva. São Paulo: Avercamp, 2008.\nVALENTE, J. A. (org.). O computador na sociedade do conhecimento. Campinas: Unicamp, 1999.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi068-topicos_de_informatica_na_educacao.pdf",
+    "documento": "Ficha de componente curricular GSI068 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC083",
+  "versao": "bcc-2023-1",
+  "nome": "Segurança da Informação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Breve histórico da criptografia clássica e moderna. Conceituação de sistemas\nsimétricos e assimétricos. Principais algoritmos simétricos e assimétricos de\nciframento. Principais algoritmos para \"hashing\" criptográfico. Principais algoritmos\npara assinaturas digitais. Protocolos para negociação de chaves. Protocolos para\nautenticação em sistemas distribuídos. Protocolos IPSec, SSL e TLS. Introdução à\nSegurança da informação, Planejamento de Contingência e Continuidade de\nNegócios, Políticas e Normas em Segurança. Certificação de sistemas e de software.\nSegurança em Aplicações, Segurança de Operações, Segurança de Redes e\nTelecomunicações.",
+  "objetivos": "Aplicar os principais serviços relacionados com a segurança da informação e\nsua implementação através de técnicas de criptografia.\nAplicar os fundamentos de criptografia.\nImplementar algoritmos simétricos e assimétricos.\nSelecionar técnicas de criptografia conforme a necessidade.\nImplementar serviços de segurança utilizado a JCA (Java Cryptographic\nArchitecture).",
+  "programa": "1. Conceitos Segurança\n2. Tipos de Ataques\n3. Serviços e Mecanismos de Segurança\n4. Criptografia e Criptoanálise\n5. Algoritmos Simétricos\nTécnicas clássicas\nBlock Ciphers (DES)\nAdvanced Encription Standards (AES)\nModos de Operação\n6. Java Cryptographic Extension (Cifradores Simétricos)\n7. Algoritmos Assimétricos\nConceitos e Aplicações\nRSA\n8. Message Autentication Codes (MAC)\n9. Algoritmos Hash\n10. Assinaturas Digitais\n11. Public Key Infrastructure\nCertificados Digitais e Certificados X.509\n12. Segurança Camada Aplicação da Arquitetura TCP/IP\nTLS (Transport Layer Security)\n13. Implementação Serviços de Segurança",
+  "bibliografiaBasica": "1. STALLINGS, William. Criptografia e segurança de redes: princípios e práticas.\n6. ed. São Paulo: Pearson, c2015.\n2. MORENO, Edward David. Criptografia em software e hardware. São Paulo:\nNovatec, c2005.\n3. BUCHMANN, Johannes A. Introdução à criptografia. São Paulo: Berkeley Brasil,\n2002.",
+  "bibliografiaComplementar": "1. LUCCHESI, Claudio Leonardo. Introdução a criptografia computacional.\nCampinas: Ed. da UNICAMP, 1986.\n2. STALLINGS, William. Network security essentials: apllications and standards.\n2nd ed. Upper Saddle River: Prentice Hall, c2003.\n3. BRANDS, Stefan A. Rethinking public key infrastructures and digital\ncertificates: building in privacy. Cambridge: MIT Press, c2000.\n4. BURNETT, Steve. RSA Security's official guide to cryptography. New York:\nOsborne: McGraw-Hill, 2001.\n5. FORD, Warwick. Secure electronic commerce: building the infrastructure for\ndigital signatures and encryption. 2nd ed. Upper Saddle River: Prentice Hall PTR,\nc2001.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 29 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5129220_ficha_de_componente_curricular_gbc083.pdf",
+    "documento": "Ficha de componente curricular GBC083, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

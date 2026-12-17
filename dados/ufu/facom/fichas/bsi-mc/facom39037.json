@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39037",
+  "versao": "bsi-mc",
+  "nome": "Tópicos Especiais em Comércio Eletrônico",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Abordagem de tópicos genéricos e/ou específicos sobre Comércio Eletrônico, conforme aprovação do\nColegiado de Curso.",
+  "objetivos": "Esta disciplina tem por objetivo apresentar e discutir tópicos avançados em Comércio Eletrônico através\ndo estudo dos conceitos e características de negócios eletrônicos, tecnologias envolvidas, tendências e\ndesafios.",
+  "programa": "Os tópicos de interesse da disciplina incluem as dois tópicos e seus itens, mas não se restringem aos\nmesmos.\n1. O Comércio Eletrônico e a Tecnologia de Informação\nOrganização e Tecnologia da Informação;\nModelos de negócios na era digital;\nEstruturas e aplicações de comércio eletrônico;\nOrganização Virtual;\nMarketing e Mercado Eletrônico;\nImplementação.\n2. Tópicos do Comércio Eletrônico: tecnologias, tendências e desafios\nSegurança, privacidade e ética;\nSistemas eletrônicos de pagamento;\nLogística;\nQuestões legais e tributárias;\nRedes;\nInternet;\nProjeto eficiente de Web Sites;\nBanco de Dados e padrões para intercâmbio de dados;\nUsabilidade de dispositivos móveis (m-commerce).\nDesafios e novas tecnologias.",
+  "bibliografiaBasica": "ASSUNÇÃO, Wagner da S.; FAGUNDES, Pâmela F.; RÉVILLION, Anya S P. Comércio eletrônico. E-\nbook. Disponível em: https://integrada.minhabiblioteca.com.br/#/books/9788595028869/. Acesso em:\n08 nov. 2022.\nTERRA, José C. C.; GORDON, Cindy. Portais corporativos: a revolução na gestão do conhecimento. 6. ed.\nSão Paulo: Negócio, 2002.\nTURBAN, Efraim; KING, David. Comércio eletrônico: estratégia e gestão. São Paulo: Prentice Hall, 2004.",
+  "bibliografiaComplementar": "ALBERTIN, Alberto L. Comércio eletrônico: modelo, aspectos e contribuições de sua aplicação. 6. ed. São\nPaulo: Atlas, 2010.\nBARANAUSKAS, Maria C. C.; MARTINS, Maria C.; VALENTE, José A. (org.). Codesign de redes\ndigitais: tecnologia e educação a serviço da inclusão social. Porto Alegre: Penso, 2013. E-book. Disponível\nem: https://integrada.minhabiblioteca.com.br/#/books/9788565848626/. Acesso em: 08 nov. 2022.\nCOSTA, Eduardo da. Global e-commerce strategies for small businesses. Cambridge: MIT Press, 2001.\nMARTINS, Guilherme M. Contratos eletrônicos de consumo 3ed. São Paulo: Atlas, 2016. E-book.\nDisponível em: https://integrada.minhabiblioteca.com.br/#/books/9788597008944/. Acesso em: 08 nov.\n2022.\nTEIXEIRA, Tarcísio. Comércio eletrônico e legislação aplicável. São Paulo: Expressa, 2020. E-\nbook. Disponível em: https://integrada.minhabiblioteca.com.br/#/books/9786555593242/. Acesso em:\n08 nov. 2022.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39037-topicos-especiais-em-comercio-eletronico.pdf",
+    "documento": "Ficha de componente curricular FACOM39037 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

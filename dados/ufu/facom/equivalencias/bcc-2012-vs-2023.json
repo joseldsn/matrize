@@ -1,0 +1,397 @@
+{
+  "cursoOrigem": "bcc-udi",
+  "itens": [
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC015"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31102"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Tabela 6 do PPC BCC 2023-1 (equivalência sem migração). Introdução à Ciência da Computação (alteração de ementa). Confirmada pelo Ofício nº 24/2025/COCOM/DIRFACOM/FACOM-UFU (SEI 6243288, versão do curso 2012/1B), saldo 0.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/ppc_2023-1_final_correcao_horas_-_tabela_2.pdf",
+        "documento": "PPC BCC Currículo 2023-1, Tabela 6: Quadro de Equivalência (sem migração) entre os currículos 2012-1 e 2023-1, p. 47 do PDF (a tabela nomeia os componentes do currículo novo sem código; códigos pelas fichas do Currículo 2023-1)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC035"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31306"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Tabela 6 do PPC BCC 2023-1 (equivalência sem migração). POO 1 ↔ Programação Orientada a Objetos. Confirmada pelo Ofício nº 24/2025/COCOM/DIRFACOM/FACOM-UFU (SEI 6243288, versão do curso 2012/1B), saldo 0.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/ppc_2023-1_final_correcao_horas_-_tabela_2.pdf",
+        "documento": "PPC BCC Currículo 2023-1, Tabela 6: Quadro de Equivalência (sem migração) entre os currículos 2012-1 e 2023-1, p. 47 do PDF (a tabela nomeia os componentes do currículo novo sem código; códigos pelas fichas do Currículo 2023-1)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC055"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31401"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Tabela 6 do PPC BCC 2023-1 (equivalência sem migração). POO 2 ↔ Princípios e Padrões de Projeto. Confirmada pelo Ofício nº 24/2025/COCOM/DIRFACOM/FACOM-UFU (SEI 6243288, versão do curso 2012/1B), saldo 0.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/ppc_2023-1_final_correcao_horas_-_tabela_2.pdf",
+        "documento": "PPC BCC Currículo 2023-1, Tabela 6: Quadro de Equivalência (sem migração) entre os currículos 2012-1 e 2023-1, p. 47 do PDF (a tabela nomeia os componentes do currículo novo sem código; códigos pelas fichas do Currículo 2023-1)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC036"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31305"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Tabela 6 do PPC BCC 2023-1 (equivalência sem migração). Arquitetura e Organização de Computadores 1 ↔ Arquitetura e Organização de Computadores. Confirmada pelo Ofício nº 24/2025/COCOM/DIRFACOM/FACOM-UFU (SEI 6243288, versão do curso 2012/1B), saldo 0.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/ppc_2023-1_final_correcao_horas_-_tabela_2.pdf",
+        "documento": "PPC BCC Currículo 2023-1, Tabela 6: Quadro de Equivalência (sem migração) entre os currículos 2012-1 e 2023-1, p. 47 do PDF (a tabela nomeia os componentes do currículo novo sem código; códigos pelas fichas do Currículo 2023-1)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC084"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31706"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Tabela 6 do PPC BCC 2023-1 (equivalência sem migração). Programação para Internet (atualização de ementa). Confirmada pelo Ofício nº 24/2025/COCOM/DIRFACOM/FACOM-UFU (SEI 6243288, versão do curso 2012/1B), saldo 0.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/ppc_2023-1_final_correcao_horas_-_tabela_2.pdf",
+        "documento": "PPC BCC Currículo 2023-1, Tabela 6: Quadro de Equivalência (sem migração) entre os currículos 2012-1 e 2023-1, p. 47 do PDF (a tabela nomeia os componentes do currículo novo sem código; códigos pelas fichas do Currículo 2023-1)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC034"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31303"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Tabela 6 do PPC BCC 2023-1 (equivalência sem migração). AED 2 ↔ Algoritmos e Estruturas de Dados II (alteração de nome). Confirmada pelo Ofício nº 24/2025/COCOM/DIRFACOM/FACOM-UFU (SEI 6243288, versão do curso 2012/1B), saldo 0.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/ppc_2023-1_final_correcao_horas_-_tabela_2.pdf",
+        "documento": "PPC BCC Currículo 2023-1, Tabela 6: Quadro de Equivalência (sem migração) entre os currículos 2012-1 e 2023-1, p. 47 do PDF (a tabela nomeia os componentes do currículo novo sem código; códigos pelas fichas do Currículo 2023-1)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC012"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FAMAT39121"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Tabela 6 do PPC BCC 2023-1 (equivalência sem migração). Cálculo 1 ↔ Cálculo Diferencial e Integral I (alteração de nome). Confirmada pelo Ofício nº 24/2025/COCOM/DIRFACOM/FACOM-UFU (SEI 6243288, versão do curso 2012/1B), saldo 0.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/ppc_2023-1_final_correcao_horas_-_tabela_2.pdf",
+        "documento": "PPC BCC Currículo 2023-1, Tabela 6: Quadro de Equivalência (sem migração) entre os currículos 2012-1 e 2023-1, p. 47 do PDF (a tabela nomeia os componentes do currículo novo sem código; códigos pelas fichas do Currículo 2023-1)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC022"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FAMAT39215"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Tabela 6 do PPC BCC 2023-1 (equivalência sem migração). Cálculo 2 ↔ Cálculo Diferencial e Integral II (alteração de nome). Confirmada pelo Ofício nº 24/2025/COCOM/DIRFACOM/FACOM-UFU (SEI 6243288, versão do curso 2012/1B), saldo 0.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/ppc_2023-1_final_correcao_horas_-_tabela_2.pdf",
+        "documento": "PPC BCC Currículo 2023-1, Tabela 6: Quadro de Equivalência (sem migração) entre os currículos 2012-1 e 2023-1, p. 47 do PDF (a tabela nomeia os componentes do currículo novo sem código; códigos pelas fichas do Currículo 2023-1)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC032"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FAMAT39311"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Tabela 6 do PPC BCC 2023-1 (equivalência sem migração). Cálculo 3 ↔ Cálculo Diferencial e Integral III (alteração de nome). Confirmada pelo Ofício nº 24/2025/COCOM/DIRFACOM/FACOM-UFU (SEI 6243288, versão do curso 2012/1B), saldo 0.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/ppc_2023-1_final_correcao_horas_-_tabela_2.pdf",
+        "documento": "PPC BCC Currículo 2023-1, Tabela 6: Quadro de Equivalência (sem migração) entre os currículos 2012-1 e 2023-1, p. 47 do PDF (a tabela nomeia os componentes do currículo novo sem código; códigos pelas fichas do Currículo 2023-1)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC014"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31103"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Ofício nº 24/2025/COCOM/DIRFACOM/FACOM-UFU (08/04/2025, SEI 6243288, Processo 23117.022769/2025-33), cadastro de complementação de estudos do curso 1452BI, versão do curso 2012/1B: Programação Procedimental (60/30/90) por Programação Procedimental (60/30/90) do currículo 2023-1, saldo 0. Não está na Tabela 6 do PPC 2023-1. O PDF não tem camada de texto aproveitável (fontes Type 3): transcrição por leitura visual da página renderizada.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/equivalencias_ppc_2012_-_bcc.pdf",
+        "documento": "Ofício nº 24/2025/COCOM/DIRFACOM/FACOM-UFU (SEI 6243288): cadastro de complementação de estudos, Ciência da Computação, versão do curso 2012/1B (página 'Dispensas e equivalências' da FACOM)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "transcricao-manual"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC023"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FAMAT32401"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Ofício nº 24/2025/COCOM/DIRFACOM/FACOM-UFU (08/04/2025, SEI 6243288, Processo 23117.022769/2025-33), cadastro de complementação de estudos do curso 1452BI, versão do curso 2012/1B: Matemática para Ciência da Computação (60/00/60) por Matemática para Ciência da Computação (60/00/60) do currículo 2023-1, saldo 0. A mesma linha admite, em alternativa (ou), FAMAT32041 (Sistemas de Informação) e IMEMA39101 (Inteligência Artificial), fora deste arquivo. Não está na Tabela 6 do PPC 2023-1. O PDF não tem camada de texto aproveitável (fontes Type 3): transcrição por leitura visual da página renderizada.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/equivalencias_ppc_2012_-_bcc.pdf",
+        "documento": "Ofício nº 24/2025/COCOM/DIRFACOM/FACOM-UFU (SEI 6243288): cadastro de complementação de estudos, Ciência da Computação, versão do curso 2012/1B (página 'Dispensas e equivalências' da FACOM)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "transcricao-manual"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC051"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31601"
+        },
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FAMAT31032"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Ofício nº 24/2025/COCOM/DIRFACOM/FACOM-UFU (08/04/2025, SEI 6243288, Processo 23117.022769/2025-33), cadastro de complementação de estudos do curso 1452BI, versão do curso 2012/1B: Computação Científica e Otimização (90/00/90) por Otimização (60/00/60) e Cálculo Numérico (60/00/60) do currículo 2023-1, saldo 30 (os equivalentes somam 30 h a mais). A mesma linha admite, em alternativa (ou), FACOM32705 e FAMAT31032 (Sistemas de Informação), fora deste arquivo. Não está na Tabela 6 do PPC 2023-1. O PDF não tem camada de texto aproveitável (fontes Type 3): transcrição por leitura visual da página renderizada.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/equivalencias_ppc_2012_-_bcc.pdf",
+        "documento": "Ofício nº 24/2025/COCOM/DIRFACOM/FACOM-UFU (SEI 6243288): cadastro de complementação de estudos, Ciência da Computação, versão do curso 2012/1B (página 'Dispensas e equivalências' da FACOM)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "transcricao-manual"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC064"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31501"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Ofício nº 24/2025/COCOM/DIRFACOM/FACOM-UFU (08/04/2025, SEI 6243288, Processo 23117.022769/2025-33), cadastro de complementação de estudos do curso 1452BI, versão do curso 2012/1B: Engenharia de Software (60/00/60) por Engenharia de Software (90/00/90) do currículo 2023-1, saldo 30 (os equivalentes somam 30 h a mais). A mesma linha admite, em alternativa (ou), FACOM39601 (Gestão da Informação), fora do dataset. A Tabela 6 do PPC 2023-1 traz outra composição, não representável: GBC054 e GBC064 por Engenharia de Software (90 h) e Complementação de Estudos em Engenharia de Software (30 h, sem código). O PDF não tem camada de texto aproveitável (fontes Type 3): transcrição por leitura visual da página renderizada.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/equivalencias_ppc_2012_-_bcc.pdf",
+        "documento": "Ofício nº 24/2025/COCOM/DIRFACOM/FACOM-UFU (SEI 6243288): cadastro de complementação de estudos, Ciência da Computação, versão do curso 2012/1B (página 'Dispensas e equivalências' da FACOM)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "transcricao-manual"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FAMAT39121"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC012"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Ofício nº 25/2025/COCOM/DIRFACOM/FACOM-UFU (08/04/2025, SEI 6243295, Processo 23117.022769/2025-33), cadastro de complementação de estudos do curso 1452BI, versão do curso 2023/1: Cálculo Diferencial e Integral I (60/00/60) por Cálculo Diferencial e Integral 1 (60/00/60) do currículo 2012-1, saldo 0. Sentido inverso do item GBC012 por FAMAT39121. A mesma linha admite, em alternativa (ou), disciplinas de Engenharias e Estatística, Física, Matemática, Sistemas de Informação e Inteligência Artificial, fora deste arquivo. O PDF não tem camada de texto aproveitável (fontes Type 3): transcrição por leitura visual da página renderizada.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/equivalenicas_ppc_2023-1_-_bcc.pdf",
+        "documento": "Ofício nº 25/2025/COCOM/DIRFACOM/FACOM-UFU (SEI 6243295): cadastro de complementação de estudos, Ciência da Computação, versão do curso 2023/1 (página 'Dispensas e equivalências' da FACOM)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "transcricao-manual"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31401"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC055"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Ofício nº 25/2025/COCOM/DIRFACOM/FACOM-UFU (08/04/2025, SEI 6243295, Processo 23117.022769/2025-33), cadastro de complementação de estudos do curso 1452BI, versão do curso 2023/1: Princípios e Padrões de Projeto (30/30/60) por Programação Orientada a Objetos 2 (30/30/60) do currículo 2012-1, saldo 0. Sentido inverso do item GBC055 por FACOM31401. O PDF não tem camada de texto aproveitável (fontes Type 3): transcrição por leitura visual da página renderizada.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/equivalenicas_ppc_2023-1_-_bcc.pdf",
+        "documento": "Ofício nº 25/2025/COCOM/DIRFACOM/FACOM-UFU (SEI 6243295): cadastro de complementação de estudos, Ciência da Computação, versão do curso 2023/1 (página 'Dispensas e equivalências' da FACOM)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "transcricao-manual"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31501"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC054"
+        },
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC064"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Ofício nº 25/2025/COCOM/DIRFACOM/FACOM-UFU (08/04/2025, SEI 6243295, Processo 23117.022769/2025-33), cadastro de complementação de estudos do curso 1452BI, versão do curso 2023/1: Engenharia de Software (90/00/90) por Modelagem de Software (60/00/60) e Engenharia de Software (60/00/60) do currículo 2012-1, saldo 30 (os equivalentes somam 30 h a mais). A mesma linha admite, em alternativa (ou), FACOM39501 e GBC064, ou FACOM39501 e FACOM39601 (Gestão da Informação), fora do dataset. O PDF não tem camada de texto aproveitável (fontes Type 3): transcrição por leitura visual da página renderizada.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/equivalenicas_ppc_2023-1_-_bcc.pdf",
+        "documento": "Ofício nº 25/2025/COCOM/DIRFACOM/FACOM-UFU (SEI 6243295): cadastro de complementação de estudos, Ciência da Computação, versão do curso 2023/1 (página 'Dispensas e equivalências' da FACOM)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "transcricao-manual"
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI004",
+  "versao": "bsi-2016-1",
+  "nome": "Programação Funcional",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Básica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "O paradigma funcional: Tipos de objeto, expressões funcionais, operadores e funções, polimorfismo funcional, tuplas, listas, tipos algébricos de dados, classes de tipos, funções de alta ordem, formas de avaliação de programas, listas infinitas, entrada e saída, correção de programas e modularização.",
+  "objetivos": "Desenvolver programas em linguagens funcionais, dominando os recursos oferecidos pelas mesmas, como também utilizar o Cálculo-Lambda que é o modelo matemático deste paradigma de linguagem.",
+  "programa": "1 – Introdução\nHistória, funções, definições e expressões, tipos, coleta de lixo.\n2 Cálculo-Lambda\nFundamentos\n3 – Tipos básicos de Dados\n4 – Estruturas de Dados\nLista, compreensões, listas parciais e infinitas, pares e triplas\n5 – Recursão\nTeorias, modelos e indução matemática, funções definidas por indução, funções recursivas sobre tipos escalares, conjuntos definidos por indução.\n6 – Tipos Abstratos de Dados\nTipos algébricos, tipos abstratos\n7 – Eficiência\nMemória e paralelismo\n8 – Módulos e Processos\nMódulos e interfaces, entrada e saída, interações e “streams”, processos e linguagens funcionais.",
+  "bibliografiaBasica": "Bryan O’Sullivan, Don Stewart an John Goerzen, Real World Haskell, O’Reilly, 2008.\nDe SÁ, CLÁUDIO CESAR, DA SILVA, MARCIO FERREIRA. HASKELL - UMA ABORDAGEM PRÁTICA, Novatec, 2006\nJones, Simon Peyton;, Haskell 98 Language and Libraries - The Revised Report; Cambridge University Press, 2003.",
+  "bibliografiaComplementar": "Hutton, G; .Programming in Haskell, Cambridge University Press, 2007.\nSimon Thompson. Haskell – The Craft of Functional Programming (Second Edition). Addison-Wesley, 1999.\nPaul Hudak. The Haskell School of Expression. Cambridge University Press. 2000.\nR. Bird, Introduction to Functional Programming using Haskell, second edition, Prentice Hall, 1998.\nARAUJO, STENIO LONGO e ACIOLY, BENEDITO MELO; Introdução a Haskell; Edições Uesb, 2008.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, p. 22); a ficha não tem esse campo.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi004.pdf",
+    "documento": "Ficha de disciplina GSI004 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

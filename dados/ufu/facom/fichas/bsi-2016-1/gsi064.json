@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI064",
+  "versao": "bsi-2016-1",
+  "nome": "Resolução de Problemas",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Introdução à Linguagens de Programação; Entrada e saída padrão; Tipos de dados elementares; Uso de estruturas de dados; Strings; Ordenação; Aritmética e álgebra. Combinatória. Teoria de Números Backtracking; Algoritmos em grafos; Programação dinâmica, Grids, Geometria e Geometria computacional.",
+  "objetivos": "Compreender os conceitos e técnicas envolvidos na resolução de problemas de característica algorítmica, passíveis de implementação em computadores.",
+  "programa": "Introdução: A maratona de programação da ACM;\nLinguagens de Programação: Java, C\\C++\n- Entrada e saída padrão;\n- Tipos de dados elementares;\n- Uso de estruturas de dados;\nStrings:\n- Representação e manipulação de strings;\n- busca de padrões em strings;\nOrdenação:\n- principais métodos de ordenação em memória e arquivo.\nAritmética e álgebra:\n- inteiros e aritmética de alta precisão;\n- bases numéricas e conversão;\n- manipulação de números reais, frações e decimais;\n- polinômios;\n- logaritmos.\nCombinatória:\n- técnicas de contagem;\n- relações de recorrência;\n- coeficientes binomiais;\n- sequências de contagem;\n- recursão;\n- indução;\nTeoria de Números:\n- encontrar e contar primos;\n- divisibilidade;\n- mdc e mmc;\n- aritmética modular;\n- congruências;\nBacktracking;\nGrafos:\n- Percorrimento de Grafos;\n- Algoritmos em grafos;\nProgramação dinâmica;\nGrids;\nGeometria e Geometria computacional.",
+  "bibliografiaBasica": "Steven S. Skiena e Miguel A. Revilla. Programming Challenges - The Programming Contest Training Manual. Springer, 2003.\nCORMEN, T. H., LEISERSON, C. E., RIVEST, R. L. & STEIN, C., Algoritmos - Teoria e Prática, Ed. Campus, 2002.",
+  "bibliografiaComplementar": "Udi Manber. Introduction to Algorithms: A Creative Approach. Addison-Wesley, 1989.\nF.P. Preparata and M.I. Shamos. Computational geometry: An introduction. Texts and Monographs in Computer Science, Springer-Verlag, New York, 1985.\nJ. L. Szwarcfiter Grafos e Algoritmos Computacionais.. Campus, Rio de Janeiro, 1986.\nAlfred V. Aho, Jhon E. Hopcroft and Jeffrey Ullman Data Structures and Algorithms. Addison Wesley, 1983.\nDonald E. Knuth, Ronald L. Graham and O. Patashnik. Matemática Concreta 2nd Edition Addison-Wesley, 1994.\nPapadimitriou, C.H., Computational Complexity. Addison-Wesley, 1993.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 3 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, quadro de optativas sugeridas da Formação Tecnológica, pp. 23 e 24); a ficha não tem esse campo. A ementa do Anexo 1 do PPC 2016-1 (p. 67) tem outra redação; adotada a da ficha.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi064-resolucao-de-problemas.pdf",
+    "documento": "Ficha de disciplina GSI064 do BSI, Currículo 2016-1 (PDF escaneado, 3 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

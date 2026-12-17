@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC043",
+  "versao": "bcc-2023-1",
+  "nome": "Sistemas de Banco de Dados",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 30,
+  "chTotal": 90,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Algoritmos e Estruturas de Dados I (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Arquitetura de um Sistema de Banco de Dados. Modelos Conceitual de Entidades e\nRelacionamentos. Modelo Relacional. Linguagem de Definição de Dados. Linguagens\nde Manipulação de Dados. Projeto de Banco de Dados: dependência funcional,\nchaves, normalização, visões. Transações, controle de concorrência e recuperação\nde falhas. Introdução a Modelo de Dados Orientado a Objetos. Introdução a Banco de\nDados Distribuídos. Implementação de Aplicações usando Sistemas de\nGerenciamento de Banco de Dados: definição e manipulação de dados; linguagem\nprocedural no servidor de banco de dados, linguagem SQL embutida em linguagens\nde programação. Comunicação entre a aplicação (“front-end”) e o SGBD.",
+  "objetivos": "Capacitar o aluno a utilizar princípios e ferramentas teóricas para modelar a\nsemântica de uma aplicação com abordagem de banco de dados e a implementar\nsistemas de informação utilizando um gerenciador de banco de dados que inclua as\nprincipais tecnologias disponíveis na área, por exemplo, integridade referencial,\ncontrole concorrência, recuperação de falhas, funções, gatilhos e objetos complexos.",
+  "programa": "PROGRAMA TEÓRICO\n1. Introdução à sistemas de banco de dados\n2. Modelo Entidade-Relacionamento\n3. Modelo relacional\n4. Linguagens de bancos de dados relacionais: SQL; Álgebra e Cálculo Relacional\n5. Projeto de um banco de dados relacional: dependências funcionais e\naxiomatização de Armstrong; algoritmo do fecho/algoritmo de redução;\nconjuntos equivalentes e algoritmo de teste; formas normais; preservação de\ndependências e algoritmo de decomposição\n6. Controle de concorrência e recuperação de falhas: transação e propriedade\nACID; bloqueios de leitura-escrita, escalonamentos e seriabilidade; protocolos\nde bloqueio em duas fases; recuperação de falhas\n7. Modelo Orientado a Objetos: Modelo Conceitual de Objetos; classes; herança;\ntipos compostos\n8. Introdução a Banco de Dados Distribuídos: fragmentação, replicação e alocação\nde dados; processamento de consultas em banco de dados distribuído; controle\nde concorrência em banco de dados distribuídos\nPROGRAMA PRÁTICO\n1. Interação com um SGBD\n2. Ferramenta de modelagem de dados\n3. Criação de banco de dados usando a linguagem de descrição de dados de um\nSGBD\n4. Implementação de restrições de integridade e índices\n5. Linguagem de manipulação de dados: inserção e carga de um banco de dados\n6. Linguagem de manipulação de dados: consultas simples\n7. Linguagem de manipulação de dados: consultas aninhadas\n8. Implementação de visões\n9. Linguagem de manipulação de dados e interação com linguagens de\ndesenvolvimento de aplicações\n10. Linguagem procedural no servidor: funções\n11. Linguagem procedural no servidor: gatilhos\n12. Segurança e controle de acesso\n13. Transação e recuperação de falhas\n14. Implementação de objetos usando um SGBD",
+  "bibliografiaBasica": "1. SILBERSCHATZ, A. Sistema de banco de dados. Rio de Janeiro: Campus, c2006.\n2. ELMASRI, R. Sistemas de banco de dados. 7. Ed. São Paulo: Pearson Education\ndo Brasil, 2018.\n3. DATE, C. J. Introdução a sistemas de bancos de dados. Rio de Janeiro:\nCampus, c2000.",
+  "bibliografiaComplementar": "1. RAMAKRISHNAN, R. Sistemas de gerenciamento de banco de dados. São\nPaulo: McGraw-Hill, 2008.\n2. HEUSER, C. A. Projeto de banco de dados. 5. ed. Porto Alegre: Sagra, 2004.\n3. KROENKE, D. M. Banco de dados: fundamentos, projeto e implementação. 6. ed.\nRio de Janeiro: LTC, c1999.\n4. SETZER, V. W. Bancos de dados: conceitos, modelos, gerenciadores, projeto\nlógico, projeto fisico. 2. ed. rev. São Paulo: Blucher, 1987.\n5. COUGO, P. S. Modelagem conceitual e projeto de banco de dados. Rio de\nJaneiro: Campus, c1997.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 29 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5116584_ficha_de_componente_curricular_gbc043.pdf",
+    "documento": "Ficha de componente curricular GBC043, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

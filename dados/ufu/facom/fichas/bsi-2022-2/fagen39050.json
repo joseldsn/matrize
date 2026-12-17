@@ -1,0 +1,26 @@
+{
+  "codigo": "FAGEN39050",
+  "versao": "bsi-2022-2",
+  "nome": "Empreendedorismo",
+  "unidadeOfertante": "FAGEN",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Introdução ao empreendedorismo: origem, importância, características e tipos de empreendedores.\nInovação, criatividade, ideia e oportunidades: conceitos, diferenças e inter-relações.\nIdentificação de oportunidades.\nPlano de negócio: conceitos, objetivos e elementos do plano de negócio. Aspectos operacionais do\nnegócio.",
+  "objetivos": "Desenvolver a capacidade empreendedora do aluno, estimulando e fornecendo ferramentas para a\ncriação de novos negócios. A disciplina objetiva, também, preparar os alunos na busca de novos negócios\npara as organizações que os empregarem, ou seja, preparando-os para assumirem o papel do\nempreendedor corporativo.",
+  "programa": "1. Introdução\n1. Origem e importância do empreendedorismo\n2. O empreendedorismo no Brasil e no Mundo\n3. Por que estudar empreendedorismo?\n4. O processo empreendedor\n5. Características e mitos do empreendedor\n6. O empreendedorismo como opção de carreira\n7. O empreendedor corporativo e o empreendedor social\n2. Inovação, criatividade, ideias e oportunidades\n1. Criatividade, inovação e empreendedorismo\n2. Estratégias e estágios da criatividade\n3. A ideia e a criatividade\n3. Fonte de novas ideias\n1. Métodos de geração de novas ideias\n2. O que é oportunidade de negócio\n3. Conceitos e diferenças entre ideias e oportunidades\n4. Identificando oportunidades\n1. Oportunidades e modelos de negócios baseados em software e serviços\n2. Oportunidades de internet\n4. Plano de Negócios\n1. Conceitos básicos / objetivos de um plano de negócios\n2. Características e aspectos de um plano de negócio\n3. Sumário executivo\n4. O plano de marketing\n5. O plano de organização e recursos humanos\n6. O plano de produção ou operações\n7. O plano econômico-financeiro\n5. Estudos de casos\n6. Depoimentos de empreendedores: alguns empreendedores serão convidados para relatarem sua\nexperiência na área de negócios.",
+  "bibliografiaBasica": "BARON, R. A.; SHANE, S. A. Empreendedorismo: uma visão do processo. São Paulo: Cengage Learning,\n2007.\nDORNELAS, J. C. A. Empreendedorismo: transformando idéias em negócios. 3a ed. Rio de Janeiro:\nElsevier-Campus, 2008.\nFERRARI, R. Empreendedorismo para computação: criando negócios de tecnologia. 1a ed. Rio de Janeiro:\nElsevier-Campus, 2009.",
+  "bibliografiaComplementar": "BESSANT, J.; TIDD, J. Inovação e empreendedorismo. Porto Alegre: Bookman, 2009.\nDEGEN, R. J. O empreendedor: empreender como opção de carreira. São Paulo: Pearson Prentice Hall,\n2009.\nFARAH, 0.; CAVALCANTI, M.; MARCONDES, L. P. (Orgs.). Empreendedorismo estratégico: criação e gestão\nde pequenas empresas. São Paulo: Cengage Learning, 2008.\nFERREIRA, M. P.; SANTOS, J. C.; SERRA, F. A. R. Ser empreendedor: pensar, criar e moldar a nova empresa.\nSão Paulo: Saraiva, 2010.\nHIRISCH, R.; PETERS, M.; SHEPER, P. D. Empreendedorismo. 7a ed. Porto Alegre: Artmed, 2009.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/fagen39050-empreendedorismo.pdf",
+    "documento": "Ficha de componente curricular FAGEN39050 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

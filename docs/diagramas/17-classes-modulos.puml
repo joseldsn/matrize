@@ -1,0 +1,195 @@
+@startuml
+skinparam dpi 220
+skinparam defaultFontName Arial
+skinparam defaultFontSize 12
+skinparam monochrome true
+skinparam shadowing false
+skinparam nodesep 20
+skinparam ranksep 30
+
+folder aluno <<módulo>> [
+**aluno**
+----
+//só consultas//
+]
+folder planejamentos <<módulo>> [
+**planejamentos**
+----
+PlanejamentoAluno
+PlanejamentoAlunoOferta
+]
+folder historico <<módulo>> [
+**historico**
+----
+HistoricoAlunoDisciplina
+]
+folder historicoImportacao <<módulo>> [
+**historico-importacao**
+----
+ImportacaoHistorico
+DocumentoHistorico
+]
+folder admin <<módulo>> [
+**admin**
+----
+//só consultas//
+]
+folder coordenacao <<módulo>> [
+**coordenacao**
+----
+//só consultas//
+]
+folder universidades <<módulo>> [
+**universidades**
+----
+Universidade
+]
+folder cursos <<módulo>> [
+**cursos**
+----
+Curso
+]
+folder coordenacoes <<módulo>> [
+**coordenacoes**
+----
+CoordenacaoCurso
+]
+folder auditoria <<módulo>> [
+**auditoria**
+----
+AuditoriaLog
+//só consulta//
+]
+folder registro <<módulo>> [
+**registro**
+----
+Usuario
+EmailVerificationToken
+]
+folder recuperarSenha <<módulo>> [
+**recuperar-senha**
+----
+PasswordResetToken
+]
+folder primeirosPassos <<módulo>> [
+**primeiros-passos**
+----
+//só atualiza o usuário//
+]
+folder periodos <<módulo>> [
+**periodos**
+----
+PeriodoLetivo
+]
+folder ofertas <<módulo>> [
+**ofertas**
+----
+OfertaDisciplina
+HorarioAula
+]
+folder matrizes <<módulo>> [
+**matrizes**
+----
+MatrizCurricular
+]
+folder disciplinas <<módulo>> [
+**disciplinas**
+----
+Disciplina
+DisciplinaDetalhe
+PreRequisitoDisciplina
+]
+folder equivalencias <<módulo>> [
+**equivalencias**
+----
+Equivalencia
+EquivalenciaItem
+]
+folder catalogoExterno <<módulo>> [
+**catalogo-externo**
+----
+InstituicaoExterna
+CursoExterno
+DisciplinaExterna
+]
+folder gradeImportacao <<módulo>> [
+**grade-importacao**
+----
+ImportacaoLote
+//e matriz e disciplinas//
+]
+folder ofertasImportacao <<módulo>> [
+**ofertas-importacao**
+----
+ImportacaoLote
+//e período e ofertas//
+]
+folder importacaoSie <<módulo>> [
+**importacao-sie**
+----
+EquivalenciaDoSie
+EquivalenciaDoSieItem
+ImportacaoLote
+//e curso, matriz, disciplinas,//
+//período, ofertas e equivalências//
+]
+rectangle lib [
+**src/lib** (fora dos módulos)
+----
+LimiteTentativa
+//e auditar() grava AuditoriaLog//
+]
+
+admin ..> coordenacoes
+admin ..> cursos
+admin ..> primeirosPassos
+aluno ..> equivalencias
+aluno ..> matrizes
+aluno ..> ofertas
+aluno ..> planejamentos
+aluno .> primeirosPassos
+catalogoExterno ..> auditoria
+coordenacao ..> primeirosPassos
+disciplinas ..> matrizes
+equivalencias ..> auditoria
+equivalencias ..> catalogoExterno
+gradeImportacao ..> disciplinas
+gradeImportacao ..> importacaoSie
+gradeImportacao ..> matrizes
+gradeImportacao ..> ofertasImportacao
+historicoImportacao ..> aluno
+importacaoSie ..> disciplinas
+importacaoSie ..> gradeImportacao
+importacaoSie ..> ofertasImportacao
+matrizes ..> disciplinas
+matrizes ..> importacaoSie
+ofertasImportacao ..> gradeImportacao
+ofertasImportacao ..> importacaoSie
+periodos -[dotted]> matrizes : só tipos
+periodos -[dotted]-> ofertas : só tipos
+planejamentos -[dotted]-> aluno : só tipos
+planejamentos ..> ofertas
+
+historicoImportacao -[hidden]right-> coordenacao
+coordenacao -[hidden]right-> admin
+admin -[hidden]right-> universidades
+historicoImportacao -[hidden]-> historico
+historico -[hidden]right-> aluno
+aluno -[hidden]right-> primeirosPassos
+primeirosPassos -[hidden]right-> cursos
+cursos -[hidden]right-> coordenacoes
+historico -[hidden]-> equivalencias
+equivalencias -[hidden]right-> planejamentos
+planejamentos -[hidden]right-> periodos
+periodos -[hidden]right-> matrizes
+equivalencias -[hidden]-> catalogoExterno
+catalogoExterno -[hidden]right-> ofertas
+ofertas -[hidden]right-> importacaoSie
+catalogoExterno -[hidden]-> auditoria
+auditoria -[hidden]right-> lib
+lib -[hidden]right-> gradeImportacao
+auditoria -[hidden]-> recuperarSenha
+recuperarSenha -[hidden]right-> registro
+registro -[hidden]right-> ofertasImportacao
+ofertasImportacao -[hidden]right-> disciplinas
+@enduml

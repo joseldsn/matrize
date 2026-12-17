@@ -1,0 +1,26 @@
+{
+  "codigo": "LIBRAS02",
+  "versao": "bsi-2016-1",
+  "nome": "Língua Brasileira de Sinais - LIBRAS 2",
+  "unidadeOfertante": "FACED",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": "HUMANISTICA",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Fundamentos fonológicos, morfológicos, sintáticos, semânticos, pragmáticos e sócio-lingüísticos da Língua Brasileira de Sinais – Libras. Prática de conversação.",
+  "objetivos": "Geral:\nCompreender os fundamentos fonológicos, morfológicos, sintáticos, semânticos, pragmáticos e sócio-lingüísticos da Língua Brasileira de Sinais – Libras.\nEspecíficos:\nUtilizar os conhecimentos básicos da Língua Brasileira de Sinais (Libras) em contextos escolares e não escolares.\nDesenvolver a conversação em Libras.",
+  "programa": "1 – Os cinco parâmetros: configuração de mãos; orientação das palmas; pontos de articulação; movimento; expressões faciais e não manuais.\n2 – A Libras como um sistema lingüístico:\n• O aspecto fonético e fonológico do léxico em sinais: frases em libras e prática de tradução de texto em Língua Portuguesa para Libras;\n• O aspecto morfológico: a composição e os significados dos sinais;\n• O aspecto sintático: a estrutura gramatical em Libras\n• Os aspectos semânticos: metáforas\n• O aspecto pragmático: tradução cultural\n3 – Prática de conversação.",
+  "bibliografiaBasica": "CAPOVILLA,F.C., RAPHAEL, W. D. (no prelo h). Sinais da LIBRAS e o universo da Educação. In: F. C. Capovilla (Org.). Enciclopédia da Língua de Sinais Brasileira: O Mundo do Surdo em LIBRAS. (Vol. 1, de 19 volumes, 340 pp.). São Paulo, SP: Edusp, Vitae, Brasil Telecom, Feneis.\nDERRIDA, Jacques. A escritura e a diferença. Tradução de Maria B. Marques N. da Silva e Mary Amazonas L. de Barros. São Paulo: Perspectiva, 2002.\nDIDEROT, D. Carta sobre os surdos-mudos para uso dos que ouvem e falam. São Paulo, Editora Nova Alexandria, 1993.\nLANE, H. A Máscara de Benevolência: a comunidade surda amordaçada. Lisboa: Instituto de Piaget, 1992.\nPADDEN, Carol, HUMPRIES Tom. Deaf in América: voices from a culture. Harvard university Press, 1996.\nQUADROS, R. M. de & KARNOPP, L. B. Língua de sinais brasileira: Estudos lingüísticos. Porto Alegre. Artes Médicas. 2004.\nQUADROS, R. M. de. O tradutor e interprete de língua brasileira de sinais e língua portuguesa. Brasília. MEC. Segunda edição. 2004.\nSKLIAR, Carlos (org). Atualidade da educação bilíngüe para surdos. Texto: A localização política da educação bilíngüe para surdos. Porto Alegre, Mediação, 1999.",
+  "bibliografiaComplementar": null,
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha publicada como GSI087 (Língua Brasileira de Sinais - LIBRAS 2) na página de fichas do Currículo 2016-1, com o código GSI087 impresso. Código adotado: LIBRAS02, o da lista de optativas do fluxograma do currículo emitido pelo portal do estudante da UFU (relatório do SIE, versão 2016-1C, 20/10/2026), que traz \"Língua Brasileira de Sinais - Libras II\" com 30 h teóricas e 30 h práticas e não tem GSI087; o quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026, linha 318) dá LIBRAS02 e FACED39020 como equivalentes de GSI087. Vale o nome da ficha. Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Unidade impressa na ficha: \"FACED - FACULDADDE DE EDUCAÇÃO\" (grafia da ficha). Núcleo de formação impresso na ficha (\"NÚCLEO DE FORMAÇÃO: HUMANISTICA\", no lugar do campo OBS); o PPC 2016-1 (Núcleos de Formação, p. 24) lista Libras 1 e 2 entre as optativas da Formação Tecnológica. Adotada a ficha. A ficha traz uma lista única de bibliografia, sem divisão em básica e complementar; registrada em bibliografiaBasica. O Anexo 1 do PPC 2016-1 (Ementário) não tem entrada para esta disciplina.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi087-libras-2.pdf",
+    "documento": "Ficha de disciplina GSI087 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1; código adotado LIBRAS02, o do SIE",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

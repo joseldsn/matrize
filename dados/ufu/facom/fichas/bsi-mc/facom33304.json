@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM33304",
+  "versao": "bsi-mc",
+  "nome": "Banco de Dados I",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 45,
+  "chPratica": 15,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Lógica para Computação (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Introdução aos Sistemas de Gerenciamento de Banco de Dados (SGBD). Modelo relacional. Projeto de\nbancos de dados relacionais. Álgebra Relacional. Fundamentos de SQL.",
+  "objetivos": "Geral: Capacitar o aluno a utilizar princípios e ferramentas teóricas para modelagem conceitual de\naplicações com banco de dados e sua implementação no modelo relacional utilizando um sistema\ngerenciador de banco de dados (SGBD).\nEspecíficos:\nConhecer o histórico, conceitos, características e tipos de bancos de dados;\nConhecer a arquitetura de um SGBD;\nClassificar e traduzir esquemas de banco de dados segundo seu nível de abstração (conceitual,\nlógico e físico);\nProjetar BDs relacionais para sistemas de informação;\nEntender e analisar formalmente a dependência funcional de um modelo relacional;\nAplicar regras formais para normalização de banco de dados relacional;\nConhecer a linguagem SQL para definição e manipulação de dados.",
+  "programa": "1. Introdução aos Sistemas de Gerenciamento de Banco de Dados (SGBD)\n1. Histórico e evolução dos SGBDs\n2. Arquitetura de um Sistema de Banco de Dados\n3. Tipos de SGBD\n2. Modelo relacional\n1. Diagrama Entidade-Relacionamento\n2. Mapeamento ER-relacional\n3. Restrições de integridade\n3. Projeto de bancos de dados relacionais\n1. Dependências funcionais\n2. Formas normais\n4. Álgebra Relacional\n1. Operadores relacionais: seleção, projeção, renomeação\n2. Operadores de conjunto: união, diferença, produto cartesiano, interseção\n3. Operadores de junção\n5. Fundamentos de SQL\n1. Linguagem de definição de dados: criação e atualização da estrutura do BD\n2. Linguagem de manipulação de dados: inserção, atualização e exclusão de dados, consultas\nsimples, consultas aninhadas, funções agregadas e agrupamentos\n3. Junções",
+  "bibliografiaBasica": "ELMASRI, Ramez; NAVATHE, Shamkant B. Sistemas de banco de dados: fundamentos e aplicações. 6. ed.\nSão Paulo: Addison-Wesley, 2011.\nRAMAKRISHNAN, Raghu; GEHRICE, Johannes. Sistemas de gerenciamento de banco de dados. 3. ed. São\nPaulo: McGraw Hill, 2008.\nSILBERSCHATZ, Abraham; KORTH, Henry F.; SUDARSCHAN, S. Sistema de banco de dados. 6. ed. Rio de\nJaneiro: Elsevier, 2012.",
+  "bibliografiaComplementar": "BEIGHLEY, Lynn. Use a cabeça!: SQL. Rio de Janeiro: Alta Books, 2008.\nDATE, C. J. Introdução a sistemas de bancos de dados. 8. ed. Rio de Janeiro: Campus, 2003.\nELMASRI, Ramez; NAVATHE, Shamkant B. Fundamentals of database systems. 6th. ed. Boston: Addison -\nWesley, 2011.\nGUIMARÃES, Célio C. Fundamentos de banco de dados: modelagem, projeto e linguagem SQL.\nCampinas: Ed. da UNICAMP, 2003.\nTEOREY, Toby; LIGHTSTONE, Sam; NADEAU, Tom. Projeto e modelagem de bancos de dados. 4. ed. Rio de\nJaneiro: Campus, 2007.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33304-banco-de-dados-i.pdf",
+    "documento": "Ficha de componente curricular FACOM33304 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

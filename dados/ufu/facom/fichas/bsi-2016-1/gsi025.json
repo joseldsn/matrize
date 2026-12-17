@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI025",
+  "versao": "bsi-2016-1",
+  "nome": "Modelagem de Software",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Básica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Problemas de modelagem de software: diversidade de artefatos, dificuldade na formalização de modelos, lacuna semântica entre requisitos e implementação.\nRevisão de processos de desenvolvimento.\nVariedade de linguagens de modelagem: UML, Diagramas estruturados, notações formais (algébricas, lógicas, operacionais).\nParadigmas de Implementação: Procedimental-OO-Aspectos-Features.\nModelagem com UML. Casos de Usos, Atividades, Classes, Seqüência e Colaboração, Concorrência, Estados, Componentes e Implantação.",
+  "objetivos": "O aluno ao final da disciplina estará apto a desenvolver as principais atividades no contexto de desenvolvimento de software. Para isto, primeiro é discutida a motivação para o uso de processos de desenvolvimento de software, bem como os modelos teóricos utilizados para descrever e construir processos. Posteriormente, são discutidas questões relacionadas a especificação e gerência de requisitos, modelagem conceitual e prototipação de sistemas de software. Tais questões relacionadas à análise de sistemas são complementadas com a apresentação dos principais tópicos relacionados ao projeto de software: projeto arquitetural, projeto orientado a objetos, reuso de software e projeto de interface com o usuário. São discutidas também linguagens de modelagem que serão necessárias para cada um dos tópicos cobertos pela disciplina.",
+  "programa": "1. Introdução à construção de modelos\n1.1. Problemas de modelagem\n1.2. Formalização de modelos\n1.3. Processo iterativo e incremental para o desenvolvimento de software\n2. Processos de Desenvolvimento de software\n3. Modelagem de software usando paradigma procedimental\n3.1. Modelagem Funcional usando Diagrama de Fluxo de Dados\n3.2. Modelagem Funcional usando Diagrama de Estrutura\n3.3. Modelagem de Dados usando Diagrama de |Entidade-Relacionamento\n4. Modelagem de software orientado a objetos com UML\n4.1. Fundamentos da orientação a objetos e UML.\n4.2. Meta-modelo da UML.\n4.3. Modelagem estrutural x comportamental\n4.4. Estruturais\n4.4.1. Diagramas de classes\n4.4.2. Diagramas de objetos\n4.4.3. Diagrama de Pacotes\n4.4.4. Diagrama de componentes\n4.4.5. Diagrama de implantação\n4.4.6. Diagrama de estrutura composta\n4.5. 4.2. Comportamentais\n4.5.1. Diagramas de casos de uso\n4.5.2. Diagramas de Atividades\n4.5.3. Diagramas de interação\n4.5.3.1. Diagrama de sequência\n4.5.3.2. Diagrama de comunicação\n4.5.4. Diagrama de transição de estados\n4.6. Modelagem de processos de negócio\n4.7. Modelagem funcional com Diagramas de Caso de Uso\n4.8. Modelagem de dados com Diagramas de Classe\n4.9. Modelagem da arquitetura do sistema\n5. Tópicos especiais em modelagem de sistemas de software.\n5.1. Aplicações de modelagem de software e estudos de caso.\n5.2. Extensões da UML para Desenvolvimento Web.",
+  "bibliografiaBasica": "Blaha, Michael; RUMBAUGH, James. Modelagem e projetos baseados em objetos com UML 2. Elsevier: Campus. 2006\nBooch, Grady; JACOBSON, Ivar e RUMBAUCH,James. UML: Guia do Usuário. Campus, 2006.\nGuedes, Gileanes, T.A. UML 2 – Uma abordagem prática. Novatec. 2009\nLOWE, DAVID e PRESSMAN, ROGER S. Engenharia Web; LTC, 2009.",
+  "bibliografiaComplementar": "Furlan, José Davi. Modelagem de Objetos através UML. Makron Books, 1998.\nLairman, Craig. Utilizando UML e Padrões. Ed. Bookman. ISBN : 85.730.7651-8\nOestereich, Bernd; Weilkiens, Tim. UML 2 Certification Guide. MORGAN KAUFMANN, 2006.\nPender, Tom, UML – A Bíblia. Elsevier: Campus. 2004.\nPressman, Roger S. Engenharia de Software. MCGRAW HILL BRASIL , 2006.\nSommerville, Ian. Engenharia de Software. Editora Pearson / Addison Wesley, 2003",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 3 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, p. 22); a ficha não tem esse campo. A ementa do Anexo 1 do PPC 2016-1 (p. 61) tem outra redação; adotada a da ficha. Notas de leitura: programa 3.3: há um traço vertical '|' impresso antes de 'Entidade-Relacionamento' (caractere espúrio ou sujeira do escaneamento); mantido | programa: o item '4.5. 4.2. Comportamentais' está impresso com numeração dupla; transcrito como está.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi025-modelagem-de-software.pdf",
+    "documento": "Ficha de disciplina GSI025 do BSI, Currículo 2016-1 (PDF escaneado, 3 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

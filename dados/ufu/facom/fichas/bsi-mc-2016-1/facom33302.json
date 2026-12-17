@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM33302",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Programação para Internet I",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 0,
+  "chPratica": 60,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Programação Orientada a Objetos I (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Aspectos históricos da Internet. Sistemas Multimídia. Análise de tendências. O desenvolvimento de projetos\nem WEB. Linguagens e ambientes de Concepção de projeto de sistemas multimídia interativos na WEB.\nProjeto gráfico avançado para WEB. Inovações de projeto e utilização de ferramentas. Famílias de\nlinguagens para produção em WEB. Animação gráfica para WEB.",
+  "objetivos": "Fornecer uma visão geral do funcionamento de sistemas na Web e os protocolos envolvidos;\nIntroduzir o paradigma da programação para a Internet, que possui uma lógica de construção de programas\nsubstancialmente diferente das demais; Qualificar profissionais para o desenvolvimento de aplicações\nvoltadas para a Internet/Intranet e que sejam disponibilizadas através de um browser; Apresentar padrões de\nprojeto para melhor estruturação dos sistemas na web;",
+  "programa": "1. Introdução aos sistemas Web\n1.1. Internet: um resumo histórico\n1.2. Sistemas Estáticos x Dinâmicos\n1.3. Arquitetura de sistemas na Web\n2. Desenvolvimento de Aplicativos Estáticos\n2.1. Desenvolvimento de interfaces gráficas para a Internet\n2.1.1. HTML 5\n2.1.2. Javascript\n2.1.3. CSS 3\n2.1.4. Applets\n2.2. Aplicações com uso de multimídia (som, imagem, vídeo, animações)\n3. A modelagem de sistemas para Web\n3.1. Extensões da UML para sistemas Web\n4. Realização e apresentação de um projeto para Web",
+  "bibliografiaBasica": "DEITEL, P. J.; DEITEL, H. M. Ajax, Rich Internet applications e desenvolvimento Web para\nprogramadores. São Paulo: Prentice Hall, 2008.\nFREEMAN, E.; ROBSON, E. Head First HTML5 Programming: building web apps with\njavascript. [S. l]: O’Reilly Media, 2011.\nPRESSMAN, R. S. Engenharia Web. Rio de Janeiro: LTC, 2009.",
+  "bibliografiaComplementar": "BUDD, A.; MOLL, C.; COLLISON, S. Criando páginas web com CSS: soluções avançadas para\npadrões web. São Paulo: Prentice Hall, 2007.\nDUCKETT, J. HTML and CSS: design and build websites. Indianapolis: Wiley, 2011.\nFREEMAN, E.; FREEMAN, E. Use a cabeça!: HTML com CSS e XHTML. 2. ed. Rio de Janeiro:\nAlta Books, 2008.\nOEHLMAN, D. Aplicativos Web Pro Android: desenvolvimento Pro Android Usando Html5,\nCss3 e Javascript.[S.l]: Ciência Moderna, 2012.\nWATRALL, E.; SIARTO, J. Use a cabeça!: web design. Rio de Janeiro: Alta Books, 2009.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Grafia conferida na imagem escaneada em 2026-10-20 e restaurada onde a coleta ou a camada de OCR a tinham mudado: forma de '[S. l.]' como na imagem, que a coleta tinha uniformizado: '[S. l]' (1x), '[S.l]' (1x); 'O'Reilly' por 'O’Reilly'. Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'historicos' por 'históricos'; 'HtmI5' por 'Html5'; 'uso de multimidia' por 'uso de multimídia'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33302-programacao-para-internet-1.pdf",
+    "documento": "Ficha de componente curricular FACOM33302, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

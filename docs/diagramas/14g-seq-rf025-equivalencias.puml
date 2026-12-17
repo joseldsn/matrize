@@ -1,0 +1,40 @@
+@startuml
+skinparam dpi 220
+skinparam defaultFontName Arial
+skinparam defaultFontSize 12
+skinparam monochrome true
+skinparam shadowing false
+skinparam actorStyle awesome
+skinparam maxMessageSize 150
+hide footbox
+autonumber
+
+actor "Coordenação\nde curso" as C
+participant "Telas\nde equivalências" as T
+participant "Ações de\nservidor" as A
+participant "Serviço\nequivalencias" as S
+database "Banco de\ndados" as DB
+
+C -> T : preenche os lados e\na situação inicial
+T -> A : salvarEquivalencia\nAction(null, ...)
+A -> S : criarEquivalencia()
+S -> DB : validarItens(),\ngarantirNaoDuplicada()
+alt mesma disciplina nos dois lados, lados\nda mesma matriz ou equivalência repetida
+  A --> T : { erros } ou { erro }
+else dados válidos
+  S -> DB : $transaction: cria a\nequivalência e os itens;\nauditar()
+  A --> T : redirect para a\nequivalência
+end
+C -> T : na análise, aprova ou\nrejeita, com parecer
+T -> A : decidirAnaliseAction(\nid, intencao, parecer)
+A -> S : aprovarEquivalencia()\nou rejeitar\nEquivalencia()
+alt inativa, fora de EM_ANALISE\nou rejeição sem parecer
+  A --> T : { erro }
+else ativa e em análise
+  S -> DB : equivalencia.update();\nauditar()
+end
+C -> T : depois, reabre, muda as\ndisciplinas ou inativa
+T -> A : reabrirAnaliseAction,\nsalvarEquivalencia\nAction(id) ou\ninativarAnaliseAction
+A -> S : reabrirEquivalencia(),\natualizarEquivalencia()\nou inativar\nEquivalencia()
+S -> DB : EM_ANALISE ou\nativa = false; auditar()
+@enduml

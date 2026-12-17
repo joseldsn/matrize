@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI059",
+  "versao": "bsi-2016-1",
+  "nome": "Programação Paralela e Distribuída",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "• Conceitos básicos de concorrência e paralelismo.\n• Conceitos de avaliação de desempenho.\n• Modelos de programação paralela.\n  o Modelos de programação por troca de mensagens.\n  o Modelos de programação com memória compartilhada.\n• Conceitos de Thread e Processos.\n• Algoritmos paralelos com memória compartilhada.\n• Programação utilizando bibliotecas OpenMP e Pthreads.\n• Ferramentas de avaliação e depuração de programas paralelos.",
+  "objetivos": "O objetivo da disciplina é introduzir conceitos de programação paralela, através do aprendizado de conceitos de paralelismo e de paradigmas de programação paralela. Bibliotecas de programação paralela auxiliam no contato com atividades práticas, possibilitando a utilização dos conceitos abordados em situações reais.",
+  "programa": "1. Conceitos Básicos\n  1. Conceitos de Thread e Processos.\n  2. Concorrência e paralelismo.\n2. Avaliação de desempenho.\n  1. Medidas de Desempenho (Speedup, eficiência,Lei de Amdahl)\n  2. Escalabilidade\n  3. Granularidade\n3. Modelos de programação paralela.\n  1. Modelos de programação por troca de mensagens.\n    i.Programação utilizando PVM.\n    ii. Programação utilizando MPI.\n    iii. Exemplos.\n  2. Modelos de programação com Memória Compartilhada.\n    i.Primitivas de Sincronização em memória compartilhada.\n    ii. Algoritmos paralelos com memória compartilhada.\n    iii. Programação utilizando bibliotecas OpenMP e Pthreads.\n4. Ferramentas de avaliação e depuração de programas paralelos.",
+  "bibliografiaBasica": "Geist, A.; Beguelin, A.;Dongarra, J.; Jiang, W.; Mancheck, B.; Sunderam; PVM: Parallel Virtual Machine – A User's Guide and Tutorial for Network Parallel Computing; V. The MIT Press, 1994\nPacheco, P.S.; Parallel Programming with MPI Morgan Kaufmann Publishers, 1997.\nGropp, W.; Lusk, E.; Thakur, R.; Using MPI-2: Advanced Features of the Message-Passing Interface; The MIT Press, 1999.",
+  "bibliografiaComplementar": "Quinn, Michael J.; Parallel Computing: theory and pratice; McGraw-Hill, 1994.\nChandra, R. et al; Parallel Programming in OpenMP; Morgan Kaufman Publishers, 2001\nNicholas, D.; Butlar, J.; Farell, P.; Pthreads Programming; O'Reilly and Associates Inc., 1999\nKleiman, S.; Shah, D.; Smaalders, B.; Programming with Threads; Sun Soft Press, Prentice-Hall, 1996\nAndrews, Gregory R.; Foundations of Multithreaded, Parallel and Distributed Programming; Addison-Wesley, 2000\nFoster, Ian; Designing and Building Parallel Programs; Addison-Wesley Pub. Co, 1994",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, quadro de optativas sugeridas da Formação Tecnológica, pp. 23 e 24); a ficha não tem esse campo. A ementa do Anexo 1 do PPC 2016-1 (p. 65) tem outra redação; adotada a da ficha.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi059-programacao-paralela-e-distribuida.pdf",
+    "documento": "Ficha de disciplina GSI059 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39004",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Teste de Software",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Introdução ao Teste de Software; Tipos de Testes (Unitários, Funcionais, Integração, Aceitação,\nDesempenho, dentre outros); Papel dos profissionais envolvidos no planejamento, desenvolvimento e\nexecução de testes; Etapas do processo de testes; Estratégias e técnicas de teste; Análise estática/dinâmica,\nverificação e validação formal de software; Desenvolvimento Orientado a Testes (TDD); Automatização de\ntestes; Testes e Qualidade de Software; Ferramentas para testes; Estudos de caso.",
+  "objetivos": "Fornecer aos estudantes os fundamentos da verificação, validação e teste de software. Capacitar o estudante\nna compreensão e aplicação de técnicas e ferramentas para verificação, validação e teste de software.",
+  "programa": "Introdução\nDefinição de Verificação e Validação (V&V)\nImportância da Verificação e Validação ao longo do ciclo de vida de desenvolvimento de um\nsoftware\nQualidade de software, V&V e Teste\nErro no ciclo de vida de desenvolvimento de software\nPapel dos profissionais envolvidos no Teste de Software\nEstratégias de V&V\nAnálise Estática\nInspeções\nWalkthroughs\nFerramentas para análise estática\nAnálise dinâmica e verificação formal\nProva de correção\nProcesso sala limpa (clean room)\nTestes\nFundamentos\nTerminologia e conceitos básicos\nOs testes e o ciclo de vida\nFases de teste\nPlanejamento de teste\nTécnicas e estratégias de teste de software\nTestes Estruturais\nTestes Funcionais\nOutras estratégias de teste\nTestes Unitários\nTestes de Integração\nTestes Validação\nTestes de Sistemas\nTestes de Sistemas Orientados a Objeto\nTestes de Desempenho\nFerramentas de teste de software\nDesenvolvimento Orientado a Testes\nFundamentos\nAutomatização de Testes\nProdutividade e Qualidade de Software\nEstratégias e Ferramentas\nDefinição e condução de um estudo de caso.",
+  "bibliografiaBasica": "BECK, K. TDD: desenvolvimento guiado por testes. Boston: Bookman, 2010.\nDELAMARO, M. E.; MALDONADO, J. C.; JINO, M. Introdução ao teste de software. Rio de\nJaneiro: Campus, 2007.\nFREEMAN, S.; PRYCE, N. Desenvolvimento de Software Orientado a Objetos Guiado por\nTestes. [S.l.]: Alta Books, 2012.",
+  "bibliografiaComplementar": "CRISPIN, L.; GREGORY, J. Agile Testing: a practical guide for testers and agile teams. Boston:\nAddison-Wesley Professional, 2009.\nFEATHERS, M. Working Effectively with Legacy Code. Upper Saddle River: Prentice Hall,\n2004.\nOSHEROVE, R. The Art of Unit Testing: with examples in .Net. Greenwich: Manning\nPublications, 2009.\nRIOS, E.; FILHO, T. R. M. Teste de Software. 3. ed. [S.l.]: Alta Books, 2013.\nYOUNG, M.; PEZZE, M. Teste e Análise de Software: processos, princípios e técnicas. Porto\nAlegre: Bookman, 2008.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Nome como na ficha e na página ('Teste de Software'); a Resolução CONGRAD nº 07/2014 e o PPC 2016 dizem 'Testes de Software'. Grafia conferida na imagem escaneada em 2026-10-20 e restaurada onde a coleta ou a camada de OCR a tinham mudado: forma de '[S. l.]' como na imagem, que a coleta tinha uniformizado: '[S.l.]' (2x). Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'Boolcman' por 'Bookman'; 'Boolcman' por 'Bookman'; 'J1NO' por 'JINO'; 'Softvvare' por 'Software'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39004-teste-de-software.pdf",
+    "documento": "Ficha de componente curricular FACOM39004, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

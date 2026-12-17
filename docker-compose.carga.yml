@@ -1,0 +1,45 @@
+# Teste de carga (carga/LEIAME.md). Fica por cima do docker-compose.prod.yml, com a mesma imagem,
+# mas em projeto, banco e volume próprios, e prende o app e o banco a núcleos e memória fixos. Só
+# sobe pelo scripts/carga/rodar.ts, que confere a configuração antes, e nunca deve ir a um servidor.
+
+# Usa o mesmo nome do -p, para que um down -v daqui alcance só os containers e o volume do teste.
+name: matrize-carga
+
+services:
+  db:
+    environment:
+      POSTGRES_DB: matrize_carga
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U matrize -d matrize_carga"]
+    # Porta aberta só para o preparo do banco, que roda fora do container, e nunca fora do 127.0.0.1.
+    ports:
+      - "127.0.0.1:55432:5432"
+    # App e banco dividem os mesmos núcleos, e o perfil vem do rodar.ts. Sem swap, o container cai ao
+    # passar do limite de memória.
+    cpuset: "${CARGA_CPUSET:-0-1}"
+    mem_limit: ${CARGA_MEM_DB:-1024m}
+    memswap_limit: ${CARGA_MEM_DB:-1024m}
+
+  app:
+    # Nada do .env de desenvolvimento entra aqui, só o que está neste arquivo e no carga/.env.carga.
+    env_file: !reset []
+    environment:
+      DATABASE_URL: postgresql://matrize:${POSTGRES_PASSWORD}@db:5432/matrize_carga?schema=public&connection_limit=${PRISMA_CONEXOES:-10}&pool_timeout=${PRISMA_ESPERA_S:-10}
+      # O k6 faz o papel do proxy reverso, e o IP de cada aluno virtual é o último do X-Forwarded-For.
+      PROXIES_CONFIAVEIS: "1"
+      VERIFICACAO_EMAIL_ATIVA: "false"
+      APP_URL: http://127.0.0.1:3900
+      # Sem AUTH_URL, o Auth.js usa o endereço do pedido (AUTH_TRUST_HOST), e o cookie de sessão sai sem
+      # Secure, tanto para o k6 (http://app:3000) quanto para o navegador (http://127.0.0.1:3900).
+    cpuset: "${CARGA_CPUSET:-0-1}"
+    mem_limit: ${CARGA_MEM_APP:-2560m}
+    memswap_limit: ${CARGA_MEM_APP:-2560m}
+
+  k6:
+    image: grafana/k6:1.8.2
+    profiles: ["carga"]
+    cpuset: "${CARGA_CPUSET_K6:-4-15}"
+    volumes:
+      - ./carga/k6:/scripts:ro
+      - ./carga/pdfs:/pdfs:ro
+      - ./carga/resultados:/resultados

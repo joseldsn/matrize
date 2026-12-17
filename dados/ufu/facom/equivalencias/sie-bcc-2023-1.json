@@ -1,0 +1,1049 @@
+{
+  "cursoOrigem": "bcc-udi",
+  "itens": [
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31102"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC015"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de FACOM31102, Bloco 01 (p. 1). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31102"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bia-2026-1",
+          "codigo": "FACOM34102"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de FACOM31102, Bloco 02 (p. 1). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31103"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32102"
+        },
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32201"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de FACOM31103, Bloco 01 (p. 2). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31103"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bia-2026-1",
+          "codigo": "FACOM34103"
+        },
+        {
+          "grade": "bia-2026-1",
+          "codigo": "FACOM34201"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de FACOM31103, Bloco 02 (p. 2). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FAMAT39121"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FAMAT39214"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de FAMAT39121, Bloco 05 (p. 2). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FAMAT39121"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bia-2026-1",
+          "codigo": "IMEMA39201"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de FAMAT39121, Bloco 06 (p. 2). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "GBC016"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32105"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de GBC016, Bloco 01 (p. 3). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "GBC016"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bia-2026-1",
+          "codigo": "FACOM34104"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de GBC016, Bloco 02 (p. 3). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31201"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC024"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de FACOM31201, Bloco 01 (p. 4). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31201"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32302"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de FACOM31201, Bloco 02 (p. 4). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31202"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC026"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de FACOM31202, Bloco 01 (p. 4). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31202"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bia-2026-1",
+          "codigo": "FACOM34203"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de FACOM31202, Bloco 03 (p. 4). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FAMAT32401"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC023"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de FAMAT32401, Bloco 01 (p. 4, 5). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FAMAT32401"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bia-2026-1",
+          "codigo": "IMEMA39101"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de FAMAT32401, Bloco 02 (p. 4, 5). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FAMAT39215"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC022"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de FAMAT39215, Bloco 01 (p. 5). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "GBC011"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FAGEN39050"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de GBC011, Bloco 01 (p. 5). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31303"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC034"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de FACOM31303, Bloco 01 (p. 6). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31303"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32402"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de FACOM31303, Bloco 02 (p. 6). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31305"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC036"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de FACOM31305, Bloco 01 (p. 6). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31305"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32303"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de FACOM31305, Bloco 02 (p. 6). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31306"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC035"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de FACOM31306, Bloco 01 (p. 7). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31306"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32305"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de FACOM31306, Bloco 02 (p. 7). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FAMAT31032"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC051"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de FAMAT31032, Bloco 01 (p. 7). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FAMAT39311"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC032"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de FAMAT39311, Bloco 01 (p. 7). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "GBC041"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FAMAT39505"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de GBC041, Bloco 01 (p. 8). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "GBC041"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bia-2026-1",
+          "codigo": "IMEMA39202"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de GBC041, Bloco 03 (p. 8). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "GBC043"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32304"
+        },
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32401"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de GBC043, Bloco 02 (p. 9). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "GBC045"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32404"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de GBC045, Bloco 01 (p. 9). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31601"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32705"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de FACOM31601, Bloco 01 (p. 12). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "GBC066"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32504"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de GBC066, Bloco 01 (p. 13). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "GBC216"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI058"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de GBC216, Bloco 01 (p. 13). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31704"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bia-2026-1",
+          "codigo": "FACOM34204"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de FACOM31704, Bloco 01 (p. 14). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31706"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC084"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de FACOM31706, Bloco 02 (p. 14). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "GBC074"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32606"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de GBC074, Bloco 01 (p. 15). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "GBC204"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39047"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de GBC204, Bloco 01 (p. 15). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "GBC061"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FAGEN39531"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de GBC061, Bloco 01 (p. 15). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "GBC081"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FADIR39802"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de GBC081, Bloco 01 (p. 16). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "GBC081"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI036"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de GBC081, Bloco 02 (p. 16). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "GBC202"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39042"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de GBC202, Bloco 01 (p. 17). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "GBC205"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32503"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de GBC205, Bloco 01 (p. 17). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "GBC208"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32604"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de GBC208, Bloco 01 (p. 17). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "GBC214"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32605"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de GBC214, Bloco 01 (p. 19). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "GBC233"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32502"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2023-1.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2023-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2023-1, equivalências de GBC233, Bloco 01 (p. 23). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2023-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    }
+  ]
+}

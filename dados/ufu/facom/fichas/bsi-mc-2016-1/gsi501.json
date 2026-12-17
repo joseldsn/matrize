@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI501",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Empreendedorismo em Informática",
+  "unidadeOfertante": "FAGEN",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Criatividade. O conceito de criatividade. Abordagens teóricas sobre criatividade. Ferramentas de geração de\nidéias e desenvolvimento da criatividade. Fundamentos e processo da inovação em organizações. Anatomia\ndo processo criativo, individual e no ambiente das organizações. A visão do futuro. Levantamento de\nexpectativas. Empreendedorismo: conceito, perfil, tipos e mitos. Empresas emergentes. Noções de Plano de\nNegócios. Criação de uma empresa: plano de negócios simplificado.",
+  "objetivos": "Determinar oportunidades empreendedoras em computação, utilizando técnicas de criatividade, negociação\ne organização. Estudar a viabilidade inicial de um novo negócio por meio do plano de negócio.",
+  "programa": "1 - O conceito de criatividade.\n1.1 - Abordagens teóricas e ferramentas de geração de idéias e desenvolvimento da criatividade.\n1.2 - Exercícios práticos de criatividade. Exercício 1 - Brainstorming “Idéias de empresas”.\n1.3 - Discussão: Idéia e oportunidade — Debate.\n1.4 - Apresentação das idéias de negócio dos grupos.\n2 - Empreendedorismo.\n2.1 - Como surge o empreendedorismo.\n2.2 - O perfil do empreendedor.\n2.3 - Tipos de empreendedores.\n2.4 - Mitos e realidades sobre empreendedorismo.\n2.5 - Depoimentos de empreendedores.\n2.6 - Discussão em grupo; apresentação dos grupos.\n3 - Definição de “Empresa Emergente”.\n3.1 - Criação e lançamento de uma empresa no mercado.\n3.2 - Exercício 2 —“Empresa emergente” Criação e lançamento de uma empresa no mercado.\n3.3 - Conclusões sobre o exercício: Discussão com toda a sala.\n4 - Plano de Negócios Simplificado.\n4.1 - Conceito, e benefícios e roteiro\n4.2 - Exemplo de plano de negócio\n4.3 - Apresentação dos resultados da pesquisa junto aos clientes.\n4.4 - Apresentação dos resultados da análise da concorrência.\n4.5 - Apresentação dos resultados do plano operacional.\n4.6 - Planejamento financeiro para empresas emergentes.\n4.7 - Exercício de Planejamento Financeiro; Custos fixos, variáveis.\n4.8 - Administração financeira aplicada à empresa emergente.\n4.9 - Entregar o Plano Negócio Simplificado\n5 - Apresentação do Plano de Negócios Simplificado",
+  "bibliografiaBasica": "DEGEN, R. J. O empreendedor: empreender como opção de carreira. São Paulo: Pearson Prentice Hall,\n2009.\nDOLABELA, F.; JUDICE, V.; COZZI, A. Empreendedorismo de base tecnológica. São Paulo: Elsevier,\n2007.\nDORNELAS, J. C. A. Empreendedorismo: transformando idéias em negócios. 4. ed. Rio de Janeiro:\nCampus, 2003.",
+  "bibliografiaComplementar": "BODEN, M. A. Dimensões da criatividade. Porto Alegre: ARTMED, 1999.\nCOZZI, A. et al. Empreendedorismo de base tecnológica. Rio de Janeiro: Campus, 2008.\nDOLABELA, F. O segredo de Luísa. Rio de Janeiro: Sextante, 2008.\nDRUCKER, P. F. Inovação e espírito empreendedor. São Paulo: Pioneira, 1987.\nKUAZAQUI, E. (Org). Liderança e criatividade em negócios. São Paulo: Cengage Learning, 2006.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Grafia conferida na imagem escaneada em 2026-10-20 e restaurada onde a coleta ou a camada de OCR a tinham mudado: aspas retas por aspas curvas, como na imagem (3 pares). Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'Luisa' por 'Luísa'; 'espirito' por 'espírito'; 'sobre criatividade Ferramentas' por 'sobre criatividade. Ferramentas'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/empreendedorismo_em_informatica.pdf",
+    "documento": "Ficha de componente curricular GSI501, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39046",
+  "versao": "bsi-2022-2",
+  "nome": "Comércio Eletrônico e Portais Corporativos",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Este curso é dividido em dois módulos. A primeira parte fornece os conceitos, características,\nmodalidades, evolução e desafios inerentes ao comércio eletrônico; bem como os aspectos de projeto e\nimplementação dos servidores de comércio eletrônico; a modelagem, implementação e personalização\ndos serviços de comércio eletrônico; e a avaliação de desempenho do sistema. A segunda parte introduz\nalguns conceitos sobre Gestão do Conhecimento (GC), assim como contempla os conceitos, definições e\num breve histórico sobre os portais corporativos e sua utilização na gestão do conhecimento; apresenta\nos tipos dos portais corporativos, e trata os aspectos de seu desenvolvimento, englobando suas\nnecessidades, arquiteturas, políticas e sistemas. Os conceitos teóricos fornecidos em cada módulo serão\nfundamentados através de estudos de casos.",
+  "objetivos": "Capacitar o aluno a desenvolver sistemas de comércio eletrônico e portais corporativos. Para isto, serão\nestudados os aspectos inerentes ao projeto, implementação e avaliação de desempenho dos servidores\nde comércio eletrônico e ao desenvolvimento de sistemas de comércio eletrônico, bem como os\nconceitos relacionados com a gestão do conhecimento e com os tipos, projeto e desenvolvimento de\nportais de conhecimento corporativos.",
+  "programa": "1. Comércio eletrônico\n1.1. Introdução\n1.1.1. Conceitos e características\n1.1.2. Modalidades de negócio eletrônico\n1.1.3. Arquitetura Web: componentes e protocolos\n1.1.4. Histórico, evolução, desafios atuais\n1.2. Servidores de comércio eletrônico\n1.2.1. Tipos de arquitetura\n1.2.2. Funcionamento\n1.2.3. Aspectos de Implementação\n1.3. Serviços de comércio eletrônico\n1.3.1. Modelagem e implementação de serviços\n1.3.2. Processamento e monitoramento de transações\n1.3.2.1. Integridade dos dados\n1.3.2.2. Segurança\n1.3.2.3. Tratamento de falhas\n1.3.3. Sistemas de pagamento eletrônico\n1.3.4. Distribuição dos serviços\n1.3.5. Personalização de serviços\n1.4. Desempenho do Sistema\n1.4.1. Metodologia, métricas e técnicas de avaliação\n1.4.2. Caracterização de carga\n1.4.3. Medição de desempenho de servidores\n1.4.4. Calibração do desempenho\n1.5. Estudos de caso\n1.5.1. Lojas virtuais\n1.5.2. Leilões eletrônicos\n2. Portais corporativos\n2.1. Gestão do Conhecimento (GC)\n2.1.1. Conhecimento, informação e exclusão social\n2.1.2. Comunidades de conhecimento\n2.1.3. Públicos da Informação\n2.1.4. Criação do conhecimento organizacional\n2.2. Portais de conhecimento corporativos\n2.2.1. Conceitos e características\n2.2.2. Papel dos portais corporativos na GC\n2.2.3. Histórico e evolução\n2.3. Tipos de portais\n2.3.1. Quanto à utilização\n2.3.2. Quanto à função\n2.4. Desenvolvimento de portais\n2.4.1. Arquitetura e componentes\n2.4.2. Requisitos mínimos\n2.4.3. Políticas e sistemas\n2.5. Estudo de casos",
+  "bibliografiaBasica": "MEIRA JR., W. et al. Sistemas de comércio eletrônico: projeto e desenvolvimento. [s.l.]: Editora Campus,\n2002.\nTERRA, J.C.C.; GORDON, C. Portais corporativos: a revolução na gestão do conhecimento. 6. ed.\nSão Paulo: Negócio Editora, 2002.",
+  "bibliografiaComplementar": "AZEVEDO, L.C.S. Gestão do conhecimento em organizações públicas. Rio Estudos, n. 67. Rio de Janeiro:\nInstituto Pereira Passos/Dir. de Informações Geográficas, 2002.\nCOSTA, E. da. Global e-commerce strategies for small businesses, Cambridge: MIT Press, c2001.\nMEIRA JR., W.; MURTA, C. D.; RESENDE, R. S. F. Comércio eletrônico na WWW. Escola de Computação,\nSão Paulo, jul/2000.\nSILVA, R.V.; NEVES, A. (coord.). Gestão de empresas na era do conhecimento. Lisboa: Editora Sílabo,\n2003.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39046-comercio_eletronico_e_portais_corporativos.pdf",
+    "documento": "Ficha de componente curricular FACOM39046 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

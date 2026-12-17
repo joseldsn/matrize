@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI016",
+  "versao": "bsi-2016-1",
+  "nome": "Banco de Dados 1",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Arquitetura de um Sistema de Banco de Dados. Modelos Conceitual de Entidades e Relacionamentos. Modelo Relacional. Linguagem de Definição de Dados. Linguagens de Manipulação de Dados. Projeto de Banco de Dados: dependência funcional, chaves, normalização, visões. Transações, controle de concorrência e recuperação de falhas. Introdução a Modelo de Dados Orientado a Objetos. Introdução a Banco de Dados Distribuídos. Implementação de Aplicações usando Sistemas de Gerenciamento de Banco de Dados: definição e manipulação de dados; linguagem procedural no servidor de banco de dados, linguagem SQL embutida em linguagens de programação. Comunicação entre a aplicação (“front-end”) e o SGBD.",
+  "objetivos": "Capacitar o aluno a utilizar princípios e ferramentas teóricas para modelar a semântica de uma aplicação com abordagem de banco de dados e a implementar sistemas de informação utilizando um gerenciador de banco de dados que inclua as principais tecnologias disponíveis na área, por exemplo, integridade referencial, controle concorrência, recuperação de falhas, funções, gatilhos e objetos complexos.",
+  "programa": "1. Introdução à sistemas de banco de dados\nInteração com um SGBD\n2. Modelo Entidade-Relacionamento\nFerramenta de modelagem de dados\n3. Modelo relacional\n4. Linguagens de bancos de dados relacionais: SQL; Álgebra e Cálculo Relacional;\nCriação de banco de dados usando a linguagem de descrição de dados de um SGBD\nImplementação de restrições de integridade e índices\nLinguagem de manipulação de dados: inserção e carga de um banco de dados\nLinguagem de manipulação de dados: consultas simples\nLinguagem de manipulação de dados: consultas aninhadas\nImplementação de visões\nLinguagem de manipulação de dados e interação com linguagens de desenvolvimento de aplicações\nLinguagem procedural no servidor: funções\nLinguagem procedural no servidor: gatilhos\n5. Projeto de um banco de dados relacional: dependências funcionais e axiomatização de Armstrong; algoritmo do fecho/algoritmo de redução; conjuntos equivalentes e algoritmo de teste; formas normais; preservação de dependências e algoritmo de decomposição\n6. Controle de concorrência e recuperação de falhas: transação e propriedade ACID; bloqueios de leitura-escrita, escalonamentos e seriabilidade; protocolos de bloqueio em duas fases; recuperação de falhas.\nSegurança e controle de acesso\nTransação e recuperação de falhas\n7. Modelo Orientado a Objetos: Modelo Conceitual de Objetos; classes; herança; tipos compostos;\nImplementação de objetos usando um SGBD\n8. Introdução a Banco de Dados Distribuídos: fragmentação, replicação e alocação de dados; processamento de consultas em banco de dados distribuído; controle de concorrência em banco de dados distribuídos",
+  "bibliografiaBasica": "RAMAKRISHNAN, R.; GEHRKE, J. Sistemas de Gerenciamento de Banco de Dados. Tradução de Acauan P. Fernades, Celia Taniwaki e João Tortello. São Paulo: McGraw Hill, 2008. Título original: Database management systems, 3. ed.\nELMASRI, R.; NAVATHE, S. B. Sistemas de Banco de Dados: Fundamentos e Aplicações. Tradução de Marília G. Pinheiro et al. São Paulo: Addison Wesley, 2005. Título original: Fundamentals of database systems, 4. ed.\nSILBERSCHATZ, A.; KORTH, H.; SUDARSCHAN, S. Sistema de Banco de Dados. Tradução de Daniel Vieira, Rio de janeiro: Elsevier, 2006. Título original: Database system concepts, 5. ed.",
+  "bibliografiaComplementar": "ELMASRI, R.; NAVATHE, S. B. Fundamentals of database systems, 5. ed. New York: Addison Wesley, 2006\nSILBERSCHATZ, A.; KORTH, H.; SUDARSCHAN, S. Sistema de Banco de Dados. Tradução de Daniel Vieira, Rio de janeiro: Elsevier, 2006. Título original: Database system concepts, 5. ed.\nDATE, C.J. Introdução a Sistemas de Bancos de Dados; Tradução de Rio de Janeiro: Campus, 2004. Título original: An introduction to database system, 8. ed.\nMULLER, R. Projeto de Banco de Dados: Usando UML para Modelagem de Dados, Berkeley, 2002\nGUIMARAES, Célio Cardoso; Fundamentos de Banco de Dados, Editora Unicamp, 2003.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 3 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, p. 23); a ficha não tem esse campo. A ementa do Anexo 1 do PPC 2016-1 (p. 51) tem outra redação; adotada a da ficha.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi016-banco-dados-1.pdf",
+    "documento": "Ficha de disciplina GSI016 do BSI, Currículo 2016-1 (PDF escaneado, 3 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

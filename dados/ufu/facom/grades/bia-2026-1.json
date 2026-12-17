@@ -1,0 +1,102 @@
+{
+  "curso": "bia-udi",
+  "anoInicio": 2026,
+  "nomeMatriz": "BIA 2026-1",
+  "qtdePeriodos": 8,
+  "cargaHoraria": {
+    "total": 3200,
+    "optativas": 360,
+    "complementares": 300
+  },
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "GRADE PARCIAL: 11 componentes, todos os que o SIE registra para o curso 1723413BM até 2026-2 (1º e 2º períodos). Códigos, CH e período ideal pelo relatório SIE 11.02.03.99.02 (Oferta de Disciplinas por Curso de 2026-1, de 31/03/2026, e de 2026-2, de 24/08/2026), conferidos nos quadros de horários 2026-1 e 2026-2. Natureza, período e requisitos pelo PPC de 13/11/2025 (Quadro 9, pp. 23 a 26 do PDF) e pela Res. CONSUN 120/2025 (Art. 2º, pp. 1 a 6), que coincidem. Pré-requisitos com os dois lados codificados viram aresta: FACOM34201 exige FACOM34103, IMEMA39201 exige IMEMA39101 e FACOM34203 exige FACOM34104; os demais componentes dos dois períodos são Livres e nenhum tem correquisito (a célula de correquisito de Estatística está em branco nas duas fontes). Ficam fora, por não terem código publicado em fonte oficial: as 27 obrigatórias do 3º ao 8º período (inclusive três ACEs e o Projeto de Graduação, 0/270/270, que não tem ficha publicada) e as 64 optativas do Quadro 9. Estão em fontes/bia-2026-1/_estrutura-sem-codigo.json com CH, requisitos por nome, página do PPC e da Res. CONSUN 120/2025 e ficha SEI. Em 15 dessas fichas SEI o campo CÓDIGO traz códigos do BCC (GBC081 em Direito e Legislação e 14 optativas), mas esse campo não é o registro do BIA: a ficha SEI nº 6858469 (Estatística) traz FAMAT31033, enquanto o relatório SIE 11.02.03.99.02 de 2026-2 registra a Estatística do BIA como IMEMA39202. O PPC (item 8.6, p. 18) aceita disciplinas do BCC e do BSI como optativas, mas é regra de aproveitamento, não lista de componentes da matriz; por isso as 15, inclusive GBC081, ficam fora da grade. Não são componentes: Enade Ingressante e Concluinte, Optativa I a VI (reservas; o mínimo é de 360 horas em optativas) e Atividades Acadêmicas Complementares (0/300/300). A Res. CONFACOM 30/2026 (Art. 14) chama o Estágio Supervisionado Obrigatório de componente obrigatório, mas o Quadro 9 e a Res. CONSUN 120/2025 não o listam e o PPC (item 8.10, p. 28) conta o estágio como atividade válida do Projeto de Graduação; sem código nem CH próprios, não entra. Unidade IME (Instituto de Matemática e Estatística) confirmada no SIE para os códigos IMEMA. Turno matutino (Res. CONSUN 120/2025, Art. 1º). CARGA EXIGIDA (cargaHoraria): 3.200 h no total, 360 h de optativas e 300 h de atividades acadêmicas complementares (Res. CONSUN 120/2025, art. 1º, VI, p. 1). Como a grade do dataset ainda é parcial, a soma das partes não chega ao total.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/oferta_disciplinas_-_bia_-_2026-2.pdf",
+    "documento": "Relatório SIE 11.02.03.99.02 Oferta de Disciplinas por Curso (curso 1723413BM), 2026-2 (24/08/2026) e 2026-1 (31/03/2026): códigos, CH e período ideal; PPC do BIA de 13/11/2025, Quadro 9 (pp. 23 a 26 do PDF), e Res. CONSUN 120/2025, Art. 2º (pp. 1 a 6): natureza, período e requisitos; quadros de horários 2026-1 e 2026-2",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  },
+  "itens": [
+    {
+      "codigoFicha": "FACOM34103@bia-2026-1",
+      "periodo": 1,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM34101@bia-2026-1",
+      "periodo": 1,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM34102@bia-2026-1",
+      "periodo": 1,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM34104@bia-2026-1",
+      "periodo": 1,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "IMEMA39101@bia-2026-1",
+      "periodo": 1,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM34201@bia-2026-1",
+      "periodo": 2,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "FACOM34103",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "FACOM34202@bia-2026-1",
+      "periodo": 2,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "IMEMA39201@bia-2026-1",
+      "periodo": 2,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "IMEMA39101",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "IMEMA39202@bia-2026-1",
+      "periodo": 2,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM34204@bia-2026-1",
+      "periodo": 2,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM34203@bia-2026-1",
+      "periodo": 2,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "FACOM34104",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    }
+  ]
+}

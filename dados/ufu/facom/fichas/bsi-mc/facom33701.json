@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM33701",
+  "versao": "bsi-mc",
+  "nome": "Trabalho de Conclusão de Curso I",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "1.485 h: para cursar o TCC, o(a) discente deverá ter integralizado, no mínimo, 1.485 horas em componentes curriculares (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16, nota ***).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Normas e aspectos de uma pesquisa. Estrutura e planejamento da pesquisa: Tema, formulação do\nproblema, objetivos e justificativas. Hipóteses, Referencial teórico, Citações, Artigo, Monografia.\nElaboração de projeto de Trabalho de Conclusão de Curso (TCC). Desenvolvimento da primeira parte do\nTCC.",
+  "objetivos": "Geral: Iniciar o aluno em trabalho de pesquisa, estimulando sua capacidade investigativa e produtiva,\ncontribuindo para sua formação básica, profissional e científica.\nEspecíficos:\nCapacitar o aluno a utilizar métodos de pesquisa para melhor compreender e expor determinados\naspectos do aprendizado.\nElaborar e desenvolver o primeiro momento de um Trabalho de Conclusão de Curso.",
+  "programa": "O desenvolvimento do TCC observará os princípios e formatos de apresentação de um trabalho científico,\ncom finalidade de habituar o aluno às normas técnicas, regras de pesquisa e apresentação de trabalhos\ncientíficos. O TCC deverá ser desenvolvido sob a orientação de um professor de carreira do magistério\nsuperior da UFU, e abordará, de modo sistemático, um tema específico, não necessariamente inédito, de\ninteresse da futura atividade profissional do aluno e vinculado à área de Sistemas de Informação. É\nesperado que a conclusão definitiva deste trabalho seja realizada na disciplina Trabalho de Conclusão de\nCurso II.",
+  "bibliografiaBasica": "CRIVELARO, Lana P.; CRIVELARO, Lara A.; MIOTTO, Luciana B. Guia prático de monografias, dissertação e\nteses: elaboração e apresentação. 5. ed. São Paulo: Alínea, 2011.\nECO, Umberto. Como se faz uma tese. 26. ed. São Paulo: Perspectiva, 2016.\nWAZLAWICK, Raul S. Metodologia de pesquisa em ciência da computação. 2. ed. Rio de Janeiro: Elsevier,\n2014.",
+  "bibliografiaComplementar": "GIL, Antonio C. Como elaborar projetos de pesquisa. 6. ed. São Paulo: Atlas, 2017. E-book. Disponível\nem: https://www.sistemas.ufu.br/biblioteca-gateway/minhabiblioteca/9788597012934. Acesso em: 04\nago. 2022.\nLUNA, Sérgio V. Planejamento de pesquisa: uma introdução. 2. ed. São Paulo: EDUC, 2009.\nSEVERINO, Antônio J. Metodologia do trabalho científico. 23. ed. São Paulo: Cortez, 2007.\nSILVA, Angela M.; PINHEIRO, Maria S. de F.; FREITAS, Nara E. de. Guia para normalização de trabalhos\ntécnico-científicos: projetos de pesquisa, monografias, dissertações e teses. 4. ed. Uberlândia: UFU,\n2004.\nTHIOLLENT, Michel. Metodologia da pesquisa - ação. 18. ed. São Paulo: Cortez, 2011.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33701-trabalho-de-conclusao-de-curso-i.pdf",
+    "documento": "Ficha de componente curricular FACOM33701 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

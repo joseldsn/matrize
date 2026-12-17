@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM32701",
+  "versao": "bsi-2022-2",
+  "nome": "Ciência de Dados II",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Agrupamento de Dados: Métodos Particionais, Hierárquicos, por Densidade e uma visão geral dos demais\nmétodos. Principais algoritmos em Agrupamento de Dados; Medidas e Métricas de Validação da\nQualidade de Agrupamentos. Aplicações Práticas em Agrupamento de Dados; Mineração de Padrões\nFrequentes; Detecção de Anomalias; Tópicos Atuais e Avançados em Ciência de Dados.",
+  "objetivos": "Objetivos Gerais: Esta disciplina tem como objetivo aprofundar o aluno aos tópicos em ciências da\ncomputação estreitamente ligados a ciência de dados e habilitá-lo a utilizar tais técnicas para a resolução\nde problemas reais.\nObjetivos Específicos: A disciplina apresenta como objetivos específicos:\nAbordar sistematicamente os principais métodos comumente utilizados em resolução de problemas na\nárea de ciência de dados;\nDesenvolver uma abordagem fortemente orientada a prática buscando aplicar as diversas técnicas e\nalgoritmos estudados em problemas comumente encontrados no exercício de ciência de dados;\nApresentar e utilizar frameworks de mineração de dados, reconhecimento de padrões e aprendizado de\nmáquinas publicamente disponíveis para a resolução dos problemas propostos;\nApresentar ao aluno tópicos em ciência de dados atuais.",
+  "programa": "1 - Agrupamento de Dados\n1.1 Métodos Particionais\n1.1.1 O Algoritmo k-means e suas variantes\n1.2 Métodos Hierárquicos\n1.3 Métodos por Densidade\n1.4 Outros Métodos particionais\n1.3 Medidas e Métricas de Validação\n1.3.1 A/B-test\n1.4 Aplicações Práticas\n2 – Mineração de Padrões Frequentes\n2.1 apriori\n2.2 fpgrowth\n3 – Detecção de Anomalias\n4 – Tópicos Atuais e Avançados\n4.1 Sistemas de Recomendação\n4.2 Data streaming",
+  "bibliografiaBasica": "FACELI, K.; LORENA, A. C.; GAMA, J.; CARVALHO, A. C. P. de L. F. de. Inteligência artificial: uma abordagem\nde aprendizado de máquina. Rio de Janeiro: LTC, 2011.\nTAN, P.-N. Introdução ao Data mining: mineração de dados. Rio de Janeiro: Ciência Moderna, 2009.\nZAKI, M. J.; MEIRA, W. Data Mining and Analysis: fundamental concepts and algorithms. [S. l.]:\nCambridge University Press, 2014.",
+  "bibliografiaComplementar": "AGGARWAL, C. C.; REDDY C. K. Data Clustering: Algorithms and Applications. [S. l.]: CRC Press, 2014.\nBISHOP, C. M. Pattern Recognition and Machine Learning. New York: Springer, 2007.\nDUDA, R. O.; HART, P. E.; STORK, D. G. Pattern Classification. 2. ed. New York: J. Wiley, c2001.\nMARQUES DE SÁ, J. P. Pattern Recognition: Concepts, Methods and Applications. URL: https://link-\nspringer-com.ez34.periodicos.capes.gov.br/\nbook/\n10.1007\n%2F978-3-642-56651-6\n(acesso\nem\n08/06/2020), Springer Berlin Heidelberg, 2001.\nTHEODORIDIS, S.; KOUTROUMBAS, K. Pattern Recognition. 4. ed. Amsterdam: Academic, 2009.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32701-ciencia_de_dados_ii.pdf",
+    "documento": "Ficha de componente curricular FACOM32701 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

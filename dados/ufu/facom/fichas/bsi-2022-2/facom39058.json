@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39058",
+  "versao": "bsi-2022-2",
+  "nome": "Tópicos Especiais de Projeto de Software",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "O processo contemporâneo de desenvolvimento de software. Melhorias no processo de software.\nConfiabilidade. Qualidade. Verificação, validação e teste de software. Gerenciamento de projetos de\nsoftware. Estilos arquiteturais.",
+  "objetivos": "Objetivos: Familiarizar o aluno com as principais técnicas de projeto e desenvolvimento de software. São\napresentadas estratégias de melhoria do processo de software, embasando a construção de software\nmais robusto e confiável.",
+  "programa": "1. Modelos de ciclo de vida\n1.1. Modelo cascata\n1.2. Prototipação rápida\n1.3. Desenvolvimento ágil\n1.4. Modelo espiral\n1.5. Extreme programming\n2. Melhorias no processo de software\n2.1. Rational Unified Process\n2.2. Capability Maturity Model\n2.3. ISO 9000-3\n3. Confiabilidade de software\n4. Métricas de qualidade de software\n5. Verificação e validação de software\n6. Teste de software\n6.1. Fundamentos\n6.2. Particionamento de equivalência\n6.3. Teste caixa-branca, -preta e-cinza\n6.4. Teste de unidade\n7. Gerenciamento de projetos de software\n8. Estilos arquiteturais\n8.1. Fluxo de dados\n8.2. Componentes independentes\n8.3. Chamada e retorno\n8.4. Data-cêntrico\n8.5. Máquina virtual",
+  "bibliografiaBasica": "JAYASWAL, B.; PATTON, P. Design for trustworthy software: tools, techniques, and methodology of\ndeveloping robust software. Upper Saddle River: Prentice Hall, 2006.\nZHU, H. Software design methodology: from principles to architectural styles. Oxford: Butterworth-\nHeinemann, 2005.",
+  "bibliografiaComplementar": "KANER, C.; FALK, J.; NGUYEN, H. Testing computer software. 2. ed. New York: Wiley, 1999.\nPATTON, R. Software testing. 2. ed. [S.l.] Sams Publishing, 2005.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39058-topicos_especiais_de_projeto_de_software.pdf",
+    "documento": "Ficha de componente curricular FACOM39058 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

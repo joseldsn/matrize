@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI555",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Métodos Computacionais",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Análise de erros. Teoria da aproximação: interpolação e aproximação de curvas. Resolução de\nequações não-lineares. Resolução de sistemas lineares. Resolução de sistemas não-lineares.\nIntegração numérica. Resolução de equações diferenciais ordinárias. Resolução de equações\ndiferenciais parciais. Redes Neurais Artificiais. Aplicação prática de redes neurais artificiais em\ninterpolação.",
+  "objetivos": "Explicar os fundamentos dos principais métodos numéricos e empregá-los, com senso crítico, à\nsolução de problemas de Computação fazendo uso de uma linguagem científica para programá-los.\nApresentar uma introdução à otimização, com ênfase em programação linear.",
+  "programa": "1 -INTRODUÇÃO\n1.1 - Visão Geral da disciplina.\n. 1.2 - Motivação.\n1.3 - Análise de Erros.\n2— TEORIA DA APROXIMAÇÃO\n2.1 - Interpolação polinomial: Fórmula de Lagrange e Fórmulas de Newton.\n2.2 - Splines.\n2.3 - Quadrados mínimos.\n3 — Resolução de equações não lineares\n3.1 - Método de iteração linear.\n3.2 - Método de Newton — Raphson.\n4- SISTEMAS LINEARES E NÃO LINEARES\n4.1 - Método de Eliminação de Gauss.\n4.2 - Método Iterativo de Gauss.\n4.3 - Método de Newton e Quasi-Newton.\n5 - INTEGRAÇÃO NUMÉRICA\n5.1 - Método de Newton — Cotes.\n6- EQUAÇÕES DIFERENCIAIS ORDINÁRIAS\n6.1 - Método de Euler.\n6.2 - Método de Série de Taylor.\n6.3 - Método de Runge-Kutta.\n7- RESOLUÇÃO DE EQUAÇÕES DIFERENCIAIS PARCIAIS\n7.1 - Diferenças finitas e solução de equações clássicas.\n8- REDES NEURAIS ARTIFICIAIS\n8.1 - Neurônios e redes neurais naturais.\n8.2 - Modelo de Neurônio de McCullock e Pitts.\n8.3 - Histórico.\n8.4 - Arquiteturas: Perceptron, Múltiplas camadas, Hopfield, Kohonen.\n8.5 - Aprendizagem Supervisionada: regra delta e backpropagation\n8.6 - Aprendizagem Não-Supervisionada\n8.7 - Aplicação de redes neurais artificiais - Interpolação.",
+  "bibliografiaBasica": "GILAT, A.; SUBRAMANIAM, V. Numerical Methods with MATLAB. 2. ed. [S.l.]:\nWiley, 2010.\nHAMMING, R. W. Numerical Methods for Scientists and Engineers. 2. ed. [S. l.]: Dover\nPublications, 1987.\nHAYKIN, S. O. Neural Networks and Learning Machines. [S. l.]: Prentice Hall, 2008.",
+  "bibliografiaComplementar": "ARENALES, S.; DAREZZO, A. Cálculo Numérico: aprendizagem com apoio de software.\nThomson, 2008.\nFRANCO, N. M. B. Cálculo Numérico.[S. l]: Prentice Hall, 2006.\nHASSOUN, M. Fundamentals of Artificial Neural Networks. [S. l.]: A Bradford Book,\n2003.\nSAMARASINGHE, S. Neural Networks for Applied Sciences and Engineering: From\nFundamentals to Complex Pattern Recognition. [S. l]: Auerbach Publications, 2006.\nSAUER, T. Numerical Analysis. 2. ed. [S. l.]: Pearson, 2011.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Grafia conferida na imagem escaneada em 2026-10-20 e restaurada onde a coleta ou a camada de OCR a tinham mudado: forma de '[S. l.]' como na imagem, que a coleta tinha uniformizado: '[S. l]' (2x), '[S.l.]' (1x). Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'linguagem cientifica' por 'linguagem científica'; 'Num erical Methods w ith MA T LA B' por 'Numerical Methods with MATLAB'; 'Nutnerical' por 'Numerical'; 'Eng ineers' por 'Engineers'; 'Prentice Heti' por 'Prentice Hall'; 'Fundamentais' por 'Fundamentals' (2x).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi555-metodos-computacionais.pdf",
+    "documento": "Ficha de componente curricular GSI555, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

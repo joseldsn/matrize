@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC011",
+  "versao": "bcc-2023-1",
+  "nome": "Empreendedorismo em Informática",
+  "unidadeOfertante": "FAGEN",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Introdução ao empreendedorismo: origem, importância, características e tipos de\nempreendedores. Inovação, criatividade, ideia e oportunidades: conceitos,\ndiferenças e inter-relações. Identificação de oportunidades. Plano de negócio:\nconceitos, objetivos e elementos do plano de negócio. Aspectos operacionais do\nnegócio.",
+  "objetivos": "Criar novos negócios a partir da aplicação de técnicas de empreendedorismo. Propor\nnovos negócios para as organizações que os empregarem, ou seja, preparando-os\npara assumirem o papel do empreendedor corporativo.",
+  "programa": "1. Introdução\n1.1. Origem e importância do empreendedorismo\n1.2. O empreendedorismo no Brasil e no Mundo\n1.3. Por que estudar empreendedorismo?\n1.4. O processo empreendedor\n1.5. Características e mitos do empreendedor\n1.6. O empreendedorismo como opção de carreira\n1.7. O empreendedor corporativo e o empreendedor social\n2. Inovação, criatividade, ideias e oportunidades\n2.1. Criatividade, inovação e empreendedorismo\n2.2. Estratégias e estágios da criatividade\n2.3. A ideia e a criatividade\n3. Fontes de novas ideias\n3.1. Métodos de geração de novas ideias\n3.2. O que é oportunidade de negócio\n3.3. Conceitos e diferenças entre ideias e oportunidades\n3.4. Identificando oportunidades\n3.4.1. Oportunidades e modelos de negócio baseados em software e\nserviços\n3.4.2. Oportunidades na Internet\n4. Plano de negócio\n4.1. Conceitos básicos / objetivos de um plano de negócio\n4.2. Características e aspectos de um plano de negócio\n4.3. Sumário executivo\n4.4. O plano de marketing\n4.5. O plano de organização e recursos humanos\n4.6. O plano de produção ou operações\n4.7. O plano econômico-financeiro\n5. Aspectos operacionais do negócio\n5.1. Buscando assessoria para o negócio\n5.2. Questões legais de constituição da empresa\n6. Estudos de casos\n7. Depoimentos de empreendedores\nAlguns empreendedores serão convidados para falarem de sua experiência na\nárea de negócios.",
+  "bibliografiaBasica": "1. FERRARI, R. Empreendedorismo para computação: criando negócios de\ntecnologia. Rio de Janeiro: Campus, 2009.\n2. DORNELAS, J.C.A. Empreendedorismo: transformando idéias em negócios. 6. ed.\nSão Paulo: Atlas, 2016.\n3. BARON, R. A.; SHANE, S. A. Empreendedorismo: uma visão do processo. São\nPaulo: Cengage Learning. 2007.",
+  "bibliografiaComplementar": "1. BESSANT, J.; TIDD, J. Inovação e empreendedorismo. Porto Alegre: Bookman,\n2009.\n2. DEGEN, R. J. Empreendedor: empreender como opção de carreira. São Paulo:\nPearson Prentice Hall, 2009.\n3. DORNELAS, J. C. A. Planos de negócios que dão certo. Rio de Janeiro: Campus.\n2008.\n4. FARAH, O. E.; CAVALCANTI, M.; MARCONDES, L. P. (org.). Empreendedorismo\nestratégico: criação e gestão de pequenas empresas. São Paulo: Cengage\nLearning, 2008.\n5. FERREIRA, M. P.; SANTOS, J. C.; SERRA, F. A. R. Ser empreendedor: pensar, criar\ne moldar a nova empresa. São Paulo: Saraiva, 2010.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 28 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5111570_ficha_de_componente_curricular_gbc011.pdf",
+    "documento": "Ficha de componente curricular GBC011, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

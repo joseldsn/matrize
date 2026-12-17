@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI074",
+  "versao": "bsi-2016-1",
+  "nome": "Tópicos Especiais de Programação Orientada a Objetos",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Abordagem de tópicos atuais genéricos e/ou específicos sobre Programação Orientada a Objetos, tais como programação orientada a aspectos, desenvolvimento baseado em componentes e linhas de produto de software.",
+  "objetivos": "Ao final do curso o aluno terá conhecimento de um conjunto de técnicas avançadas e relacionadas à programação orientada a objetos",
+  "programa": "Abordagem de tópicos genéricos e/ou específicos sobre Programação Orientada a Objetos, conforme aprovação do Colegiado de Curso.\nO programa sugerido inclui, mas não se limita a:\n1. Programação orientada a aspectos\n2. Desenvolvimento baseado em componentes\n3. Linhas de produtos de software\nOutros temas que podem ser abordados no programa:\n4. Desenvolvimento dirigido por modelos\n5. Programação gerativa\n6. Desenvolvimento baseado em agentes de software\n7. Desenvolvimento para dispositivos móveis",
+  "bibliografiaBasica": "BASS, L.; CLEMENTS, P.; AND KAZMAN, R. Software Architecture in Practice, Addison-Wesley Professional, 1997.\nCOLYER, A.; CLEMENT, A.; HARLEY, G.; WEBSTER, M. Eclipse AspectJ: Aspect-Oriented Programming with AspectJ and the Eclipse AspectJ Development Tools. Addison-Wesley Professional, 2004.\nCLEMENTS, P.; NORTHROP, L. Software Product Lines: Practices and Patterns. Addison-Wesley Professional, 2001. (*)",
+  "bibliografiaComplementar": "CZARNECKI, K.; EISENECKER, U. Generative Programming: Methods, Tools, and Applications. Addison-Wesley Professional, 2000.\nJACOBSON, I.; NG, P. Aspect-Oriented Software Development with Use Cases. Addison-Wesley Professional, 2005.\nFILMAN, R.E.; ELRAD, T.; CLARKE, S.; AKSIT, M. Aspect-Oriented Software Development. Addison-Wesley Professional, 2004. (*)\nLADDAD, R. AspectJ in Action: Enterprise AOP with Spring Applications. Manning Publications, 2009.\nLANZA, M.; MARINESCU, R. Object-Oriented Metrics in Practice: Using Software Metrics to Characterize, Evaluate, and Improve the Design of Object-Oriented Systems. Springer, 2006.\nMELLOR, S.J.; SCOTT, K.; UHL, A.; WEISE, D. MDA Distilled. Addison-Wesley Professional, 2004. (*)\nPOHL, K.; BOCKLE, G.; LINDEN, F.J.V.D. Software Product Line Engineering: Foundations, Principles and Techniques. Springer, 2005. (*)\nSZYPERSKI, C. Component Software: Beyond Object-Oriented Programming. Addison-Wesley, 1998. (*)",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, quadro de optativas sugeridas da Formação Tecnológica, pp. 23 e 24); a ficha não tem esse campo. A ementa do Anexo 1 do PPC 2016-1 (p. 70) tem outra redação; adotada a da ficha.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi074-topicos-especiais-de-programacao-orientada-a-objetos.pdf",
+    "documento": "Ficha de disciplina GSI074 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

@@ -1,0 +1,646 @@
+{
+  "curso": "bsi-udi",
+  "anoInicio": 2022,
+  "nomeMatriz": "BSI 2022-2",
+  "qtdePeriodos": 8,
+  "cargaHoraria": {
+    "total": 3030,
+    "optativas": 120,
+    "complementares": 60
+  },
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Composição e lista de fichas da página oficial de fichas do currículo 2022-2; períodos, cargas e pré-requisitos transcritos por leitura visual do fluxograma do PPC (grade_curricular_ppc_bsi-udi_vs_2022.pdf). Estrutura conferida em 2026-10-20 com o relatório SIE 11.02.01.99.13 \"Currículo dos Cursos - UFU (por curso e situação da versão)\", curso 115728BN, versão 2022-2 (CORRENTE, início em 27/02/2023), fonte mais forte para a estrutura: exemplar local emitido em 03/07/2026 às 15:23, gerado por JasperReports 6.0.4, 36 p., sha256 d8ef20ade893439a7a9e510f3df10399929bd5eaf16c6dd1a3f5f58059cef6ef. O relatório não tem endereço público, por isso a fonte continua a página de fichas, e o PDF não foi copiado para fontes/. Depois da revisão, composição (89 componentes), tipos, períodos, as 27 arestas e as cargas horárias das fichas coincidem com o relatório, que lista ainda 4 itens de situação acadêmica que não são componentes (MOB001, MOB010, TRT001 e VINC). As unidades seguem as fichas: o relatório atribui FAMAT39214, FAMAT31022, FAMAT32401 e FAMAT39505 ao Instituto de Matemática e Estatística. DIVERGÊNCIA ENTRE FONTES: o fluxograma do PPC coloca FACOM32303 (Arquitetura e Organização de Computadores) no 2º período, ligada a FACOM32105; o relatório SIE e o PPC 2022 em texto (Quadro 10, p. 27: 3º período, pré-requisito e có-requisito livres) dão 3º período sem pré-requisito, e a página de fichas também lista a disciplina no 3º período. Adotados o 3º período e nenhum pré-requisito. DIVERGÊNCIA ENTRE FONTES: para FACOM32404 (Sistemas Operacionais), o PPC 2022 (Quadro 10, p. 27) dá Arquitetura e Organização de Computadores e Algoritmos e Programação II (FACOM32303 e FACOM32201); o relatório SIE e o fluxograma dão FACOM32302 (Estrutura de Dados I) e FACOM32303. Mantido o relatório SIE. Itens do fluxograma sem ficha de disciplina (não importados): Optativa I/II (38/39, espaços reservados), 44-Atividades Complementares, 45-Enade Ingressante, 46-Enade Concluinte. O número 40 não aparece no fluxograma. Requisitos especiais sem aresta, registrados como texto no preRequisitosTexto das fichas: Projeto de Graduação I (FACOM32703) exige 1695 horas integralizadas e Estágio Curricular (FACOM32801) exige aprovação em todas as disciplinas até o 4º período (PPC 2022, Quadro 10, p. 28, e notas *** e **** da p. 29; no relatório SIE, Carga Horária Vencida 1695 e Períodos Vencidos 4). Os mínimos de 315 h em ACE e 120 h em optativas ficam só nesta nota. A legenda do fluxograma prevê có-requisito (seta dupla), mas nenhuma foi identificada na leitura, e o relatório SIE não traz có-requisito: as 27 arestas são pré-requisito OBRIGATORIO. FACOM39059 (Tópicos Especiais em Computação I): o link da página de fichas entrega o PDF da ficha FACOM39058; CH 60/0/60 e unidade FACOM pelo PPC 2022 (Quadro 10, p. 29), que conferem com o relatório SIE; ementa, objetivos, programa e bibliografias nulos. CARGA EXIGIDA (cargaHoraria): 3.030 h, mínimo de 120 h em optativas e 60 h de atividades acadêmicas complementares (PPC BSI 2022: total na p. 17, optativas na p. 21 e complementares na p. 24 do PDF; os mesmos valores no Quadro 10, p. 28). REQUISITOS (requisitos): relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2022-2, gerado em 23/10/2026 (sha256 3ea1e861abc7d9500112f0dd5183689d1ce079e0c445846210717d882a22cc9e): FACOM32703 exige 1.695 h vencidas e FACOM32801 exige 4 períodos vencidos (p. 35 do PDF), os mesmos requisitos que as fichas registram em texto. Este relatório não traz limite de carga horária por semestre.",
+  "fonte": {
+    "url": "https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2022-2",
+    "documento": "Página oficial de fichas do currículo 2022-2 (BSI Santa Mônica) + fluxograma da grade curricular do PPC BSI-UDI versão 2022",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pagina-web"
+  },
+  "itens": [
+    {
+      "codigoFicha": "FACIC39102@bsi-2022-2",
+      "periodo": 1,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM32101@bsi-2022-2",
+      "periodo": 1,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM32104@bsi-2022-2",
+      "periodo": 1,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM32105@bsi-2022-2",
+      "periodo": 1,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM32102@bsi-2022-2",
+      "periodo": 1,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM32201@bsi-2022-2",
+      "periodo": 2,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "FACOM32102",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "FAGEN31102@bsi-2022-2",
+      "periodo": 2,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FAGEN39531@bsi-2022-2",
+      "periodo": 2,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FAMAT39214@bsi-2022-2",
+      "periodo": 2,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM32302@bsi-2022-2",
+      "periodo": 3,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "FACOM32201",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "FACOM32303@bsi-2022-2",
+      "periodo": 3,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM32305@bsi-2022-2",
+      "periodo": 3,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "FACOM32201",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "FAGEN39050@bsi-2022-2",
+      "periodo": 3,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FAMAT31022@bsi-2022-2",
+      "periodo": 3,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "FAMAT39214",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "FACOM32401@bsi-2022-2",
+      "periodo": 4,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "FACOM32201",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "FACOM32402@bsi-2022-2",
+      "periodo": 4,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "FACOM32302",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "FACOM32403@bsi-2022-2",
+      "periodo": 4,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "FACOM32305",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "FACOM32404@bsi-2022-2",
+      "periodo": 4,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "FACOM32303",
+          "tipo": "OBRIGATORIO"
+        },
+        {
+          "codigo": "FACOM32302",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "FAMAT32401@bsi-2022-2",
+      "periodo": 4,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM32304@bsi-2022-2",
+      "periodo": 5,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "FACOM32401",
+          "tipo": "OBRIGATORIO"
+        },
+        {
+          "codigo": "FACOM32402",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "FACOM32502@bsi-2022-2",
+      "periodo": 5,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "FACOM32403",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "FACOM32503@bsi-2022-2",
+      "periodo": 5,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "FACOM32305",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "FACOM32504@bsi-2022-2",
+      "periodo": 5,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "FACOM32404",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "FAMAT39505@bsi-2022-2",
+      "periodo": 5,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "FAMAT39214",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "FACOM32602@bsi-2022-2",
+      "periodo": 6,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "FACOM32302",
+          "tipo": "OBRIGATORIO"
+        },
+        {
+          "codigo": "FAMAT39505",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "FACOM32603@bsi-2022-2",
+      "periodo": 6,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "FACOM32305",
+          "tipo": "OBRIGATORIO"
+        },
+        {
+          "codigo": "FACOM32401",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "FACOM32604@bsi-2022-2",
+      "periodo": 6,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "FACOM32502",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "FACOM32605@bsi-2022-2",
+      "periodo": 6,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "FACOM32402",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "FACOM32606@bsi-2022-2",
+      "periodo": 6,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "FACOM32504",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "FACOM32701@bsi-2022-2",
+      "periodo": 7,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "FACOM32602",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "FACOM32702@bsi-2022-2",
+      "periodo": 7,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "FACOM32603",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "FACOM32704@bsi-2022-2",
+      "periodo": 7,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM32705@bsi-2022-2",
+      "periodo": 7,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "FAMAT31022",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "GSI031@bsi-2022-2",
+      "periodo": 7,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM32703@bsi-2022-2",
+      "periodo": 7,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [],
+      "requisitos": {
+        "chVencida": 1695
+      }
+    },
+    {
+      "codigoFicha": "FACOM32804@bsi-2022-2",
+      "periodo": 8,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "FACOM32504",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "FADIR39802@bsi-2022-2",
+      "periodo": 8,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FAGEN32802@bsi-2022-2",
+      "periodo": 8,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM32803@bsi-2022-2",
+      "periodo": 8,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "FACOM32703",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "FACOM32801@bsi-2022-2",
+      "periodo": 8,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [],
+      "requisitos": {
+        "periodosVencidos": 4
+      }
+    },
+    {
+      "codigoFicha": "FACOM32301@bsi-2022-2",
+      "periodo": 3,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM32501@bsi-2022-2",
+      "periodo": 5,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM32601@bsi-2022-2",
+      "periodo": 6,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACED39020@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM39042@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM39043@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM39044@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM39045@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM39046@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM39047@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM39048@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM39049@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM39050@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM39051@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM39052@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM39053@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM39054@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM39055@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM39056@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM39057@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM39058@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM39059@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM39060@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FACOM39061@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI049@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI051@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI052@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI054@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI055@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI059@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI060@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI061@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI062@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI063@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI064@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI065@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI068@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI069@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI071@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI072@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI073@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI074@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI075@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI077@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI078@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI079@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI083@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI084@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "LIBRAS01@bsi-2022-2",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    }
+  ]
+}

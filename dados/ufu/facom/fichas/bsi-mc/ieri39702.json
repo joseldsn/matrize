@@ -1,0 +1,26 @@
+{
+  "codigo": "IERI39702",
+  "versao": "bsi-mc",
+  "nome": "Economia da Inovação e Tecnologia",
+  "unidadeOfertante": "IERI",
+  "chTeorica": 45,
+  "chPratica": 0,
+  "chTotal": 45,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Fundamentos da Economia (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Introdução a Economia da Inovação e da Tecnologia. Revoluções Industriais. Visões do Processo Inovativo\n(Ortodoxo e Heterodoxo). Sistemas de Inovação: Sistema Regional de Inovação (SRI), Sistema Tecnológico\nde Inovação (STI) e Sistema Setorial de Inovação (SSI). Redes e Arranjos Produtivos Locais (APLs).\nTrajetória Tecnológica e Processo de Inovação Brasileiro. Políticas de Ciência, Tecnologia & Inovação\n(CT&I) no Brasil. Funções do Estado no Desenvolvimento da CT&I. Exemplo Brasileiro. Geração de\nPesquisa & Desenvolvimento, Propriedade Intelectual, Inovação e Transferência de TI. Papel das\nIncubadoras e Parques Tecnológicos para Micro e Pequenas Empresas de TI.",
+  "objetivos": "Geral: Oferecer aos alunos as condições básicas para compreender o papel da ciência, da tecnologia e da\ninovação na economia capitalista contemporânea, analisando o cenário de P&D e de CT&I na economia\nbrasileira.\nEspecíficos:\no papel das revoluções tecnológicas na economia desde a Primeira Revolução Industrial;\no que são os Sistemas de Inovação e o papel da inovação na economia do século XXI;\no funcionamento das redes e dos arranjos produtivos locais;\no papel das políticas públicas de CT&I no Brasil;\nentender as funções do Estado no desenvolvimento: caso brasileiro e outros casos;\no surgimento e a consolidação das incubadoras e dos parques tecnológicos;\no papel das empresas diante das inovações contemporâneas.",
+  "programa": "1. Economia da Inovação e da Tecnologia\n1. O papel da inovação nas economias desde o século 19;\n2. Revoluções industriais;\n3. Visões do processo inovativo: a visão ortodoxa e a visão heterodoxa;\n2. Macroambiente de Inovação: Arranjos Institucionais\n1. Sistemas de Inovação;\n2. Sistema Regional de Inovação (SRI), Sistema Tecnológico de Inovação (STI) e Sistema Setorial\nde Inovação (SSI);\n3. Redes e Arranjos Produtivos Locais (APLs);\n3. CT&I no Brasil\n1. Trajetória Tecnológica e Inovação no Brasil;\n2. Políticas de Ciência, Tecnologia & Inovação (CT&I) no Brasil;\n3. Papel do Estado brasileiro na CT&I;\n4. Pesquisa & Desenvolvimento no Brasil;\n5. Propriedade Intelectual, Inovação e Transferência Tecnologia no Brasil;\n6. Incubadoras e Parques Tecnológicos;\n7. O papel das Micro e Pequenas Empresas (MPEs) na CT&I brasileira.",
+  "bibliografiaBasica": "FREEMAN, Chris; SOETE, Luc. A economia da inovação industrial. Campinas: Editora da Unicamp, 2008.\nKIM, Linsu; NELSON, Richard R. (org.) Tecnologia, aprendizado e inovação: as experiências das\neconomias de industrialização recente. Campinas: Editora da Unicamp, 2005.\nCHANG, Ha-Joon. Chutando a escada: a estratégia de desenvolvimento em perspectiva histórica. São\nPaulo: Ed. da UNESP, 2003.",
+  "bibliografiaComplementar": "CHRISTENSEN, Clayton M. O dilema da inovação: quando as novas tecnologias levam empresas ao\nfracasso. São Paulo: M. Books, 2012.\nKIM, Linsu. Da imitação à inovação: a dinâmica do aprendizado tecnológico da Coréia. São Paulo: Ed. da\nUNICAMP, 2005\nMOWERY, David C.; ROSENBERG, Nathan. Trajetórias da inovação: a mudança tecnológica nos Estados\nUnidos da América no século XX. Campinas: Editora da UNICAMP, 2005.\nOREIRO, José L. da C. Macroeconomia do desenvolvimento: uma perspectiva Keynesiana. São Paulo: LTC,\n2016. E-book. Disponível em: https://www.sistemas.ufu.br/biblioteca-\ngateway/minhabiblioteca/9788521631538. Acesso em: 24 jan. 2023.\nSTOKES, Donald E. O quadrante de Pasteur: a ciência básica e a inovação tecnológica. Campinas: Ed. da\nUNICAMP, 2005.\nTAJRA, Sanmya ; RIBEIRO, Joana . Inovação na prática: design thinking e ferramentas aplicadas a startups.\nRio de Janeiro: Alta Books, 2020. E-book. Disponível em: https://www.sistemas.ufu.br/biblioteca-\ngateway/minhabiblioteca/9786555201574. Acesso em: 23 jan. 2023.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/ieri39702-economia-da-inovacao-e-tecnologia.pdf",
+    "documento": "Ficha de componente curricular IERI39702 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI012",
+  "versao": "bsi-2016-1",
+  "nome": "Matemática 2",
+  "unidadeOfertante": "FAMAT",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Básica",
+  "preRequisitosTexto": "Matemática 1",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Aproximação de funções por polinômios. Seqüências e séries numéricas e de potências. Equações diferenciadas ordinárias, transformadas de Laplace. Sistemas de equações de primeira ordem e séries de Fourier.",
+  "objetivos": "O principal objetivo desta disciplina é introduzir os conceitos de aproximação de funções por polinômios, o uso de séries numéricas, as equações diferenciais ordinários e análise de Fourier e explorar suas aplicações.",
+  "programa": "1. Seqüências e séries de números reais\n1.1. Seqüências\n1.2. Séries numéricas\n1.3. Critérios de convergência e divergência de séries numéricas\n1.4. Séries de potências: definição. Intervalo de convergência\n1.5. Série de MacLaurin, série de Taylor\n2. Equações Diferenciais\n2.1 - Equações diferenciais ordinárias de 1ª ordem. Conceito e noções fundamentais. Equações homogêneas. Equações diferenciais exatas. Equações lineares.\n2.2 - Casos clássicos de equações diferenciais ordinárias de 1ª ordem\n3. Transformada de Laplace\n3.1. Definição e propriedades. Cálculo de Integrais\n3.2. Definição de transformada inversa de Laplace. Teorema de Lerch. Propriedades\n3.3. Cálculo da transformada inversa de Laplace: por inspeção e por frações parciais\n3.4. Solução de equações diferenciais e sistemas de equações diferenciais\n4. Séries de Fourier\n4.1. Funções Periódicas.\n4.2. Expansão de Funções periódicas em Séries de Fourier, Funções Pares e Ímpares.\n4.3. Condições de Dirichlet para a convergência da Série de Fourier.\n4.4. Identidade de Parseval.\n4.5. Diferenciação e Integração de Séries de Fourier.",
+  "bibliografiaBasica": "FIGUEIREDO, D. G., Análise de Fourier e Equações Diferenciais Parciais, Projeto Euclides, SBM, Rio de Janeiro, 1997.\nHSU, H. P., Análise de Fourier, Livros Técnicos e Científicos, 1973.\nEDWARDS, C. H. e PENNEY, David. Equações Diferenciais Elementares, 3a ed. Editora PHB. Rio de Janeiro,1995.",
+  "bibliografiaComplementar": "IÓRIO, V., EDP: Um Curso de Graduação, Segunda Edição, Coleção Matemática Universitária, SBM-IMPA, Rio de Janeiro, 2001.\nSPIEGEL, M. R., Análise de Fourier, McGraw-Hill, 1976.\nLeithold, L.; Elementos de Cálculo com Geometria Analítica, Vol. II. México: Harper & Row Latino Americano, 1973.\nR.C. BASSANEZI e W.C. FERREIRA Jr: Equações Diferenciais com Aplicações. Harbra.\nA.F. NEVES e D.G. de FIGUEIREDO. Equações Diferenciais Aplicadas. IMPA.\nZILL, Dennis e CULLEN, Michael, Equações Diferenciais, vol 1 e 2, 3a ed, Makron Books, São Paulo, 2001.\nW.E.BOYCE e R.C. Di PRIMA, Equações Diferenciais Elementares e Problemas de Valores de Contorno. Guanabara.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, p. 22); a ficha não tem esse campo. A ementa do Anexo 1 do PPC 2016-1 (p. 59) tem outra redação; adotada a da ficha.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi012-matematica-2.pdf",
+    "documento": "Ficha de disciplina GSI012 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

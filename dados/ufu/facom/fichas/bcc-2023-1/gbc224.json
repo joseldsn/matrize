@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC224",
+  "versao": "bcc-2023-1",
+  "nome": "Sistemas de Tempo Real",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Integralização de todas as disciplinas até o terceiro (3º) período (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Introdução aos sistemas de tempo real. Principais aplicações. Conceitos de\nprogramação concorrente: exclusão mútua; semáforos e monitores. Aspectos\nMatemáticos dos Algoritmos de Escalonamento. Algoritmos para escalonamento\nestático. Algoritmos para escalonamento dinâmico. Cálculo de consistências especial\ne temporal. Análise de Requisitos de Sistemas Tempo Real. Sistemas Operacionais\nde Tempo Real. Projeto de Sistemas Tempo Real Hard e Soft. Construção de\nProgramas/Protocolos para Sistemas Distribuídos Tempo Real.",
+  "objetivos": "Compreender conceitos, princípios e métodos fundamentais de especificação,\nprojeto e implementação dos sistemas de tempo real. Introduzir arquiteturas de\nsoftware, métodos de especificação formal e informal, escalonamento determinista,\nanálise de tempo de execução, relógios de computadores e servidores de tempo,\nlinguagens de programação de tempo real e sistemas operacionais.",
+  "programa": "Capítulo 1\nIntrodução: o mundo dos sistemas de tempo real.\nCapítulo 2\nArquiteturas de software.\nCapítulo 3\nEspecificações de requisitos e de projeto. Técnicas de alocação de tarefas e\nescalonamento. Sistemas de máquinas de estados.\nCapítulo 4\nQuestões de energia e potencia em sistemas de tempo real. Métricas de\ndesempenho para sistemas de tempo real. Avaliação de tolerância e confiabilidade a\nfalta. Sincronização de clock para tolerar faltas. Estimativas de tempo de execução\ndo pior caso.\nCapítulo 5\nEspecificações declarativas. Linguagens de programação.\nCapítulo 6\nEscalonamento determinista. Predição de tempo de execução. Administração do\ntempo em computadores.\nCapítulo 7\nAlgoritmos de comunicação.\nCapítulo 8\nSistemas operacionais.",
+  "bibliografiaBasica": "1. SHAW, A. C. Sistemas e software de tempo real. Porto Alegre: Bookman,\n2003.\n2. WILLIAMS, R. Real-time systems development. Amsterdam: Elsevier\nButterworth-Heinemann, 2006.\n3. LAPLANTE, P. A.; OVASKA, S. J. Real-time systems design and analysis: tools\nfor the practitioner. 4th ed. New Jersey: Wiley-IEEE Press, 2011. E-book. Disponível\nem: https://ieeexplore.ieee.org/book/6168883. Acesso em 22 ago. 2023.",
+  "bibliografiaComplementar": "1. BURNS, A.; WELLINGS, A. Real-time systems and their programming\nlanguages. Wokingham: Addison-Wesley, 1990.\n2. LI, Q.; YAO, C. Real-time concepts for embedded systems. San Francisco:\nCMP Books, 2003.\n3. CHENG, A. Real-time systems: scheduling, analysis, and verification. Hoboken:\nJohn Wiley & Sons, 2002.\n4. SIEWERT, S. Real-time embedded components and systems. Boston: Da\nVinci/Charles River Media, 2007.\n5. LEE, I.; LEUNG, J. Y.-T.; SON, S. H. Handbook of real-time and embedded\nsystems. Boca Raton: Chapman & Hall/CRC Press, 2008.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 30 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134813_ficha_de_componente_curricular_gbc224.pdf",
+    "documento": "Ficha de componente curricular GBC224, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

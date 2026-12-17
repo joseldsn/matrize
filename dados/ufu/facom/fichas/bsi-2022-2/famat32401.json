@@ -1,0 +1,26 @@
+{
+  "codigo": "FAMAT32401",
+  "versao": "bsi-2022-2",
+  "nome": "Matemática para Ciência da Computação",
+  "unidadeOfertante": "FAMAT",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Conjuntos e funções; números inteiros; indução e recursão; relações; contagem.",
+  "objetivos": "Apresentar conceitos básicos da matemática discreta que são relevantes para o aprendizado da ciência\nda computação e desenvolver capacidade de raciocínio formal rigoroso e habilidades analíticas.",
+  "programa": "1. Conjuntos e funções\n1. Conjuntos, subconjuntos, relações de pertinência e continência\n2. Operações com conjuntos: união, interseção, diferença e produto cartesiano\n3. Funções e seus elementos\n4. Operações e composições de funções:\n1. Funções injetoras, sobrejetoras e bijetoras\n2. Inversão de funções\n5. Noções de cardinalidade: conjuntos finitos e infinitos, enumeráveis e não-enumeráveis\n6. Comportamento assintótico: as notações O, Ω e Θ.\n2. Números Inteiros\n1. Divisibilidade e o Algoritmo da Divisão\n2. Congruência e aritmética modular\n3. Números primos e o Teorema Fundamental da Aritmética\n4. Máximo Divisor Comum e Mínimo Múltiplo Comum\n3. Indução e Recursão\n1. Indução Matemática\n2. Indução Completa e Boa Ordenação\n3. Funções definidas recursivamente\n4. Relações\n1. Relações e suas propriedades\n2. Representações de relações\n3. Fechos de relações\n4. Relação de equivalência e classes de equivalência\n5. Relação de ordem\n5. Contagem\n1. Princípios básicos da contagem\n2. Princípio da casa dos pombos\n3. Permutações e Combinações\n4. Coeficientes binomiais\n5. Permutações e combinações generalizadas",
+  "bibliografiaBasica": "GERSTING, J. L. Fundamentos Matemáticos para a Ciência da Computação, 5a ed. São Paulo: LTC, 2004.\n616p.\nGRAHAM, J.; KNUTH, D. E.; PATASHNIK, O. Matemática Concreta: Fundamentos para Ciência da\nComputação, 2a ed. São Paulo: LTC, 1995. 492p.\nROSEN, K. H. Matemática Discreta e suas Aplicações, 6a ed. São Paulo: McGraw Hill, 2008. 1008p.",
+  "bibliografiaComplementar": "LIPSCHUTZ, S.; LIPSON, M. Teoria e problemas de Matemática Discreta. 22a ed. Porto Alegre: Bookman,\n2004.\nMENEZES, P. B. Matemática Discreta para Computação e Informática. 2a ed. Porto Alegre:\nArtmed/UFRGS - Instituto de Informática, 2008.\nMORGADO, A.C.O.; et al. Análise Combinatória e Probabilidade. 62a ed. Rio de Janeiro: SBM, 2004.\nSCHEINERMAN, E. R. Matemática discreta: uma introdução. 1a ed. São Paulo: Pioneira, 2003.\nSCHEINERMAN, E. R. Matemática Discreta: uma introdução. 2a ed. São Paulo: Cengage Learning, 2011.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/famat32401-matematica_para_ciencia_da_computacao.pdf",
+    "documento": "Ficha de componente curricular FAMAT32401 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

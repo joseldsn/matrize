@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM32804",
+  "versao": "bsi-2022-2",
+  "nome": "Segurança da Informação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Fundamentos de Auditoria e Segurança de Sistemas de Informação. Propriedades da Informação.\nCópiade Segurança. Introdução a Criptografia. Segurança de Redes. Segurança de Sistemas. Segurança em\nAplicações. Planejamento de Contingencia e Continuidade. Auditoria de Segurança. Certificações.",
+  "objetivos": "Ao término do curso o aluno estará apto a propor ações necessárias para dotar os sistemas deinformação\nde mecanismos de segurança que propiciem a integridade, disponibilidade e confidencialidade das\ninformações armazenadas em meios eletrônicos. Para tal devem ser desenvolvidasas seguintes\nhabilidades:\nconhecimentos dos fundamentos de auditoria e segurança da informação;\ncapacidade de aplicar os recursos técnicos (segurança de redes, segurança de sistemas) e criptográficos\npara oferecer segurança da informação;\ncapacidade de identificar evidências, causas e consequências de problema encontrados;\ncapacidade de descrever e tratar situações reais de trabalho de auditoria e segurança no ambientede\nTIC;\ncapacidade de fundamentar e apresentar conclusões em relatórios concisos e objetivos de auditoria;\ncapacidade de observar responsabilidades, atitudes e requisitos éticos e conduta do auditor desistemas.",
+  "programa": "Conceitos Básicos\nAmeaças nos sistemas de informação\nPropriedades da informação\nRisco, Impacto e vulnerabilidades\nNecessidade de uma Política de Segurança de Informação\nCópia de Segurança\nPolítica de armazenamento. Disponibilidade. Retenção\nIntrodução a Criptografia\nCifradores Clássicos\nAtaques\nCifradores Modernos\nFunções de hashing\nCifradores Assimétricos\nProtocolos Criptográficos\nSegurança de Redes\nTCP/IP\nFirewall\nSistemas de Detecção de Invasão\nOutras Ferramentas\nSegurança de Sistemas\nAutenticação\nAtualização de sistemas\nDesenvolvimento de Aplicações\nTratamento de entrada\nbuffer overflow e similares\nContingência e Continuidade\nProcesso de Auditoria\nPlanejamento de atividades\nAvaliação de riscos e vulnerabilidade\nTécnicas e Ferramentas\nTestes\nRelatórios e Recomendações.",
+  "bibliografiaBasica": "BROWN, L.; STALLINGS, W. Segurança de Computadores: Princípios e Práticas. São Paulo: GEN LTC, 2017.\nNAKAMURA, E. T.; GEUS, P. L. Segurança de redes em ambientes cooperativos. São Paulo: Novatec, 2007.\nSTALLINGS, W. Criptografia e segurança de redes: princípios e práticas. São Paulo: Pearson Publishing,\n2008.",
+  "bibliografiaComplementar": "DOULIGERIS, C.; SERPANOS, D. N. Network Security: Network security [ebook]: current status and\nfuturedirections. John Wiley & Sons : IEEE Press, 2007.\nGIL, A. L. Auditoria de computadores. São Paulo: Atlas. 2000.\nGOLDRREICH, O. Foundati ons of Cryptography. New York: Cambridge University Press, 2000.\nKENNEDY, D.; O'GORMAN, J.; KEARNS, D.; AHARONI, M. Metasploit: the penetration tester's guide.\nSanFrancisco : No Starch Press, 2011.\nKIZZA, J. M. Computer network security and cyber ethics. 3rd ed. Jefferson: McFarland, 2011.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32804-seguranca_da_informacao.pdf",
+    "documento": "Ficha de componente curricular FACOM32804 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

@@ -1,0 +1,38 @@
+@startuml
+skinparam dpi 220
+skinparam defaultFontName Arial
+skinparam defaultFontSize 12
+skinparam maxMessageSize 150
+skinparam monochrome true
+skinparam shadowing false
+skinparam actorStyle awesome
+hide footbox
+autonumber
+
+actor "Aluno" as AL
+participant "Tela\nMatriz" as T
+participant "Ações de\nservidor" as A
+participant "Serviço\naluno" as S
+database "Banco de\ndados" as DB
+
+AL -> T : abre a Matriz
+T -> S : resolverMatrizDoAluno()
+S -> DB : usuario.findUnique,\nmatrizCurricular.findFirst
+alt sem curso no perfil
+  T --> AL : "Escolha o seu curso\npara ver a matriz."
+else curso sem matriz publicada
+  T --> AL : "Nenhuma matriz\npublicada. Peça à\ncoordenação do\nseu curso."
+else matriz encontrada
+  T -> S : carregarDadosDaMatriz()\ne mais quatro consultas
+  S -> DB : lê disciplinas,\npré-requisitos,\nequivalências, histórico,\nmatrizes, período\ne ofertas
+  T -> T : derivarMatrizDoAluno():\ncumpridasPorEquivalencia()\ne o grafo de pré-requisitos
+  T --> AL : situação de cada\ndisciplina e o\nprogresso em horas
+end
+AL -> T : abre uma disciplina
+T -> A : ementaAction()
+A -> S : obterEmentaParaAluno()
+S -> DB : disciplina.findFirst
+T --> AL : folha com situação,\nmotivo e turmas
+AL -> T : filtra, troca a visão,\nescolhe o foco ou\n"Mostrar optativas"
+T -> T : trocarParametros():\na vista muda sem\nida ao servidor
+@enduml

@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI549",
+  "versao": "bsi-mc",
+  "nome": "Data Warehouse",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Conceitos e fundamentos de Data Warehouse. Arquitetura e Infraestrutura do Data Warehouse;\nModelagem de dados; Desenvolvimento do Data Warehouse (ETL); Data Marts; EIS - Executive\nInformation Systems; Ferramentas de OLAP (On-Line Analytical Processing); Ferramentas de Mineração\nde Dados.",
+  "objetivos": "Geral: Apresentar conceitos e tecnologias utilizadas no desenvolvimento de um Data Warehouse de\nforma a aplicá-lo na análise de informações visando o apoio à decisões em empresas. Neste contexto,\ntambém são apresentados conceitos sobre a descoberta de conhecimento em grandes conjuntos de\ndados, incluindo o estudo de técnicas e ferramentas de mineração de dados.\nEspecíficos:\nConceituar Data Warehouse;\nAprender as etapas necessárias para a criação de um DW;\nEstudar os conceitos relativos a grandes conjuntos de dados.",
+  "programa": "1. Fundamentos de data warehouse (DW)\n1. Definição, características e estrutura\n2. Sistemas de apoio à decisão\n3. Executive information systems\n4. Data warehouses e data marts\n5. Visão geral dos componentes de um DW\n2. Como construir um data warehouse\n1. O ambiente de data warehouse\n2. Projeto de um data warehouse\n3. Definição dos requisitos de negócio para um DW\n4. Granularidade no data warehouse\n5. Data warehouse distribuído\n3. Arquitetura e infraestrutura de um DW\n1. Arquitetura de um DW: componentes e suas características\n2. Metadados: gerência, armazenamento e integração\n4. Projeto de dados em um DW\n1. Princípios de modelagem dimensional\n2. Esquemas star e snowflakes\n3. Extração de dados, transformação e carga (ETL)\n4. Qualidade dos dados armazenados\n5. Acesso aos dados em um DW\n1. Potencial de informações num DW\n2. On-line analytical processing (olap)\n3. Ferramentas e operações olap\n4. Modelo olap e variações: rolap e molap\n5. Adaptação de um DW para web\n6. Mineração de dados\n1. Conceitos de mineração de dados e descoberta de conhecimento\n2. Técnicas principais de mineração de dados e algoritmos\n1. Análise de associações\n2. Classificação de dados\n3. Segmentação e análise de cluster\n3. Aplicações de mineração de dados",
+  "bibliografiaBasica": "GOLFARELLI, Matteo.; RIZZI, Stefano. Data warehouse design: modern principles and methodologies.\nNew York: McGraw-Hill, 2009.\nKIMBALL, Ralph et al. The data warehouse lifecycle toolkit: expert methods for designing, developing,\nand deploying data warehouses. New York: John Wiley & Sons, 1998.\nVIDA, Edinilson da Silva et al. Data warehouse. Porto Alegre: SAGAH, 2021. E-book. Disponível em:\nhttps://www.sistemas.ufu.br/biblioteca-gateway/minhabiblioteca/9786556901916. Acesso em: 21 out.\n2022.",
+  "bibliografiaComplementar": "HAN, Jiawei; KAMBER, Micheline; PEI, Jian. Data mining: concepts and techniques. 3rd. ed. Burlington:\nElsevier, 2011.\nKIMBALL, Ralph. The data webhouse toolkit: building the web-enabled data warehouse. New York: John\nWiley & Sons, 2000.\nKUMAR, Vipin; TAN, Pang-Ning; STEINBACH, Michael. Introdução ao data mining: mineração de dados.\nRio de Janeiro: Ciência Moderna, 2009.\nMACHADO, Felipe N. R. Tecnologia e projeto de data warehouse: uma visão multidimensional. 6. ed. São\nPaulo: Érica, 2013.\nSILVERS, Fon. Building and maintaining a data warehouse. Boca Raton: CRC Press, 2008.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi549-data-warehouse_0.pdf",
+    "documento": "Ficha de componente curricular GSI549 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

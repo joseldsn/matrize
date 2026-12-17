@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM32803",
+  "versao": "bsi-2022-2",
+  "nome": "Projeto de Graduação II",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 15,
+  "chPratica": 90,
+  "chTotal": 105,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Elaboração de trabalho monográfico, sob a orientação de um professor, sobre temática relevante à área\nde Sistemas de Informação, cuja aprovação se dará pelo aproveitamento na disciplina e por meio de\ndefesa pública.",
+  "objetivos": "Objetivos Gerais: Iniciar o aluno em trabalho de pesquisa, estimulando sua capacidade investigativa e\nprodutiva, contribuindo para sua formação básica, profissional e científica. Objetivos Específicos: Concluir\no desenvolvimento do segundo e último momento do Trabalho de Conclusão de Curso. O aluno deve\nfazer uma apresentação oral pública sobre o trabalho de conclusão de curso.",
+  "programa": "Introdução\nAnálise do anteprojeto realizado na disciplina TCC I para guiar toda a execução da Monografia, bem como\npermitir que o orientador convidado pelo aluno verifique se a proposta pode ser cumprida.\nRegulamento para elaboração da monografia - TCC.\nExecução da pesquisa\nPrimeira avaliação do cronograma, para verificar eventuais necessidades de ajustes.\nContato inicial com o orientador do projeto.\nAcompanhamento semanal das tarefas realizadas\nPreparação da apresentação oral\nSeleção de dados para exposição perante a banca\nComplementos gráficos para dinamizar a defesa pública\nSuportes adicionais (equipamentos, recursos humanos, etc)\nConclusão do trabalho monográfico\nRevisão conceitual e gramatical de textos\nApresentação gráfica\nDetalhes finais\nEscolha dos membros da banca\nSugestão de professor/profissional a ser convidado\nVerificação do cronograma para cumprimento de datas na entrega da monografia - TCC\nFinalização da pesquisa e do relatório monográfico\nLinguagem acadêmica e regras da ABNT\nFormatação gráfica\nConclusão\nDefesa oral da monografia\nCorreção de eventuais erros apontados pela banca\nEntrega de cópia definitiva para arquivamento na biblioteca",
+  "bibliografiaBasica": "BEZZON, L. C. Guia Prático de Monografias. Dissertações e Teses: Elaboração e Apresentação.\nCampinas: Alinea, 2004.\nECO, U. Como se faz uma Tese. São Paulo: Perspecti va, 2002.\nLUCKESI, C. C. Fazer universidade e uma proposta metodológica. São Paulo: Cortez, 1997.",
+  "bibliografiaComplementar": "ECO, H. Como se faz uma tese. São Paulo: Editora Perspecti va, 1983.\nGIL, A. C. Como Elaborar Projetos de Pesquisa. São Paulo: Atlas, 1996.\nLUNA, S. V. Planejamento de Pesquisa: Uma introdução. São Paulo, EDUC, 1996.\nSEVERINO, A. J. Metodologia do trabalho científico. São Paulo: Cortez, 1986.\nSILVA, A. M. et al. Guia para normalização de trabalhos técnico-científicos: projetos de pesquisa,\nmonografias, dissertações e teses. Uberlândia: UFU, 2000.\nTHIOLLENT, M. Metodologia da Pesquisa - Ação. 7. ed. São Paulo: Cortez, 1996.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32803-projeto_de_graduacao_ii.pdf",
+    "documento": "Ficha de componente curricular FACOM32803 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

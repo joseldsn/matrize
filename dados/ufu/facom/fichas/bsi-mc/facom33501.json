@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM33501",
+  "versao": "bsi-mc",
+  "nome": "Interação Humano-Computador",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Programação para Web I (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Introdução à Interação Humano-computador; Processo de Design de Sistemas Interativos; Usabilidade e\nExperiência do Usuário; Design Conceitual; Entendimento; Análise de Tarefas; Antecipação; Avaliação;\nTópicos especiais em IHC.",
+  "objetivos": "Geral: Apresentar ao aluno conceitos fundamentais necessários para a análise, projeto, avaliação e\nprodução de sistemas computacionais com interações efetivas entre humanos e computadores.\nEspecíficos:\nEmpregar técnicas para o projeto e avaliação de interações humano-computador em sistemas\ncomputacionais;\nIncorporar os vários dispositivos e tecnologias de interação em projetos de sistemas de informação;\nCompreender e empregar os princípios de projeto e avaliação de interações para a criação de\nsistemas com boa usabilidade e centrados na experiência do usuário.",
+  "programa": "1. Introdução à Interação Humano-computador\n1.1. Motivações, conceitos fundamentais e breve histórico;\n1.2. Interação: modelos de interação e paradigmas de interação;\n1.3. Tipos de interface;\n1.4. Fatores Humanos em Sistemas Computacionais.\n2. Processo de Design de Sistemas Interativos\n2.1. Visão geral das etapas do Design: Entendimento, Antecipação, Design, Avaliação;\n2.2. Modelos de Processos de Design;\n2.3. Princípios para o Design;\n2.4. Design Thinking;\n2.5. Análise PACT (Pessoas, Atividades, Contextos e Tecnologias).\n3. Usabilidade e Experiência do Usuário\n3.1. Acessibilidade, Usabilidade, Aceitabilidade, Ergonomia;\n3.1. Experiência do Usuário (UX);\n3.1. Design Universal;\n3.1. Princípios de Design;\n3.1. Padrões, Heurísticas e Diretrizes.\n4. Design Conceitual\n4.1. Princípios, Características e Componentes;\n4.2. Metáforas;\n4.3. Modelos Mentais.\n5. Entendimento\n5.1. Análise, Definição e Priorização de Requisitos;\n5.2. Design Participativo, Entrevistas, Questionários e Brainstorming.\n5.3. Personas, Cenários, Mapa de Empatia e Jornada do Usuário.\n6. Análise de Tarefas\n6.1. Análise Hierárquica (HTA);\n6.2. Análise GOMS.\n7. Antecipação\n7.1. Esboços, Storyboards, Moodboards, Mapas de Navegação;\n7.2. Prototipação: baixa versus alta-fidelidade, em vídeo;\n7.3. Projeto navegacional e técnicas para organização e classificação da informação (Card Sorting);\n7.4. Ferramentas.\n8. Avaliação\n8.1. Avaliação por inspeção;\n8.2. Avaliação por observação;\n8.3. Diretrizes para o processo de avaliação;\n8.4. Ferramentas de apoio ao projeto e avaliação da interação.\n9. Tópicos especiais em IHC\n9.1. Conceitos: Hipermídia, Design de Interfaces;\n9.2. Fundamentos: Memória, Atenção e Aspectos Cognitivos;\n10. Atualidades: Computação Ubíqua; Interação Multimodal e Realidade Mista; Usabilidade em\nDispositivos Móveis; Comunicação e modelos colaborativos; Gamificação.",
+  "bibliografiaBasica": "BARBOSA, Simone D. J.; SILVA, Bruno S. da. Interação humano-computador. Rio de Janeiro: Campus,\n2010.\nBENYON, David. Interação humano-computador. 2. ed. São Paulo: Pearson Education, 2011.\nROGERS, Yvonne; SHARP, Helen; PREECE, Jennifer. Design de interação: além da interação homem-\ncomputador. Porto Alegre: Bookman, 2005.",
+  "bibliografiaComplementar": "DIX, A. et al. Human-computer interaction. 3rd. ed. Harlow: Prentice Hall, 2004.\nHARTSON, Rex; PYLA, Pardha S. The UX Book: process and guidelines for ensuring a quality user\nexperience. Boston: Elsevier, 2012.\nLAZAR, Jonathan; FENG, Jinjuan H.; HOCHHEISER, Harry. Research methods in human-computer\ninteraction. Chichester: John Wiley & Sons, 2010.\nSHNEIDERMAN, Ben; PLAISANT, Catherine. Designing the user interface: strategies for effective human-\ncomputer interaction. 5th. ed. Boston: Addison-Wesley, 2010.\nTIDWELL, Jenifer. Designing interfaces. 2nd. ed. Sebastopol: O’Reilly, 2010.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33501-interacao-humano-computador_0.pdf",
+    "documento": "Ficha de componente curricular FACOM33501 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

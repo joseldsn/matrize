@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI508",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Estrutura de Dados I",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 30,
+  "chTotal": 90,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Introdução a Programação de Computadores e Lógica para Computação (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Estruturas dinâmicas: pilhas, filas, listas encadeadas. Recursos de programação para t locação dinâmica de\nmemória. Algoritmos recursivos, Programação Dinâmica, Árvores, Árvore de Busca Binária (ABB),\nBalanceamento de ABB, Ordenação.",
+  "objetivos": "Conhecer, implementar e aplicar as Estruturas de Dados: Listas, Pilhas, Filas, Árvores e Ordenação.",
+  "programa": "1 Listas lineares\n1.1 Conceitos;\n1.2 Operações primitivas;\n1.3 Operações lineares em alocação sequencial;\n1.4 Listas lineares em alocação encadeada;\n1.4.1 Implementação através de vetores;\n1.4.2 Implementação através de variáveis dinâmicas;\n1.4.3 Listas simplesmente encadeadas;\n1.4.4 Listas duplamente encadeadas;\n1.4.5 Listas circulares;\n2 Filas\n2.1 Conceitos;\n2.2 Operações primitivas;\n2.3 Representação de filas através de listas lineares;\n3 Pilhas\n3.1 Conceitos;\n3.2 Operações primitivas;\n3.3 Representação de pilhas através de vetores;\n3.4 Representação de pilhas através de listas lineares;\n4 Árvores\n4.1 Tipos de árvores\n4.2 Árvore Binária de Busca;\n4.2.1 Inserção e Retirada em Árvore Binária de Busca;\n4.2.2 Percurso em Árvore Binária de Busca: Pós-Ordem, Pré-Ordem e Em-Ordem;\n4.3 Balanceamento de Árvore Binárias de Busca (A.V.L.)\n5 Ordenação\n5.1 Seleção\n5.2 Inserção\n5.3 Bolha\n5.4 Shellsort\n5.5 Mergesort\n5.6 Quicksort",
+  "bibliografiaBasica": "CELES, W.; CERQUEIRA, R.; RANGEL, J. L. Introdução a estruturas de dados. Rio de Janeiro:\nCampus, 2004.\nCORMEN, T. H. et al. Algoritmos: teoria e prática. 2. ed. Rio de Janeiro: Campus, 2002.\nTENENBAUM, A. M.; LANGSAM, Y. ;AUGENSTEIN, M. J. Estruturas de Dados Usando C. São Paulo:\nPearson (Makron Books), 1995.",
+  "bibliografiaComplementar": "AHO, A.V ; ULLMAN, J.D.; HOPCROFT, J.E. Data Structures and Algorithms. 3. ed. Menlo Park:\nAddison Wesley, 1983.\nKNUTH, D. E. The art of computer programming: fundamental algorithm. 2. ed. Massachusetts:\nAddison-Wesley, 1973. v .1.\nSEDGEWICK, R. Algorithms in C.3. ed. Mass.: Addison-Wesley, 2008.\nSZWARCFITER, J. L.; MARKENZON, L. Estrutura de dados e seus algoritmos. Rio de Janeiro: LTC,\n2004.\nZIVIANI, N. Projeto de Algoritmos: com implementações em Pascal e C. 3. ed. São Paulo: Thomson, 2011.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'Algotithms' por 'Algorithms'; 'ICNUTH' por 'KNUTH'; 'RANGEL, J. L Introdução' por 'RANGEL, J. L. Introdução'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi508-estrutura-de-dados-1.pdf",
+    "documento": "Ficha de componente curricular GSI508, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

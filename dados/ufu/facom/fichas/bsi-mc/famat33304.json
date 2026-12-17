@@ -1,0 +1,26 @@
+{
+  "codigo": "FAMAT33304",
+  "versao": "bsi-mc",
+  "nome": "Álgebra Linear",
+  "unidadeOfertante": "FAMAT",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Matrizes reais; Espaços Vetoriais; Transformações Lineares; Produto Interno.",
+  "objetivos": "Geral: O objetivo desta disciplina é capacitar o aluno a utilizar a teoria vista para a resolução de\naplicações práticas e computacionais de Álgebra Linear.\nEspecíficos:\nOperar com matrizes e sistemas lineares;\nOperar com espaços vetoriais e transformações lineares;\nDiagonalizar operadores lineares.",
+  "programa": "1. Matrizes Reais\n1. Escalonamento\n2. Matrizes elementares: inversão de matrizes\n3. Determinantes: definição; regra de Laplace\n4. Resolução de sistemas lineares\n2. Espaços Vetoriais\n1. Definição e propriedades\n2. Subespaços vetoriais: soma e interseção; subespaços gerados\n3. Base e dimensão\n4. Coordenadas\n5. Mudança de base\n6. Algoritmo relacionando linha equivalência de matrizes e operações algébricas em\nsubespaços\n3. Transformações Lineares\n1. Definição e propriedades de transformações lineares\n2. Núcleo e imagem de uma transformação linear\n3. Isomorfismo e automorfismo\n4. Autovalores e autovetores de um operador linear\n5. Diagonalização de operadores lineares\n4. Produto Interno\n1. Definição e propriedades de produto interno\n2. Norma e distância euclidiana entre dois pontos\n3. Ortogonalidade\n4. Bases ortonormais e processo de ortonormalização de Gram-Schmidt",
+  "bibliografiaBasica": "BOLDRINI, José L. et al. Álgebra linear. 3. ed. São Paulo: Harbra, 1986.\nCALLIOLI, Carlos A. Álgebra Linear e aplicações. 6. ed. reform São Paulo: Atual, 1990.\nLIPSCHUTZ, Seymour. Álgebra linear: teoria e problemas. 3. ed. São Paulo: Makron Books, 2010.",
+  "bibliografiaComplementar": "ANTON, Howard; RORRES, Chris. Álgebra linear com aplicações. 8. ed. Porto Alegre: Bookman, 2001.\nLIMA, Elon L. Geometria analítica e álgebra linear. 2. ed. Rio de Janeiro: IMPA, 2006.\nSANTOS, Nathan M.; ANDRADE, Doherty; GARCIA, Nelson M. Vetores e matrizes: uma introdução à\nálgebra linear. 4. ed. São Paulo: Cengage Learning, 2007. E-book. Disponível em:\nhttps://www.sistemas.ufu.br/biblioteca-gateway/minhabiblioteca/9788522108732. Acesso em: 13 jul.\n2022.\nSTEINBRUCH, Alfredo; WINTERLE, Paulo. Álgebra linear. 2. ed. São Paulo: McGraw-Hill, 1987.\nSTRANG, Gilbert. Álgebra linear e suas aplicações. 4. ed. São Paulo: Cengage Learning, 2010. E-book.\nDisponível em: https://www.sistemas.ufu.br/biblioteca-gateway/minhabiblioteca/9788522118021.\nAcesso em: 08 ago. 2022.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/famat33304-algebra-linear_0.pdf",
+    "documento": "Ficha de componente curricular FAMAT33304 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

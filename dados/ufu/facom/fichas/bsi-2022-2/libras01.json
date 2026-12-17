@@ -1,0 +1,26 @@
+{
+  "codigo": "LIBRAS01",
+  "versao": "bsi-2022-2",
+  "nome": "Língua Brasileira de Sinais - Libras I",
+  "unidadeOfertante": "FACED",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Conceito de Libras. Fundamentos históricos da educação de surdos. Legislação específica. Aspectos\nlinguísticos da Libras.",
+  "objetivos": "Geral:\nCompreender os principais aspectos da Língua Brasileira de Sinais – Libras, língua ofi cial da\ncomunidadesurda brasileira, contribuindo para a inclusão educacional dos alunos surdos.\nEspecíficos:\nUtilizar a Língua Brasileira de Sinais (Libras) em contextos escolares e não escolares.\nReconhecer a importância, utilização e organização gramatical da Libras nos processos educacionais\ndos surdos;\nCompreender os fundamentos da educação de surdos;\nEstabelecer a comparação entre Libras e Língua Portuguesa, buscando semelhanças e diferenças;\nUtilizar metodologias de ensino destinadas à educação de alunos surdos, tendo a Libras como\nelemento de comunicação, ensino e aprendizagem.",
+  "programa": "1. A Língua Brasileira de Sinais e a constituição dos sujeitos surdos\n1.1. História das línguas de sinais\n1.2. As línguas de sinais como instrumentos de comunicação, ensino e avaliação da aprendizagem em\ncontexto educacional dos sujeitos surdos\n1.3. A língua de sinais na constituição da identidade e cultura surdas\n1.4. Legislação específica: a Lei n° 10.436, de 24/04/2002 e o Decreto nº 5.626, de 22/12/2005\n2. Introdução a Libras\n2.1. Características da língua, seu uso e variações regionais\n2.2. Noções básicas da Libras: configurações de mão, movimento, locação, orientação da mão, expressões\nnão-manuais, números; expressões socioculturais positivas: cumprimento, agradecimento, desculpas,\nexpressões socioculturais negativas: desagrado, verbos e pronomes, noções de tempo e de horas\n3. Prática introdutória em Libras\n3.1. Diálogo e conversação com frases simples\n3.2. Expressão viso-espacial",
+  "bibliografiaBasica": "FALCÃO, L. A. Aprendendo a Libras e reconhecendo as diferenças: um olhar reflexivo sobre a inclusão:\nestabelecendo novos diálogos. 2. ed. Recife: Ed. do Autor, 2007.\nLIBRAS: conhecimento além dos sinais. São Paulo: Pearson, 15. ed. 2011.\nLODI, A. C. B. (Org.) Letramento e minorias. Porto Alegre: Mediação, 2014.\nSÁ, N. R. L. Cultura, poder e educação de surdos. Manaus: Ed. da UFAM, 2002.\nSKLIAR,C. (Org). Educação e exclusão: abordagens sócio-antropológicas em Educação Especial. 5ed.\nPorto Alegre: Mediação, 2013.",
+  "bibliografiaComplementar": "BOTELHO, P. Linguagem e letramento na educação dos surdos. 4.ed. Belo Horizonte: Autêntica, 2015.\nCAPOVILLA, Fernando César; RAPHAEL, Walkiria Duarte (Ed.). Enciclopédia da língua de sinais\nbrasileira: o mundo do surdo em libras. São Paulo: EDUSP: Imprensa Oficial do Estado de São Paulo,\n2004.\nGOLDFELD, M. A criança surda: linguagem e cognição numa perspectiva sociointeracionista. 7. ed.S ão\nPaulo: Plexus editora, 2002.\nMOURA, Débora Rodrigues. Libras e leitura de língua portuguesa para surdos. Curitiba: Appris, 2015.\nSACKS, O. W. Vendo vozes: uma jornada pelo mundo dos surdos. Rio de Janeiro: Imago, 1990.\nSACKS, O. W. Vendo vozes: uma viagem ao mundo dos surdos. São Paulo: Companhia de Bolso, 2010.\nSKLIAR, C. (org.). A Surdez: um olhar sobre as diferenças. 3 ed. Porto Alegre: Mediação, 2016.\nSKLIAR,C. (Org). Atualidade da educação bilíngüe para surdos. 4.ed. Porto Alegre, Mediação, 2013.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. AVISO DE EXTRAÇÃO: Nome no PDF (\"LÍNGUA BRASILEIRA DE SINAIS – LIBRAS I\") difere da página de fichas (\"Língua Brasileira de Sinais - Libras I\"). Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/libras01-lingua_brasileira_de_sinais_-_libras_i.pdf",
+    "documento": "Ficha de componente curricular LIBRAS01 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI066",
+  "versao": "bsi-2016-1",
+  "nome": "Teoria da Computação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Recordação dos principais fundamentos de Autômatos e Linguagens. Computabilidade: A tese de Church-Turing, Decidibilidade, Redutibilidade. Complexidade: de tempo, de espaço. Intratabilidade.",
+  "objetivos": "Apresentar os fundamentos de Teoria da Computação relevantes para a Ciência da Computação.",
+  "programa": "Fundamentos:\n• Recordação dos principais fundamentos de Autômatos e Linguagens.\nComputabilidade:\n• A tese de Church-Turing\n• Máquinas de Turing,\n• Variantes de Máquinas de Turing,\n• A definição de Algoritmo,\n• A tese de Church-Turing,\nDecidibilidade\n• Linguagens decidíveis,\n• O problema da parada,\nRedutibilidade\n• Problemas indecidiveis da Teoria de Linguagens,\n• Um problema indecidível simples,\n• Redutibilidade por mapeamento,\n• O teorema da recursão,\n• Decidibilidade de teorias lógicas,\nTeoria da Complexidade:\nComplexidade de tempo\n• A classe P,\n• A classe NP,\n• NP-completude,\n• Alguns problemas NP-completos,\nComplexidade de espaço\n• Definições básicas,\n• A classe PSPACE,\nIntratabilidade.\n• Teoremas de hierarquia.",
+  "bibliografiaBasica": "SIPSER, M. Introduction to Theory of Computation, Boston, Thomson, 2003.\nCOHEN, D. I., Introduction to Computer Theory, Wiley, 2 ed. , 1996",
+  "bibliografiaComplementar": "LEWIS, H. R. Elementos de Teoria da Computação, S. Paulo, Bookman, 1998.\nKOZEN, D. C., Theory of Computation, Springer Verlag, 2006.\nSUDKAMP, T. A., Languages and Machines: An Introduction to the Theory of Computer Science, Addison Wesley, 3 ed., 2005).",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, quadro de optativas sugeridas da Formação Tecnológica, pp. 23 e 24); a ficha não tem esse campo. A ementa do Anexo 1 do PPC 2016-1 (p. 69) tem outra redação; adotada a da ficha.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi066-teoria-da-computacao.pdf",
+    "documento": "Ficha de disciplina GSI066 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

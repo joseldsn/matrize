@@ -1,0 +1,20 @@
+# Lista de liberação. O build recebe só o que usa, e uma pasta nova só entra depois de conferida.
+*
+!src
+!prisma
+!public
+!package.json
+!pnpm-lock.yaml
+!next.config.ts
+!next-env.d.ts
+!tsconfig.json
+!tailwind.config.ts
+!postcss.config.mjs
+!eslint.config.mjs
+
+# Exclusões dentro das pastas liberadas.
+prisma/seed*.ts
+**/*.test.ts
+**/*.spec.ts
+**/.env
+**/.env.*

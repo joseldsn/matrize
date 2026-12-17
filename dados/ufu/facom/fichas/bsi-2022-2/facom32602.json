@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM32602",
+  "versao": "bsi-2022-2",
+  "nome": "Ciência de Dados I",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Introdução à Ciência de Dados; Diferenciação e inter-relação entre os conceitos de dado, informação e\nconhecimento; Dados estruturados, semi-estruturados e não estruturados; importância da Ciência de\nDados e sua aplicabilidade em problemas reais na área de TI; Preparação de dados; Caracterização de\nDados; Pré-processamento/Preparação de dados; Medidas de Similaridade e Dissimilaridade; Métodos\nde classificação de dados; Regressão de dados;",
+  "objetivos": "Objetivos Gerais: Esta disciplina tem como objetivo introduzir o aluno aos tópicos em ciências da\ncomputação estreitamente ligados a ciência de dados e habilitá-los a utilizar tais técnicas para a\nresolução de problemas reais.\nObjetivos Específicos: A disciplina apresenta como objetivos específicos:\nAbordar sistematicamente os principais métodos comumente utilizados em resolução de\nproblemas na área de ciência de dados;\nDesenvolver uma abordagem fortemente orientada a prática buscando aplicar as diversas técnicas\ne algoritmos estudados em problemas comumente encontrados no exercício de ciência de dados;\nApresentar e utilizar frameworks de mineração de dados, reconhecimento de padrões e\naprendizado de máquinas publicamente disponíveis para a resolução dos problemas propostos;\nApresentar ao aluno tópicos em ciência de dados atuais.",
+  "programa": "1- Introdução\n1.1 Dado, Informação, Conhecimento e Decisão\n1.2 Dado estruturados, semiestruturados e não-estruturados\n1.3 Importância da Ciência de Dados e Aplicabilidade\n2- Preparação dos Dados\n2.1 Caracterização dos Dados\n2.1.1 Tipo\n2.1.2 Escala\n2.2 Exploração dos Dados\n2.2.1 Dados univariados\n2.2.2 Dados multivariados\n3- Pré-Processamento de Dados\n3.1 Agregação\n3.2 Amostragem\n3.3 Limpeza dos dados (dados incompletos, inconsistentes, redundância, ruído)\n3.4 Redução da Dimensionalidade\n3.4.1 MDS\n3.4.2 PCA\n3.5 Transformação de Dados (Conversões, Discretização e Binarização)\n4 - Medidas de Similaridade e Dissimilaridade\n5 - Classificação\n5.1 - KNN\n5.2 – Árvore de decisão\n5.3 – Redes Neurais\n5.4 - SVM\n5.5 Aplicaçẽs Práticas\n6 – Regressão\n7- Medidas de Avaliação de Aprendizagem Preditiva",
+  "bibliografiaBasica": "FACELI, K. et al. Inteligência artificial: uma abordagem de aprendizado de máquina. Rio de Janeiro: LTC,\n2011. 396 p. v. 1.\nTAN, PANG-NING. Introdução ao Data mining: mineração de dados. Rio de Janeiro: Ciência Moderna,\n2009.\nZAKI, M. J.; MEIRA, W. Data Mining and Analysis: fundamental concepts and algorithms. [S. l.]:\nCambridge University Press, 2014. v.1. 562p.",
+  "bibliografiaComplementar": "BISHOP, C. M. Pattern Recognition and Machine Learning. New York: Springer, 2006.\nDUDA, R. O.; HART, P. E.; STORK, D. G. Pattern Classification. 2nd ed. New York: J. Wiley, 2000. v.1. 680 p.\nMARQUES DE SÁ, J. P. Pattern Recognition: Concepts, Methods and Applications. URL: https://link-\nspringer-com.ez34.periodicos.capes.gov.br/book/10.1007%2F978-3-642-56651-6\n(acesso\nem\n08/06/2020), Springer Berlin Heidelberg, 2001.\nTHEODORIDIS, S.; KOUTROUMBAS, K. Pattern Recognition. 4th. ed. Amsterdam: Academic, 2009. v.1.\n984p.\nWITTEN, I. H.; FRANK, E. Data mining: practcal machine learning tools and techniques. 2nd ed., Boston:\nMorgan Kaufman, 2005.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32602-ciencia_de_dados_i.pdf",
+    "documento": "Ficha de componente curricular FACOM32602 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

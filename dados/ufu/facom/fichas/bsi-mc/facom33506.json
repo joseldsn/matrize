@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM33506",
+  "versao": "bsi-mc",
+  "nome": "Programação para Web II",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 15,
+  "chPratica": 45,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Programação para Web I; Programação Orientada a Objetos II (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Visão geral das principais tecnologias para desenvolvimento de sistemas dinâmicos na Web; Projeto e\nmodelagem de sistemas para Web; Desenvolvimento de serviços e sistemas de informação para Web;\nUso de frameworks e bibliotecas para front-end e back-end; Implantação de Sistemas Web;\nDesenvolvimento de um projeto prático de um sistema Web completo",
+  "objetivos": "Geral: Qualificar profissionais para o desenvolvimento de aplicações comerciais e robustas voltadas para\na Web, promovendo a prática e utilização de tecnologias de mercado.\nEspecíficos:\nApresentar padrões de projeto para melhor estruturação dos sistemas na Web;\nApresentar as tecnologias mais empregadas no desenvolvimento de sistemas para web, inclusive\ncom o uso de frameworks;\nIntroduzir conceitos de segurança associados ao uso de sistemas na Web;\nImplementar uma aplicação Web completa, exercitando tecnologias e frameworks tanto para front-\nend quanto para back-end.",
+  "programa": "1. Visão geral das principais tecnologias para desenvolvimento de sistemas dinâmicos na Web\n1. Linguagens de programação\n2. Servidores de aplicação\n3. Frameworks de apoio\n2. Projeto e modelagem de sistemas para Web\n1. Padrões de Projeto para Web\n2. Arquitetura MVC\n3. Arquitetura Orientada a Serviços\n4. Arquitetura RESTful\n5. Modelagem de sistemas Web com UML: Diagrama de Implantação, Diagrama de\nComponentes, dentre outros\n3. Desenvolvimento de serviços e sistemas de informação para Web\n1. AJAX\n2. Serviços Web\n3. Manipulação de Cookies e Sessões\n4. Persistência de dados estruturados e não estruturados\n4. Uso de frameworks e bibliotecas para front-end e back-end\n1. Interfaces gráficas\n2. Persistência e Logs\n3. Gerenciamento de Conteúdo e Internacionalização\n5. Implantação de Sistemas Web\n1. Configuração de servidores\n2. Hospedagem compartilhada vs dedicada",
+  "bibliografiaBasica": "DEITEL, Paul J.; DEITEL, Harvey M. Ajax, Rich Internet applications e desenvolvimento Web para\nprogramadores. São Paulo: Prentice Hall, 2008.\nLUCKOW, Décio H.; MELO, Alexandre A. Programação Java para a Web. São Paulo: Novatec, 2010.\nPRESSMAN, Roger S.; LOWE, David. Engenharia web. Rio de Janeiro: LTC, 2009.",
+  "bibliografiaComplementar": "DAVIS, Michele E.; PHILIPS, John A. Aprendendo PHP e MySQL. Rio de Janeiro: Alta Books, 2008.\nGABARRO, S. A. Web Application design and implementation: Apache 2, PHP5, MySQL, JavaScript, and\nLinux/UNIX.\nPiscataway:\nIEEE\nPress,\n2007.\nE-book.\nDisponível\nem:\nhttp://ieeexplore.ieee.org/servlet/opac?bknumber=5989430. Acesso em: 14 jul. 2022.\nGONÇALVES, Edson. Desenvolvendo aplicações web com JSP, Servlets, JavaServer Faces, Hibernate, EJB\n3 Persistence e AJAX. Rio de Janeiro: Ciência Moderna, 2007.\nMCLAUGHLIN, Brett. Use a cabeça: iniciação rápida Ajax. 2. ed. Rio de Janeiro: Alta Books, 2006.\nOLIVEIRO, Carlos A. J. Faça um site PHP 5.2 com MySQL 5.0: comércio eletrônico - orientado por projeto.\nSão Paulo: Érica, 2010.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33506-programacao-para-web-ii.pdf",
+    "documento": "Ficha de componente curricular FACOM33506 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

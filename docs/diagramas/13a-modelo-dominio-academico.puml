@@ -1,0 +1,122 @@
+@startuml
+skinparam dpi 220
+skinparam defaultFontName Arial
+skinparam defaultFontSize 12
+skinparam monochrome true
+skinparam shadowing false
+skinparam nodesep 20
+skinparam ranksep 40
+hide circle
+hide methods
+hide empty fields
+
+class Universidade {
+  nome
+  sigla
+}
+
+class Curso {
+  nome
+  codigo
+  campus
+}
+
+class Usuario {
+  nome
+  email
+  role : Role
+}
+
+class CoordenacaoCurso {
+  ativa
+}
+
+class MatrizCurricular {
+  nome
+  anoInicio
+  status : StatusMatriz
+  chExigida
+}
+
+class Disciplina {
+  codigo
+  nome
+  periodoRecomendado
+  cargaHoraria
+  tipo : TipoDisciplina
+}
+
+class DisciplinaDetalhe {
+  ementa
+  programa
+  bibliografiaBasica
+}
+
+class PreRequisitoDisciplina {
+  tipo : TipoPreRequisito
+}
+
+class PeriodoLetivo {
+  ano
+  semestre
+  status : StatusPeriodo
+}
+
+class OfertaDisciplina {
+  turma
+  professor
+  modalidade : Modalidade
+  vagas
+}
+
+class HorarioAula {
+  diaSemana : DiaSemana
+  horaInicio
+  horaFim
+}
+
+class PlanejamentoAluno {
+  nome
+}
+
+class HistoricoAlunoDisciplina {
+  status : StatusHistorico
+  nota
+  periodoCursado
+}
+
+class ImportacaoHistorico {
+  status : StatusImportacaoHistorico
+  aplicadaEm
+}
+
+class DocumentoHistorico {
+  tipo : TipoDocumentoHistorico
+  sha256
+  emitidoEm
+}
+
+Universidade "1" -- "0..*" Curso : oferece >
+Usuario "1" -- "0..*" CoordenacaoCurso
+CoordenacaoCurso "0..*" -- "1" Curso
+Usuario "0..*" -- "0..1" Curso : aluno cursa >
+Curso "1" -- "0..*" MatrizCurricular : tem versões >
+Curso "1" -- "0..*" PeriodoLetivo : tem >
+Usuario "0..*" -- "0..1" MatrizCurricular : aluno segue >
+MatrizCurricular "1" *-- "0..*" Disciplina : contém >
+Disciplina "1" *-- "0..1" DisciplinaDetalhe
+Disciplina "1" -- "0..*" PreRequisitoDisciplina : é origem de >
+Disciplina "1" -- "0..*" PreRequisitoDisciplina : é destino de >
+PeriodoLetivo "1" *-- "0..*" OfertaDisciplina
+Disciplina "1" -- "0..*" OfertaDisciplina : é ofertada em >
+OfertaDisciplina "1" *-- "0..*" HorarioAula
+Usuario "1" *-- "0..*" PlanejamentoAluno : aluno monta >
+PeriodoLetivo "1" -- "0..*" PlanejamentoAluno
+PlanejamentoAluno "0..*" -- "0..*" OfertaDisciplina : inclui >
+Usuario "1" *-- "0..*" HistoricoAlunoDisciplina : aluno registra >
+HistoricoAlunoDisciplina "0..*" -- "1" Disciplina
+Usuario "1" *-- "0..2" ImportacaoHistorico : aluno envia >
+ImportacaoHistorico "1" *-- "1..2" DocumentoHistorico
+
+Universidade -[hidden]right- CoordenacaoCurso
+@enduml

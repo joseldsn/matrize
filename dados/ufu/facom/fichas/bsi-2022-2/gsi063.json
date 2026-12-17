@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI063",
+  "versao": "bsi-2022-2",
+  "nome": "Redes Locais Industriais",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Introdução às redes de computadores. Análise da arquitetura de CIM. Introdução aos conceitos de\nsistemas tempo-real. Estudo das arquiteturas de redes industriais. Estudo da arquitetura de Field Buses.\nAnálise das arquiteturas de redes Token Ring, FIP, e World FIP, ISA-SP 50 e Profibus.",
+  "objetivos": "Apresentar ao aluno protocolos de redes industriais, suas arquiteturas e aplicações.",
+  "programa": "1. Introdução\nHistórico\nConceitos de manufatura integrada por computador (CIM)\n2. Arquiteturas de Redes Industriais\nTopologias\nModelo OSI/ISO\nComparação Modelo OSI/ISO com protocolos da arquitetura TCP/IP\nSistemas de controle centralizado x distribuído / mestre x escravo\n3. Conceitos de Transmissão Serial de Sinais\nTransmissão paralela x serial\nModos de comunicação: síncrono e assíncrono\nSentidos de fluxos de dados (simplex / half-duplex / duplex)\nPrincipais padrões: RS232, RS422, RS485, USB\n4. Meios Físicos de Transmissão\nPar trançado, cabo coaxial, fibra óptica, transmissão sem fio\n5. Protocolos Industriais e Prediais\nClassificação de redes de comunicação: LAN / WAN / MAN\nRedes industriais FIELDBUS\nMOBBUS\nPROFIBUS\nFOUNDATION\nAS-i\nCAN\nHART\nEstudo de caso\n6. Aplicativos de Supervisão\nSupervisão de controle e aquisição de dados\nHardware e software de sistemas SCADA\nAplicativos para sistemas SCADA\nEstudos de caso",
+  "bibliografiaBasica": "ALBUQUERQUE, P. U. B. de; ALEXANDRIA, A. R. de. Redes Industriais: aplicações em sistemas digitais de\ncontrole distribuído. 2. ed. São Paulo: Ensino Profissional, 2009\nCASSANDRAS, C. G.; LAFORTUNE, S. Introduction to discrete event systems. New York: Kluwer Academic\nPublishers, 1999.",
+  "bibliografiaComplementar": "GARCIA, C. Modelagem e simulação de processos industriais e de sistemas eletromecânicos. São Paulo:\nEDUSP, 1997.\nGEORGINI, M. Automação aplicada: descrição e implementação de sistemas sequenciais com PLCs. 5. ed.\nSão Paulo: Érica, 2003.\nMIYAGI, P. E. Controle programável: fundamentos do controle de sistemas a eventos discretos. São Paulo:\nEdgard Blücher, 1997.\nMORAES, C. C. de; CASTRUCCI, P. de L. Engenharia de automação industrial. Rio de Janeiro: LTC, 2001.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi063-redes_locais_industriais.pdf",
+    "documento": "Ficha de componente curricular GSI063 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

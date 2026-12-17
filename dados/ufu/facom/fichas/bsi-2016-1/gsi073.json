@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI073",
+  "versao": "bsi-2016-1",
+  "nome": "Tópicos Especiais de Inteligência Artificial",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Abordagem de tópicos genéricos e/ou específicos sobre Inteligência Artificial, conforme aprovação do Colegiado de Curso.",
+  "objetivos": "Aplicação de técnicas de Inteligência Artificial para resolver problemas práticos complexos.",
+  "programa": "1. Inteligência Artificial Aplicada aos Jogos\n2. Inteligência Artificial Aplicada à Criptografia\n3. Inteligência Artificial Aplicada à Educação\n4. Inteligência Artificial Aplicada à automação de Sistemas\n5. Inteligência Artificial Aplicada ao Processamento de Linguagem Natural",
+  "bibliografiaBasica": "ARARIBÓIA, G. Inteligência Artificial, Um curso Prático. Rio de Janeiro, LTC, 1988.\nBITTENCOURT, G. Inteligência artificial: ferramentas e teoria. Florianópolis: Ed. da UFSC, 1998. 362p.\nREZENDE, S. O. Sistemas inteligentes: fundamentos e aplicações. Editora Manole, 2003.\nRUSSELL, S. J. & NORVIG, P. Artificial Intelligence a Modern Approach. Englewood Cliffs, NJ; Prentice Hall, 1995.",
+  "bibliografiaComplementar": "HAYKIN, S. - Redes Neurais - Princípios e Prática, Bookman Companhia Editora, 2ª. Edição, 2001.\nLINDEN, Ricardo. Algoritmos Genéticos: Uma importante ferramenta da Inteligência Computacional. Brasport, 2006.\nSHAW, I. S.; Simões, M. G. - Controle e Modelagem Fuzzy, Editora Edgard Blucher Ltda, 1ª. Edição, 2001.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, quadro de optativas sugeridas da Formação Tecnológica, pp. 23 e 24); a ficha não tem esse campo.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi073-topicos-especiais-de-inteligencia-artificial.pdf",
+    "documento": "Ficha de disciplina GSI073 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

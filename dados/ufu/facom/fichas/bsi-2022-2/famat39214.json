@@ -1,0 +1,26 @@
+{
+  "codigo": "FAMAT39214",
+  "versao": "bsi-2022-2",
+  "nome": "Cálculo I",
+  "unidadeOfertante": "FAMAT",
+  "chTeorica": 90,
+  "chPratica": 0,
+  "chTotal": 90,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Números reais e funções. Noções de limites e continuidade. Derivadas e suas aplicações. A integral\nindefinida, a integral definida e suas aplicações.",
+  "objetivos": "Ao final do curso o estudante conhecerá os conceitos básicos do cálculo diferencial e integral, nos\ndomínios da análise e da aplicação, a fim de resolver problemas quantitativos que exijam cálculo no\ntratamento da informação.",
+  "programa": "1. Números reais\n1.1. Números racionais e suas operações\n1.2. Números reais\n1.3. Equações e inequações\n1.4. Módulo de um número real\n1.5. Intervalos\n1.6. Potências com expoentes racionais\n2. Funções\n2.1. Domínio, contradomínio, imagem e gráfico de funções reais\n2.2. Funções afins, polinomiais e racionais\n2.3. Funções pares, ímpares, crescentes, decrescentes e periódicas\n2.4. Composição de funções\n3. Limites e continuidade\n3.1. Noção de limite\n3.2. Propriedades dos limites\n3.3. Limites infinitos\n3.4. Limites no infinito\n3.5. Continuidade\n4. Derivadas\n4.1. Definição, significados geométrico e físico\n4.2. Equações das retas tangente e normal\n4.3. Diferenciabilidade e continuidade\n4.4. Regras de derivação\n4.5. Regra de cadeia\n4.6. Derivadas de ordem superior\n4.7. Regra de L'Hospital\n5. Aplicações da derivada\n5.1. Funções crescentes e decrescentes\n5.2. Máximos e mínimos relativos e absolutos\n5.3. Problemas de otimização\n6. A integral indefinida\n6.1. Integrais indefinidas: a operação inversa da derivação\n6.2. Propriedades das integrais indefinidas\n6.3. Integrais por substituição algébrica\n6.4. Integrais por partes\n7. A integral definida e suas aplicações\n7.1. Áreas e a Integral Definida\n7.2. Teorema Fundamental do Cálculo\n7.3. Áreas de figuras planas: regiões entre curvas\n7.4. Volumes de sólidos",
+  "bibliografiaBasica": "GUIDORIZZI, H. L. Um curso de cálculo. 5. ed. Rio de Janeiro: LTC, 2001. v. 1.\nSTEWART, J., Cálculo. 5. ed. São Paulo: Thomson, 2006. v. 1.\nSWOKOWSKI, E. W., Cálculo com geometria analítica. 2. ed. São Paulo: Makron Books, c1995. v. 1.",
+  "bibliografiaComplementar": "EDWARDS, C. H.; PENNEY, D. E. Cálculo com geometria analítica. 4. ed. Rio de Janeiro: LTC, 1999. 3 v.\nLEITHOLD, L. O cálculo com geometria analítica. 3. ed. São Paulo: Harbra, c1994. v. 1.\nMORETTIN, P. A.; HAZZAN, S.; BUSSAB, W. de O. Cálculo: funções de uma e várias variáveis. São Paulo:\nSaraiva, 2003.\nMUNEM, M. A.; FOULIS, D. J. Cálculo. Rio de Janeiro: LTC, c1982. 2 v.\nSIMMONS, G. F. Cálculo com geometria analítica. São Paulo: Makron Books, c1987-1988. 2 v.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/famat39214-calculo_i.pdf",
+    "documento": "Ficha de componente curricular FAMAT39214 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

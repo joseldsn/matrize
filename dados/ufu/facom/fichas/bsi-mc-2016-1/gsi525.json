@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI525",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Matemática Financeira e Análise de Investimentos",
+  "unidadeOfertante": "FAGEN",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Juros Simples e Compostos. Formas de descontos dos vários títulos. Sistemas de Amortização de\nFinanciamento. Critérios de Avaliação Econômica. Técnicas de Análise de Investimentos. Relação entre as\nTécnicas de Análise de Investimentos. Críticas às Técnicas de Análise de Investimentos. Inflação e Taxas de\nJuros.",
+  "objetivos": "A disciplina de Matemática Financeira e Análise de Investimentos visa dar ao aluno o conhecimento de\nmétodos e conceitos a serem aplicados na área administrativa com o objetivo de desenvolver suas aplicações\nno reconhecimento, análise e solução de problemas organizacionais. O aluno deverá ser capaz de aplicar a\nmatemática financeira como instrumento que auxiliam o processo decisório da escolha da melhor alternativa\nnuma economia de escassez e orienta para uma análise mais clara nas áreas específicas e para tomada de\ndecisões.",
+  "programa": "1 Juros Simples\n1.1 - Conceitos\n1.2 - Uso e Definições\n1.3 - Simbologia\n1.4 - Cálculo de Juro e do Montante\n1.5 -Taxas\n1.6 - Descontos\n1.7 - Equivalência de Capitais\n2 - Juros Compostos\n2.1 - Conceitos\n2.2 - Cálculo de Juro e Montante\n2.3 - Taxas\n2.4 - Descontos\n2.5 - Equivalência de Capitais\n2.6 - Séries de Pagamentos\n2.7 - Taxa Interna de Juros de um Fluxo de Caixa\n3 - Sistemas de Amortização\n3.1 - Sistema Francês\n3.2 - Tabela Price\n3.3 - Metodologia para determinação saldo devedor\n3.4 - Sistema Americano\n3.5 - Sistema de Amortização Constante\n4 - Investimentos\n4.1 -Conceito\n4.2 - Definições\n4.3 - Composição\n4.4 - Classificação\n5 - Métodos de Análise de Investimentos\n5.1 - Não sofisticadas\n5.2 - Pay-Back Descontado\n5.3 - índice de Rentabilidade\n5.4 - Sofisticadas\n5.5 - Valor Presente Líquido - VPL\n5.6 - Taxa Interna de Retorno - TIR\n5.7 - Benefício custo\n6 - Críticas às Técnicas de Análise de Investimentos.",
+  "bibliografiaBasica": "CASAROTO FILHO, N. Análise de investimentos: matemática financeira, engenharia econômica, tomada\nde decisão, estratégia empresarial. São Paulo: Atlas, 2007.\nPUCCINI, A. L. Matemática financeira. [S. l.] Campus, 2011.\nVIEIRA SOBRINHO, J. D. Matemática financeira. São Paulo: Atlas, 2008.",
+  "bibliografiaComplementar": "ASSAF NETO, A. Matemática financeira e suas aplicações. [S. l.]: Atlas, 2012.\nFAMÁ, R.; BRUNI, A. L. As decisões de investimento. [S. l.]: Atlas, 2013.\nLACHTERMACHER, G.; FARO, C. Introdução à matemática financeira. [S. l.]: Saraiva, 2012.\nMATHIAS, W. F.; GOMES, J. M. Matemática financeira. São Paulo: Atlas, 2009.\nMENDONÇA, L. G. Matemática financeira. [S. l.]: FGV - RJ, 2013.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. A página de fichas diz 'Análise de Investimento' (singular); nome como na ficha e na resolução. Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'Liquido' por 'Líquido'; 'Retomo' por 'Retorno'; 'Beneficio' por 'Benefício'; 'Criticas' por 'Críticas'; 'FAMA, R.' por 'FAMÁ, R.'; 'financeira. [S. 1.1 Campus' por 'financeira. [S. l.] Campus'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi525-matematica-financeira-e-analise-de-investimentos.pdf",
+    "documento": "Ficha de componente curricular GSI525, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

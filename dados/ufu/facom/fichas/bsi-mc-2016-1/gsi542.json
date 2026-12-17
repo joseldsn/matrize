@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI542",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Análise de Algoritmos",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Elementos de análise assintótica (notações assintóticas O, Ω e θ). Solução de somas e recorrências.\nAnálise do desempenho de algoritmos iterativos. Análise do desempenho de algoritmos recursivos.\nAnálise de pior caso e análise probabilística (caso médio). Algoritmos de busca e ordenação.\nAlgoritmos de programação dinâmica. Algoritmos gulosos. Algoritmos para problemas em grafos.\nAlgoritmos Aproximados.",
+  "objetivos": "Analisar a eficiência computacional de algoritmos utilizando formalismo apropriado; Aplicar\ntécnicas de projeto de algoritmos; e Projetar algoritmos eficientes de acordo com a técnica mais\nadequada ao problema.",
+  "programa": "1 — INTRODUÇÃO\n1.1 — Conceitos de Algoritmo, Análise, Modelo de Computação\n1.2 — Análise de Algoritmos Iterativos\n1.2.1 — Exemplo de análise de um algoritmo para um problema simples\n1.3 — Fundamentos Matemáticos\n1.3.1 — Recorrência, Somas e Notação Assintótica\n1.3.2 — Relação entre Recorrências e Notação Assintótica\n1.3.3 — Relação entre Somas e Notação Assintótica\n1.3.4 — Classes de Comportamento\n1.3.5 — Operações com Notação Assintótica\n2 — ANÁLISE DE ALGORITMOS RECURSIVOS\n2.1 — Algoritmos de Ordenação: Mergesort, Quicksort e Heapsort\n2.2 — Algoritmos para Estatísticas Ordenadas\n3— PROGRAMAÇÃO DINÂMICA\n3.1 — Princípios Básicos para Programação Dinâmica\n3.2 — Exemplos de Aplicação da técnica\n4— ALGORITMOS GULOSOS\n4.1 — Princípios Básicos da Técnica\n4.2 — Exemplos de Aplicação da técnica\n5—ALGORITMOS EM GRAFOS\n5.1 — Algoritmos para Árvore Geradora de Custo Mínimo\n5.2 — Algoritmo do Menor Caminho\n6—ALGORITMOS APROXIMADOS\n6.1 — Definição\n6.2 — Exemplos utilizando as técnicas anteriores.",
+  "bibliografiaBasica": "CORMEN, T. H. et al. Algoritmos: teoria e prática. 3. ed. [S. l]: Campus, 2012.\nMANBER, U. Introduction to Algorithms: a creative approach. [S. l]: Addison-Wesley,\n1989.\nSEDGEWICK, R.; WAYNE, K. Algorithms. 4. ed. [S. l]: Addison-Wesley Professional,\n2011.",
+  "bibliografiaComplementar": "SEDGEWICK, R. Algorithms in C, Parts 1-4: Fundamentals, Data Structures, Sorting,\nSearching. 3. ed. [S. l]: Addison-Wesley Professional, 1997.\n______. Algorithms in C, Part 5: Graph Algorithms. 3. ed. [S. l]: Addison-Wesley\nProfessional, 2001.\n______. Algorithms in JAVA, Parts 1-4: Fundamentals, Data Structures, Sorting, Searching.\n3. ed. [S. l]: Addison-Wesley Professional, 2002.\n______. Algorithms in JAVA, Part 5: Graph Algorithms. 3. ed. [S. l]: Addison-Wesley\nProfessional, 2003.\nWEISS, M. A. Data Structures and Algorithm Analysis in Java. 3. ed. [S. l]: Prentice\nHall, 2011.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Correções pontuais de OCR conferidas na imagem: 'assintóticas O, C2 e 9)' por 'assintóticas O, Ω e θ)'. A página de fichas grafa 'Análise de Algorítmos'; nome como na ficha e na resolução. Grafia conferida na imagem escaneada em 2026-10-20 e restaurada onde a coleta ou a camada de OCR a tinham mudado: forma de '[S. l.]' como na imagem, que a coleta tinha uniformizado: '[S. l]' (8x). Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'probabilistica' por 'probabilística'; 'Assintotica' por 'Assintótica' (3x); 'Fundamentais, Data Structures' por 'Fundamentals, Data Structures' (2x); ' .2.1 — Exemplo' por ' 1.2.1 — Exemplo'; ' . Algorithms in C, Part 5: Graph Algorithms 3. ed.' por ' ______. Algorithms in C, Part 5: Graph Algorithms. 3. ed.' (traço de autor repetido, que a camada de OCR não leu); ' . Algorithms in JAVA, Parts 1-4' por ' ______. Algorithms in JAVA, Parts 1-4' (traço de autor repetido, que a camada de OCR não leu); ' . Algorithms in JAVA, Part 5' por ' ______. Algorithms in JAVA, Part 5' (traço de autor repetido, que a camada de OCR não leu).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi542-analise-de-algoritmos.pdf",
+    "documento": "Ficha de componente curricular GSI542, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

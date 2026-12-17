@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI532",
+  "versao": "bsi-mc",
+  "nome": "Fundamentos de Marketing",
+  "unidadeOfertante": "FAGEN",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Definição\ne\nconceituação\nde\nMarketing;\nDefinição\ne\nconceituação\nde\nAdministração\nMercadológica;\nComposto\nMercadológico;\nO\nambiente\nde\nMarketing;\nFunções\nde\nMarketing; Segmentação de Mercado; O comportamento do consumidor institucional e final.",
+  "objetivos": "Geral: Propiciar ao aluno o conhecimento do conceito de marketing, estimulando o seu raciocínio no\nsentido de entender toda sua filosofia mercadológica, possibilitando-o entender as principais variáveis\nmercadológicas envolvidas, bem como os seus conceitos pertinentes.\nEspecíficos:\nCapacitar o aluno a entender qual o papel do Marketing nas organizações\nEntender como o marketing se relaciona com a estratégia organizacional\nAnalisar o Mix de Marketing (4Ps – Produto, preço, praça, promoção)\nEntender diferenças do comportamento de consumidores finais e compradores organizacionais\nCompreender os fundamentos da segmentação de mercado",
+  "programa": "1. Introdução à Mercadologia\n1. Apresentação do conceito de Marketing\n2. Definição do conceito de Marketing e sua evolução\n3. Apresentação do Marketing x Vendas\n4. Apresentação do conceito de Miopia em Marketing\n5. Questões éticas sobre o marketing\n2. O processo do planejamento e análise do ambiente de Marketing\n1. Identificação dos públicos da empresa e suas relações\n2. Definição do conceito de oportunidade de mercado e apresentação das classes de\ncrescimento\n3. Apresentação dos 4Ps\n4. Apresentação dos 4As\n3. Segmentação de Mercado\n1. Conceito de Segmentação de Mercado\n2. Objetivos de mercado\n3. Exigências para uma segmentação eficaz\n4. Procedimento e bases para a segmentação de mercado\n4. Comportamento do Consumidor e do Comprador Organizacional\n1. Modelos de Comportamento do Consumidor\n2. Estágios do processo de compra\n3. Comportamento do comprador organizacional",
+  "bibliografiaBasica": "COBRA, Marcos. Administração de marketing no Brasil. 3. ed. Rio de Janeiro: Campus, 2009.\nKOTLER, Philip. Marketing essencial: conceitos, estratégias e casos. 2. ed. São Paulo: Prentice Hall, 2005.\nKOTLER, Philip; KELLER, Kevin L. Administração de marketing. 14. ed. São Paulo: Pearson Brasil, 2012.",
+  "bibliografiaComplementar": "CHURCHIL JUNIOR, G. A.; PETER, J. Paul. Marketing: criando valor para os clientes. 3. ed. São Paulo:\nSaraiva, 2012.\nDIAS, Sergio R. (coord.). Gestão de marketing. 2. ed. São Paulo: Saraiva, 2011. E-book. Disponível em:\nhttps://www.sistemas.ufu.br/bibliotecagateway/minhabiblioteca/9788502126725. Acesso em: 04 jul.\n2022.\nFREITAS FILHO, Fernando L. Gestão da inovação: teoria e prática para implantação. São Paulo: Atlas,\n2013.\nE-book.\nDisponível\nem:\nhttps://www.sistemas.ufu.br/biblioteca-\ngateway/minhabiblioteca/9788522480661. Acesso em: 04 jul. 2022.\nLAS CASAS, Alexandre L. Administração de marketing: conceitos, planejamento e aplicações à realidade\nbrasileira. São Paulo: Atlas, 2006.\nURDAN, Flávio T.; URDAN, André T. Gestão do composto de marketing: visão integrada de produto,\npreço, distribuição e comunicação: táticas para empresas brasileiras: casos e aplicações. 2. ed. São Paulo:\nAtlas, 2013.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. AVISO DE EXTRAÇÃO: Nome no PDF (\"Fundamentos de Marke ng\") difere da página de fichas (\"Fundamentos de Marketing\"). Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi532-fundamentos-de-marketing_0.pdf",
+    "documento": "Ficha de componente curricular GSI532 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

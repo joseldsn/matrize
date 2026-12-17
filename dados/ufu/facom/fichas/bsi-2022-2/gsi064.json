@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI064",
+  "versao": "bsi-2022-2",
+  "nome": "Resolução de Problemas",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Introdução à Linguagens de Programação; Entrada e saída padrão; Tipos de dados elementares; Uso de\nestruturas de dados; Strings; Ordenação; Aritmética e álgebra. Combinatória. Teoria de Números\nBacktracking; Algoritmos em grafos; Programação dinâmica, Grids, Geometria e Geometria\ncomputacional.",
+  "objetivos": "Compreender os conceitos e técnicas envolvidos na resolução de problemas de característica algorítmica,\npassíveis de implementação em computadores.",
+  "programa": "Introdução: a maratona de programação da ACM;\nLinguagens de Programação: Java, C\\C++\n- Entrada e saída padrão;\n- Tipos de dados elementares;\n- Uso de estruturas de dados;\nStrings:\n- Representação e manipulação de strings;\n- busca de padrões em strings;\nOrdenação:\n- principais métodos de ordenação em memória e arquivo.\nAritmética e álgebra:\n- inteiros e aritmética de alta precisão;\n- bases numéricas e conversão;\n- manipulação de números reais, frações e decimais;\n- polinômios;\n- logaritmos.\nCombinatória:\n- técnicas de contagem;\n- relações de recorrência;\n- coeficientes binomiais;\n- sequências de contagem;\n- recursão;\n- indução;\nTeoria de números:\n- encontrar e contar primos;\n- divisibilidade;\n- mdc e mmc;\n- aritmética modular;\n- congruências;\nBacktracking; grafos:\n- Percorrimento de grafos;\n- Algoritmos em grafos;\nProgramação dinâmica;\nGrids;\nGeometria e geometria computacional.",
+  "bibliografiaBasica": "CORMEN, T. H. et al., Algoritmos: teoria e prática. Rio de Janeiro: Campus, 2002.\nSKIENA, S. S.; REVILLA, M. A. Programming challenges: the programming contest training manual. New\nYork: Springer, c2003.",
+  "bibliografiaComplementar": "AHO, A. V.; HOPCROFT, J. E.; ULLMAN, J. D. Data structures and algorithms. Menlo Park: Addison Wesley,\nc1983.\nGRAHAM, R. L.; KNUTH, D. E.; PATASHNIK, O. Matemática concreta: fundamentos para a ciência da\ncomputação. 2. ed. Rio de Janeiro: LTC, c1995.\nMANBER, U. Introduction to algorithms: a creative approach. Reading: Addison-Wesley, c1989.\nPAPADIMITRIOU, C. H. Computational complexity. Reading: Addison-Wesley, c1994.\nPREPARATA, F. P.; SHAMOS, M. I. Computational geometry: an introduction. New York: Springer-Verlag,\nc1985.\nSZWARCFITER, J. L. Grafos e algoritmos computacionais. 2. ed. Rio de Janeiro: Campus, 1986 c1983.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi064-resolucao_de_problemas.pdf",
+    "documento": "Ficha de componente curricular GSI064 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

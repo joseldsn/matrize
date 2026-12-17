@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39014",
+  "versao": "bsi-mc",
+  "nome": "Resolução de Problemas",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Introdução à Linguagens de Programação; Entrada e saída padrão; Tipos de dados elementares; Uso de\nestruturas de dados; Strings; Ordenação; Aritmética e álgebra; Combinatória; Teoria dos Números;\nBacktracking; Algoritmos em grafos; Programação Dinâmica; Grids; Geometria; Geometria\nComputacional.",
+  "objetivos": "Compreender os conceitos e técnicas envolvidos na resolução de problemas de característica algorítmica,\npassíveis de implementação em computadores.",
+  "programa": "1. Introdução: maratonas de programação\n1.1. Sistemas de julgamento, linguagens de programação.\n2. Linguagens de Programação: Java, C\\C++\n2.1. Entrada e saída padrão, tipos de dados elementares, uso de estruturas de dados.\n3. Estruturas de dados elementares\n3.1. Pilhas, filas, dicionários, filas de prioridade, conjuntos.\n3.2. Bibliotecas das linguagens com estruturas de dados pré-definidas.\n4. Strings\n4.1. Representação e manipulação de strings, busca de padrões em strings.\n5. Ordenação\n5.1. Principais métodos de ordenação em memória e arquivo.\n6. Aritmética e álgebra\n6.1. Inteiros e aritmética de alta precisão, bases numéricas e conversão, manipulação de números\nreais, frações e decimais, polinômios e logaritmos.\n7. Combinatória\n7.1. Técnicas de contagem, relações de recorrência, coeficientes binomiais, sequências de\ncontagem, recursão, indução.\n8. Teoria dos Números\n8.1. Encontrar e contar primos, divisibilidade (mdc e mmc), aritmética modular, congruências.\n9. Backtracking\n9.1. Construção de subconjuntos e permutações, busca com poda.\n10. Grafos\n10.1. Tipos de grafos, percorrimento de grafos, algoritmos em grafos.\n11. Programação Dinâmica\n12. Grids\n13. Geometria\n14. Geometria Computacional",
+  "bibliografiaBasica": "CORMEN, Thomas H. et al. Algoritmos: teoria e prática. 3. ed. Rio de Janeiro: Elsevier, 2012. E-book.\nDisponível em: https://www.sistemas.ufu.br/biblioteca-gateway/minhabiblioteca/9788595158092.\nAcesso em: 18 ago. 2022.\nHALIM, Steven; HALIM, Felix. Competitive programming 3: the new lower bound of programming\ncontents. 3rd. ed. [Singapore]: [S.n.], 2013.\nSKIENA, Steven S.; REVILLA, Miguel A. Programming challenges: the programming contest training\nmanual. New York: Springer, 2003.",
+  "bibliografiaComplementar": "KNUTH, Donald E. The art of computer programming. 3rd. ed. Reading: Addison-Wesley, 1997.\nMANBER, Udi. Introduction to algorithms: a creative approach. Reading: Addison-Wesley, 1989.\nFrom Baylor to Baylor: 1991-2006 ACM-ICPC world finals. [Waco]: Baylor University Press, 2009.\nSEDGEWICK, Robert; WAYNE, Kevin. Algorithms. 4th. ed. Upper Saddle River: Addison-Wesley, 2011.\nSKIENA, Steven S. Algorithm design manual. 2nd. ed. London: Springer, 2010.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39014-resolucao-de-problemas.pdf",
+    "documento": "Ficha de componente curricular FACOM39014 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

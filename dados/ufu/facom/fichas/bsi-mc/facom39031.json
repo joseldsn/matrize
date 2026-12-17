@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39031",
+  "versao": "bsi-mc",
+  "nome": "Tópicos Especiais em Ciência de Dados",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "A ementa será definida pelo professor responsável pela disciplina no momento em que esta for ofertada.",
+  "objetivos": "Apresentar e discutir tópicos relativos à Ciência de Dados.",
+  "programa": "O programa será definido pelo professor responsável por ministrar a disciplina no momento em que esta\nfor ofertada.",
+  "bibliografiaBasica": "BISHOP, Christopher M. Pattern recognition and machine learning. New York: Springer, 2006.\nTAN, Pang-Ning; STEINBACH, Michael; KUMAR, Vipin. Introdução ao Data mining: mineração de dados.\nRio de Janeiro: Ciência Moderna, 2009.\nWITTEN, Ian H.; FRANK, Eibe; HALL, Mark A. Data mining: practical machine learning tools and\ntechniques. Boston: Morgan Kaufman, 2011.",
+  "bibliografiaComplementar": "DUDA, Richard O.; HART, Peter E.; STORK, David G. Pattern classification. 2nd. ed. New York: John Wiley &\nSons, 2001.\nHAN, Jiawei; KAMBER, Micheline. Data mining: concepts and techniques. 2nd. ed. Boston: Morgan\nKaufmann, 2006.\nMITCHELL, Tom M. Machine learning. New York: McGraw-Hill, 1997.\nRUSSELL, Matthew A. Mineração de dados da web social. São Paulo: Novatec, 2011.\nTORGO, Luís. Data mining with R: learning with case studies. Boca Raton: Chapman and Hall/CRC Press,\n2011.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39031-topicos-especiais-em-ciencia-de-dados.pdf",
+    "documento": "Ficha de componente curricular FACOM39031 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

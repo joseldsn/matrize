@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI080",
+  "versao": "bsi-2016-1",
+  "nome": "Tópicos Especiais em Computação 1",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Entende-se que o campo da computação é formado por áreas de conhecimento específicas, com seus respectivos conteúdos, que podem ser distribuídas em diversas matérias. O corpo de conhecimento da Computação, segundo ACM/IEEE Computing Curricula(2001):\n1. Estruturas Discretas\n2. Fundamentos de Programação\n3. Algoritmos e Complexidade\n4. Linguagens de Programação\n5. Arquitetura e Organização\n6. Sistemas Operacionais\n7. Computação centrada-em-redes\n8. Interação Humano-Computador\n9. Computação Gráfica e Visual\n10. Sistemas Inteligentes\n11. Gerenciamento da Informação\n12. Engenharia de Software\n13. Aspectos Sociais e Profissionais\n14. Métodos Numéricos e Ciência Computacional\nA disciplina apresenta ementa variável, fazendo uma abordagem de tópicos genéricos e/ou específicos sobre Computação, conforme aprovação do Colegiado de Curso, considerando o corpo de conhecimento da Computação.",
+  "objetivos": "Cobrir um tema de computação com mais profundidade ou mesmo para abordar um assunto novo na área.\nÀ medida que uma disciplina de tópicos especiais em computação se consagra em audiência e interesse, ela é incorporada ao currículo como optativa com ementa definida, recebendo código próprio.",
+  "programa": "Programa a ser definido a partir da definição da ementa, ambos conforme aprovação do Colegiado de Curso.",
+  "bibliografiaBasica": "Livros e artigos a serem definidos a partir da definição da ementa e programa, conforme aprovação do Colegiado de Curso.",
+  "bibliografiaComplementar": null,
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, quadro de optativas sugeridas da Formação Tecnológica, pp. 23 e 24); a ficha não tem esse campo. A ficha traz uma lista única de bibliografia, sem divisão em básica e complementar; registrada em bibliografiaBasica. A ementa do Anexo 1 do PPC 2016-1 (p. 72) tem outra redação; adotada a da ficha.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi080-topicos-especiais-em-computacao-1.pdf",
+    "documento": "Ficha de disciplina GSI080 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

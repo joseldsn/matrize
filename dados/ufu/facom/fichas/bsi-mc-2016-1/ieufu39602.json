@@ -1,0 +1,26 @@
+{
+  "codigo": "IEUFU39602",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Economia Aplicada II",
+  "unidadeOfertante": "IEUFU",
+  "chTeorica": 45,
+  "chPratica": 0,
+  "chTotal": 45,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "1. Fundamentos de teoria e política macroeconômica\n2. Determinação de variáveis macroeconômicas básicas (produto, renda, consumo, poupança, investimento,\ngastos governamentais, exportações e importações)\n3. Funções do Estado\n4. Políticas macroeconômicas (política fiscal e de rendas, monetária, cambial e comercial)\n5. Economia Internacional\n6. Inflação e desemprego\n7. Noções de crescimento e desenvolvimento econômico",
+  "objetivos": "Oferecer aos alunos os conceitos macroeconômicos básicos para que se possa analisar o panorama econômico\nem que se insere a economia brasileira. Ao final da disciplina, o aluno será capaz de: i) entender a\ndeterminação de variáveis macroeconômicas básicas; ii) compreender as metas das políticas macroeconômicas\nbem como as políticas fiscal e de rendas, monetária e cambial; iii) conhecer as funções da moeda e o papel da\nintermediação financeira; iii) identificar as causas e tratamentos da inflação e do desemprego; e v) identificar e\nanalisar as causas do crescimento e desenvolvimento econômico.",
+  "programa": "Unidade I — Enfoque macroeconômico\n1.1 — Fundamentos de teoria e política macroeconômica\n1.1.1 — Introdução à macroeconomia;\n1.1.2 —Metas e instrumentos da política macroeconômica.\n1.2 — Contabilidade Nacional\n1.2.1 — Fluxo circular da renda e conceito de valor adicionado;\n1.2.2 — Principais agregados da contabilidade nacional (consumo público e privado, investimento,\nexportações e importações de bens e serviços, etc.);\n1.2.3 — Mensuração do produto e da renda nacional;\n1.2.4 — Conceito de PIB.\nUnidade II — Políticas de Rendas.\n2.1 — Distribuição de renda;\n2.2 — A política distributiva e seus elementos.\nUnidade III — Política Fiscal\n3.1 — Intervenção do Estado na economia.\n3.1.1 — Funções e objetivos do setor público;\n3.1.2 — Política fiscal.\n3.2 — Política fiscal e déficit público.\nUnidade IV — Política Monetária\n4.1 — Conceito e funções da moeda;\n4.2 — Instrumentos de política monetária;\n4.3 — Importância da taxa de juros;\n4.4 — Financiamento da economia;\n4.5 — Sistema financeiro nacional;\n4.6 — Noções sobre o mercado de capitais.\nUnidade V — Economia internacional\n5.1 —Política Cambial;\n5.2 — Política Comercial;\n5.3 — Balanço de Pagamentos.\nUnidade VI —Inflação\n6.1 — Conceito e causas da inflação;\n6.2 — Inflação e desemprego;\n6.3 — O debate recente acerca da relação entre inflação e taxa de juros.\nUnidade VII — Desemprego\n7.1 — Taxa de desemprego;\n7.2 — Tipos de desemprego;\n7.3 — Causas do desemprego.\nUnidade VIII — Crescimento econômico e desenvolvimento econômico\n8.1 — Crescimento econômico e meio ambiente;\n8.2 — Desenvolvimento e subdesenvolvimento.",
+  "bibliografiaBasica": "BLANCHARD, O. Macroeconomia. 5. ed. São Paulo: Pearson Education, 2011.\nVASCONCELOS, M. A. S. Economia: micro e macro. 4. ed. São Paulo: Atlas, 2006.\nVASCONCELLOS, M. A. S.; GREMAUD, A. P.; TONETO, R. J. Economia brasileira\ncontemporânea. 7. ed. Atlas: São Paulo, 2007.",
+  "bibliografiaComplementar": "KEYNES, J. M. A Teoria geral do emprego do juro e da moeda. São Paulo: Atlas, 1982.\nKRUGMAN, P. Economia Internacional: teoria e política. 6. ed. São Paulo: Makron Books,\n2005.\nMANKIW, N. G. Introdução à economia. 3. ed. São Paulo: Thomson Learning, 2006.\nPASSOS, C. R. M.; NOGAMI, O. Princípios de economia. 5. ed. São Paulo: Thomson, 2005.\nTROTER, R. L.; MOCHÓM, F. Introdução à economia. São Paulo: Makron books, 2002.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'MOCHOM' por 'MOCHÓM'; 'Malcron' por 'Makron'; 'I. Fundamentos de teoria' por '1. Fundamentos de teoria'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/ieufu39602-economia-aplicada-2.pdf",
+    "documento": "Ficha de componente curricular IEUFU39602, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI505",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Lógica para Computação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Lógica Proposicional: a linguagem, a sintaxe, a semântica, as propriedades semânticas, métodos para\ndeterminação da validade de fórmulas e um sistema axiomático na lógica de proposicional. Lógica de\nPredicados de Primeira Ordem: a linguagem, quantificadores, a sintaxe, a semântica, as propriedades\nsemânticas, métodos para determinação da validade de fórmulas e um sistema axiomático na lógica de\nPredicados de Primeira Ordem.",
+  "objetivos": "Dominar os conceitos lógicos fundamentais de dedução e validade, correção e completude do Cálculo\nProposicional e de Predicados de Primeira Ordem.",
+  "programa": "1 - Sintaxe e Semântica da Lógica Proposicional\nA Linguagem da Lógica Proposicional\nPropriedades semânticas da Lógica Proposicional\nMétodos para determinação da validade de fórmulas da Lógica Proposional\n2 - Sistemas de Conectivos Completos e não Completos\nConjunto de conectivos completos\nConjuntos de conectivos não completos\nFormas Normais\n3 - Dedução Axiomática na Lógica Proposicional\nUm sistema de dedução axiomática\nRegras de Inferência\nConsequência Lógica\nTeoremas da Dedução, Correção e Completude\nFormas de argumentos\nFormulação e resolução de problemas de Lógica\n4 — Sintaxe e Semântica da Lógica de Predicados\nA linguagem da Lógica de Predicados\nA semântica das fórmulas da Lógica de Predicados\nPropriedades semânticas\nSintaxe da Programação Lógica\n5 — Unificação\nTeoria das substituições\nUnificadores\nAlgoritmo da unificação\n6 — Método da Resolução SLD\nÁrvore SLD\nRegras de seleção\nEstratégias de busca\n7 - Dedução Axiomática na Lógica de Predicados de la Ordem\nUm sistema de dedução axiomática\nRegras de Inferência\nConsequência Lógica\nTeoremas da Dedução, Correção e Completude",
+  "bibliografiaBasica": "BITTENCOURT, G. Inteligência artificial: ferramentas e teorias. Florianópolis: UFSC, 1998.\nSILVA, F. et al. Lógica para computação. São Paulo: Thomson, 2006.\nSOUZA, J. Lógica para ciência da computação. Rio de Janeiro: Campus, 2002.",
+  "bibliografiaComplementar": "BITTENCOURT, G. Inteligência Artificial: ferramentas e teorias. Florianópolis: UFSC, 1998.\nCOPI, I. M.; COHEN, C.; MCMAHON, K. Introduction to Logic. Upper Saddle River: Prentice\nHall, 2010.\nKLENK, V. Understanding Symbolic Logic. 5. ed. Upper Saddle River: Prentice Hall, 2007.\nSILVA, F. et al. Lógica para Computação. São Paulo: Thomson, 2006.\nSOUZA, J. Lógica para Ciência da Computação. Rio de Janeiro: Campus, 2002.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/logica_para_computacao.pdf",
+    "documento": "Ficha de componente curricular GSI505, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

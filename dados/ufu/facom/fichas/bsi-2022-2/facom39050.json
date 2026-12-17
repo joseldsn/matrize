@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39050",
+  "versao": "bsi-2022-2",
+  "nome": "Inteligência Artificial",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Introdução à inteligência artificial; solução de problemas: busca, busca informada; representação do\nconhecimento; sistemas de raciocínio lógico; aprendizagem; tópicos recentes em inteligência artificial.",
+  "objetivos": "Ao final do curso, o aluno terá sido apresentado aos fundamentos da inteligência artificial simbólica e\nsuas aplicações práticas.",
+  "programa": "1. Introdução à IA\n1.1. Visões da IA\n1.2. Definições\n1.3. Histórico\n1.4. Problemas abordados pela IA\n1.5. IA versus programação convencional\n1.6. Subdivisões da IA: simbólico, conexionista, evolutivo, swarm, etc.\n1.7. Principais paradigmas (visão geral)\n2. Linguagens de programação\n2.1. Linguagens mais utilizadas\n3. Representação do conhecimento\n3.1. Estados\n3.1.1. Espaço de estados\n3.1.2. Estratégias de busca\n3.1.3. Jogos e planejamento\n3.2. Lógica\n3.2.1. Sistema de raciocínio lógico\n3.2.2. Sistema de programação em lógica\n3.3. Regras\n3.3.1. Regras de produção\n3.4. Casos\n3.4.1. Estrutura do caso\n3.4.2. Raciocínio baseado em casos\n3.4.3. Exemplos de aplicação\n3.5. Outros formalismos: redes semânticas, frames, etc.\n4. Sistemas baseados em conhecimento e sistemas especialistas\n4.1. Estrutura básica\n4.2. Linguagens e ambientes para desenvolvimento de SE\n4.3. Mecanismo de inferência: encadeamentos progressivo e regressivo\n4.4. Resolução de conflitos\n5. Conhecimento e raciocínio com a introdução de incerteza\n6. Aprendizagem\n6.1. Aprendizagem supervisionada\n6.2. Aprendizagem por reforço\n7. Tópicos recentes em inteligência artificial",
+  "bibliografiaBasica": "ARARIBÓIA, G. Inteligência artificial: um curso prático. Rio de Janeiro, LTC, 1988.\nBITTENCOURT, G. Inteligência artificial: ferramentas e teorias. Campinas: Ed. da UNICAMP, 1996.\nRUSSELL, S. J.; NORVIG, P. Artificial intelligence: a modern approach. 3. ed. Noida: Dorling Kindersley,\nc2014.",
+  "bibliografiaComplementar": "ADELI, H.; HUNG, S.-L. Machine learning: neural networks, genetic algorithms, and fuzzy systems. [S.l.]:\nJohn Wiley & Sons, 1995.\nREZENDE, S. O. (org.). Sistemas inteligentes: fundamentos e aplicações. Barueri: Manole, 2005.\nWALKER, A. et al. Knowledge systems and Prolog. [S.l.]: Addison-Wesley, 1987.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39050-inteligencia_artificial.pdf",
+    "documento": "Ficha de componente curricular FACOM39050 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

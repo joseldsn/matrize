@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI028",
+  "versao": "bsi-2016-1",
+  "nome": "Sistemas Distribuídos",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Básica",
+  "preRequisitosTexto": "Rede de Computadores",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Introdução aos Sistemas Distribuídos; Modelos de Sistemas Distribuídos; Comunicação entre Processos Distribuídos; Consistência Global; Memória Compartilhada Distribuída; Sistemas de Arquivos Distribuídos; Serviço de Nomes/Diretório; Transações Distribuídas.",
+  "objetivos": "Ao final da disciplina o estudante estará apto a:\n- Identificar as principais propriedades e modelos de sistemas distribuídos;\n- Compreender os componentes essenciais para a construção de sistemas distribuídos;\n- Entender os principais problemas e soluções inerentes aos sistemas distribuídos.",
+  "programa": "Unidade I – Introdução aos Sist. Distribuídos:\n– Histórico\n– Caracterização\n– Exemplos\nUnidade II – Modelos de Sistemas Distribuídos\n– Principais Arquiteturas, Serviços e Componentes\n– Exemplos\nUnidade III – Comunicação entre Processos Distribuídos\n– Mecanismos de IPC/RPC\n– Representação e Transferência de Dados Externos (XDR, ASN.1)\n– Comunicação em Grupo\n– APIs e Frameworks\nUnidade IV – Consistência Global\n– Tempo, Relógio e Ordenação de Eventos\n– Sincronização de Relógios (Físicos e Lógicos)\n– Exclusão Mútua Distribuída\n– Coordenação e Consenso\n– Algoritmos de Eleição\nUnidade V – Memória Compartilhada Distribuída\n– DSM vs. Mensagens\n– Problemas e Soluções de Consistência\nUnidade VI – Sistemas de Arquivos Distribuídos\n– Conceitos\n– Arquiteturas\n– Implementações (ex. NFS, AFS, GFS).\nUnidade VII – Serviço de Nomes/Diretórios\n– Conceitos\n– Arquiteturas\n– Implementações (ex. DNS, X500, GNS)\nUnidade VIII – Transações Distribuídas\n– Protocolos de COMMIT\n– Controle de Concorrência\n– Deadlocks\n– Checkpoint & Recovery\n– Transações c/ Replicação",
+  "bibliografiaBasica": "KINDBERG, TIM, COULOURIS, GEORGE, DOLLIMORE, JEAN; Sistemas distribuídos – conceitos e projeto; Bookman, 2007.\nTANENBAUM, ANDREW S., STEEN, MAARTEN VAN; Sistemas distribuídos: princípios e paradigmas. PRENTICE HALL BRASIL, 2008.\nTEL, Gerard. Introduction to Distributed Algorithms. 2a ed., Cambridge University Press, 2001.",
+  "bibliografiaComplementar": "P. Jalote. “Fault Tolerant in Distributed Systems”, Prentice-Hall, 1994.\nA. S. Tanenbaum. “Distributed Operating Systems”, Prentice-Hall, 2002.\nS. Mullender. “Distributed Systems”, 2nd Edition, Addison-Wesley, 1993.\nANDERSON, Ross J.. Security Engineering: a guide to building dependable distributed systems. 2a ed., Wiley, 2008.\nLYNCH, Nancy A.. Distributed Algorithms. Morgan Kaufmann, 1997.\nBIRMAN, Kenneth P.. Reliable Distributed Systems: technologies, web services, and applications. Springer, 2005.\nGOETZ, Brian; PEIERLS, Tim; BLOCH, Joshua; BOWBEER, Joseph; HOLMES, David; LEA, Doug. Java Concurrency in Practice. Addison-Wesley Professional, 2006.\nHERLIHY, Maurice; SHAVIT, Nir. The Art of Multiprocessor Programming. Morgan Kaufmann, 2008.\nBIRMAN, Kenneth P.. Building Secure and Reliable Netwok Applications. Greenwich, Manning, 1996.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 3 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, p. 22); a ficha não tem esse campo. O Anexo 1 do PPC (Ementário, p. 68) classifica a disciplina na Formação Tecnológica; mantido o núcleo dos quadros de Núcleos de Formação e do Fluxo Curricular. A ementa do Anexo 1 do PPC 2016-1 (p. 68) tem outra redação; adotada a da ficha.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi028-sistemas-distribuidos.pdf",
+    "documento": "Ficha de disciplina GSI028 do BSI, Currículo 2016-1 (PDF escaneado, 3 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

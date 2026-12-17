@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI026",
+  "versao": "bsi-2016-1",
+  "nome": "Gestão Empresarial",
+  "unidadeOfertante": "FAGEN",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Gerencial",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Conceitos básicos de administração de empresas. Estrutura Organizacional. Departamentalização. Conceito bens e serviços, objetivos de desempenho. A função Produção e sua inter-relação com a estrutura da empresa. Administração sinérgica; conceitos de liderança. Sistemas de Gestão integrada; planos de gestão. Administração por objetivos; conceitos de visão, missão, políticas e indicadores de desempenho. Administração participativa. Visão sistêmica da empresa. Tecnologia da informação e as empresas modernas. Administração estratégica; planejamento empresarial.",
+  "objetivos": "Prover ao futuro profissional de Sistema de Informação os conhecimentos básicos de gestão empresarial, estruturas organizacionais e formas de administração, com avaliação de seu desempenho através do gerenciamento de indicadores financeiros, relativos a clientes e de qualidade e produtividade.",
+  "programa": "A administração de empresa - conceitos.\nPremissas básicas das escolas de administração\nComponentes, condicionantes e níveis de influencia da estrutura organizacional.\nTipos principais de organogramas.\nAdministração da produção. Entradas e saídas principais e secundárias da organização, seus bens e serviços.\nOs 5 objetivos de desempenho da operação empresarial- rapidez, flexibilidade, qualidade, confiabilidade e custo.\nAdministração por objetivos - conceitos.\nO conceito de cliente-fornecedor interno.\nA gestão da qualidade.\nO gerenciamento da qualidade total.\nAdministração estratégica.\nPlanejamento estratégico.\nPlanejamento empresarial.\nUnidades estratégicas de negócios.\nAdministração participativa.\nConcepções de participação.\nCo-gestão.\nAs decisões na empresa e a utilização de indicadores de desempenho (financeiro, qualidade e produtividade).\nBalanced Scorecard\nPlano de gestão integrada.",
+  "bibliografiaBasica": "Ferreira, A.A.; Reis, A. C. F.; Pereira, M.I.. Gestão empresarial: de Taylor aos nossos dias. Editora Pioneira. São Paulo, SP, 1997.\nOLIVEIRA, A. L. Gestão empresarial. Apostila de uso interno da disciplina Administração de Empresas do curso de Engenharia Mecânica da Escola de Engenharia da UPM. São Paulo, SP, 2001.\nBETHLEM, Agrícola de Souza. Estratégia Empresarial: conceitos, processo e administração. 5.ed. São Paulo: Atlas, 2004.\nCHIAVENATO, Idalberto. Teoria Geral da Administração. Rio de Janeiro: Campus. 2004.\nOLIVEIRA, Djalma de Pinho R. Planejamento estratégico. 22.ed. São Paulo: Atlas, 2006.",
+  "bibliografiaComplementar": "WHITELEY, Richard C. A empresa totalmente voltada para o cliente. Campus. Rio de Janeiro, RJ, 1992.\nSLACK, Nigel; CHAMBERS, Stuart e JOHNSTON, Robert. Administração da produção, 2ª Edição. Atlas, 2002.\nTHOMPSON JR., A.A.; STRICKLAND III. A. J. Planejamento estratégico - elaboração, implementação e execução. Editora Pioneira. São Paulo, SP, 2000.\nHEIL, G.; BENNIS, W. Stephens, D. C. Douglas MacGregor em foco - Gerenciando o lado humano da empresa. Qualitymark Editora. São Paulo, SP, 2002.\nFALCONI, C. V. TQC: Controle da qualidade total no estilo japonês. Fundação Christiano Ottoni. Belo Horizonte, MG, 1992.\nOLIVEIRA, Djalma de P. R.; Sistemas Organização & Métodos- Uma Abordagem Gerencial. 14ª ED. Editora Atlas. São Paulo, 2004.\nKAPLAN, Robert S. Organização Orientada para a Estratégia. Rio de Janeiro: Campus, 2000.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 3 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Unidade impressa na ficha: \"FACULDADE DE GESTÃO DE NEGÓCIOS\" (sigla FAGEN). Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, p. 24); a ficha não tem esse campo.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi026-gestao-empresarial.pdf",
+    "documento": "Ficha de disciplina GSI026 do BSI, Currículo 2016-1 (PDF escaneado, 3 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

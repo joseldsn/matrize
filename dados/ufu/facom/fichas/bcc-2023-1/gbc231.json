@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC231",
+  "versao": "bcc-2023-1",
+  "nome": "Tópicos Especiais de Programação Orientada a Objetos",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Integralização de todas as disciplinas até o terceiro (3º) período (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Abordagem de tópicos atuais genéricos e/ou específicos sobre Programação\nOrientada a Objetos, tais como programação orientada a aspectos, desenvolvimento\nbaseado em componentes e linhas de produto de software.",
+  "objetivos": "Ao final do curso o aluno terá conhecimento de um conjunto de técnicas avançadas\ne relacionadas à programação orientada a objetos.",
+  "programa": "Abordagem de tópicos genéricos e/ou específicos sobre Programação Orientada a\nObjetos, conforme aprovação do Colegiado de Curso.\nO programa sugerido inclui, mas não se limita a:\n1. Programação orientada a aspectos\n2. Desenvolvimento baseado em componentes\n3. Linhas de produtos de software\nOutros temas que podem ser abordados no programa:\n4. Desenvolvimento dirigido por modelos\n5. Programação gerativa\n6. Desenvolvimento baseado em agentes de software\n7. Desenvolvimento para dispositivos móveis",
+  "bibliografiaBasica": "1. SANTOS, Marcelo da Silva dos et al. Desenvolvimento orientado a reúso de\nsoftware. Porto Alegre: SAGAH, 2021. E-book. Disponível em:\nhttps://www.sistemas.ufu.br/biblioteca-gateway/minhabiblioteca/9786556902227.\nAcesso em: 29 jun. 2022.\n2. URMA, Raoul-Gabriel; WARBURTON, Richard. Desenvolvimento real de\nsoftware: um guia de projetos para fundamentos em java. Rio de Janeiro: Alta\nBooks, 2021. E-book. Disponível em: https://www.sistemas.ufu.br/biblioteca-\ngateway/minhabiblioteca/9786555202021. Acesso em: 29 jun. 2022.\n3. MASCHIETTO, Luís Gustavo et al. Desenvolvimento de software com\nmetodologias ágeis. Porto Alegre: Grupo A, 2021. E-book. Disponível em:\nhttps://www.sistemas.ufu.br/biblioteca-gateway/minhabiblioteca/9786556901824.\nAcesso em: 29 jun. 2022.",
+  "bibliografiaComplementar": "1. GOMAA, Hassan. Designing software product lines with UML: from use cases\nto pattern-based software architectures. Boston: Addison-Wesley, c2005.\n2. APEL. Sven. Feature-oriented software product lines: concepts and\nimplementation. New York: Springer, 2013.\n3. CLEMENTS, Paul. Software product lines: practices and patterns. Boston:\nAddison-Wesley, c2002.\n4. PFLEEGER, Shari Lawrence. Engenharia de software: teoria e prática. São\nPaulo: Pearson Education do Brasil, 2004.\n5. CLEMENTS, Paul. Evaluating software architectures: methods and case\nstudies. Boston: Addison-Wesley, c2002.\n6. PASTOR, Oscar. Model-driven architecture in practice: a software production\nenvironment based on conceptual modeling. New York: Springer, 2007.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 30 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134893_ficha_de_componente_curricular_gbc231.pdf",
+    "documento": "Ficha de componente curricular GBC231, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

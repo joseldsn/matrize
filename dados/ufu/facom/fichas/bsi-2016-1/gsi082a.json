@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI082A",
+  "versao": "bsi-2016-1",
+  "nome": "Tópicos Especiais em Computação 3: Agrupamento de Dados",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": null,
+  "objetivos": null,
+  "programa": null,
+  "bibliografiaBasica": null,
+  "bibliografiaComplementar": null,
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Optativa da versão 2016-1C no SIE: consta da lista de optativas do fluxograma do currículo emitido pelo portal do estudante da UFU (relatório do SIE, versão 2016-1C, 20/10/2026), com 60 h teóricas e nenhuma prática. Nenhuma fonte pública do BSI lista este componente (página de fichas do Currículo 2016-1, PPC 2016-1, quadros de equivalência de 23/07/2026, quadro de horários 2026-2 do currículo antigo); sem ficha e sem ementa; a unidade (FACOM) vem do relatório 11.02.01.99.13 do SIE, versão 2016-1C, gerado em 23/10/2026 (p. 37). Variante da optativa GSI082 (Tópicos Especiais em Computação 3) com o assunto no nome; o SIE a lista à parte. O fluxograma é documento de um aluno e fica fora do repositório.",
+  "fonte": {
+    "url": "https://www.portalestudante.ufu.br/",
+    "documento": "Fluxograma do currículo BSI, versão 2016-1C, emitido pelo portal do estudante da UFU (relatório do SIE) em 20/10/2026; documento de um aluno, guardado fora do repositório",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

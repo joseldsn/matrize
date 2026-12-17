@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC041",
+  "versao": "bcc-2023-1",
+  "nome": "Estatística",
+  "unidadeOfertante": "FAMAT",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Conceitos fundamentais de estatística. Fases do método estatístico. Organização de\ndados. Medidas de tendência central e de posição. Medidas de dispersão. Teoria\nde/das probabilidade. Dependência e Independência. Variáveis aleatórias. Modelos\nde distribuição de variáveis aleatórias. Aproximações e ajustes das distribuições\nteóricas. Intervalos de confiança. Testes de hipóteses paramétricos.",
+  "objetivos": "Conhecer a linguagem estatística, construir e interpretar tabelas e gráficos, calcular\nmedidas descritivas e interpretá-las, conhecer as técnicas de probabilidade, aplicar\ntestes comparativos entre grupos, trabalhar com correlação e análise de regressão,\nanalisar e interpretar conjuntos de dados experimentais.",
+  "programa": "UNIDADE 1 – ORGANIZAÇÃO E APRESENTAÇÃO DE DADOS\n1.1 Construção e interpretação de tabelas estatísticas\n1.2 Construção e interpretação de gráficos estatísticos\n1.3 Tipos de tabelas e gráficos\n1.4 Regras para elaborar uma distribuição de frequência\n1.5 Representações gráficas de distribuições de frequência\n1.6 Construção de gráficos no Excel\nUNIDADE 2 – MEDIDAS DE POSIÇÃO\n2.1 Média aritmética\n2.2 Mediana\n2.3 Moda\n2.4 Quantis: quartil, decil e percentil\n2.5 Construção e interpretação de um box plot\nUNIDADE 3 – MEDIDAS DE DISPERSÃO\n3.1 Amplitude total\n3.2 Desvio médio absoluto\n3.3 Variância e Desvio-padrão\n3.4 Coeficiente de variação\n3.5 Medidas de posição e dispersão no Excel\nUNIDADE 4 – TEORIA DAS PROBABILIDADES\n4.1 Experimento aleatório\n4.2 Espaço amostral\n4.3 Eventos\n4.4 Conceito clássico de probabilidade\n4.5 Conceito frequencista de probabilidade\n4.6 Conceito axiomático de probabilidade\n4.7 Teorema do Produto e Teorema de Bayes\nUNIDADE 5 – VARIÁVEIS ALEATÓRIAS\n5.1 Conceito de variável aleatória\n5.2 Variável aleatória discreta\n5.3 Distribuição de probabilidade simples e acumulada\n5.4 Variável aleatória contínua\n5.5 Função densidade de probabilidade e função de distribuição de\nprobabilidade\nUNIDADE 6 – DISTRIBUIÇÕES DE PROBABILIDADE\n6.1 Distribuição de Bernoulli\n6.2 Distribuição uniforme\n6.3 Distribuição binomial\n6.4 Distribuição de Poisson\n6.5 Distribuição hipergeométrica\n6.6 Distribuição exponencial\n6.7 Distribuição normal\n6.8 Distribuições de probabilidade no Excel\nUNIDADE 7 – ESTIMAÇÃO DE PARÂMETROS\n7.1 Estimadores das características populacionais com base na amostra\n7.2 Estimadores pontuais e por intervalos de confiança\n7.3 Estimação da média populacional\n7.4 Estimação da proporção populacional\n7.5 Estimação da variância populacional\nUNIDADE 8 – TESTE DE HIPÓTESES\n8.1 Conceitos iniciais de teste de hipótese\n8.2 Erros de estimação: erro tipo I e erro tipo II\n8.3 Teste de hipóteses para uma média\n8.4 Teste de hipóteses para duas médias\n8.5 Teste de hipóteses para a proporção\n8.6 Teste de hipóteses para a variância\nUNIDADE 9 – CORRELAÇÃO E ANÁLISE DE REGRESSÃO\n9.1 - Diagrama de dispersão\n9.2 - Coeficiente de correlação de Pearson\n9.3 - Regressão linear simples: método dos mínimos quadrados\n9.4 - Testes de significância para os parâmetros de regressão\n9.5 - Análise de regressão no Excel",
+  "bibliografiaBasica": "1. COSTA NETO, P. L. O. Estatística. 2. ed. rev. e ampl. São Paulo: E. Blucher, 2002.\n2. MAGALHÃES, M. N.; LIMA, A. C. P. Noções de probabilidade e estatística. 6.\ned. São Paulo: EDUSP, 2005.\n3. MEYER, P. L.; Probabilidade: aplicações a estatística. 2. ed. Rio de Janeiro: LTC,\n1983.",
+  "bibliografiaComplementar": "1. DANTAS, C. A. B. Probabilidade: um curso introdutório. São Paulo: EDUSP, 2008.\n2. BOLFARINE, H.; SANDOVAL, M. C. Introdução à inferência estatística. Rio de\nJaneiro: Sociedade Brasileira de Matemática, 2001.\n3. BISQUERRA, R.; SARRIEGA, J. C.; MARTÍNEZ, F. Introdução à estatística:\nenfoque informático com o pacote estatístico SPSS. Porto Alegre: Artmed, 2004.\n4. BONINI, B. E.; BONINI, S. E. Estatística: teoria e exercícios. São Paulo: L.P.M.,\n1972.\n5. BUSSAB, W. O.; MORETTIN, P. A. Estatística básica. 4. ed. São Paulo: Atual,\n1987.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 29 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5116063_ficha_de_componente_curricular_gbc041.pdf",
+    "documento": "Ficha de componente curricular GBC041, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

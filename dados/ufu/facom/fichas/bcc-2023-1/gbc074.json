@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC074",
+  "versao": "bcc-2023-1",
+  "nome": "Sistemas Distribuídos",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Arquitetura de Redes de Computadores (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Introdução aos Sistemas Distribuídos; Modelos de Sistemas Distribuídos;\nComunicação entre Processos Distribuídos; Consistência Global; Memória\nCompartilhada Distribuída; Sistemas de Arquivos Distribuídos; Serviço de\nNomes/Diretório; Transações Distribuídas.",
+  "objetivos": "Identificar as principais propriedades e modelos de sistemas distribuídos. Construir\nsistemas distribuídos a partir de seus componentes essenciais.\nDiscursar sobre os principais problemas e soluções inerentes aos sistemas\ndistribuídos.",
+  "programa": "Unidade I – Introdução aos Sistemas Distribuídos\n- Histórico e Caracterização\nUnidade II – Modelos de Sistemas Distribuídos\n- Principais Arquiteturas, Serviços e Componentes\nUnidade III – Comunicação entre Processos Distribuídos\n- Mecanismos de IPC/RPC\n- Representação e Transferência de Dados Externos (XDR, ASN.1)\n- Comunicação em Grupo\n- APIs e Frameworks\nUnidade IV – Consistência Global\n- Tempo, Relógio e Ordenação de Eventos\n- Sincronização de Relógios (Físicos e Lógicos)\n- Exclusão Mútua Distribuída\n- Coordenação e Consenso\n- Algoritmos de Eleição\nUnidade V – Memória Compartilhada Distribuída\n- DSM vs. Mensagens\n- Problemas e Soluções de Consistência\nUnidade VI – Sistemas de Arquivos Distribuídos\n- Conceitos e Arquiteturas\n- Implementações (ex. NFS, AFS, GFS).\nUnidade VII – Serviço de Nomes/Diretórios\n- Conceitos e Arquiteturas\n- Implementações (ex. DNS, X500, GNS)\nUnidade VIII – Transações Distribuídas\n- Protocolos de COMMIT\n- Controle de Concorrência\n- Deadlocks\n- Checkpoint & Recovery\n- Transações c/ Replicação.",
+  "bibliografiaBasica": "1. DOLLIMORE, J.; KINDBERG, T.; COULOURIS, G. Sistemas distribuídos: conceitos\ne projeto. Porto Alegre: Bookman, 2013.\n2. TANENBAUM, Andrew S. Sistemas distribuídos: princípios e paradigmas. São\nPaulo: Prentice Hall, 2007.\n3. BIRMAN, Kenneth P. Reliable distributed systems: technologies, Web services,\nand applications. New York: Springer, c2010.",
+  "bibliografiaComplementar": "1. COULOURIS, George F. Distributed systems: concepts and design. 2nd ed.\nReading: Addison-Wesley, 1994.\n2. LAGES, Newton Alberto de Castilho. Introdução aos sistemas distribuidos.\nCampinas: Papirus: Ed. da UNICAMP, 1986.\n3. KIRNER, Claudio. Sistemas operacionais distribuidos; aspectos gerais e\nanalise de sua estrutura. Rio de Janeiro: Campus, c1988.\n4. OZSU, M. Tamer. Princípios de sistemas da bancos de dados distribuídos.\nRio de Janeiro: Campus, c2001.\n5. CELLARY, Wojciech. Concurrency control in distributed database systems.\nAmsterdam: North-Holland, c1988.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 29 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5128965_ficha_de_componente_curricular_gbc074.pdf",
+    "documento": "Ficha de componente curricular GBC074, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

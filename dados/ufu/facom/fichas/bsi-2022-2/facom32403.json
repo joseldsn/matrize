@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM32403",
+  "versao": "bsi-2022-2",
+  "nome": "Processo de Desenvolvimento de Software",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Visão geral sobre software. Requisitos de software. Processo de construção de software. Modelagem de\nsoftware. Arquitetura de software. Abordagens para implementação de uma arquitetura de software.\nConfiança e proteção.",
+  "objetivos": "Objetivos Gerais: discutir e aplicar os principais conceitos relacionados à construção de software.\nObjetivos Específicos:\nDiscutir sobre a produção de software, especialmente sobre os critérios a serem considerados na\nconstrução de um produto de software (voltado para vários e diferentes usuários).\nEspecificar e gerenciar requisitos de software.\nDiscutir processos de construção de software, distinguindo processo clássico e processo ágil.\nCriar modelo de software.\nDiscutir sobre a aplicabilidade de diferentes tipos de arquitetura de software.\nAplicar padrão de projeto apropriado ao software em construção.\nDiscutir sobre segurança e proteção em software.",
+  "programa": "I. Software:\n1. O que é software\n2. Histórico da produção de software\n3. Software para uso particular vs. software para uso em grande escala (produto de software)\n4. O que é engenharia de software\nII. Requisitos de software:\n1. Requisitos funcionais\n2. Requisitos não funcionais\n3. Técnicas para capturar requisitos\n4. Técnicas para gerenciar requisitos\n5. Técnicas para rastrear requisitos no software\nIII. Processo de construção de software:\n1. Ciclo de vida de um software (fases canônicas): concepção (análise), planejamento (projeto),\nimplementação, validação, implantação e evolução (manutenção)\n2. Processos clássicos para a construção de software: cascata, incremental, reuso, processo\nunificado\n3. Processos ágeis:\n1. O que é um processo ágil: qual é a diferença entre um processo ágil e um processo\nclássico\n2. Manifesto em favor do desenvolvimento ágil (http://agilemanifesto.org/)\n3. Propostas de processo ágil: programação extrema e Scrum\nIV. Modelagem de software:\n1. O que é um modelo de software: em qual fase do ciclo de vida de a modelagem se insere\n2. UML:\n1. Histórico da UML\n2. Quais são os diagramas da UML e como desenhá-los\n1. Diagramas estruturais: classes, objetos, pacotes e demais\n2. Diagramas comportamentais: casos de uso, atividades, sequência e demais\nV. Arquitetura de Software:\n1. O que é a arquitetura de um software: em qual fase do ciclo de vida de a arquitetura se\ninsere\n2. Critérios para a seleção de uma arquitetura\n3. Tipos de arquitetura: Camada, Cliente-Servidor, Repositório\nVI. Padrões de Projeto (ou abordagens para implementação de uma arquitetura):\n1. O que é padrão de projeto\n2. Tipos de padrões: MVC, Fábrica\nVII. Confiança e proteção:\n1. Propriedades da confiança\n2. Disponibilidade e confiabilidade\n3. Segurança\n4. Proteção",
+  "bibliografiaBasica": "IAN, S. Engenharia de software. 9a ed. São Paulo: Prentice Hall, 2011.\nPAULA FILHO, W. P. Engenharia de software: fundamentos, métodos e padrões. 3a ed. Rio de Janeiro: LTC,\n2009.\nPRESSMAN, R. S. Engenharia de software: uma abordagem profissional. 7a ed. Porto Alegre: McGraw-Hill,\n2011.",
+  "bibliografiaComplementar": "FOWLER, M. UML essencial: um breve guia para a linguagem-padrão de modelagem de objetos. 3a ed.\nPorto Alegre: Bookman; 2005.\nGAMMA, E. et al. Padrões de projeto: soluções reutilizáveis de software orientado a objetos. Porto\nAlegre: Bookman, 2000.\nHORSTMANN, C. Padrões e projeto orientados a objetos. Porto Alegre: Bookman, 2007.\nLIMA, A. S. UML 2.0: do requisito à solução. 4a ed. São Paulo: Érica; 2010.\nMEDEIROS, E. Desenvolvendo software com UML 2.0: definitivo. São Paulo: Pearson Makron Books,\n2004.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32403-processo_de_desenvolvimento_de_software.pdf",
+    "documento": "Ficha de componente curricular FACOM32403 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

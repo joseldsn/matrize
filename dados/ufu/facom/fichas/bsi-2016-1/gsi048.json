@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI048",
+  "versao": "bsi-2016-1",
+  "nome": "Data Warehouse",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Conceitos de Data Warehouse. Arquitetura do Data Warehouse; Modelagem de dados; Desenvolvimento do Data Warehouse; Data Marts; EIS - Executive Information Systems; Ferramentas de OLAP (On-Line Analytical Processing); Ferramentas de Mineração de Dados.",
+  "objetivos": "O objetivo da disciplina é apresentar conceitos e tecnologias utilizadas no desenvolvimento de um Data Warehouse de forma a aplicá-lo na análise de informações visando o apoio à decisões em empresas. Neste contexto, também são apresentados conceitos sobre a descoberta de conhecimento em grandes conjuntos de dados, incluindo o estudo de técnicas e ferramentas de mineração de dados.",
+  "programa": "UNIDADE I: FUNDAMENTOS DE DATA WAREHOUSE (DW)\n1.1. Definição, Características e Estrutura\n1.2. Sistemas de Apoio à Decisão\n1.3. Executive Information Systems\n1.4. Data Warehouses e Data Marts\n1.5. Visão geral dos componentes de um DW\nUNIDADE II: COMO CONSTRUIR UM DATA WAREHOUSE\n2.1 O Ambiente de Data WareHouse\n2.2 Projeto de um Data Warehouse\n2.3 Definição dos Requisitos de Negócio para um DW\n2.4 Granularidade no Data Warehouse\n2.5 Data Warehouse Distribuído\nUNIDADE III: ARQUITETURA E INFRAESTRUTURA DE UM DW\n3.1 Arquitetura de um DW: componentes e suas características\n3.2 Metadados: Gerência, Armazenamento e Integração\nUNIDADE IV: PROJETO DE DADOS EM UM DW\n4.1 Princípios de modelagem dimensional\n4.2 Esquemas star e snowflakes\n4.3 Extração de dados, transformação e carga (ETL)\n4.4 Qualidade dos dados armazenados\nUNIDADE V: ACESSO AOS DADOS EM UM DW\n5.1 Potencial de informações num DW\n5.2 On-line analytical processing (OLAP)\n5.3 Ferramentas e Operações OLAP\n5.4 Modelo OLAP e variações: ROLAP e MOLAP\n5.5 Adaptação de um DW para WEB\nUNIDADE VI: MINERAÇÃO DE DADOS\n6.1 Conceitos de Mineração de Dados e Descoberta de Conhecimento\n6.2 Técnicas Principais de Mineração de Dados e Algoritmos\n6.21 Análise de Associações\n6.22 Classificação de Dados\n6.23 Segmentação e Análise de Cluster\n6.3 Aplicações de Mineração de Dados",
+  "bibliografiaBasica": "KIMBALL, R. et al., The data warehouse lifecycle toolkit : expert methods for designing, developing, and deploying data warehouses. John Wiley & Sons, 1998.\nKIMBALL, R., MERZ, R. Data Webhouse - construindo o Data Warehouse para a WEB. Rio de Janeiro : Campus, 2000.\nGOLFARELLI M.; RIZZI , S. Data Warehouse Design: Modern Principles and Methodologies. McGraw-Hill Osborne Media, 2009.",
+  "bibliografiaComplementar": "MACHADO, F. N. R. Tecnologia e Projeto de Data Warehouse. (4a. Edição). Érica, 2008.\nSINGH, H.S. Data Warehouse: conceitos, tecnologias, implementação e gerenciamento. São Paulo : Makron, 2001.\nSILVERS, F. Building and Maintaining a Data Warehouse. CRC Press, 2008.\nTAN P-N. STEINBACH M. Introduction to Data Mining. Addison-Wesley, 2005.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Nome: a página de fichas traz \"Datawarehouse\"; a ficha imprime \"DATA WAREHOUSE\" e o PPC 2016-1 (Núcleos de Formação, p. 23, e Anexo 1), \"Data Warehouse\". Adotada a grafia da ficha e do PPC. Transcrição visual feita por IA a partir das imagens das 3 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, quadro de optativas sugeridas da Formação Tecnológica, pp. 23 e 24); a ficha não tem esse campo.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi048-datawarehouse.pdf",
+    "documento": "Ficha de disciplina GSI048 do BSI, Currículo 2016-1 (PDF escaneado, 3 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

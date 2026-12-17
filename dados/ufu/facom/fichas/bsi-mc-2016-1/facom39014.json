@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39014",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Resolução de Problemas",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Introdução à Linguagens de Programação; Entrada e saída padrão; Tipos de dados elementares; Uso\nde estruturas de dados; Strings; Ordenação; Aritmética e álgebra. Combinatória. Teoria dos\nNúmeros; Backtracking; Algoritmos em grafos; Programação Dinâmica, Grids, Geometria e\nGeometria Computacional.",
+  "objetivos": "Compreender os conceitos e técnicas envolvidos na resolução de problemas de característica\nalgorítmica, passíveis de implementação em computadores.",
+  "programa": "1. Introdução: maratonas de programação\n1.1. Sistemas de julgamento, linguagens de programação.\n2. Linguagens de Programação: Java, C\\C++\n2.1. Entrada e saída padrão, tipos de dados elementares, uso de estruturas de dados.\n3. Estruturas de dados elementares\n3.1. Pilhas, filas, dicionários, filas de prioridade, conjuntos.\n3.2. Bibliotecas das linguagens com estruturas de dados pré-definidas.\n4. Strings\n4.1. Representação e manipulação de strings, busca de padrões em strings.\n5. Ordenação:\n5.1. Principais métodos de ordenação em memória e arquivo.\n6. Aritmética e álgebra\n6.1. Inteiros e aritmética de alta precisão, bases numéricas e conversão, manipulação de números reais,\nfrações e decimais, polinômios e logaritmos.\n7. Combinatória\n7.1. Técnicas de contagem, relações de recorrência, coeficientes binomiais, sequências de contagem,\nrecursão, indução.\n8. Teoria dos Números\n8.1. Encontrar e contar primos, divisibilidade (mdc e mmc), aritmética modular, congruências.\n9. Backtracking\n9.1. Construção de subconjuntos e permutações, busca com poda.\n10. Grafos\n10.1. Tipos de grafos, percorrimento de grafos, algoritmos em grafos.\n11. Programação Dinâmica\n12. Grids\n13. Geometria\n14. Geometria Computacional",
+  "bibliografiaBasica": "CORMEN, T. H. et al. Algoritmos: teoria e prática. 3. ed. Rio de Janeiro: Campus, 2012.\nHALIM, S. Competitive Programming. 3. ed. [S.l.]: Lulu, 2013.\nSKIENA, S. S.; REVILLA, M. A. Programming Challenges: the programming contest training\nmanual. New York: Springer, 2003.",
+  "bibliografiaComplementar": "DONALD E. K. The art of computer programming. 3. ed. Reading, Massachusetts: Addison-\nWesley, 1997.\nMANBER, U. Introduction to Algorithms: a creative approach. [S.l]: Addison-Wesley, 1989.\nREVILLA, M. A.; POUCHER, W. B. From Baylor to Baylor. [S.l.]: Lulu, 2009.\nSEDGEWICK, R.; WAYNE, K. Algorithms. 4. ed. Upper Saddle River: Addison-Wesley\nProfessional, 2011.\nSKIENA, S. S. Algorithm Design Manual. 2. ed. London: Springer, 2008.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Grafia conferida na imagem escaneada em 2026-10-20 e restaurada onde a coleta ou a camada de OCR a tinham mudado: forma de '[S. l.]' como na imagem, que a coleta tinha uniformizado: '[S.l.]' (2x), '[S.l]' (1x). Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'T he art of com puter prog ram m ing' por 'The art of computer programming'; 'I ntroduction to A lg orithm s' por 'Introduction to Algorithms'; 'Bay lor' por 'Baylor' (2x); 'K. A lg orithm s.' por 'K. Algorithms.'; 'SK1ENA, S. S. A lg orithm Desig n' por 'SKIENA, S. S. Algorithm Design'; ' 101 Tipos de grafos' por ' 10.1. Tipos de grafos'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39014_-_resolucao-de-problemas.pdf",
+    "documento": "Ficha de componente curricular FACOM39014, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

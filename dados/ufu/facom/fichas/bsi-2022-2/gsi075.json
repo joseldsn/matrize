@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI075",
+  "versao": "bsi-2022-2",
+  "nome": "Tópicos Especiais de Programação para Internet",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Abordagem de tópicos genéricos e/ou específicos sobre programação para internet, conforme aprovação\ndo Colegiado de Curso.",
+  "objetivos": "Capacitar o aluno a desenvolver sistemas complexos para internet.",
+  "programa": "1 - Desenvolvimento de portais\n2 - Programação de banco de dados baseada em web\n3 - Componentes interativos para web\n4 - Ferramentas para colaboração",
+  "bibliografiaBasica": "DEITEL, P. J.; DEITEL H. M. Ajax, Rich Internet applications e desenvolvimento Web para programadores.\nSão Paulo: Prentice Hall, 2008.\nDEITEL, H. M.; DEITEL P. J. Java: como programar. 6. ed. São Paulo: Prentice Hall, c2005.\nGONÇALVES, E. Desenvolvendo aplicações Web com JSP, Servlets, JavaServer Faces, Hibernate, EJB 3\nPersistence e AJAX. Rio de Janeiro: Ciência Moderna, 2007.",
+  "bibliografiaComplementar": "ALUR, D.; CRUPI, J.; MALKS, D. Core J2EE patterns:.as melhores práticas e estratégias de design. Rio de\nJaneiro: Campus, 2002.\nARNOLD, K.; GOSLING, J.; HOLMES, D. A linguagem de programação Java. 4. ed. Porto Alegre: Bookman,\n2007.\nBAUER, C.; KING, G. Hibernate em ação. Rio de Janeiro: Ciência Moderna, 2005.\nBAUER, C.; KING, G. Java Persistence com Hibernate. Rio de Janeiro: Ciência Moderna, 2007.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi075-topicos_especiais_de_programacao_para_internet.pdf",
+    "documento": "Ficha de componente curricular GSI075 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

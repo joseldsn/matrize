@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39049",
+  "versao": "bsi-2022-2",
+  "nome": "Data Warehouse",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Conceitos de Data Warehouse; arquitetura do Data Warehouse; modelagem de dados; desenvolvimento\ndo Data Warehouse; Data Marts; EIS – Executive Information Systems; ferramentas de OLAP (On-Line\nAnalytical Processing); ferramentas de mineração de dados.",
+  "objetivos": "O objetivo da disciplina é apresentar conceitos e tecnologias utilizadas no desenvolvimento de um Data\nWarehouse de forma a aplicá-lo na análise de informações visando o apoio às decisões em empresas.\nNeste contexto, também são apresentados conceitos sobre a descoberta de conhecimento em grandes\nconjuntos de dados, incluindo o estudo de técnicas e ferramentas de mineração de dados.",
+  "programa": "1. Fundamentos de Data Warehouse\n1.1. Definição, características e estrutura\n1.2. Sistemas de apoio à decisão\n1.3. Executive Information Systems\n1.4. Data Warehouses e Data Marts\n1.5. Visão geral dos componentes de um Data Warehouse\n2. Como construir um Data Warehouse\n2.1. O ambiente de Data Warehouse\n2.2. Projeto de um Data Warehouse\n2.3. Definição dos requisitos de negócio para um Data Warehouse\n2.4. Granularidade no Data Warehouse\n2.5. Data Warehouse distribuído\n3. Arquitetura e infraestrutura de um Data Warehouse\n3.1. Arquitetura de um Data Warehouse: componentes e suas características\n3.2. Metadados: Gerência, Armazenamento e Integração\n4. Projeto de dados em um Data Warehouse\n4.1. Princípios de modelagem dimensional\n4.2. Esquemas star e snowflakes\n4.3. Extração de dados, transformação e carga (ETL)\n4.4. Qualidade dos dados armazenados\n5. Acesso aos dados em um Data Warehouse\n5.1. Potencial de informações num Data Warehouse\n5.2. On-line analytical processing (OLAP)\n5.3. Ferramentas e operações OLAP\n5.4. Modelo OLAP e variações: ROLAP e MOLAP\n5.5. Adaptação de um Data Warehouse para web\n6. Mineração de dados\n6.1. Conceitos de mineração de dados e descoberta de conhecimento\n6.2. Técnicas principais de mineração de dados e algoritmos\n6.2.1. Análise de associações\n6.2.2. Classificação de dados\n6.2.3. Segmentação e análise de cluster\n6.3. Aplicações de mineração de dados",
+  "bibliografiaBasica": "GOLFARELLI M.; RIZZI, S. Data warehouse design: modern principles and methodologies. New\nYork: McGraw-Hill, c2009.\nKIMBALL, R. et al. The data warehouse lifecycle toolkit: expert methods for designing, developing, and\ndeploying data warehouses. New York: John Wiley & Sons, c1998.\nKIMBALL, R.; MERZ, R. The data webhouse toolkit: building the web-enabled data warehouse. New\nYork: John Wiley & Sons, c2000.",
+  "bibliografiaComplementar": "MACHADO, F. N. R. Tecnologia e projeto de data warehouse: uma visão multidimensional. 6. ed. São\nPaulo: Érica, 2013.\nSILVERS, F. Building and maintaining a data warehouse. Boca Raton: CRC Press, c2008.\nSINGH, H. S. Data warehouse: conceitos, tecnologias, implementação e gerenciamento. São Paulo:\nMakron, 2001.\nTAN, P.-N.; STEINBACH, M.; KUMAR, V. Introdução ao data mining: mineração de dados. Rio de Janeiro:\nCiência Moderna, 2009.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39049-data_warehouse.pdf",
+    "documento": "Ficha de componente curricular FACOM39049 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

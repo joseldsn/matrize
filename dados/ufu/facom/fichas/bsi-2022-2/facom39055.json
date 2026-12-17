@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39055",
+  "versao": "bsi-2022-2",
+  "nome": "Teoria da Computação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Recordação dos principais fundamentos de Autômatos e Linguagens. Computabilidade: A tese de Church-\nTuring, Decidibilidade, Redutibilidade. Complexidade: de tempo, de espaço. Intratabilidade.",
+  "objetivos": "Apresentar os fundamentos de Teoria da Computação relevantes para a Ciência da Computação.",
+  "programa": "Fundamentos:\n• Recordação dos principais fundamentos de Autômatos e Linguagens. Computabilidade:\n• A tese de Church-Turing\nMáquinas de Turing,\n• Variantes de Máquinas de Turing,\n• A definição de Algoritmo,\n• A tese de Church-Turing, Decidibilidade\n• Linguagens decidíveis,\n• O problema da parada, Redutibilidade\nProblemas indecidíveis da Teoria de Linguagens,\nUm problema indecidível simples,\n• Redutibilidade por mapeamento,\n• O teorema da recursão,\n• Decidibilidade de teorias lógicas, Teoria da Complexidade:\nComplexidade de tempo\n• A classe P,\n• A classe NP,\n• NP-completude,\n• Alguns problemas NP-completos, Complexidade de espaço\n• Definições básicas,\n• A classe PSPACE, Intratabilidade.\n• Teoremas de hierarquia.",
+  "bibliografiaBasica": "COHEN, D. I. A. Introduction to computer theory. 2. ed. Hoboken: Wiley, 1996.\nSIPSER, M. Introduction to theory of computation. Boston: Thomson, 2003.",
+  "bibliografiaComplementar": "KOZEN, D. C. Theory of computation. Springer Verlag, 2006.\nLEWIS, H. R. Elementos de teoria da computação. S. Paulo, Bookman, 1998.\nSUDKAMP, T. A.. Languages and machines: an introduction to the theory of computer science. 3. ed.\nAddison Wesley, 2005.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39055-teoria_da_computacao.pdf",
+    "documento": "Ficha de componente curricular FACOM39055 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

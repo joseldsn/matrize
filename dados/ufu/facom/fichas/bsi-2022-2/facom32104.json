@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM32104",
+  "versao": "bsi-2022-2",
+  "nome": "Introdução aos Sistemas de Informação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 0,
+  "chTotal": 30,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Diferenciação entre Sistema e Sistema de Informação (SI); importância da tecnologia da informação (TI)\nnas organizações; diferenciação entre os diferentes tipos de SI; atividades realizadas por um profissional\nem SI.",
+  "objetivos": "Geral: Ao final da disciplina o estudante deverá ser capaz de compreender os aspectos gerais sobre os\nSistemas de Informação (SI), a profissão relacionada a SI, e o impacto do software na sociedade.\nEspecíficos:\nDiscutir sobre a diferença entre Sistema e SI.\nDiscutir sobre a importância da tecnologia da informação nas organizações.\nDiscutir sobre os diferentes tipos de SI.\nDiscutir sobre as atividades realizadas por um profissional de SI.",
+  "programa": "1. Introdução aos Sistemas de Informação\n1.1. Abordagem Sistêmica\n1.2. Tipos de Sistema\n1.3. Propriedades dos Sistemas\n1.4. Engenharia de Sistemas vs Análise de Sistemas\n2. Aplicação da Tecnologia da Informação nas Organizações\n2.1. Dado, informação, conhecimento\n2.2. Organizações: conceito, características, funções clássicas e modernas\n2.3. O papel da TI nas organizações\n2.4. O processo de tomada de decisão\n3. Tipologia de Sistemas de Informação\n3.1. Conceito de Sistemas de Informação\n3.2. Sistemas de Informação Transacionais\n3.3. Sistemas de Informação Gerencial\n3.4. Sistemas de Apoio à Decisão\n3.5. Sistemas de Informação para Executivos\n3.6. Sistemas Especialistas\n3.7. Sistemas Integrados: ERP\n3.8. Portais Corporativos\n4. O profissional de Sistemas de Informação\n4.1. Perfil do profissional de SI\n4.2. Funções técnicas e gerenciais relacionadas a SI.",
+  "bibliografiaBasica": "GORDON, S. R.; GORDON, J. R. Sistemas de informação: uma abordagem gerencial. 3. ed. Rio de Janeiro:\nLTC, 2006.\nLAUDON, K.; LAUDON, J. Sistemas de informação gerenciais. 9. ed. São Paulo: Prentice Hall, c2011.\nTURBAN, E.; RAINER, R. K.; POTTER, R. E. Administração de tecnologia da informação: teoria e prática.\nRio de Janeiro: Campus, 2005.",
+  "bibliografiaComplementar": "ALBUQUERQUE, J. C. M. de. Sistemas de informação e comunicação no setor público. Florianópolis: Ed.\nda UFSC, 2011.\nDEMIRKAN, H.; SPOHRER, J. C.; KRISHNA, V. Service systems implementation. New York: Springer-Verlag,\nc2011.\nO'BRIEN, J. A. Sistemas de informação e as decisões gerenciais na era da Internet. 2. ed. São Paulo:\nSaraiva, 2004.\nSILVA, A.; RIBEIRO, A.; RODRIGUES, L. Sistemas de informação na administração pública: modelos em\nUML. Rio de Janeiro: Revan, 2004.\nTURBAN, E.; RAINER, R. K.; POTTER, R. E. Introdução a Sistemas de Informação: uma abordagem\ngerencial. 4. ed. Rio de Janeiro: Campus, 2007.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32104-introducao_aos_sistemas_de_informacao.pdf",
+    "documento": "Ficha de componente curricular FACOM32104 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

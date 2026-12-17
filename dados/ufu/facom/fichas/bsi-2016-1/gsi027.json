@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI027",
+  "versao": "bsi-2016-1",
+  "nome": "Otimização",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Básica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Fundamentos da pesquisa operacional, Modelagem. Programação linear, método simplex, dualidade. Introdução à Teoria de Filas. Princípios básicos de simulação. Introdução a Processos de Decisão Markoviano. Análise de Decisões.",
+  "objetivos": "Ao término da disciplina o aluno deve estar apto a corretamente aplicar os métodos, técnicas e ferramentas da pesquisa operacional na modelagem e solução de problemas relacionados a sistemas de informação.",
+  "programa": "Introdução à Pesquisa Operacional\nOrigem da Pesquisa Operacional e suas principais aplicações\nProgramação Linear\nCaracterísticas gerais de um problema de programação linear\nEstrutura algébrica de um problema de programação linear (PL)\nProblemas típicos de PL\nSolução gráfica de um PL\nMétodo simplex – caso de maximização\nSolução algébrica de um PL\nO algoritmo simplex: caso de maximização\nInterpretação econômica do método simplex\nDualidade\nO modelo dual de um PL\nAnalogia entre as soluções primal e dual\nInterpretação econômica do dual\nTeoria de jogos\nCritério Maxmin e minimax\nPonto de sela\nJogos 2 x 2\nDominância\nJogos 2 x n e n x 2\nResolução gráfica\nTeoria das filas\nIntrodução a Teoria das Filas: Principais características de uma fila, configuração básica e exemplos\nObjetivo do estudo das filas de espera\nProcessos de chegada e atendimento, Processos de Poisson.\nO papel da distribuição exponencial.\nProcesso de nascimento e morte.\nModelos de filas baseados no processo de vida e morte e seus variantes (fila infinita, fila finita, fonte limitada, fonte ilimitada).\nAplicação da teoria das filas com estudo de casos práticos.\nAnálise de Decisões\nOs conceitos, níveis e tipos de decisão nas organizações. Os estágios do processo decisório. Os modelos individuais de tomada de decisão. Os modelos organizacionais de tomada de decisão. Teorias, metodologias, técnicas e ferramentas aplicáveis à análise de decisões. Os conceitos de sistema de apoio à decisão. Os tipos de sistemas de apoio à decisão. Componentes de sistemas de apoio à decisão.",
+  "bibliografiaBasica": "LACHTERMACHER, GERSON, Pesquisa Operacional na tomada de decisões – Rio de Janeiro:Campus 2002.\nTAHA, Hamdy A., Pesquisa Operacional: uma visão geral – 8. ed. – São Paulo: Prentice Hall, 2008.\nTRIVERDI, K. S. ; Probability and Statistics with Reliability Queuing and Computer Science Applications. Englewood Cliffs: Prentice-Hall, 1982.]",
+  "bibliografiaComplementar": "HILLIER, Frederick S., Introdução à Pesquisa Operacional – São Paulo: Mc Graw Hill, 2006.\nCOLIN, Emerson Carlos, Pesquisa Operacional: 170 aplicações em estratégias, finanças, logística, produção, marketing e vendas Rio de Janeiro: LTC, 2007.\nGOLDBARG, Marco César, Otimização Combinatória e programação linear: Modelos e Algoritmos – Rio de Janeiro: Campus, 2000.\nPRADO,D. Programação Linear, Ed. DG, 1999.\nSILVA, ERMES MEDEIROS, Pesquisa Operacional para os cursos de Administração, Economia e Ciências Contábeis – São Paulo, ed. Atlas, 1998.\nANDRADE, E. Leopoldino, Introdução à Pesquisa Operacional, LTC, 1998.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 3 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, p. 22); a ficha não tem esse campo. A ementa do Anexo 1 do PPC 2016-1 (p. 62) tem outra redação; adotada a da ficha. Notas de leitura: programa: itens sem numeração, com hierarquia só por recuo (2 níveis); transcrito um item por linha, sem o recuo.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi027-otimizacao.pdf",
+    "documento": "Ficha de disciplina GSI027 do BSI, Currículo 2016-1 (PDF escaneado, 3 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI549",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Data Warehouse",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Conceitos de Data Warehouse. Arquitetura do Data Warehouse; Modelagem de dados; Desenvolvimento do\nData Warehouse; Data Marts; EIS - Executive Information Systems; Ferramentas de OLAP (On-Line\nAnalytical Processing); Ferramentas de Mineração de Dados.",
+  "objetivos": "O objetivo da disciplina é apresentar conceitos e tecnologias utilizadas no desenvolvimento de um Data\nWarehouse de forma a aplicá-lo na análise de informações visando o apoio à decisões em empresas. Neste\ncontexto, também são apresentados conceitos sobre a descoberta de conhecimento em grandes conjuntos de\ndados, incluindo o estudo de técnicas e ferramentas de mineração de dados.",
+  "programa": "Fundamentos de data warehouse (dw)\n1.1. Definição, características e estrutura\n1.2. Sistemas de apoio à decisão\n1.3. Executive information systems\n1.4. Data warehouses e data marts\n1.5. Visão geral dos componentes de um dw\nComo construir um data warehouse\n2.1 O ambiente de data warehouse\n2.2 Projeto de um data warehouse\n2.3 Definição dos requisitos de negócio para um dw\n2.4 Granularidade no data warehouse\n2.5 Data warehouse distribuído\nArquitetura e infraestrutura de um dw\n3.1 Arquitetura de um dw: componentes e suas características\n3.2 Metadados: gerência, armazenamento e integração\nProjeto de dados em um dw\n4.1 princípios de modelagem dimensional\n4.2 esquemas star e snowflakes\n4.3 extração de dados, transformação e carga (etl)\n4.4 qualidade dos dados armazenados\nAcesso aos dados em um dw\n5.1 potencial de informações num dw\n5.2 on-line analytical processing (olap)\n5.3 ferramentas e operações olap\n5.4 modelo olap e variações: rolap e molap\n5.5 adaptação de um dw para web\nMineração de dados\n6.1 conceitos de mineração de dados e descoberta de conhecimento\n6.2 técnicas principais de mineração de dados e algoritmos\n6.21 análise de associações\n6.22 classificação de dados\n6.23 segmentação e análise de cluster\n6.3 aplicações de mineração de dados",
+  "bibliografiaBasica": "GOLFARELLI, M.; RIZZI , S. Data warehouse design: modern principles and methodologies. New York:\nMcGraw-Hill Osborne Media, 2009.\nKIMBALL, R. et al. The data warehouse lifecycle toolkit: expert methods for designing, developing, and\ndeploying data warehouses. Hoboken. New Jersey: John Wiley & Sons, 1998.\nKIMBALL, R.; MERZ, R. Data Webhouse: construindo o data warehouse para a WEB. Rio de Janeiro:\nCampus, 2000.",
+  "bibliografiaComplementar": "HAN, J.; KAMBER, M.; PEI, J. Datamining: concepts and techniques. 3. ed. San Francisco: Morgan\nKaufmann, 2011.\nKUMAR, V.; TAN, P.N.; STEINBACH, M. Introdução ao Data Mining: mineração de dados. São Paulo:\nCiência Moderna, 2009.\nMACHADO, F. N. R. Tecnologia e projeto de data warehouse. 4. ed. São Paulo: Érica, 2008.\nSILVERS, F. Building and maintaining a data warehouse. Boca Raton: CRC Press, 2008.\nSINGH, H.S. Data warehouse: conceitos, tecnologias, implementação e gerenciamento. São Paulo:\nMakron, 2001.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'principies' por 'principles'; 'Osbome' por 'Osborne'; 'Kaufinann' por 'Kaufmann'; '6.3 a lica ões de minera ão de dados' por '6.3 aplicações de mineração de dados' (p e ç borrados na imagem); 'toolldt' por 'toolkit'; '(et!)' por '(etl)'; 'RIZZI, S. Data' por 'RIZZI , S. Data' (espaço antes da vírgula que a normalização da coleta tinha tirado).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi549-data-warehouse.pdf",
+    "documento": "Ficha de componente curricular GSI549, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

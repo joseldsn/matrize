@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC072",
+  "versao": "bcc-2012-1",
+  "nome": "Projeto de Graduação 1",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 45,
+  "chTotal": 75,
+  "nucleoFormacao": "Tecnológica / Profissional",
+  "preRequisitosTexto": "Livre (PPC 2010-2, Tabela 1)",
+  "coRequisitosTexto": "Não há (ficha da disciplina).",
+  "ementa": null,
+  "objetivos": null,
+  "programa": null,
+  "bibliografiaBasica": null,
+  "bibliografiaComplementar": null,
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": null,
+  "observacoesColeta": "Ficha: FACOM, 7º período, obrigatória, 30/45/75, pré e correquisitos 'não há'. Igual à Tabela 1 do PPC 2010-2; a Tabela 7 do PPC (p. 73 do PDF) traz 30/30/60 para GCC072, divergência interna do PPC resolvida pela ficha. O relatório SIE de oferta 2026-2 também traz 30/45/75.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gbc072-projeto-de-graduacao-1.pdf",
+    "documento": "Ficha de disciplina GBC072, BCC Currículo 2012-1 (página oficial de fichas)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

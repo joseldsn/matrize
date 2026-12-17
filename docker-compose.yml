@@ -1,0 +1,31 @@
+# Ambiente de desenvolvimento, com PostgreSQL e Mailhog (SMTP de teste). Não use em produção.
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: matrize-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: matrize_dev
+      POSTGRES_USER: matrize
+      POSTGRES_PASSWORD: matrize_dev
+    ports:
+      - "5433:5432"
+    volumes:
+      - matrize-pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U matrize -d matrize_dev"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  mailhog:
+    image: mailhog/mailhog:latest
+    container_name: matrize-mailhog
+    restart: unless-stopped
+    ports:
+      - "1026:1025" # SMTP
+      - "8026:8025" # caixa de entrada em http://localhost:8026
+
+volumes:
+  matrize-pgdata:

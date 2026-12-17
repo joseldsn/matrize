@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC045",
+  "versao": "bcc-2023-1",
+  "nome": "Sistemas Operacionais",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Estrutura e Arquitetura de Sistemas Operacionais; Processos e Threads;\nComunicação, Concorrência e Sincronização de Processos; Gerenciamento de\nMemória, Sistema de Entrada e Saída, Sistema de Arquivo e Sistemas Operacionais\nDistribuídos.",
+  "objetivos": "Compreender a importância dos sistemas operacionais para o controle e\naproveitamento dos recursos do computador; conhecer os diversos tipos de\nsistemas operacionais e suas características, bem como sua evolução; compreender\na necessidade de estruturação adequada de sistemas operacionais; conhecer os\nprincipais componentes de um sistema operacional e dos mecanismos e técnicas\nusadas para desenvolvê-los; conhecer programação concorrente e de mecanismos\nde exclusão mútua e de sincronização.",
+  "programa": "1. Visão Abrangente dos Sistemas Operacionais\n1.1. Introdução\n1.2. Organização e Arquitetura de Computadores\n1.3. Tipos de Sistemas Operacionais\n1.4. Arquiteturas de Sistemas Operacionais\n2. Gerenciamento de Processos\n2.1. O Conceito de Processos\n2.2. Controle de Processos\n2.3. Troca de Contexto de Processos\n2.4. O Conceito de Threads\n2.5. Comunicação, Concorrência e Sincronismo de Processos\n2.6. Impasses (Deadlocks)\n2.7. Escalonamento de Tarefas\n3. Gerenciamento do Armazenamento\n3.1. Espaço de Endereçamento de Processos\n3.2. Esquemas de Gerenciamento de Memória\n3.3. Memória Virtual\n4. Gerenciamento do Sistema de Arquivos\n4.1. Interface do Sistema de Arquivos\n4.2. Implementação de Sistemas de Arquivos\n5. Gerenciamento do Sistema de E/S\n5.1. Sistema de E/S\n5.2. Estrutura de Armazenamento em Massa\n6. Sistemas Distribuídos\n6.1. Estrutura de Sistemas Distribuídos\n6.2. Sistema de Arquivos Distribuídos\n6.3. Coordenação Distribuída",
+  "bibliografiaBasica": "1. SILBERSCHATZ, A. Fundamentos de sistemas operacionais. Rio de Janeiro:\nLTC, 2010.\n2. TANENBAUM, A. S. Sistemas operacionais: projeto e implementação. Porto\nAlegre: Bookman, 2008.\n3. STALLINGS, W. Operating systems: internals and design principles. 6th. ed.\nUpper Saddle River: Prentice Hall, c2009.",
+  "bibliografiaComplementar": "1. OLIVEIRA, R. S. Sistemas operacionais. 4. ed Porto Alegre: Bookman, 2010.\n2. BACH, M. J. The design of the UNIX operating system. Englewood Cliffs:\nPrentice Hall, 1990.\n3. DEITEL, H. M. An introduction to operating systems. 2nd. ed. Reading:\nAddison-Wesley, 1990.\n4. HOLT, R. C. Structured concurrent programming with operating systems\napplications. Reading: Addison-Wesley, 1978.\n5. SINGHAL, M. Advanced concepts in operating systems: distributed, database\nand multiprocessor operating systems. New York: McGraw-Hill, 1994.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 29 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5116590_ficha_de_componente_curricular_gbc045.pdf",
+    "documento": "Ficha de componente curricular GBC045, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

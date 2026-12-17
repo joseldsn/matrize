@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC223",
+  "versao": "bcc-2023-1",
+  "nome": "Resolução de Problemas",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Integralização de todas as disciplinas até o terceiro (3º) período (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Introdução à Linguagens de Programação; Entrada e saída padrão; Tipos de dados\nelementares; Uso de estruturas de dados; Strings; Ordenação; Aritmética e Álgebra;\nCombinatória; Teoria de Números; Backtracking; Algoritmos em grafos; Programação\ndinâmica; Grids; Geometria e Geometria computacional.",
+  "objetivos": "Compreender os conceitos e técnicas envolvidos na resolução de problemas de\ncaracterística algorítmica, passíveis de implementação em computadores.",
+  "programa": "Introdução: A maratona de programação da ACM\nLinguagens de Programação: Java, C\\C++\n- Entrada e saída padrão;\n- Tipos de dados elementares;\n- Uso de estruturas de dados.\nStrings\n- Representação e manipulação de strings;\n- busca de padrões em strings.\nOrdenação\n- principais métodos de ordenação em memória e arquivo.\nAritmética e álgebra\n- inteiros e aritmética de alta precisão;\n- bases numéricas e conversão;\n- manipulação de números reais, frações e decimais;\n- polinômios;\n- logaritmos.\nCombinatória\n- técnicas de contagem;\n- relações de recorrência;\n- coeficientes binomiais;\n- sequências de contagem;\n- recursão;\n- indução.\nTeoria de Números\n- encontrar e contar primos;\n- divisibilidade;\n- mdc e mmc;\n- aritmética modular;\n- congruências.\nBacktracking\nGrafos\n- Percorrimento de Grafos;\n- Algoritmos em grafos.\nProgramação dinâmica\nGrids\nGeometria e Geometria computacional",
+  "bibliografiaBasica": "1. SKIENA, Steven S. Programming challenges: the programming contest training\nmanual. New York: Springer, 2003.\n2. MANBER, Udi. Introduction to algorithms: a creative approach. Reading:\nAddison-Wesley, 1989.\n3. CORMEN, Thomas H. et al. Algoritmos: teoria e prática. Rio de Janeiro: Elsevier,\n2012.",
+  "bibliografiaComplementar": "1. CORMEN, T. H. et al. Introduction to algorithms. 3rd ed. Cambridge: MIT Press,\n2009.\n2. KLEINBERG, Jon. Algorithm design. Boston: Addison-Wesley, 2006.\n3. SEDGEWICK, Robert. An introduction to the analysis of algorithms. Reading:\nAddison-Wesley, 1996.\n4. BAASE, Sara. Computer algorithms: introduction to design and analysis. 2nd ed.\nReading: Addison-Wesley, 1988.\n5. CORMEN, Thomas H. Desmistificando algoritmos. Rio de Janeiro: LTC, 2013. E-\nbook. Disponível em: https://www.sistemas.ufu.br/biblioteca-\ngateway/minhabiblioteca/9788595153929. Acesso em: 25 nov. 2022.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 30 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134804_ficha_de_componente_curricular_gbc223.pdf",
+    "documento": "Ficha de componente curricular GBC223, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

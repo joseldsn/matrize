@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI011",
+  "versao": "bsi-2016-1",
+  "nome": "Estrutura de Dados 2",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Básica",
+  "preRequisitosTexto": "Estrutura de Dados 1",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Princípios de Análise de Algoritmos : Análise Empírica, Análise Matemática, Análise Assintótica, Notação O, Recursão: Algoritmos recursivos, Programação Dinâmica, Ordenação, Grafos, Árvores, Busca: Texto, Linear, Binária, Árvore de busca binária (ABB), Balancemento de ABB, Hashing. Coleta de Lixo (garbage collection).",
+  "objetivos": "Gerais\nAplicar algoritmos e estrutura de dados adequados à solução eficiente de problemas.\nEspecíficos\nDiscutir o custo computacional de algoritmos.\nUtilizar adequadamente solução iterativa e recursiva.\nAplicar apropriadamente solução para problemas de busca.\nAplicar apropriadamente solução para problemas de ordenação.\nUtilizar árvores e grafos.\nConhecer as técnicas de coleta de lixo e hashing.",
+  "programa": "Introdução: Algoritmos, Tipo abstrato de dado.\nPrincípios de Análise de Algoritmos:\nAnálise Empírica; Análise Matemática; Análise Assintótica; Notação O.\nRecursão\nAlgoritmos recursivos; Programação Dinâmica.\nOrdenação\nSeleção; Inserção; Bolha; Shellsort; Mergesort; Quicksort.\nGrafos\nTerminlogia; Matriz de adjacência; Lista de adjacência; Caminho de Euler e de Hamilton; Busca em profundidade e em largura.\nÁrvores\nTipos de árvore; Árvore Binária.\nAlgoritmos de Busca\nBusca em texto\nLinear; binária.\nÁrvore de busca binária (ABB)\nBalancemento de ABB\nHashing\nColeta de Lixo (garbage collection)",
+  "bibliografiaBasica": "AHO, A.V & ULLMAN, J.D. & HOPCROFT, J.E. Data Structures and Algorithms. 3a edição, Editora Addison Wesley\nSEDGEWICK, R. Algorithms in C. 3a edição, Editora Addison-Wesley, 2008.\nCORMEN, Thomas H.; LEISERSON, Charles E.; RIVEST, Ronald L. et al. Algoritmos: teoria e prática. 2.ed. Editora Campus, 2002.",
+  "bibliografiaComplementar": "ZIVIANI, N. Projeto de Algoritmos. 2a edição, Editora Thomson\nTENENBAUM, A.M. & LANGSAM, Y. & AUGENSTEIN, M.J. Estrutura de Dados Usando C. Editora Pearson (Makron Books)\nSZWARCFITER, Jayme Luiz; MARKENZON, Lilian. Estrutura de dados e seus algoritmos. Editora LTC, 2004.\nKNUTH, Donald E. The art of computer programming v. 1: fundamental algorithm. 2. ed. Addison-Wesley, 1973.\nCELES, Waldemar; CERQUEIRA, Renato; RANGEL, José Lucas. Introdução a estruturas de dados. Editora Campus, 2004.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, p. 22); a ficha não tem esse campo.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi011-estrutura-dados-2.pdf",
+    "documento": "Ficha de disciplina GSI011 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

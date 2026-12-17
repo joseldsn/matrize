@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC041",
+  "versao": "bcc-2012-1",
+  "nome": "Estatística",
+  "unidadeOfertante": "FAMAT",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Básico",
+  "preRequisitosTexto": "Livre (PPC 2010-2, Tabela 1)",
+  "coRequisitosTexto": null,
+  "ementa": null,
+  "objetivos": null,
+  "programa": null,
+  "bibliografiaBasica": null,
+  "bibliografiaComplementar": null,
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": null,
+  "observacoesColeta": "Ficha SEI nº 4384892 (impressa em 15/05/2023) ligada na página do Currículo 2012-1: FAMAT, 60/00/60; o modelo SEI não tem pré-requisito, correquisito nem núcleo (núcleo Básico e pré-requisito da Tabela 1 do PPC 2010-2). Período 3 pela Resolução CONGRAD 41/2011 (art. 1º, I); a Tabela 1 do PPC 2010-2 a põe no 4º período. O quadro grade_2010-1.jpg a rotula GBC031 (código posicional do 2010-2); a página de fichas, o Ofício 24/2025 e a resolução sustentam GBC041.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gbc041.pdf",
+    "documento": "Ficha de disciplina GBC041, BCC Currículo 2012-1 (página oficial de fichas)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI544",
+  "versao": "bsi-mc",
+  "nome": "Bioinformática",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Introdução geral à genômica e à bioinformática modernas, cobrindo os vários projetos de\nsequenciamento, genômica comparativa e evolutiva, incluindo análise de dados de sequenciamento.\nMódulos teóricos e computacionais: os módulos básicos compreendem o estudo de genomas e biologia\ncomputacional genômica e pós-genômica, e mineração de bases de dados; módulos suplementares são\nadicionados em concordância com os avanços da área, e cobertos com a apresentação de uma pequena\nmonografia em um dos seguintes tópicos: evolução microbiana molecular; genes e doenças; biologia\nestrutural; mineração de bases de dados avançados; programação e algoritmos para bioinformática.",
+  "objetivos": "Possibilitar aos alunos conhecer as estratégias e algoritmos computacionais usados como suporte na\nteoria da evolução e biologia molecular.",
+  "programa": "1. Introdução à Biologia Molecular e a Teoria da Evolução\n1. Histórico\n2. Organização da vida e evolução\n3. Dogma central da biologia molecular\n4. Ferramentas da biologia molecular\n5. Definição de bioinformática\n2. Alinhamento de Pares de Sequência\n1. Introdução, tipos e significância de alinhamento de sequências\n2. Matriz DOT\n3. Algoritmos de programação dinâmica para alinhamento de pares de sequências\n4. Análise dos gaps\n5. Matrizes substituição\n6. Análise da significância de um alinhamento de sequências\n7. Aplicações\n3. Alinhamento Múltiplo de Sequências\n1. Introdução\n2. Métodos progressivos para o alinhamento múltiplo de sequências\n3. Métodos iterativos para o alinhamento múltiplo de sequências\n4. Predição da Estrutura Secundária de RNA\n1. Introdução\n2. Métodos baseados na energia-livre mínima\n5. Algoritmos Heurísticos para alinhamento rápido de sequências\n1. BLAST\n2. FASTA\n6. Predição de Genes\n1. Genomas de Micróbios vs. Genoma de eucariotos\n2. Predição de ORFs\n3. Predição de Promotores\n4. Uso de métodos de Aprendizado de Máquina\n7. Predição de estrutura de proteína\n1. Introdução à estrutura de proteínas\n2. Classificação de proteínas baseada nas estruturais\n3. Algoritmos para alinhamento de estruturas de proteínas\n8. Assembly e análise de genomas\n1. Algoritmos para assembly de sequências de DNA\n2. Introdução à genômica comparativa",
+  "bibliografiaBasica": "DEONIER, Richard C.; TAVARES, Simon; WATERMAN, Michael S. Computational genome analysis: an\nintroduction. New York: Springer, 2005.\nGIBAS, Cynthia; JAMBECK, Per. Desenvolvendo bioinformática. Rio de Janeiro: Campus, 2001.\nMOUNT, David W. Bioinformatics: sequence and genome analysis. 2. ed. Cold Spring Harbor: Cold Spring\nHarbor Laboratory Press, 2004.",
+  "bibliografiaComplementar": "FOGEL, Gary B.; CORNE, David W.; PAN, Yi. Computational intelligence in bioinformatics. New Jersey:\nWiley-IEEE, 2007. E-book. . Disponível em: https://ieeexplore.ieee.org/book/5361011. Acesso em: 23 jan.\n2023.\nHARTL, Daniel L.; JONES, Elizabeth W. Genetics: analysis of genes and genomes. 8. ed. Burlington: Jones\nand Bartlet Learning, 2012.\nKANEHISA, Minoru. Post-genome informatics. New York: Oxford University Press, 2000.\nLESK, Arthur M. Introdução a bioinformática. Porto Alegre: Artmed, 2008.\nPAN, Y.; WANG, J.; LI, M. Algorithmic and artificial intelligence methods for protein bioinformatics. E-\nebook. [s. l.]: IEEE Computer Society, 2014. ISBN 9781118345788. Disponível em:\nhttps://ieeexplore.ieee.org/book/6670808 .Acesso em: 23 jan. 2023.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. AVISO DE EXTRAÇÃO: Nome no PDF (\"Bioinformá ca\") difere da página de fichas (\"Bioinformática\"). Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi544-bioinformatica_0.pdf",
+    "documento": "Ficha de componente curricular GSI544 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

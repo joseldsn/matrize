@@ -1,0 +1,26 @@
+{
+  "codigo": "FAMAT39121",
+  "versao": "bcc-2023-1",
+  "nome": "Cálculo Diferencial e Integral I",
+  "unidadeOfertante": "FAMAT",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Funções reais de uma variável real; limites e continuidade; derivadas; integral\nindefinida.",
+  "objetivos": "Discutir a linguagem, conceitos e ideias relacionadas ao estudo de limite,\ncontinuidade, diferenciação e integração indefinida e definida de funções de uma\nvariável real, que são conhecimentos fundamentais no estudo das ciências básicas e\ntecnológicas.",
+  "programa": "Unidade I - Números Reais e Funções\n1.1 - Desigualdades e valor absoluto\n1.2 - Funções: paridade, composição, inversibilidade\n1.3 - Funções elementares (afins, modulares, quadráticas, potências, exponenciais,\nlogarítmicas e trigonométricas) e seus gráficos.\nUnidade II - Limites e Continuidade\n2.1 - Definição de limite e suas propriedades\n2.2 - Limites laterais\n2.3 - Limites no infinito\n2.4 - Limites infinitos\n2.5 - Teorema de confronto e limites fundamentais\n2.6 - Continuidade em um ponto e um intervalo\nUnidade III – Derivadas\n3.1 - Derivada: definição, significados geométrico e físico, derivabilidade e\ncontinuidade\n3.2 - Regras de derivação\n3.3 - Derivada da função composta (regra da cadeia) e da inversa de uma função\n3.4 - Derivadas de ordem superior\n3.5 - A diferencial de uma função\nUnidade IV - Aplicações da Derivada\n4.1 - Teoremas de Rolle e do valor médio\n4.2 - Funções crescentes e decrescentes\n4.3 - Máximos e mínimos relativos e absolutos\n4.4 - Testes das derivadas primeira e segunda para extremos relativos\n4.5 - Regra de L’Hôpital\n4.6 - Assı́ntotas horizontais e verticais\n4.7 - Concavidade e pontos de inflexão\n4.8 - Esboço de gráficos de funções\n4.9 - Problemas de otimização\nUnidade V - Integral Indefinida e Técnicas de Integração\n5.1 - Primitiva de uma função: definição e propriedades\n5.2 - Integrais imediatas\n5.3 - Integração por substituição\n5.4 - Integração por partes",
+  "bibliografiaBasica": "1. THOMAS, G. B. Cálculo. 10. ed. São Paulo: Addisson Wesley, 2003. v.1.\n2. STEWART, J. Cálculo. 6. ed. São Paulo: Cengage Learnming, 2009. v.1.\n3. MUNEM, M. ; FOULIS, D. J. Cálculo. Rio de Janeiro: Guanabara Koogan,1982. v.1",
+  "bibliografiaComplementar": "1. SWOKOWSKI, E. W. Cálculo com geometria analítica. 2. ed. São Paulo: Makron\nBooks, 1994. v.1.\n2. LEITHOLD, L.; O Cálculo com geometria analítica. 3. ed. São Paulo: Harbra,\n1990. v.1.\n3. GUIDORIZZI, H. L. Um curso de cálculo. Rio de Janeiro: LTC, 1987. v.1.\n4. BOULOS, P.; Cálculo diferencial e integral. São Paulo: Makron Books, 1999.\nv.1.\n5. GONÇALVES, M. B. ; FLEMMING, D. M. Cálculo A: funções, limite, derivação,\nintegração. 6. ed. rev. e ampl. São Paulo: Makron Books, 2007.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 28 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5110754_ficha_de_componente_curricular_famat39121.pdf",
+    "documento": "Ficha de componente curricular FAMAT39121, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM31806",
+  "versao": "bcc-2023-1",
+  "nome": "Projeto de Graduação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 0,
+  "chPratica": 60,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Metodologia Científica em Computação e Informática (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Elaboração de trabalho monográfico, sob a orientação de um professor, sobre\ntemática relevante à área de Ciência da Computação. A monografia será\ndenominada Trabalho de Conclusão do Curso.",
+  "objetivos": "Aplicar seus conhecimentos teórico-práticos, adquiridos ao longo do curso, em um\nprojeto de cunho teórico ou aplicado na área do curso ou correlata.",
+  "programa": "1. Introdução\nRegulamentos para elaboração da monografia – TCC.\n2. Execução da pesquisa\nPrimeira avaliação do cronograma, para verificar eventuais necessidades de\najustes\nContato inicial com o orientador do projeto\nAcompanhamento semanal das tarefas realizadas\n3. Conclusão do trabalho monográfico\nRevisão conceitual e gramatical de textos\nApresentação gráfica\nDetalhes finais\n4. Finalização da pesquisa e do relatório monográfico\nLinguagem acadêmica e regras da ABNT\nFormatação gráfica\n5. Conclusão\nCorreções e melhorias\nEntrega de cópia definitiva para arquivamento na biblioteca",
+  "bibliografiaBasica": "1. WAZLAWICK, Raul Sidnei. Metodologia de pesquisa para ciência da\ncomputação. Rio de Janeiro: Elsevier, c2009.\n2. ZOBEL, Justin. Writing for computer science. 2nd ed. London: Springer, c2005.\n3. POPPER, Karl Raimund. A lógica da pesquisa científica. 2. Ed. São Paulo:\nCultrix, c1972.",
+  "bibliografiaComplementar": "1. MARCONI, Marina de Andrade. Fundamentos de metodologia científica. 7. Ed.\nSão Paulo: Atlas, 2010.\n2. KÖCHE, José Carlos. Fundamentos de metodologia científica: teoria da\nciência e iniciação à pesquisa. 21. Ed. Petrópolis: Vozes, 2002.\n3. LAKATOS, Eva Maria. Fundamentos de metodologia científica. 4. Ed. ver. e\nampl. São Paulo: Atlas, 2001.\n4. CERVO, Amado Luiz; BERVIAN, Pedro Alcino; SILVA, Roberto da. Metodologia\ncientífica. 6. ed. São Paulo: Prentice Hall, c2007.\n5. BIANCHETTI, Lucídio; MACHADO, Ana Maria Netto (org.). A bússola do escrever:\ndesafios e estratégias na orientação de teses e dissertações. Florianópolis; São\nPaulo: Ed. da UFSC: Cortez, 2002.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 29 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5129324_ficha_de_componente_curricular_facom31806.pdf",
+    "documento": "Ficha de componente curricular FACOM31806, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

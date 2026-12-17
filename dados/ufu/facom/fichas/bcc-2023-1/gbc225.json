@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC225",
+  "versao": "bcc-2023-1",
+  "nome": "Tópicos de Informática na Educação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Integralização de todas as disciplinas até o terceiro (3º) período (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Abordagem de tópicos genéricos e/ou específicos sobre Informática na Educação,\nconforme aprovação do Colegiado de Curso.",
+  "objetivos": "Promover um estudo sobre os fundamentos da Informática na educação, discutir e\nanalisar recursos tecnológicos e softwares educativos. Realizar pesquisa sobre\nmetodologias e técnicas para avaliar e desenvolver sistemas aplicados à educação.",
+  "programa": "Os tópicos de interesse da disciplina incluem os itens a seguir (não restringindo-se\naos mesmos):\nAmbientes Interativos de Aprendizagem\nAprendizagem Colaborativa Apoiada por Computadores\nAspectos Sociais de Informática na Educação\nAvaliação de Software Educativo\nComputadores na Educação Especial: Fatores de Acessibilidade\nComunidades Virtuais de Aprendizagem\nEscolas e Laboratórios Virtuais\nInformática no Currículo Escolar\nJogos Educativos\nLinguagens e Ferramentas de Autoria\nPolíticas para Informática na Educação\nSoftware Livre e suas Aplicações na Escola\nQualidade de Interação em Software Educativo e Ambientes de Aprendizagem\nHipermídias Adaptativas Aplicadas à Educação\nSuporte Computacional à Aprendizagem Organizacional\nRealidade Virtual na Educação\nSimuladores e Jogos Educativos",
+  "bibliografiaBasica": "1. MUNHOZ, Antonio Siemsen. Informática aplicada à gestão da educação. São\nPaulo: Cengage Learning, 2016.\n2. BARRETO, Flavio Chame. Informática descomplicada para educação:\naplicações práticas para sala de aula. São Paulo: Erica, 2014.\n3. BORBA, Marcelo de Carvalho; PENTEADO, Miriam Godoy. Informática e\neducação matemática. 6. ed. São Paulo: Autêntica, 2019.",
+  "bibliografiaComplementar": "1. MENEZES, Eliana da Costa Pereira de. Informática e educação inclusiva:\ndiscutindo limites e possibilidades. Santa Maria: Ed. UFSM, 2006.\n2. TAJRA, Sanmya Feitosa. Informática na educação: o uso de tecnologias digitais\nna aplicação das metodologias ativas. 10. ed. São Paulo: Erica, 2018.\n3. SOUZA JÚNIOR, Arlindo José de (org.) et al. Informática na educação:\nelaboração de objetos de aprendizagem. Uberlândia: EDUFU, 2007.\n4. BRASIL. Ministério da Educação. Secretaria de Educação Especial. A educação\nespecial na perspectiva da inclusão escolar. Brasília, DF: Secretaria de\nEducação Especial do Ministério da Educação, 2010.\n5. SILVA FILHO, João Josué da. Computadores: super-heróis ou vilões?.\nFlorianópolis: UFSC, 2000.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 30 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134829_ficha_de_componente_curricular_gbc225.pdf",
+    "documento": "Ficha de componente curricular GBC225, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI007",
+  "versao": "bsi-2016-1",
+  "nome": "Matemática 1",
+  "unidadeOfertante": "FAMAT",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Básica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Funções reais; Limites e continuidade; Derivadas; Teoremas sobre funções deriváveis; Análise da variação das funções; Integral indefinida; Integral definida.",
+  "objetivos": "O principal objetivo desta disciplina é introduzir os conceitos de derivada e integral para funções reais e explorar suas inúmeras aplicações, como por exemplo, no esboço de gráficos e no cálculo de áreas, respectivamente. Preliminarmente introduziremos a noção de limite.\nO teorema de Weierstass e o teorema fundamental do cálculo são os principais resultados que estudaremos. Este primeiro garante que toda função contínua em um intervalo fechado e limitado assume um valor máximo absoluto e um valor mínimo absoluto. Uma das suas conseqüências é o teorema do valor médio. O segundo relaciona a integral à derivada e fornece um método eficiente de cálculo. Além desses teoremas produzirem eficazes ferramentas de cálculo eles também são importantes pilares teóricos.",
+  "programa": "PRELIMINARES\nNúmeros reais e suas propriedades\nMódulo, desigualdades\nFunção, domínio, imagem e gráfico\nInversão de funções e outras operações\nFunções trigonométricas e suas inversas\nLIMITES E DERIVAÇÃO\nLimites, continuidade e derivação\nRegras de derivação\nDerivadas trigonométricas\nReta tangente e aproximação linear\nA regra da cadeia e derivada da inversa\nFunções: exponencial e logarítmica\nO teorema do valor médio, crescimento e decrescimento\nPontos de inflexão e concavidade\nAssíntotas, esboço de gráficos\nWeierstrass, Cauchy e L´Hospital\nExtremos locais\nExtremos absolutos\nINTEGRAÇÃO\nIntegral indefinida, mudança de variável ou substituição\nIntegração por partes\nSomas de Riemann e integral definida\nO teorema fundamental do cálculo",
+  "bibliografiaBasica": "GUIDORIZZI, H. L. Um curso de Cálculo Rio de Janeiro: LTC, 1987, v.1\nLeithold, L.; Elementos de Cálculo com Geometria Analítica, Vol. I. México: Harper & Row Latino Americano, 1973.\nGONÇALVES, Mirian Buss. FLEMMING, Diva Marília. Cálculo A: funções, limite, derivação, integração. 6. ed. rev. e ampl. São Paulo: Makron Books, 2007.",
+  "bibliografiaComplementar": "Leithold, L.; Elementos de Cálculo com Geometria Analítica, Vol. II. México: Harper & Row Latino Americano, 1973.\nSWOKOWSKI, E. W. Cálculo com Geometria Analítica São Paulo: McGraw-Hill, 1983, v.1\nMUNEN, M., FOULIS, D. J. Cálculo Rio de Janeiro: Ed. Guanabara, 1982, v.1\nKREYSIG, E. Matemática superior. Rio de Janeiro: LTC, 1979. v.1\nDEMIDOVITH, B. Problemas e exercícios de análise matemática. Moscou: Mir, 1975. 488p\nBOULOS, P.; Cálculo Diferencial e Integral; Vol. I. Makron Books, 1999.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, p. 22); a ficha não tem esse campo. A ementa do Anexo 1 do PPC 2016-1 (p. 59) tem outra redação; adotada a da ficha.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi007-matematica-1.pdf",
+    "documento": "Ficha de disciplina GSI007 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

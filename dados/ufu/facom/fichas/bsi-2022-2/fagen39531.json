@@ -1,0 +1,26 @@
+{
+  "codigo": "FAGEN39531",
+  "versao": "bsi-2022-2",
+  "nome": "Gestão Empresarial",
+  "unidadeOfertante": "FAGEN",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Organização, conceitos e objetivos. Tipos de gerência e os papéis gerenciais. Funções administrativas.\nAnálise da organização: estrutura, alocação de recursos, ciclo de vida. Tomada de decisão. Conceitos de\nestratégia empresarial e competitividade, e a análise do ambiente organizacional.",
+  "objetivos": "Objetivo geral: Ao final da disciplina, o aluno deverá ser capaz de compreender os fundamentos da\nadministração, da análise organizacional e de estratégia para sua aplicação na gestão eficaz de todos os\nrecursos de informação.\nObjetivos específicos:\na) reconhecer a informação como insumo essencial e estratégico para as organizações;\nb) ter visão global e contextuai do ambiente organizacional para considerar as informações como insumo\nrelevante para a tomada de decisão nos negócios;\nc) conhecer o papel do gestor da informação no contexto da sociedade da informação;\nd) compreender a relação entre estrutura, alocação e ciclo de vida da organização;\ne) conhecer as diferentes abordagens para o processo de tomada de decisão;\nf) saber aplicar os fundamentos e instrumentos do planejamento estratégico na gestão da informação.",
+  "programa": "1. Organização, conceitos e objetivos\n1.1. Administração e organizações (conceitos, funções, finalidade e importância)\n1.2. Organizações — características e tipos\n1.3. Tendências contemporâneas e os desafios das organizações\n2. Tipos de gerência e os papéis gerenciais\n2.1. Níveis gerenciais\n2.2. Os papeis gerenciais — informacionais, interpessoais e decisoriais\n2.3. Papel do gestor da informação no contexto da sociedade da informação\n3. Funções administrativas\n3.1. As funções do administrador: planejar, organizar, dirigir e controlar\n3.2. 0 processo administrativo e os princípios de gestão\n4. Análise da organização: estrutura, alocação de recursos, ciclo de vida\n4.1. Áreas funcionais da organização\n4.2. O papel da informação na alocação de recursos entre as áreas\n4.3. Análise do ciclo de vida da organização e as implicações para alocação de recursos\n5. Tomada de decisão\n5.1. Fundamentos do processo decisório\n5.2. Tipos de tomada de decisão: racionalidade limitada, incrementalismo\n5.3. Etapas do processo decisório\n5.4. A tomada de decisão e o modelo de gestão participativa\n5.5. A tomada de decisão e as organizações que aprendem\n5.6. Tendências e novas ferramentas de tomada de decisão\n6. Conceitos de estratégia empresarial e competitividade, e a análise do ambiente organizacional\n6.1. Administração Estratégica e Planejamento Estratégico\n6.2. Análise estratégica do ambiente organizacional\n6.3. Análise de competitividade\n6.4. Formulação da estratégia\n6.5. Implementação e controle estratégico\n6.6. Tendências contemporâneas de planejamento e estratégia.",
+  "bibliografiaBasica": "BARNEY, J. B.; HESTERLY, W. S. Administração estratégica e vantagem competitiva. São Paulo: Prentice\nHall, 2008.\nHITT, M. A.; IRELAND, R. D.; HOSKISSON, R. E. Administração estratégica: competitividade e globalização.\n2. ed. São Paulo: Cengage Learning, 2008.\nSOBRAL, F.; PECI, A. Administração: teoria e prática no contexto brasileiro. São Paulo: Prentice Hall, 2008.",
+  "bibliografiaComplementar": "Livros:\nALMEIDA, M. I. R. de. Manual de planejamento estratégico: desenvolvimento de um plano estratégico\ncom a utilização de planilhas Excel. 3. ed. São Paulo: Atlas, 2010.\nBULGACOV, S. et al. Administração estratégica: teoria e prática. São Paulo: Atlas, 2007.\nHARRISON, J. S. Administração estratégica de recursos e relacionamentos. Porto Alegre: Bookman, 2005.\nKWASNICKA, E. L. Introdução à administração. 6. ed. São Paulo: Atlas, 2004.\nMINTZBERG, H. Managing: desvendando o dia a dia da gestão. Porto Alegre: Bookman, 2010.\nPeriódicos:\nCARTA CAPITAL: política, economia e cultura. São Paulo: Confiança.\nÉPOCA NEGÓCIOS. Rio de Janeiro: Globo, 2007-\nEXAME. São Paulo: Abril.\nREVISTA DE ADMINISTRAÇÃO DE EMPRESAS. Rio de Janeiro: Ed. da FGV.\nJornais:\nDiário de Uberlândia.\nEstado de Minas.\nFolha de São Paulo.\nValor Econômico.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/fagen39531-gestao_empresarial.pdf",
+    "documento": "Ficha de componente curricular FAGEN39531 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM32603",
+  "versao": "bsi-2022-2",
+  "nome": "Desenvolvimento Web I",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Aspectos históricos da Internet e da Web. Aspectos teóricos fundamentais sobre sistemas Web.\nIntrodução às principais tecnologias de desenvolvimento Web. Arquiteturas de sistemas Web.\nDesenvolvimento de interfaces gráficas para a Web. Design Responsivo. Modelo de objeto de documento\n(DOM). Manipulação da árvore DOM.. Linguagens e ferramentas para aprimoramento de interfaces\ngráficas para a Web. Desenvolvimento de aplicações dinâmicas para a Web. Aspectos de segurança em\naplicações Web. Comunicação com banco de dados em aplicações Web.",
+  "objetivos": "Geral\nDesenvolver aplicações voltadas para a Internet/Intranet, disponibilizadas através de um browser, com foco\nno desenvolvimento do front-end e na programação direta do back-end, incluindo banco de dados.\nEspecíficos\nDiscutir o funcionamento de sistemas Web e os protocolos envolvidos.\nDiscutir o paradigma da programação para a Web.\nDesenvolver interfaces gráficas para a Web.\nDesenvolver websites dinâmicos e interativos através da programação direta do back-end.\nUtilizar conceitos e tecnologias para acesso a banco de dados em sistemas Web.\nAplicar conceitos fundamentais de segurança no desenvolvimento de sistemas Web.",
+  "programa": "1. Introdução aos sistemas Web\na. Internet e comércio eletrônico: um resumo histórico;\nb. Fundamentos da Internet: conceitos básicos, protocolos e tecnologias;\nc. Sistemas estáticos x sistemas dinâmicos;\nd. Arquiteturas de sistemas Web.\n2. Desenvolvimento Web no lado cliente (client-side)\na. Criação de conteúdo para a Web (HTML);\nb. Elementos semânticos;\nc. Formulários;\nd. Estilização de páginas web (CSS);\ne. Modelo de objeto de documento (DOM);\nf. DOM, CSSOM, render tree e funcionamento no browser;\ng. Design responsivo, viewport e pixel ratio, conceito mobile first e media queries;\nh. Manipulação de páginas web no lado cliente com JavaScript: modelo de eventos, propagação e\nprocessamento de eventos; manipulação da árvore DOM (DOM API);\ni. Aspectos de segurança, cross-site scripting;\nj. Ferramentas e bibliotecas para o aprimoramento de páginas de Internet (ex.: Bootstrap);\n3. Desenvolvimento Web no lado servidor (server-side)\na. Servidor Web;\nb. Linguagem para programação no lado servidor;\nc. Páginas Web geradas dinamicamente;\nd. Processamento e validação de formulários;\ne. Login, autenticação, cookies e sessões;\nf. Formatos para intercâmbio de dados na Web (ex.: JSON);\ng. Introdução à comunicação assíncrona entre cliente e servidor;\nh. Procedimento de criação e ativação de um domínio ou subdomínio.\n4. Desenvolvimento Web com banco de dados\nConexão com servidor de banco de dados;\nManipulação de bancos de dados utilizando linguagem de programação server-side.\n5. Projeto de um sistema Web completo incluindo o desenvolvimento do front-end com recursos de\ninteratividade e a programação do back-end envolvendo bancos de dados",
+  "bibliografiaBasica": "FREEMAN, Elisabeth. Use a cabeça! : HTML com CSS e XHTML. 2. ed. Rio de Janeiro: Alta Books,\n2008. 580 p.\nDEITEL, Paul J. Ajax, Rich Internet applications e desenvolvimento Web para programadores. São\nPaulo: Prentice Hall, 2008. 747 p.\nSOARES, Walace. PHP 5: conceitos, programação e integração com banco de dados. 5. ed. São Paulo:\nÉrica, 2008. 524 p.",
+  "bibliografiaComplementar": "SILVA, Maurício Samy. Ajax com jQuery: requisições AJAX com a simplicidade de jQuery. São\nPaulo: Novatec, 2009. 327 p.\nBEIGHLEY, Lynn. Use a cabeça! : PHP & MySQL. Rio de Janeiro: Alta Books, 2013. 770 p.\nMEYER, Eric A. CSS: the definitive guide. 3. ed. Beijing; Sebastopol: O'Reilly, 2007. 518 p.\nSILVA, Maurício Samy. CSS3: desenvolva aplicações WEB profissionais com uso dos poderosos\nrecursos de estilização das CSS. São Paulo: Novatec, 2011. 494 p.\nGABARRO, Steven A. Web application design and implementation [ebook]: Apache 2, PHP5,\nMySQL, JavaScript, and Linux/Unix. Hoboken; Piscataway: John Wiley & Sons: IEEE Press, 2007.\n295 p.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32603-desenvolvimento_web_i.pdf",
+    "documento": "Ficha de componente curricular FACOM32603 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

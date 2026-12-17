@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI071",
+  "versao": "bsi-2022-2",
+  "nome": "Tópicos Especiais de Comércio Eletrônico",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Abordagem de tópicos genéricos e/ou específicos sobre comércio eletrônico, conforme aprovação do\nColegiado de Curso.",
+  "objetivos": "Esta disciplina tem por objetivo apresentar e discutir tópicos avançados em comércio eletrônico através\ndo estudo dos conceitos e características de negócios eletrônicos, tecnologias envolvidas, tendências e\ndesafios.",
+  "programa": "Os tópicos de interesse da disciplina incluem as duas unidades seguintes e seus itens, mas não se\nrestringem aos mesmos.\nUNIDADE 1 – Comércio eletrônico e a tecnologia de informação.\n1. Organização e tecnologia da informação.\n2. Modelos de negócios na era digital.\n3. Estrutura e aplicações de comércio eletrônico.\n4. Organização virtual.\n5. Marketing e mercado eletrônico.\n6. Implementação.\nUNIDADE 2 – Tópicos do comércio eletrônico: tecnologias, tendências e desafios.\n1. Segurança, privacidade e ética.\n2. Sistemas eletrônicos de pagamento.\n3. Logística\n4. Questões legais e tributárias.\n5. Redes.\n6. Internet\n7. Projeto eficiente de web sites.\n8. Bancos de dados e padrões para intercâmbio de dados.\n9. Usabilidade de dispositivos móveis (m-commerce)\n10. Desafios e novas tecnologias.",
+  "bibliografiaBasica": "BAYLES, D. L.; BHATIA, H. E-commerce logistics & fulfillment: delivering the goods. Upper Saddle River:\nPrentice-Hall, 2000.\nTURBAN, E.; KING, D. Comércio eletrônico: estratégia e gestão. São Paulo: Prentice-Hall, 2003.",
+  "bibliografiaComplementar": "ALBERTIN, A. L. Comércio eletrônico: modelo, aspectos e contribuições de sua aplicação. 5. ed. Atlas,\n2004.\nKHOSROW-POUR, M. Advanced topics in electronic commerce. Hershey: Idea Group Publishing, 2005.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi071-_topicos_especiais_de_comercio_eletronico.pdf",
+    "documento": "Ficha de componente curricular GSI071 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

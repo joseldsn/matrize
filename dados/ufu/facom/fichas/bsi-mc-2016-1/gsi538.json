@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI538",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Projeto e Desenvolvimento de Sistemas de Informação II",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Projeto e Desenvolvimento de Sistemas de Informação I (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Continuação da implementação do software especificado na disciplina Projeto e Desenvolvimento de\nSistemas de Informação 1. Problemas e práticas recomendadas no desenvolvimento de software; visão geral\ndo processo de desenvolvimento; planejamento e elaboração; análise e projeto; implementação; testes;\nsuporte ao desenvolvimento. Documentação, controle de versões e controle da distribuição das cópias do\nsoftware.",
+  "objetivos": "Identificar problemas do mundo real implementáveis computacionalmente, realizar a análise e projeto de\nsoluções em software, de forma padronizada e eficiente, para resolvê-los.",
+  "programa": "1. Implementação do software especificado na disciplina Projeto e Desenvolvimento de Sistemas de\nInformação 1;\n2. Implementação\n2.1. Visão geral do processo de implementação;\n2.2. Problemas e práticas recomendadas no desenvolvimento de software;\n2.3. Revisão de Orientação a Objetos;\n2.4. Visão geral de complexidade de algoritmos;\n2.5. Ferramentas RAD;\n2.6. Refatoração e Otimizações;\n3. Testes: criação do plano de testes;\n4. Controle de versão\n4.1. Visão geral de ferramentas de controle de versão;\n4.2. Projeto de controle de versão;\n5. Distribuição: criação de instaladores / pacotes;\n6. Documentação\n6.1. Ferramentas de documentação;\n6.2. Manuais (instalação/utilização);\n6.3. Documentos sobre os artefatos do sistema.",
+  "bibliografiaBasica": "HUNT, A.; THOMAS, D. O Programador Pragmático. Porto Alegre: Bookman, 2010.\nMARTIN, R. C.; MICAH MARTIN. Princípios, Padrões e Práticas Ágeis Em C#. São Paulo:\nBookman, 2011.\nMCCONNELL, S. Code Complete: um guia prático para a construção de software. 2. ed. [S.l.]:\nBookman, 2005.",
+  "bibliografiaComplementar": "BECK, K. TDD: Desenvolvimento Guiado por Testes. Porto Alegre: Bookman, 2010.\nDUVALL, P. M.; MATYAS, S.; GLOVER, A. Continuous Integration: improving software\nquality and reducing risk. Boston: Addison-Wesley Professional, 2007.\nEVANS, E. Domain-Driven Design: atacando as complexidades no coração do software. 2. ed.\n[S.l.]: Alta Books, 2011.\nFOWLER, M. Refatoração: aperfeiçoando o projeto de código existente. Porto Alegre: Bookman,\n2004.\nMARTIN, R. C. Código Limpo: habilidades práticas do agile software. [S.l.]: Alta Books, 2009.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Grafia conferida na imagem escaneada em 2026-10-20 e restaurada onde a coleta ou a camada de OCR a tinham mudado: forma de '[S. l.]' como na imagem, que a coleta tinha uniformizado: '[S.l.]' (3x). Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'agite' por 'agile'; ' Bookman 2005.' por ' Bookman, 2005.' (vírgula apagado no escaneamento, visível na imagem ampliada); 'software de forma padronizada' por 'software, de forma padronizada'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi538-projeto-e-desenvolvimento-de-sistemas-de-informacao-2.pdf",
+    "documento": "Ficha de componente curricular GSI538, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

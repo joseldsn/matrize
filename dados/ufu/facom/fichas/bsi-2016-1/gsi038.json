@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI038",
+  "versao": "bsi-2016-1",
+  "nome": "Projeto e Desenvolvimento de Sistemas de Informação 2",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "Projeto e Desenvolvimento de Sistemas de Informação 1",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Continuação da implementação do software especificado na disciplina Projeto e Desenvolvimento de Sistemas de Informação 1. Problemas e práticas recomendadas no desenvolvimento de software; visão geral do processo de desenvolvimento; planejamento e elaboração; análise e projeto; implementação; testes; suporte ao desenvolvimento. Documentação, controle de versões e controle da distribuição das cópias do software.",
+  "objetivos": "Identificar problemas do mundo real implementáveis computacionalmente, realizar a análise e projeto de soluções em software, de forma padronizada e eficiente, para resolvê-los.",
+  "programa": "1. Implementação do software especificado na disciplina Projeto e Desenvolvimento de Sistemas de Informação 1;\n2. Implementação\n2.1. Visão geral do processo de implementação;\n2.2. Problemas e práticas recomendadas no desenvolvimento de software;\n2.3. Revisão de Orientação a Objetos;\n2.4. Visão geral de complexidade de algoritmos;\n2.5. Ferramentas RAD;\n2.6. Refatoração e Otimizações;\n3. Testes: criação do plano de testes;\n4. Controle de versão\n4.1. Visão geral de ferramentas de controle de versão;\n4.2. Projeto de controle de versão;\n5. Distribuição: criação de instaladores / pacotes;\n6. Documentação\n6.1. Ferramentas de documentação;\n6.2. Manuais (instalação/utilização);\n6.3. Documentos sobre os artefatos do sistema.",
+  "bibliografiaBasica": "Blaha, Michael; RUMBAUGH, James. Modelagem e projetos baseados em objetos com UML 2. Elsevier: Campus. 2006\nMALDONADO, José Carlos; DELAMARO, Márcio; JINO, Mario. Introdução ao Teste de Software. Campus, 2007.\nGuedes, Gileanes, T.A. UML 2 – Uma abordagem prática. Novatec. 2009\nLOWE, DAVID e PRESSMAN, ROGER S. Engenharia Web; LTC, 2009.",
+  "bibliografiaComplementar": "Furlan, José Davi. Modelagem de Objetos através UML. Makron Books, 1998.\nLairman, Craig. Utilizando UML e Padrões. Ed. Bookman. ISBN : 85.730.7651-8\nOestereich, Bernd; Weilkiens, Tim. UML 2 Certification Guide. MORGAN KAUFMANN, 2006.\nPender, Tom, UML – A Bíblia. Elsevier: Campus. 2004.\nPressman, Roger S. Engenharia de Software. MCGRAW HILL BRASIL , 2006.\nSommerville, Ian. Engenharia de Software. Editora Pearson / Addison Wesley, 2003\nBooch, Grady; JACOBSON, Ivar e RUMBAUCH,James. UML: Guia do Usuário. Campus, 2006.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, p. 23); a ficha não tem esse campo.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi038-projeto-e-desenvolvimento-sistemas-informacao-2.pdf",
+    "documento": "Ficha de disciplina GSI038 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

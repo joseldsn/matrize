@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39010",
+  "versao": "bsi-mc",
+  "nome": "Tópicos Especiais em Projeto de Software",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "A ementa será definida pelo professor responsável pela disciplina no momento em que esta for ofertada.",
+  "objetivos": "Familiarizar o aluno com as principais técnicas de projeto e desenvolvimento de software. São\napresentadas estratégias de melhoria do processo de software, embasando a construção de software\nmais robusto e confiável.",
+  "programa": "O programa será definido pelo professor responsável por ministrar a disciplina no momento em que esta\nfor ofertada.",
+  "bibliografiaBasica": "EVANS, Eric. Domain-driven design: atacando as complexidades no coração do software. 2. ed. Rio de\nJaneiro: Alta Books, 2010.\nFREEMAN, Steve. Desenvolvimento de software orientado a objetos, guiado por testes. Rio de Janeiro:\nAlta Books, 2012.\nLARMAN, Craig. Utilizando UML e padrões: uma introdução à análise e ao projeto orientados a objetos e\nao desenvolvimento iterativo. Porto Alegre: Bookman, 2007.",
+  "bibliografiaComplementar": "BOOCH, Grady et al. Object-oriented analysis and design with applications. 3rd. ed. Upper Saddle River:\nAddison-Wesley, 2007.\nCOHN, Mike. Agile estimating and planning. Upper Saddle River: Prentice Hall Professional Technical\nReference, 2006.\nDUGGAN, D. Enterprise software architecture and design: entities, services, and resources. [s. l.]: Wiley,\n2012. E-book. Disponível em: https://search.ebscohost.com/login.aspx?\ndirect=true&db=cat08157a&AN=ieee.7043958&lang=pt-br&site=eds-live. Acesso em: 21 nov. 2022.\nDUVALL, Paul M.; MATYAS, Steve; GLOVER, Andrew. Continuous integration: improving software quality\nand reducing risk. Upper Saddle River: Addison-Wesley, 2007.\nFOWLER, Martin. Padrões de arquitetura de aplicações corporativas. Porto Alegre: Bookman, 2006. E-\nbook. Disponível em: https://www.sistemas.ufu.br/biblioteca-gateway/minhabiblioteca/9788577800643.\nAcesso em: 18 ago. 2022.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. AVISO DE EXTRAÇÃO: Nome no PDF (\"Tópicos Especiais em Projeto de So ware\") difere da página de fichas (\"Tópicos Especiais em Projeto de Software\"). Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39010-topicos-especiais-em-projeto-de-software.pdf",
+    "documento": "Ficha de componente curricular FACOM39010 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

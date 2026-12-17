@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI568",
+  "versao": "bsi-mc",
+  "nome": "Teoria da Computação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Recordação dos principais fundamentos de Autômatos e Linguagens. Computabilidade: A tese de Church-\nTuring, Decidibilidade, Redutibilidade. Complexidade: de tempo, de espaço. Intratabilidade.",
+  "objetivos": "Geral: Apresentar os fundamentos de Teoria da Computação relevantes para a Ciência da Computação.\nEspecíficos:\nConhecer sobre autômatos e Linguagens;\nConhecer sobre algoritmos da Teoria da Computação",
+  "programa": "1. Fundamentos:\n1. Revisão de Teoria das Linguagens: Autômatos e Gramáticas Livres do Contexto\n2. Propriedades booleanas das linguagens regulares\n3. Lema do bombeamento para linguagens regulares\n4. Gramáticas livres do contexto na forma normal de Chomsky\n5. Lema do bombeamento para linguagens livres do contexto\n2. Computabilidade:\n1. Máquinas de Turing\n2. Variantes de Máquinas de Turing\n3. A definição de Algoritmo\n4. A tese de Church-Turing\n3. Decidibilidade\n1. Linguagens decidíveis\n2. O problema da parada\n4. Redutibilidade\n1. Problemas indecidíveis da Teoria de Linguagens\n2. Um problema indecidível simples\n3. Redutibilidade por mapeamento\n4. O teorema da recursão\n5. Teoria da Complexidade:\n1. Complexidade de tempo\n1. A classe P\n2. A classe NP\n3. NP-completude\n4. Alguns problemas NP-completos\n2. Complexidade de espaço\n1. Definições básicas\n2. A classe PSPACE\n3. Intratabilidade\n4. Teoremas de hierarquia",
+  "bibliografiaBasica": "GAREY, Michael R.; JOHNSON, David S. Computers and intractability: a guide to the theory of NP-\ncompleteness. New York: H. Freeman, 1979.\nLEWIS, Harry R.; PAPADIMITRIOU, Christos H. Elements of the theory of computation. 2nd. ed. Upper\nSaddle River: Prentice Hall, 1998.\nSIPSER, Michael. Introdução à teoria da computação. São Paulo: Thomson Learning, 2007. E-book.\nDisponível\nem:\nhttps://www.sistemas.ufu.br/biblioteca-gateway/minhabiblioteca/9788522108862.\nAcesso em: 09 ago. 2022.",
+  "bibliografiaComplementar": "COHEN, Daniel I. A. Introduction to computer theory. 2nd. ed. New York: John Wiley & Sons, 1997.\nHAREL, David. Algorithmics: the spirit of computing. 2nd. ed. Reading: Addison-Wesley, 1992.\nKOZEN, Dexter C. Theory of computation. London: Springer, 2006.\nLEWIS, Harry R.; PAPADIMITRIOU, Christos H. Elements of the theory of computation. 2nd. ed. Upper\nSaddle River: Prentice Hall, 1998.\nSIPSER, Michael. Introduction to theory of computation. 2nd. ed. Boston: Thomson Course Technology,\n2006.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi568-teoria-da-computacao_0.pdf",
+    "documento": "Ficha de componente curricular GSI568 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

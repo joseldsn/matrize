@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39003",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Administração e Gerenciamento de Redes de Computadores",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Conceitos de administração e gestão de redes de computadores. Protocolos de gerenciamento.\nCaracterísticas dos equipamentos e serviços que compõe uma rede. Monitoramento de dados de\nqualidade. Resolução de problemas em infra estrutura de redes de computadores. Aplicações para\nadministração e gerenciamento de redes. Integração de redes heterogêneas. Análise de logs de\nserviços.",
+  "objetivos": "Abordar os princípios básicos da área de administração e gerenciamento de redes de computadores.\nAo final do curso, o aluno deve ser capaz de identificar, configurar e monitorar os principais\nequipamentos e serviços que compõe uma rede e reconhecer e tratar os principais dados de qualidade\ndisponíveis.",
+  "programa": "1 Conceitos básicos de administração e gestão de redes.\n2 Caracterização e configuração de equipamentos\n2.1 Hubs e Switches\n2.2 Roteadores e Bridges\n2.3 Cabeamento\n2.4 Pontos de acesso sem fio\n3 Protocolo de gerenciamento SNMP (Simple Network Management Protocol)\n3.1 Arquitetura SNMP\n3.2 MIB (Management Information Base)\n4 Serviços\n5.1 Servidores de Nomes de Domínio (DNS - Domain Name Server)\n5.2 Servidores de Autenticação\n5.3 Servidores WEB (HTTP - Hypertext Transfer Protocol)\n5.4 Servidores de Aplicação\n5.5 Servidores de Banco de Dados\n5 Redes heterogêneas e industriais\n5.1 SCADA (Sistemas de Supervisão e Aquisição de Dados)\n5.2 Integração de rede entre diferentes sistemas operacionais (Windows, Linux, Unix)\n6 Monitoramento\n6.1 Definição de dados de qualidade\n6.2 Tratamento dos dados de qualidade\n6.3 Análise e correlação de logs de serviços\n6.4 Metodologia de respostas aos problemas.\n6 Ferramentas e aplicações para administração e gestão de redes",
+  "bibliografiaBasica": "KUROSE, J. F.; ROSS, K.W. Redes de computadores e a internet. Rio de Janeiro:\nPearson, 2010.\nLIMONCELLI, T.; HOGAN, C.; CHALUP, S. The Practice of System and Network\nAdministration. 2. ed. [S. l.]: Addison Wesley Professional, 2007.\nSTALLINGS, W. SNMP, SNMPV2, SNMPV3, and RMON 1 and 2. 3. ed. [S. l.]:\nAddison Wesley Professional, 1999.",
+  "bibliografiaComplementar": "ALLEN, N. Network Maintenance and Troubleshooting Guide: Field Tested Solutions\nfor Everyday Problems. 2. ed. [S. l.]: Addison Wesley Professional, 2009.\nBEJTLICH, R. The Practice of Network Security Monitoring: Understanding Incident\nDetection and Response. [S. l.]: No Starch Press, 2013.\nCLAISE, B.; WOLTER, R. Network Management: Accounting and Performance\nStrategies. [S. l]: Cisco Press, 2012.\nKNAPP, E. D.; SAMANI, R. Applied Cyber Security and the Smart Grid:\nImplementing Security Controls into the Modern Power Infrastructure. [S. l.]:\nSyngress, 2013.\nSANDERS, C. Practical Packet Analysis: Using Wireshark to Solve Real-World Network\nProblems. 2. ed. [S. l.]: No Starch Press, 2011.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Grafia conferida na imagem escaneada em 2026-10-20 e restaurada onde a coleta ou a camada de OCR a tinham mudado: forma de '[S. l.]' como na imagem, que a coleta tinha uniformizado: '[S. l]' (1x). Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'heterogê neas' por 'heterogêneas'; 'ICNAPP' por 'KNAPP'; 'Management Infomation Base' por 'Management Information Base'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39003-administracao-e-gerenciamento-de-redes-de-computadores.pdf",
+    "documento": "Ficha de componente curricular FACOM39003, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

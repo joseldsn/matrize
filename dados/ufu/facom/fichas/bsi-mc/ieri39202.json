@@ -1,0 +1,26 @@
+{
+  "codigo": "IERI39202",
+  "versao": "bsi-mc",
+  "nome": "Fundamentos da Economia",
+  "unidadeOfertante": "IERI",
+  "chTeorica": 45,
+  "chPratica": 0,
+  "chTotal": 45,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Introdução aos problemas econômicos. Demanda, oferta e equilíbrio de mercado. Elasticidades. Teoria\nda Firma: Teoria da Produção e Teoria dos Custos. Estruturas de Mercado e formação de preços. Teoria e\npolítica macroeconômica. Variáveis macroeconômicas básicas (produto, renda, consumo, poupança,\ninvestimentos, etc.). Funções do Estado. Políticas macroeconômicas (política fiscal e de rendas,\nmonetária, cambial e comercial). Noções de crescimento e desenvolvimento econômico.",
+  "objetivos": "Geral: Oferecer aos alunos as condições básicas para entender o objeto de estudo da ciência econômica\nno que tange aos seus aspectos microeconômicos e macroeconômicos para que possa analisar o cenário\neconômico em que se insere a economia brasileira.\nEspecíficos:\nas características gerais do funcionamento dos mercados e a determinação da demanda, da oferta\ne do equilíbrio de mercado;\no funcionamento das firmas;\nas estruturas de mercado e os respectivos processos de formação de preço e de maximização de\nlucro;\nentender a determinação das variáveis macroeconômicas básicas;\nentender as metas das políticas macroeconômicas;\nconhecer as funções da moeda e o papel da intermediação;\nidentificar e analisar as causas do crescimento e desenvolvimento econômico.",
+  "programa": "1. Introdução à Economia\n1. A economia como ciência social;\n2. Conceito de economia;\n3. O problema fundamental da economia;\n4. Os fatores de produção;\n5. Os agentes econômicos;\n6. O sistema econômico.\n2. Microeconomia\n1. Fundamentos da análise de oferta e demanda;\n2. Curva de demanda, curva de oferta, ponto de equilíbrio, deslocamento das curvas e funções;\n3. Elasticidade de oferta e da demanda;\n4. Comportamento do consumidor;\n5. Preço de equilíbrio;\n6. Estruturas de mercado (concorrência perfeita e monopolista, monopólio e oligopólio);\n7. Teoria da produção;\n8. Teoria dos custos de produção.\n3. Macroeconomia\n1. Enfoque macroeconômico;\n2. Metas e instrumentos de política macroeconômica;\n3. Contabilidade Nacional;\n4. Políticas de Rendas;\n5. Política fiscal e funções do Estado;\n6. Política Monetária\n7. Economia internacional\n8. Crescimento e desenvolvimento econômico",
+  "bibliografiaBasica": "BLANCHARD, Olivier. Macroeconomia. 5 ed. São Paulo: Pearson Education, 2011.\nMANKIW, N. Gregory. Introdução à economia. 3 ed. São Paulo: Thomson Learning, 2014.\nVASCONCELOS, Marco A. S. Economia: micro e macro. 4 ed. São Paulo: Atlas, 2006.",
+  "bibliografiaComplementar": "KRUGMAN, Paul R; OBSTFELD, Maurice. Economia internacional: teoria e política. 6. ed. São Paulo:\nAddison-Wesley, 2005\nMOCHÓN, Francisco M. Princípios de economia. São Paulo: Pearson Prentice Hall, 2007.\nPASSOS, Carlos R. M.; NOGAMI, Otto. Princípios de economia. 5. ed. São Paulo: Pioneira, 2005.\nPINDYCK, R. S.; RUBINFELD, D. L. Microeconomia. 6. ed. São Paulo: Prentice Hall, 2006.\nVICECONTI, Paulo E. V.; NEVES, Silvério. Introdução à economia. 6. ed. São Paulo: Frase & Efeito, 2003.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/ieri39202-fundamentos-da-economia.pdf",
+    "documento": "Ficha de componente curricular IERI39202 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

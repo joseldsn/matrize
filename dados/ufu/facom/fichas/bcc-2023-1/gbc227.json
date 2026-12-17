@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC227",
+  "versao": "bcc-2023-1",
+  "nome": "Tópicos Especiais de Banco de Dados",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Integralização de todas as disciplinas até o terceiro (3º) período (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Banco de dados multimídia distribuídos; Banco de dados em dispositivos móveis;\nBanco de dados XML Nativo e linguagens de manipulação de dados em arquivos\nXML; Data Warehouse e OLAP.",
+  "objetivos": "Capacitar o aluno a resolver problemas em Banco de Dados de grande complexidade\nenvolvendo, por exemplo, banco de dados multimídia distribuído e outras\ntecnologias emergentes.",
+  "programa": "1. Banco de dados multimídia distribuídos\n1.1 Modelagem e projeto\n1.2 Problemas de armazenamento\n1.3 Consultas\n1.4 Problemas de Desempenho\n2. Banco de dados em dispositivos móveis\n2.1 Plataformas móveis\n2.2 Problemas de particionamento de redes móveis\n2.3 Modelos de transações\n2.4 Consultas\n2.5 Segurança\n3. Banco de dados XML Nativo\n3.1 Modelo de dados hierárquico\n3.2 Definição de esquemas\n3.3 Consultas\n4. Data Warehouse e OLAP\n4.1 OLAP: Modelo de Dados Multidimensional – Projeto de Banco de Dados\nMultidimensional\n4.2 Consultas de Agregação Multidimensionais: ROLLUP e CUBE\n4.3 Consultas de Janela – Consultas Top N – Agregação Online\n4.4 Data Warehouse: Criação e Manutenção de Data Warehouses\n4.5 Visões e Apoio à Decisão\n5. Tópicos emergentes em Banco de dados",
+  "bibliografiaBasica": "1. RAMAKRISHNAN, R.; GEHRKE, J. Sistemas de gerenciamento de banco de\ndados.. São Paulo: McGraw Hill, 2008.\n2. SILBERSCHATZ, A.; KORTH, H.; SUDARSCHAN, S. Sistema de banco de dados..\nRio de janeiro: Elsevier, 2006.\n3. ELMASRI, R.; NAVATHE, S. B. Fundamentals of database systems. 5th ed. New\nYork: Addison Wesley, 2006.",
+  "bibliografiaComplementar": "1. DATE, C. J. Introdução a sistemas de bancos de dados. Rio de Janeiro:\nCampus, 2004.\n2. GUIMARAES, C. C. Fundamentos de banco de dados: modelagem, projeto e\nlinguagem SQL. Campinas: Ed. da Unicamp, 2003.\n3. GARCIA-MOLINA, H.; ULLMAN, J. D.; WIDOM, J. Database system\nimplementation. Delhi-India: Pearson, 2006.\n4. RAHIMI, S.; HAUG, F. S. Distributed database management systems: a\npractical approach. Hoboken: John Wiley & Sons: IEEE Computer Society, c2010.\n5. VIDA, E. S. et al. Data warehouse. Porto Alegre: SAGAH, 2021. E-book.\nDisponível em: https://www.sistemas.ufu.br/biblioteca-\ngateway/minhabiblioteca/9786556901916. Acesso em: 22 ago. 2023.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 30 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134836_ficha_de_componente_curricular_gbc227.pdf",
+    "documento": "Ficha de componente curricular GBC227, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

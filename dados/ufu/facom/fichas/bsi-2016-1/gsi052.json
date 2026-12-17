@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI052",
+  "versao": "bsi-2016-1",
+  "nome": "Linguagens Comerciais",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Abordagem de tópicos sobre desenvolvimento e implementação de projeto de Software de aplicação comercial. A disciplina apresenta ementa variável, fazendo uma abordagem de tópicos genéricos e/ou específicos sobre desenvolvimento de aplicações utilizando linguagens de programação prevalentes (mainstream languages), conforme aprovação do Colegiado de Curso.",
+  "objetivos": "Fornecer ao estudante de Sistemas de Informação conhecimentos a respeito das principais linguagens comerciais e fornecer subsídio para que o aluno possa desenvolver aplicações nas principais linguagens disponíveis no mercado.",
+  "programa": "Programa a ser definido a partir da definição da ementa, ambos conforme aprovação do Colegiado de Curso.",
+  "bibliografiaBasica": "Livros e artigos a serem definidos a partir da definição da ementa e programa, conforme aprovação do Colegiado de Curso.",
+  "bibliografiaComplementar": null,
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, quadro de optativas sugeridas da Formação Tecnológica, pp. 23 e 24); a ficha não tem esse campo. A ficha traz uma lista única de bibliografia, sem divisão em básica e complementar; registrada em bibliografiaBasica. A ementa do Anexo 1 do PPC 2016-1 (p. 58) tem outra redação; adotada a da ficha.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi052-linguagens-comerciais.pdf",
+    "documento": "Ficha de disciplina GSI052 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

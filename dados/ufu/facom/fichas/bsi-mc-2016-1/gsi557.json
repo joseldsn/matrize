@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI557",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Modelagem de Processos de Negócio",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Processos de Negócios; Tipos de processos; Elementos do processo; Visões do negócio; Modelo dos\nObjetivos; Modelo dos Processos; Modelo dos Objetos; Modelo da Interação; Modelo de Eventos;\nModelo Organizacional; Modelagem de Processos; Situação atual (AS-IS) e Situação futura (TO-\nBE); Metodologia - Passo a passo para construção do modelo de processos de negócios; Aplicações\nde Modelos de Processos; Estudo de Caso Identificação de requisitos de sistemas de informação;\nAutomatização através de Sistemas de Workflow.",
+  "objetivos": "Dar ao estudante uma visão geral da representação e aplicação dos processos, possibilitando uma\ndiscussão em torno da ordem do fluxo, das etapas, da alocação de recursos e das interfaces entre\nprocessos.",
+  "programa": "1) Negócios e Processos\n• Processos de Negócios;\n• Tipos de processos;\n• Elementos do processo;\n2) Visões:\n• Visões de modelos de negócio;\n• Visão de negócio;\n• Visão de processo de negócio;\n• Visão de estrutura de negócio;\n• Visão comportamental de negócio\n3) Modelagem da arquitetura de negócio\n• Conceitos de negócio;\n• Modelo dos Objetivos;\n• Modelo dos Processos;\n• Modelo dos Objetos;\n• Modelo da Interação;\n• Modelo de Eventos; Modelo Organizacional;\n2) Modelagem de Processos\n• Modelagem de Processos;\n• Modelagem de regras de negócio - OCL e sua utilização na modelagem de processo de\nnegócio,8.2. Categorias de regras de negócio, Modelagem de Restrições;\n• Situação atual (AS-IS) e Situação futura (TO-BE);\n• Metodologia - Passo a passo para construção do modelo de processos de negócios;\n• Aplicações de Modelos de Processos;\n4) Integração com o desenvolvimento de software\n• Processo de desenvolvimento de software;\n• Arquitetura de software;\n• Arquitetura de negócio e arquitetura de software;\n5) Gestão de processos de negócio\n• Conceito BPM (Business Process Management);\n• Introdução a BPMN (Business Process Modeling Notation);\n6) Estudo de Caso\n• Estudo de Caso Identificação de requisitos de sistemas de informação;\n• Automatização através de Sistemas de Workflow.",
+  "bibliografiaBasica": "ALBUQUERQUE, A.; ROCHA, P. Sincronismo Organizacional: como alinhar a estratégia, os\nprocessos e as pessoas. São Paulo: Saraiva, 2007.\nBALDAM, R. et al. Gerenciamento de processos de negócio. São Paulo: Érica, 2008.\nPERK, M.; ERIKSSON, H. E. Business modeling with UML. [S. l.]: John Wiley & Sons, 2000.",
+  "bibliografiaComplementar": "CRUZ, T. Sistemas, métodos e processos: administrando organizações por meio de processos de\nnegócios. São Paulo: Atlas, 2003.\nPAIM, R. et al. Gestão de Processos: pensar, agir e aprender. Porto Alegre: Bookman, 2009.\nVALLE, R.; OLIVEIRA, B. S. Análise e modelagem de processos de negócio: foco na notação\nBPMN. São Paulo: Atlas, 2009.\nVILLARROEL, R. D. Modelagem de Processos. Palhoça: Unisul Virtual, 2010.\nWESKE, M. Business Process Management: concepts, languages, architetures. Berlin: Springer,\n2007.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'em tomo da' por 'em torno da'; 'Bookrnan' por 'Bookman'; 'estudante unia visão' por 'estudante uma visão'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi557-modelagem-de-processos-de-negocio.pdf",
+    "documento": "Ficha de componente curricular GSI557, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

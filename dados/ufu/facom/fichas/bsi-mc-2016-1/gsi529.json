@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI529",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Sistemas Distribuídos",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Redes de Computadores (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Introdução aos Sistemas Distribuídos; Modelos de Sistemas Distribuídos; Comunicação entre Processos\nDistribuídos; Consistência Global; Memória Compartilhada Distribuída; Sistemas de Arquivos Distribuídos;\nServiço de Nomes/Diretório; Transações Distribuídas.",
+  "objetivos": "Ao final da disciplina o estudante estará apto a:\nIdentificar as principais propriedades e modelos de sistemas distribuídos;\nCompreender os componentes essenciais para a construção de sistemas distribuídos;\nEntender os principais problemas e soluções inerentes aos sistemas distribuídos.",
+  "programa": "1. Introdução aos Sist. Distribuídos:\n1.1 Histórico\n1.2 Caracterização\n1.3 Exemplos\n2. Modelos de Sistemas Distribuídos\n2.1 Principais Arquiteturas, Serviços e Componentes\n2.2 Exemplos\n3. Comunicação entre Processos Distribuídos\n3.1 Mecanismos de IPC/RPC\n3.2 Representação e Transferência de Dados Externos (XDR, ASN.1)\n3.3 Comunicação em Grupo\n3.4 APIs e Frameworks\n4. Consistência Global\n4.1 Tempo, Relógio e Ordenação de Eventos\n4.2 Sincronização de Relógios (Físicos e Lógicos)\n4.3 Exclusão Mútua Distribuída\n4.4 Coordenação e Consenso\n4.5 Algoritmos de Eleição\n5. Memória Compartilhada Distribuída\n5.1 DSM vs. Mensagens\n5.2 Problemas e Soluções de Consistência\n6. Sistemas de Arquivos Distribuídos\n6.1 Conceitos\n6.2 Arquiteturas\n6.3 Implementações (ex. NFS, AFS, GFS).\n7. Serviço de Nomes/Diretórios\n7.1 Conceitos\n7.2 Arquiteturas\n7.3 Implementações (ex. DNS, X500, GNS)\n8. Transações Distribuídas\n8.1 Protocolos de COMMIT\n8.2 Controle de Concorrência\n8.3 Deadlocks\n8.4 Checkpoint & Recovery\n8.5 Transações c/ Replicação",
+  "bibliografiaBasica": "COULOURIS, G. et al. Distributed Systems: concepts and design. 5. ed. [S. l.]: Addison-Wesley,\n2011.\nTANENBAUM, A. S.; STEEN, M. V. Sistemas distribuídos: princípios e paradigmas. [S. l.]:\nPrentice Hall, 2007.\nTEL, G. Introduction to distributed algorithms. 2. ed. [S. l.]: Cambridge University Press, 2000.",
+  "bibliografiaComplementar": "ANDERSON, R. J. Security engineering: a guide to building dependable distributed systems. 2.\ned. [S. l.]: Wiley, 2008.\nBIRMAN, K. P. Reliable distributed systems: technologies, web Services, and applications. [S.\nl.]: Springer, 2010.\nGOETZ, B. et al. Java concorrente na prática. [S. l.]: Alta Books, 2008.\nHERLIHY, M.; SHAVIT, N. The art of multiprocessor programming. [S. l.]: Morgan\nKaufmann, 2008.\nLYNCH, N. A. Distributed algorithms. [S. l.]: Morgan Kaufmann, 1997.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Grafia conferida na imagem escaneada em 2026-10-20 e restaurada onde a coleta ou a camada de OCR a tinham mudado: forma de '[S. l.]' como na imagem, que a coleta tinha uniformizado: '[S.' e 'l.]' em linhas separadas (1x). Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'Transações Distribuídas' por 'Transações Distribuídas.'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi529-sistemas-distribuidos.pdf",
+    "documento": "Ficha de componente curricular GSI529, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39002",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Introdução à Robótica",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Tipos de robôs. Sensores e atuadores. Controle reativo e deliberativo. Introdução a projeto de robôs\nmóveis. Dinâmica de braços mecânicos. Dinâmica Ackerman para robôs móveis. Holonomicidade.\nIntrodução a robôs móveis autônomos. Tipos de mapas e seu uso na robótica móvel. Algoritmos de\nestimação para localização e navegação robótica. Procesamento de dados de sensoreamento\ncomplexos. Métodos probabilísticos aplicados à robótica. Visão Computacional aplicada à robótica.\nAlgoritmos de aprendizado de máquina e adaptação aplicados na robótica. Ferramentas para\nsimulação e controle de robôs móveis (ROS e Player:Stage).",
+  "objetivos": "O objetivo da disciplina é capacitar o aluno a compreender e aplicar conceitos de Robótica;\ncompreender as diversas definições de robótica e automação e conhecer e reconhecer diferentes tipos\nde robô; conhecer estado-da-arte da robótica e aplicações de robôs; compreender conceitos da\ninteração robô-ambiente; conhecer os tipos de sensores e atuadores e suas aplicações; compreender\nmodelos de dinâmica para robôs móveis autônomos; compreender e aplicar algoritmos de localização\ne navegação de robôs móveis autônomos; conhecer e utilizar ferramentas para controle, simulação e\nprogramação de robôs autônomos; compreender conceitos de inteligência artificial.",
+  "programa": "1. Introdução à Robótica\n1.1. Aplicações da robótica\n1.2. Tipos de robôs\n1.3. Interação entre robô e ambiente\n1.4. Sensores: lasers, câmeras de vídeo, GPS, odometria\n1.5. Atuadores\n2. Controle e dinâmica de robôs\n2.1. Braços mecânicos\n2.2. Dinâmica de robôs móveis: cinemática de Ackerman e holonomicidade\n2.3. Controle reativo, deliberativo e híbrido\nPercepção robótica e erro de sensores\n3. Robôs Móveis Autônomos\n3.1. Algoritmos probabilísticos para localização e navegação robótica\n3.2. Tipos de mapas e aplicações\n3.3. Mapeamento e técnicas de SLAM (Localização e Mapeamento Simultâneos)\n3.4. Processamento de dados complexos de sensores\n4. Projeto e programação de robôs móveis\n4.1. Programação de robôs com o ROS: Robotic Operating System\n4.2. Simulação e controle de robôs com a plataforma Player:Stage\n5. Tópicos especiais em robótica\n5.1. Visão Computacional aplicada à robótica\n5.2. Aprendizado de Máquinas aplicado à robótica\n5.3. Reconhecimento de padrões aplicado à robótica\n5.4. Algoritmos genéticos aplicados à robótica\n5.5. Sistemas multirrobóticos e swarming",
+  "bibliografiaBasica": "THRUN, S.; BURGARD, W.; FOX, D. Probabilistic Robotics. [S. l.]: MIT Press, 2005.\nDUDEK, G.; JENKIN, M. Computational Principles of Mobile Robotics. [S. l.]: MIT Press, 2000.\nSIEGWART, R.; NOURBAKHSH, I. R. Introduction to Autonomous Mobile Robots. [S. l.]: MIT Press,\n2004.",
+  "bibliografiaComplementar": "BOULOS, P. Cálculo Diferencial e Integral. [S. l.]: Makron Books, 1999. v. 1.\nDEMIDOVITH, B. Problemas e exercícios de análise matemática. Moscou: Mir, 1975.\nKREYSIG, E. Matemática superior. Rio de Janeiro: LTC, 1979. v. 1.\nLEITHOLD, L. Elementos de Cálculo com Geometria Analítica. México: Harper & Row Latino\nAmericano, 1973. v. 2.\nMUNEN, M.; FOULIS, D. J. Cálculo. Rio de Janeiro: Guanabara, 1982. v.1.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. O segundo bloco de bibliografia tem só o rótulo 'BIBLIOGRAFIA' (gravado como complementar, pela ordem) e lista livros de cálculo, como está na ficha. A página de fichas diz 'Introdução a Robótica' (sem crase); nome como na ficha e na resolução. Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'Principies' por 'Principles'; 'as d. versas' por 'as diversas'; 'Nur Press' por 'MIT Press'; 'probabilisticos' por 'probabilísticos'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39002-introducao-a-robotica.pdf",
+    "documento": "Ficha de componente curricular FACOM39002, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

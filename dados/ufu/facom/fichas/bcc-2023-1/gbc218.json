@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC218",
+  "versao": "bcc-2023-1",
+  "nome": "Programação Paralela e Distribuída",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Integralização de todas as disciplinas até o terceiro (3º) período (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Conceitos básicos de concorrência e paralelismo.\nConceitos de avaliação de desempenho.\nModelos de programação paralela.\nModelos de programação por troca de mensagens.\nModelos de programação com memória compartilhada.\nConceitos de Thread e Processos.\nAlgoritmos paralelos com memória compartilhada.\nProgramação utilizando bibliotecas OpenMP e Pthreads.\nFerramentas de avaliação e depuração de programas paralelos.",
+  "objetivos": "Introduzir conceitos de programação paralela, através do aprendizado de conceitos\nde paralelismo e de paradigmas de programação paralela. Apresentar bibliotecas de\nprogramação paralela auxiliam no contato com atividades práticas, possibilitando a\nutilização dos conceitos abordados em situações reais.",
+  "programa": "1. Conceitos Básicos\n1. Conceitos de Thread e Processos\n2. Concorrência e paralelismo\n2. Avaliação de desempenho\n1. Medidas de Desempenho (Speedup, eficiência,Lei de Amdahl)\n2. Escalabilidade\n3. Granularidade\n3. Modelos de programação paralela\n1. Modelos de programação por troca de mensagens\n1. Programação utilizando PVM\n2. Programação utilizando MPI\n3. Exemplos\n2. Modelos de programação com Memória Compartilhada\n1. Primitivas de Sincronização em memória compartilhada\n2. Algoritmos paralelos com memória compartilhada\n3. Programação utilizando bibliotecas OpenMP e Pthreads\n4. Ferramentas de avaliação e depuração de programas paralelos",
+  "bibliografiaBasica": "1. GEIST, A. et al. PVM - parallel virtual machine: a user´s guide and tutorial for\nnetwork parallel computing. Cambridge: MIT Press, c1994.\n2. PACHECO, P. S. Parallel programming with MPI. San Francisco: Morgan\nKaufmann Publishers, 1997.\n3. GROPP, W.; LUSK, E.; THAKUR, R. Using MPI-2: advanced features of the\nmessage-passing interface. Cambridge: The MIT Press, 1999.",
+  "bibliografiaComplementar": "1. CHANDRA, R. et al. Parallel programming in OpenMP. San Francisco: Morgan\nKaufmann, c2001.\n2. NICHOLS, D.; BUTLAR, J.; FARELL, P. Pthreads programming. Sebastopol:\nO`Reilly and Associates Inc., 1999.\n3. ANDREWS, Gregory R.; Foundations of multithreaded, parallel and\ndistributed programming. Reading: Addison-Wesley, c2000.\n4. BORDIN, Maycon V. et al. Processamento paralelo e distribuído. Porto Alegre:\nSAGAH, 2021. E-book. Disponível em: https://www.sistemas.ufu.br/biblioteca-\ngateway/minhabiblioteca/9786556901084. Acesso em: 10 jul. 2023.\n5. GARG, V. K. Concurrent and distributed computing in Java. New Jersey: IEEE\nPress, 2005. Disponível em: https://ieeexplore.ieee.org/book/5259924. Acesso em:\n10 jul. 2023.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 30 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134622_ficha_de_componente_curricular_gbc218.pdf",
+    "documento": "Ficha de componente curricular GBC218, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

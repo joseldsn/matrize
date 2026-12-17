@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI568",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Teoria da Computação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Recordação dos principais fundamentos de Autômatos e Linguagens. Computabilidade: A tese de Church-\nTuring, Decidibilidade, Redutibilidade. Complexidade: de tempo, de espaço. Intratabilidade.",
+  "objetivos": "Apresentar os fundamentos de Teoria da Computação relevantes para a Ciência da Computação.",
+  "programa": "Fundamentos:\n• Revisão de Teoria das Linguagens: Autômatos e Gramáticas Livres do Contexto. Propriedades\nbooleanas das linguagens regulares, lema do bombeamento para linguagens regulares, gramáticas livres\ndo contexto na forma normal de Chomsky, lema do bombeamento para linguagens livres do contexto.\nComputabilidade:\n• A tese de Church-Turing\n• Máquinas de Turing,\n• Variantes de Máquinas de Turing,\n• A definição de Algoritmo,\n• A tese de Church-Turing,\nDecidibilidade\n• Linguagens decidíveis,\n• O problema da parada,\nRedutibilidade\n• Problemas indecidiveis da Teoria de Linguagens,\n• Um problema indecidível simples,\n• Redutibilidade por mapeamento,\n• O teorema da recursão,\n• Decidibilidade de teorias lógicas,\nTeoria da Complexidade:\nComplexidade de tempo\n• A classe P,\n• A classe NP,\n• NP-completude,\n• Alguns problemas NP-completos,\nComplexidade de espaço\n• Definições básicas,\n• A classe PSPACE,\nIntratabilidade.\nTeoremas de hierarquia.",
+  "bibliografiaBasica": "GAREY, M. R.; JOHNSON, D. S. Computers and intractability: a guide to NP-completeness. New\nYork: H. Freeman, 1979.\nLEWIS, H. R.; PAPADIMITRIOU, C. H. Elements of the Theory of Computation. 2. ed. Englewood\nCliffs: Prentice Hall, 1997.\nSIPSER, M. Introdução à Teoria da Computação. 2. ed. São Paulo: Cengage Learning, 2007.",
+  "bibliografiaComplementar": "COHEN, D. I. Introduction to computer theory. 2. ed. New York: John Wiley, 1997.\nHAREL, D. Algorithmics: the spirit of computing. 2. ed. Reading, Massachusetts: Addison-Wesley, 1993.\nKOZEN, D. C. Theory of computation. New York: Springer Verlag, 2006.\nLEWIS, H. R.; PAPADIMITRIOU, C. H. Elementos de teoria da computação. 2. ed. São Paulo:\nBookman, 2000.\nSIPSER, M. Introduction to theory of computation. 2. ed. Boston: Thomson Course Technology, 2006.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'Linguagens decidiveis' por 'Linguagens decidíveis'; 'indecidivel' por 'indecidível'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi568-teoria-da-computacao.pdf",
+    "documento": "Ficha de componente curricular GSI568, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

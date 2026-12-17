@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39003",
+  "versao": "bsi-mc",
+  "nome": "Administração e Gerenciamento de Redes de Computadores",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Conceitos de administração e gestão de redes de computadores; caracterização e configuração de\nequipamentos; protocolo de gerenciamento SNMP; serviços; redes heterogêneas e industriais;\nmonitoramento; ferramentas e aplicações para administração e gestão de redes.",
+  "objetivos": "O objetivo geral é abordar os princípios básicos da área de administração e gerenciamento de redes de\ncomputadores. Ao final do curso, o aluno deve ser capaz de identificar, configurar e monitorar os\nprincipais equipamentos e serviços que compõe uma rede, reconhecer e tratar os principais dados de\nqualidade disponíveis.",
+  "programa": "1. Conceitos básicos de administração e gestão de redes.\n2. Caracterização e configuração de equipamentos\n1. Hubs e Switches\n2. Roteadores e Bridges\n3. Cabeamento\n4. Pontos de acesso sem fio\n3. Protocolo de gerenciamento SNMP (Simple Network Management Protocol)\n1. Arquitetura SNMP\n2. MIB (Management Infomation Base)\n4. Serviços\n1. Servidores de Nomes de Domínio (DNS - Domain Name Server)\n2. Servidores de Autenticação\n3. Servidores WEB (HTTP - Hypertext Transfer Protocol)\n4. Servidores de Aplicação\n5. Servidores de Banco de Dados\n5. Redes heterogêneas e industriais\n1. SCADA (Sistemas de Supervisão e Aquisição de Dados)\n2. Integração de rede entre diferentes sistemas operacionais (Windows, Linux, Unix)\n6. Monitoramento\n1. Definição de dados de qualidade\n2. Tratamento dos dados de qualidade\n3. Análise e correlação de logs de serviços\n4. Metodologia de respostas aos problemas.\n7. Ferramentas e aplicações para administração e gestão de redes",
+  "bibliografiaBasica": "KUROSE, James F.; ROSS, K.W. Redes de computadores e a internet: uma abordagem top-down. 6. ed.\nSão Paulo: Pearson Education do Brasil, 2013.\nLIMONCELLI, Thomas.; HOGAN, Christina.; CHALUP, Strata R. The practice of system and network\nadministration. 2nd. ed. Upper Saddle River: Addison-Wesley, 2007.\nSTALLINGS, William. SNMP, SNMPV2, SNMPV3, and RMON 1 and 2. 3nd. ed. Boston: Addison-Wesley,\n1999.",
+  "bibliografiaComplementar": "BEJTLICH, Richard. The practice of network security monitoring: understanding incident detection and\nresponse. San Francisco: No Starch Press, 2013.\nCLAISE, Benoit; WOLTER, R. Network management. Indianápolis: Cisco Press, 2013.\nKNAPP, Eric; SAMANI, Raj; LANGILL, Joel (ed.). Applied cyber security and the smart grid: implementing\nsecurity controls into the modern power infrastructure. Amsterdam: Elsevier, 2013\nLEINWAND, Allan. Network management: a practical perspective. 2nd.ed Reading: Addison-Wesley,\n1996.\nSANDERS, Chris. Practical packet analysis: using Wireshark to solve real-world network problems. 2nd.\ned. San Francisco: No Starch Press, 2011.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39003-administracao-e-gerenciamento-de-redes-de-computadores_0.pdf",
+    "documento": "Ficha de componente curricular FACOM39003 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

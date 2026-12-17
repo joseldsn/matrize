@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI581",
+  "versao": "bsi-mc",
+  "nome": "Tópicos Especiais em Algoritmos",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "A ementa será definida pelo professor responsável pela disciplina no momento em que esta for ofertada.",
+  "objetivos": "Apresentar e discutir tópicos relativos à projeto e análise de algoritmos.",
+  "programa": "O programa será definido pelo professor responsável por ministrar a disciplina no momento em que esta\nfor ofertada.",
+  "bibliografiaBasica": "ASCENCIO, Ana F. G.; ARAÚJO, Graziela S. de. Estruturas de dados: algoritmos, análise da complexidade e\nimplementações em Java e C/C++. São Paulo: Pearson, 2011.\nCORMEN, Thomas H. et al. Algoritmos: teoria e prática. 3. ed. Rio de Janeiro: Elsevier, 2012. E-book.\nDisponível em: https://www.sistemas.ufu.br/biblioteca-gateway/minhabiblioteca/9788595158092.\nAcesso em: 10 ago. 2022.\nGUIMARÃES, Ângelo M.; LAGES, Newton A. de C. Algoritmos e estruturas de dados. Rio de Janeiro: LTC,\n1985.",
+  "bibliografiaComplementar": "ASCENCIO, Ana F. G; CAMPOS, Edilene A. V. de. Fundamentos da programação de computadores:\nalgoritmos, Pascal, C/C++ (padrão ANSI) e Java. 3. ed. São Paulo: Pearson Education do Brasil, 2012.\nBARRY, Paul; GRIFFITHS, David. Use a cabeça!: programação. Rio de Janeiro: Alta Books, 2010.\nLOPES, Anita; GARCIA, Guto. Introdução à programação: 500 algoritmos resolvidos. Rio de Janeiro:\nCampus, 2002.\nSZWARCFITER, Jayme L.; MARKENZON, Lilian. Estruturas de dados e seus algoritmos. 3. ed. Rio de\nJaneiro: LTC, 2010. E-book. Disponível em: https://www.sistemas.ufu.br/biblioteca-\ngateway/minhabiblioteca/978-85-216-2995-5. Acesso em: 10 ago. 2022.\nWIRTH, Niklaus. Algoritmos e estruturas de dados. Rio de Janeiro: LTC, 1989.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi581-topicos-especiais-em-algoritmos_0.pdf",
+    "documento": "Ficha de componente curricular GSI581 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

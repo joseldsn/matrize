@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM32302",
+  "versao": "bsi-2022-2",
+  "nome": "Estrutura de Dados I",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Conceitos básicos de análise de algoritmos, tipos abstratos de dados, algoritmos de manipulação das\nseguintes estruturas de dados: listas, pilhas e filas, tanto na forma estática como na forma dinâmica de\nmanipulação da memória.",
+  "objetivos": "Ao final do curso o estudante deverá ser capaz de avaliar e discutir o custo computacional de algoritmos,\nbem como dominar conceitos e implementar soluções computacionais utilizando estruturas de dados\nbásicas da área de programação de computadores, tais como: listas, pilhas e filas, tanto de forma estática\ncomo de forma dinâmica. Espera-se ainda que o aluno conheça os principais algoritmos de ordenação\nexistentes e a forma como empregá-los na organização dos dados armazenados nas estruturas aqui\nestudadas bem como os custos computacionais envolvidos nesse processo.",
+  "programa": "1. Introdução: Tipos Abstratos de Dados e seu uso na implementação de algoritmos\n2. Princípios de Análise de Algoritmos:\n1. Análise empírica\n2. Análise matemática\n3. Análise Assintótica\n4. Noção O\n3. Listas Lineares (estáticas e dinâmicas)\n1. Conceitos introdutórios e organização lógica\n2. Listas simplesmente encadeadas\n3. Listas duplamente encadeadas\n4. Listas circulares\n4. Filas (estáticas e dinâmicas)\n1. Conceitos introdutórios\n2. Operações primitivas e seus respectivos custos computacionais\n3. Fila e prioridades\n4. Aplicações práticas do uso de Filas\n5. Pilhas (estáticas e dinâmicas)\n1. Conceitos introdutórios\n2. Operações primitivas e seus respectivos custos computacionais\n3. Aplicações práticas envolvendo o uso de Pilhas\n6. Ordenação de dados (para cada algoritmo, será estudado a forma como implementá-lo, bem como\na análise do custo computacional envolvido na sua execução):\n1. Ordenação de vetores\n2. Bubble Sort\n3. Insertion Sort\n4. Selection Sort\n5. Merge Sort\n6. Quick Sort\n7. Heap Sort",
+  "bibliografiaBasica": "CORMEN, T. H.; et al. Algoritmos: Teoria e Prática. Rio de Janeiro: Campus, 2012.\nGUIMARÃES, A. M. Algoritmos e estruturas de dados. Rio de Janeiro: LTC, 1985.\nTENENBAUM, A.M.; LANGSAM, Y.; AUGENSTEIN, M. J. Estrutura de Dados Usando C. São Paulo: Makron\nBooks, 1995.",
+  "bibliografiaComplementar": "AHO, A. V. Data structures and algorithms. Menlo Park: Addison-Wesley, 1983.\nBACKES, A. Estrutura de Dados Descomplicada - em Linguagem C. 1a ed. São Paulo: LTC, 2016.\nCELES, W.; CERQUEIRA, R.; RANGEL, J. L. Introdução a estruturas de dados. 2a ed. Rio de Janeiro :\nCampus, 2004.\nLOPES, A.; GARCIA, G. Introdução a programação: 500 algoritmos resolvidos. Rio de Janeiro: Campus,\n2002.\nSEBESTA, R. W. Conceitos de linguagens de programação. 9a ed. Porto Alegre: Bookman, 2011.\nSEDGEWICK, R.; WAYNE, K. Algorithms. 4th. ed. Upper Saddle River: Addison-Wesley 2011.\nSZWARCFITER, J. L.; MARKENZON, L. Estrutura de dados e seus algoritmos. 3a ed. Rio de Janeiro: LTC,\n2010.\nWIRTH, N. Algoritmos e estruturas de dados. Rio de Janeiro: LTC, 1989.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32302-estrutura_de_dados_i.pdf",
+    "documento": "Ficha de componente curricular FACOM32302 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

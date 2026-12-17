@@ -1,0 +1,701 @@
+{
+  "cursoOrigem": "bsi-udi",
+  "itens": [
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI002"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC014"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2016-1C.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2016-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2016-1C, equivalências de GSI002, Bloco 02 (p. 1, 2). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-2016-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI006"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC024"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2016-1C.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2016-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2016-1C, equivalências de GSI006, Bloco 01 (p. 3). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-2016-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI007"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC012"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2016-1C.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2016-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2016-1C, equivalências de GSI007, Bloco 02 (p. 4). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-2016-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI007"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FAMAT39121"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2016-1C.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2016-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2016-1C, equivalências de GSI007, Bloco 14 (p. 4). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-2016-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI008"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC026"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2016-1C.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2016-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2016-1C, equivalências de GSI008, Bloco 03 (p. 4). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-2016-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI008"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31202"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2016-1C.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2016-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2016-1C, equivalências de GSI008, Bloco 06 (p. 4). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-2016-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI011"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC034"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2016-1C.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2016-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2016-1C, equivalências de GSI011, Bloco 02 (p. 5). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-2016-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI011"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31303"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2016-1C.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2016-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2016-1C, equivalências de GSI011, Bloco 05 (p. 5). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-2016-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI012"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC022"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2016-1C.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2016-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2016-1C, equivalências de GSI012, Bloco 01 (p. 6). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-2016-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI012"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FAMAT39311"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2016-1C.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2016-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2016-1C, equivalências de GSI012, Bloco 04 (p. 6). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-2016-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI013"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC036"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2016-1C.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2016-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2016-1C, equivalências de GSI013, Bloco 03 (p. 6). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-2016-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI013"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31305"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2016-1C.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2016-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2016-1C, equivalências de GSI013, Bloco 04 (p. 6). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-2016-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI014"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC023"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2016-1C.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2016-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2016-1C, equivalências de GSI014, Bloco 02 (p. 7). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-2016-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI015"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC035"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2016-1C.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2016-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2016-1C, equivalências de GSI015, Bloco 04 (p. 7). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-2016-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI015"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31306"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2016-1C.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2016-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2016-1C, equivalências de GSI015, Bloco 08 (p. 7). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-2016-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI020"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC055"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2016-1C.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2016-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2016-1C, equivalências de GSI020, Bloco 02 (p. 9). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-2016-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI020"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31401"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2016-1C.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2016-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2016-1C, equivalências de GSI020, Bloco 04 (p. 9). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-2016-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI025"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC054"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2016-1C.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2016-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2016-1C, equivalências de GSI025, Bloco 01 (p. 9). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-2016-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI027"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31601"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2016-1C.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2016-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2016-1C, equivalências de GSI027, Bloco 03 (p. 10). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-2016-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI027"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC051"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2016-1C.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2016-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2016-1C, equivalências de GSI027, Bloco 05 (p. 10). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-2016-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI030"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC064"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2016-1C.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2016-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2016-1C, equivalências de GSI030, Bloco 02 (p. 11). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-2016-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI030"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31501"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2016-1C.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2016-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2016-1C, equivalências de GSI030, Bloco 06 (p. 11). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-2016-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI019"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC084"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2016-1C.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2016-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2016-1C, equivalências de GSI019, Bloco 01 (p. 13). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-2016-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI019"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2023-1",
+          "codigo": "FACOM31706"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2016-1C.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2016-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2016-1C, equivalências de GSI019, Bloco 04 (p. 13). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-2016-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI037"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC211"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2016-1C.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2016-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2016-1C, equivalências de GSI037, Bloco 01 (p. 16). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-2016-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI009"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC021"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2016-1C.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2016-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2016-1C, equivalências de GSI009, Bloco 01 (p. 17). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-2016-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI043"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC203"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2016-1C.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2016-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2016-1C, equivalências de GSI043, Bloco 01 (p. 23). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-2016-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI049"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC206"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2016-1C.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2016-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2016-1C, equivalências de GSI049, Bloco 01 (p. 25). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-2016-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI063"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC222"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2016-1C.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2016-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2016-1C, equivalências de GSI063, Bloco 01 (p. 30). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bsi-2016-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    }
+  ]
+}

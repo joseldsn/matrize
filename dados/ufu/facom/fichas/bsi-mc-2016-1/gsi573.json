@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI573",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Tópicos Especiais de Comércio Eletrônico",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Abordagem de tópicos genéricos e/ou específicos sobre Comércio Eletrônico, conforme aprovação do\nColegiado de Curso.",
+  "objetivos": "Esta disciplina tem por objetivo apresentar e discutir tópicos avançados em Comércio Eletrônico através do\nestudo dos conceitos e características de negócios eletrônicos, tecnologias envolvidas, tendências e desafios.",
+  "programa": "Os tópicos de interesse da disciplina incluem as duas unidades seguintes e seus itens, mas não se restringem\naos mesmos.\nUNIDADE 1 — O Comércio eletrônico e a tecnologia de informação.\n1. Organização e tecnologia da informação.\n2. Modelos de negócios na era digital.\n3. Estrutura e aplicações de comércio eletrônico.\n4. Organização Virtual.\n5. Marketing e Mercado Eletrônico.\n6. Implementação.\nUNIDADE 2 — Tópicos do Comércio eletrônico: tecnologias, tendências e desafios.\n1. Segurança, privacidade e ética.\n2. Sistemas eletrônicos de pagamento.\n3. Logística.\n4. Questões legais e tributárias.\n5. Redes.\n6. Internet.\n7. Projeto Eficiente de Web Sites.\n8. Bancos de dados e padrões para intercâmbio de dados.\n9. Usabilidade de dispositivos móveis (m-commerce)\nDesafios e novas tecnologias.",
+  "bibliografiaBasica": "BAYLES, D. L. E-Commerce Logistics & Fulfillment: delivering the goods. [SÁ]: Pearson Education,\n2000.\nTERRA, J.C.C; GORDON, C.. Portais corporativos: a revolução na gestão do conhecimento. São Paulo:\nNegócio, 2002.\nTURBAN, E.; KING, D. Comércio eletrônico: estratégia e gestão.[S.l]: Prentice-Hall, 2004.",
+  "bibliografiaComplementar": "AZEVEDO, L.C.S. Gestão do conhecimento em organizações públicas. Rio de Janeiro: Instituto Pereira\nPassos/Dir.de Informações Geográficas, 2002.\nALBERTIN, A. L. Comércio eletrônico: modelo, aspectos e contribuições de sua aplicação. 5. ed. São\nPaulo: Atlas, 2004.\nCOSTA, E. Global E-Commerce Strategies for Small Businesses. Cambridge: MIT Press, 2001.\nKHOSROWPOUR, M. Advanced topics in electronic commerce. [S. l]: Idea Group Publishing, 2005.\nSILVA, R.V.; Neves, A. (Ed.). Gestão de empresas na era do conhecimento. Lisboa: Silabo, 2003.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. A página de fichas diz 'Tópicos Especiais em Comércio Eletrônico'; nome como na ficha e na resolução ('de'). Grafia conferida na imagem escaneada em 2026-10-20 e restaurada onde a coleta ou a camada de OCR a tinham mudado: forma de '[S. l.]' como na imagem, que a coleta tinha uniformizado: '[S.l]' (1x), '[S. l]' (1x). Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'Prentice-Hal I,' por 'Prentice-Hall,'; 'envolvidas tendências' por 'envolvidas, tendências' (vírgula apagado no escaneamento, visível na imagem ampliada).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi573-topicos-especiais-em-comercio-eletronico.pdf",
+    "documento": "Ficha de componente curricular GSI573, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

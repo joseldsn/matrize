@@ -1,0 +1,26 @@
+{
+  "codigo": "FAMAT33205",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Matemática para Ciência da Computação",
+  "unidadeOfertante": "FAMAT",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Indução e Recursão; Teoria de Conjuntos: conjuntos, cardinalidade, função, relação, ordem e reticulados; Teoria dos Números: MDC, Teste de primaridade, modularidade; Combinatória: permutação, combinação, recorrência; Comportamento Assintótico.",
+  "objetivos": "Apresentar conceitos básicos da Matemática Discreta que são relevantes para o aprendizado da Ciência da Computação e desenvolver capacidade de raciocínio formal rigoroso e habilidades analíticas.",
+  "programa": "1. Conjuntos\n1.1. Cardinalidade\n1.2. Operações entre Conjuntos\n1.3. Conjuntos enumeráveis e não-enumeráveis\n1.4. Conjuntos infinitos\n2. Funções\n2.1. Tipos de função\n2.2. Composição de funções\n3. Relações\n3.1. Representação, propriedades, partição\n3.2. Classes de equivalência\n3.3. Fechos, relação de ordem\n4. Demonstrações\n4.1. Visão geral das técnicas de demonstração\n4.2. Indução (fraca e forte)\n5. Recorrência\n5.1. Sequências\n5.2. Somatórios\n6. Teoria dos Números\n6.1. MDC\n6.2. Teste de primos\n6.3. Modularidade\n7. Contagem\n7.1. Arranjo\n7.2. Permutação\n7.3. Combinação\n8. Comportamento Assintótico",
+  "bibliografiaBasica": "GERSTING, J. L. Fundamentos matemáticos para a ciência da computação. 5. ed. São Paulo: LTC, 2004.\nGRAHAM, J.; KNUTH, D. E.; PATASHNIK, O. Matemática concreta: fundamentos para Ciência da Computação. 2. ed. São Paulo: LTC, 1995.\nROSEN, K. H. Matemática Discreta e suas Aplicações. 6. ed. São Paulo: McGraw Hill, 2008.",
+  "bibliografiaComplementar": "LIPSCHUTZ, S.; LIPSON, M. Schaum's outline of discrete mathematics. 3. ed. London: McGraw-Hill, 2007.\nM. NETO, A. C. Tópicos de matemática elementar: teoria dos números. Rio de Janeiro: SBM, 2000.\nMENEZES, P. B. Matemática discreta para Computação e Informática. 3. ed. Porto Alegre: Bookman, 2010.\nMORGADO, A. C. O. et al. Análise combinatória e probabilidade. 6. ed. Rio de Janeiro: SBM, 2004.\nSCHEINERMAN, E. R. Matemática Discreta: uma introdução. São Paulo: Thomson, 2006. v. 5",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "PDF só com imagem, sem camada de texto (ficha aprovada em 21/02/2020, publicada na seção Currículo 2016-1 da página oficial de fichas do BSI-MC). Todo o conteúdo foi transcrito por leitura visual em 2026-10-20; nome, unidade e CH iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015). Grafia conferida na imagem escaneada em 2026-10-20 e restaurada onde a coleta ou a camada de OCR a tinham mudado: ponto depois do número de cada subitem do programa (19x).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/famat33205_2020.pdf",
+    "documento": "Ficha de componente curricular FAMAT33205, BSI Monte Carmelo, currículo 2016-1 (PDF só com imagem; ficha aprovada em 21/02/2020)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

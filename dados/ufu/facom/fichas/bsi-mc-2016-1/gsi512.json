@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI512",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Estruturas de Dados II",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Estrutura de Dados I (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Princípios de Análise de Algoritmos : Análise Empírica, Análise Matemática, Análise Assintótica, Notação\nO, Recursão: Algoritmos recursivos, Programação Dinâmica, Grafos, Busca: Texto, Linear, Binária,\nHashing, Compressão de dados.",
+  "objetivos": "Gerais\nAplicar algoritmos e estrutura de dados adequados à solução eficiente de problemas.\nEspecíficos\nDiscutir o custo computacional de algoritmos.\nUtilizar adequadamente solução iterativa e recursiva.\nAplicar apropriadamente solução para problemas de busca.\nDiscutir e aplicar apropriadamente solução para compressão de dados.\nAplicar adequadamente grafos para solucionar problemas de conectividade.",
+  "programa": "1. Introdução\n1.1. Algoritmos\n1.2. Tipo abstrato de dado\n2. Princípios de Análise de Algoritmos:\n2.1. Análise Empírica\n2.2. Análise Matemática\n2.3. Análise Assintótica\n2.4. Notação O\n3. Recursão\n3.1. Algoritmos recursivos\n3.2. Programação Dinâmica\n4. Algoritmos de Busca\n4.1. Busca linear\n4.2. Busca binária\n4.3. Busca em texto\n4.4. Hashing\n5. Compressão de Dados\n5.1. Fila de prioridades: heap\n5.2. Algoritmo de Huffman\n6. Grafos\n6.1. Terminologia\n6.2. Matriz de adjacência\n6.3. Lista de adjacência\n6.4. Busca em profundidade e em largura\n6.5. Algoritmo de Dijkstra",
+  "bibliografiaBasica": "CELES, W. et al. Introdução a Estruturas de Dados. Rio de Janeiro: Campus, 2004.\nCORMEN, T.H. et al. Algoritmos: teoria e prática.2. ed. Rio de Janeiro: Campus, 2002.\nTENENBAUM, A. M. et al. Estrutura de Dados usando C. São Paulo: Pearson, 1995.",
+  "bibliografiaComplementar": "ASCENCIO, A. F. G.; ARAÚJO, G. S. Estruturas de Dados: algoritmos, análise de complexidade e\nimplementações em JAVA e C/C++. São Paulo: Pearson, 2011.\nKNUTH, D. The art of computer programming vol. 1: fundamental algorithms. 2. ed. [S.l.]: Addison-\nWesley, 1973.v. 1\nSEDGEWICK, R.. Algorithms in C.3. ed. Reading, Massachusetts: Addison-Wesley, 1990.\nSZWARCFITER, J. L.; MARKENZON, L. Estruturas de Dados e seus Algoritmos. Rio de Janeiro:\nEditora LTC, 2004.\nZIVIANI, N. Projeto de Algoritmos: com implementações em PASCAL e C. 3.ed. São Paulo: Cengage\nLearning, 2011.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Nome como na ficha ('Estruturas de Dados II'); a Resolução CONGRAD nº 07/2014 e o PPC 2016 dizem 'Estrutura de Dados II' e a página de fichas, 'Estrutura de Dados 2'. Grafia conferida na imagem escaneada em 2026-10-20 e restaurada onde a coleta ou a camada de OCR a tinham mudado: forma de '[S. l.]' como na imagem, que a coleta tinha uniformizado: '[S.l.]' (1x). Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'Leaming' por 'Learning'; '1973.v. SEDGEWICK' por '1973.v. 1 SEDGEWICK'; 'Algorithms ia C' por 'Algorithms in C'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi512-estruturas-de-dados-2.pdf",
+    "documento": "Ficha de componente curricular GSI512, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

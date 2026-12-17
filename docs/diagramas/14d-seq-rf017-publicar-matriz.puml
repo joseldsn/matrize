@@ -1,0 +1,40 @@
+@startuml
+skinparam dpi 220
+skinparam defaultFontName Arial
+skinparam defaultFontSize 12
+skinparam maxMessageSize 150
+skinparam monochrome true
+skinparam shadowing false
+skinparam actorStyle awesome
+hide footbox
+autonumber
+
+actor "Coordenação\nde curso" as C
+participant "Tela\nMatriz" as T
+participant "Ações de\nservidor" as A
+participant "Serviços\nda matriz" as S
+database "Banco de\ndados" as DB
+
+C -> T : salva a disciplina e\nos pré-requisitos
+T -> A : salvarDisciplinaAction()
+A -> S : salvarDisciplina()
+S -> DB : obterMatrizComPermissao()\ne findFirst, erroDaDivisao(),\nfindMany, detectarCiclo()
+alt sem vínculo, carga que não fecha, autodependência ou ciclo
+  A --> T : { erros } ou { erro }, como\n"[...] dependência circular\nentre [...]."
+else regras atendidas
+  S -> DB : $transaction: disciplina e\npré-requisitos; auditar()
+end
+C -> T : pede "Publicar"
+T -> A : prepararPublicacaoAction()
+A -> S : prepararPublicacao()
+S -> DB : lê a matriz, as outras\npublicadas e os\npré-requisitos;\ndetectarCiclo() e\nresumirPublicacao()
+T --> C : consequências e,\ncom ciclo, o aviso\n"Pré-requisitos\nem ciclo"
+C -> T : confirma\n"Publicar matriz"
+T -> A : publicarAction()
+A -> S : publicarMatriz()
+alt sem vínculo, já publicada, arquivada ou sem disciplina ativa
+  A --> T : { erro }, como "Matriz\njá está publicada."
+else rascunho com disciplina ativa
+  S -> DB : $executeRaw: copia\nperiodoVisual para\nperiodoRecomendado;\nupdate(PUBLICADA);\nauditar(); equivalências\ndo Currículo dos\nCursos reaplicadas
+end
+@enduml

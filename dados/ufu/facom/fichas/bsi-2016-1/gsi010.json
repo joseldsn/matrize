@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI010",
+  "versao": "bsi-2016-1",
+  "nome": "Programação Lógica",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Básica",
+  "preRequisitosTexto": "Lógica para Computação",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Resolução em Lógica Proposicional e Lógica de Predicados de Primeira Ordem, o Paradigma Declarativo, Fatos e Regras, Recursão, Controle, Estrutura e Operadores, Desenvolvimento de Aplicações.",
+  "objetivos": "Ter completa noção sobre as características estruturais, sintaxe e lógica da linguagem PROLOG, devendo ainda estar apto a desenvolver programas aplicativos.",
+  "programa": "1 – O que é Prolog\n- Cronologia\n- Linguagens Declarativas e Linguagens Imperativas\n- O que é programar em Prolog\n- Por quê Prolog?\n2 – Resolução em Lógica Proposicional\n- Linguagem\n- Resolução em Cláusulas de Horn\n3 – Descrição de Fatos e Relações\n- Fatos\n- Interrogação de Bases de Fatos\n- Regras\n- Versão Simplificada da Unificação\n4 – Sintaxe do Prolog\n- Termos\n- Avaliação de Expressóes Aritméticas\n- Estilo de Programação\n5 – A Recursividade\n- Recursividade\n- Grafos\n6 – Estrutura e Gestão de Controle\n- Estrutura de Controle\n- Predicados para Controle da Resolução\n- A negação em Programação Lógica",
+  "bibliografiaBasica": "LE, T. Van; Techniques of Prolog Programming with Implementation of Logical Negation and Quantified Goals; Wiley, 1992.\nSTERLING, L., SHAPIRO, E. The Art of PROLOG: Advanced Programming Techniques. 2.ed. MIT Press, 1994.\nBRATKO, L. Prolog Programming for Artificial Intelligence. Addsion-Wesley, 1986.",
+  "bibliografiaComplementar": "ARARIBÓIA, G. Inteligência Artificial- Um Curso Prático. Rio de Janeiro : LTC, 1988.\nCLOCKSIN, W. E. , MELLISH, C. S. Programming in PROLOG. 2.ed. Springer-Verlag, 1984.\nO’KEEF, The Craft of Prolog. 2.ed. MIT Press, 1994.\nFITTING, M.; First-order Logic and Automated Theorem Proving, Springer Verlag, 1990.\nCHANG, C., LEE, R., Symbolic Logic and Mechanical Theorem Proving, Academic Press, 1973.\nLLOYD, J.W., Foundations of Logic Programming, 2nd Edition. Springer-Verlag, 1987.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, p. 22); a ficha não tem esse campo. Notas de leitura: programa, item 6: um traço vertical atravessa o 'u' de 'Estrutura', que lembra 'p'; registrado 'Estrutura', leitura mais provável.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi010-programacao-logica.pdf",
+    "documento": "Ficha de disciplina GSI010 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

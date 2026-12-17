@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM31704",
+  "versao": "bcc-2023-1",
+  "nome": "Metodologia Científica em Computação e Informática",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 0,
+  "chTotal": 30,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Integralização de, no mínimo, 1800 horas (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Preparação de um projeto - Desenvolvimento do projeto- Planejamento da coleta de\ndados- Análise dos resultados. Avaliação de trabalhos científicos. Questões éticas\nem pesquisa. Divulgação de trabalhos científicos: técnicas de redação e de\napresentação oral.",
+  "objetivos": "Propor, conduzir, descrever e apresentar um trabalho de pesquisa científica, a partir\nde técnicas para guiá-lo nas diversas fases de um projeto: descrição da proposta,\nmétodo a ser utilizado no desenvolvimento da proposta, avaliação da proposta,\nanálise dos resultados, apresentação dos resultados em forma escrita e oral.",
+  "programa": "1. Estilos de pesquisa em Ciência da Computação.\n2. Diretrizes para pesquisa teórica, observacional, experimental.\n3. Formulação de hipóteses e técnicas de testes e validação.\n4. Técnicas de amostragem e coleta de dados.\n5. Preparação de um trabalho científico: escolha do tema, do problema, revisão\nbibliográfica, delimitação dos objetivos e metas a serem alcançados, descrição do\nmétodo.\n6. Ética: plágio, autoplágio, autoria, confidencialidade e conflitos de interesse.\n7. Avaliação de trabalhos de pesquisa científica.\n8. Técnicas de redação de artigos científicos.\n9. Técnicas de apresentação de artigos científicos",
+  "bibliografiaBasica": "1. WAZLAWICK, Raul Sidnei. Metodologia de pesquisa para ciência da\ncomputação. Rio de Janeiro: Elsevier, c2009.\n2. ZOBEL, Justin. Writing for computer science. 2nd ed. London: Springer, c2005.\n3. POPPER, Karl Raimund. A lógica da pesquisa científica. 2. ed. São Paulo:\nCultrix, c1972.",
+  "bibliografiaComplementar": "1. MARCONI, Marina de Andrade. Fundamentos de metodologia científica. 7. ed.\nSão Paulo: Atlas, 2010.\n2. KÖCHE, José Carlos. Fundamentos de metodologia científica: teoria da\nciência e iniciação à pesquisa. 21. ed. Petrópolis: Vozes, 2002.\n3. LAKATOS, Eva Maria. Fundamentos de metodologia científica. 4. ed. rev. e\nampl. São Paulo: Atlas, 2001.\n4. CERVO, Amado Luiz; BERVIAN, Pedro Alcino; SILVA, Roberto da. Metodologia\ncientífica. 6. ed. São Paulo: Prentice Hall, c2007.\n5. BIANCHETTI, Lucídio; MACHADO, Ana Maria Netto (org.). A bússola do escrever:\ndesafios e estratégias na orientação de teses e dissertações. Florianópolis: Ed. da\nUFSC, 2002.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 29 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5129051_ficha_de_componente_curricular_facom31704.pdf",
+    "documento": "Ficha de componente curricular FACOM31704, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI014",
+  "versao": "bsi-2016-1",
+  "nome": "Matemática para Ciência da Computação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Básica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Indução e Recursão; Teoria de Conjuntos: conjuntos, cardinalidade, função, relação, ordem e reticulados; Teoria dos Números: MDC, Teste de primaridade, modularidade; Combinatória: permutação, combinação, recorrência; Comportamento Assintótico.",
+  "objetivos": "Apresentar conceitos básicos da Matemática Discreta que são relevantes para o aprendizado da Ciência da Computação e desenvolver capacidade de raciocínio formal rigoroso e habilidades analíticas.",
+  "programa": "1. Conjuntos\n1.1. Cardinalidade;\n1.2. Operações entre Conjuntos;\n1.3. Conjuntos enumeráveis e não-enumeráveis;\n1.4. Conjuntos infinitos;\n2. Funções\n2.1. Tipos de função;\n2.2. Composição de funções;\n3. Relações\n3.1. Representação, propriedades, partição;\n3.2. Classes de equivalência;\n3.3. Fechos, relação de ordem;\n4. Demonstrações\n4.1. Visão geral das técnicas de demonstração;\n4.2. Indução (fraca e forte);\n5. Recorrência\n5.1. Sequências;\n5.2. Somatórios;\n6. Teoria dos Números\n6.1. MDC;\n6.2. Teste de primos;\n6.3. Modularidade;\n7. Contagem\n7.1. Arranjo;\n7.2. Permutação;\n7.3. Combinação;\n8. Comportamento Assintótico.",
+  "bibliografiaBasica": "GERSTING, J. L., Fundamentos Matemáticos para a Ciência da Computação, 5ª Ed., 616p., LTC Editora, São Paulo, 2004.\nROSEN, K. H., Matemática Discreta e suas Aplicações, 6ª Ed., 1008p., Editora McGraw Hill, São Paulo, 2008.\nGRAHAM, J., KNUTH, D. E., PATASHNIK, O.; Matemática Concreta: Fundamentos para Ciência da Computação, 2ª Ed., 492p., LTC Editora, São Paulo, 1995.",
+  "bibliografiaComplementar": "SCHEINERMAN, E. R., Matemática discreta: uma introdução, 1ª Ed., Ed. Thomson Learning, 532p., São Paulo, 2003.\nMENEZES, P. B., Matemática Discreta para Computação e Informática - Série UFRGS, Nº 16, 1ª Ed., 272p., Editora SAGRA LUZZATTO, Porto Alegre, 2004.\nLIPSCHUTZ, S. & LIPSON, M. - Teoria e problemas de Matemática Discreta. 2ª ed. Porto Alegre, Bookman, 2004.\nMORGADO, A.C.O.; CARVALHO, J.P.B. de; CARVALHO, P.C.P. & FERNANDEZ, P.; Análise Combinatória e Probabilidade. 6ª ed. Rio de Janeiro, SBM, 2004.\nSCHEINERMAN, E. R.; Matemática Discreta: uma introdução. São Paulo, Thomson Learning, 2006.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, p. 22); a ficha não tem esse campo.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi014-matematica-ciencia-computacao.pdf",
+    "documento": "Ficha de disciplina GSI014 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

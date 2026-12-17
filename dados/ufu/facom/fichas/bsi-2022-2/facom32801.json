@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM32801",
+  "versao": "bsi-2022-2",
+  "nome": "Estágio Curricular",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 0,
+  "chPratica": 180,
+  "chTotal": 180,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Ter 4 (quatro) períodos vencidos",
+  "coRequisitosTexto": null,
+  "ementa": "Elaborar e executar um plano de atividades a serem desenvolvidas durante o estágio. Redigir e\napresentar o relatório final de estágio.",
+  "objetivos": "- Oferecer ao aluno oportunidade de vivenciar situações práticas na área de tecnologia da informação e\ncomunicação;\n- Iniciar o aluno na atividade profissional, dando a oportunidade de apresentar-se com maior segurança\nao mercado de trabalho;\n- Possibilitar a articulação do conhecimento em seus aspectos teórico-práticos e promover a reflexã\nosobre o exercício profissional e seu papel social.",
+  "programa": "1. Definição das atividades a serem desenvolvidas durante o estágio com aprovação do coordenador e do\nsupervisor de estágio;\n2. Desenvolver as atividades práticas do Estágio, atentando para o cumprimento do plano de atividades\nde Estágio Curricular.",
+  "bibliografiaBasica": "AUDY, Jorge Luis Nicolas; DE ANDRADE, Gilberto Keller; CIDRAL, Alexandre. Fundamentos de sistemas de\ninformação. Bookman editora, 2009.\nMASIERO, P. C. Ética em computação. São Paulo: EDUSP, 2000.\nWAZLAWICK, Raul Sidnei. Metodologia de pesquisa para ciência da computação. Elsevier, 2009.",
+  "bibliografiaComplementar": "BARGER, R. N. Ética na computação: uma abordagem baseada em casos. Rio de Janeiro: LTC, 2011.\nBASTOS, Lília da Rocha et al. Manual para a elaboração de projetos e relatórios de pesquisa, teses,\ndissertações e monografias: anexos ilustrativos e glossário de termos técnicos. In: Manual para a\nelaboração de projetos e relatórios de pesquisa, teses, dissertações e monografias: anexos ilustrativos e\nglossário de termos técnicos. 1982. p. 117-117.\nCORMEN, Thomas H. et al. Algoritmos: teoria e prática. Editora Campus, v. 2, p. 296, 2002.\nGUEDES, Gilleanes TA. UML 2-Uma abordagem prática. Novatec Editora, 2018.\nVARGAS, Ricardo Viana. Gerenciamento de projetos. 2. Ed. Rio de Janeiro: Brasport, 2000.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Pré-requisito pelo PPC 2022 (Quadro 10, p. 28: \"Ter 4 (quatro) períodos vencidos\"; nota **** na p. 29: \"Para cursar o Estágio Curricular Obrigatório, o discente deverá ter cursado com aprovação todas as disciplinas até o quarto período do curso.\"); o relatório SIE registra Períodos Vencidos 4. Requisito sem aresta na grade. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32801-estagio_curricular.pdf",
+    "documento": "Ficha de componente curricular FACOM32801 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

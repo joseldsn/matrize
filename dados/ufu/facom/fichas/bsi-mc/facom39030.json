@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39030",
+  "versao": "bsi-mc",
+  "nome": "Processamento Digital de Imagens",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Fundamentos de Processamento Digital de Imagens. Noções de Percepção visual. Ajuste nos valores dos\npixels. Operações sobre uma vizinhança. Segmentação de imagens. Representação e descrição de\nimagem.",
+  "objetivos": "Geral: Ao final do curso o aluno conhecerá os conceitos básicos sobre o processamento digital de\nimagens e será capaz de implementar vários recursos para processamento e análise de imagens\nmonocromáticas e coloridas.\nEspecíficos:\nConhecer e implementar algoritmos de processamento de imagens digitais;\nProcessar imagens digitais visando a melhoria da interpretação;\nDesenvolver métodos para a automação da extração de informações.",
+  "programa": "1.Introdução\n1. O que é processamento digital de imagens e suas origens\n2. Algumas áreas de aplicação\n3. Etapas fundamentais no processamento digital de imagens\n4. Componentes de um sistema de processamento de imagens\n2.Fundamentos da imagem digital\n1. Elementos da percepção visual\n2. A luz e o espectro eletromagnético\n3. Sensores e aquisição da imagem digital\n4. Um modelo simples para a formação da imagem\n5. Amostragem e quantização da imagem\n6. Relacionamento básico entre pixels\n3.Ajuste nos valores dos pixels\n1. Otimização de contraste\n1. Histograma da imagem\n2. Introdução a modelos de cor\n1. RGB\n2. HSI/HSV/HLS\n3. Maximização de contraste em imagens monocromáticas e em imagens coloridas\n4. Correção de cor\n2. Correção de iluminação não uniforme\n3. Remoção do fundo da imagem\n4. Operações lógicas e aritméticas\n4 .Operações sobre uma vizinhança\n1. Operações lineares e o conceito de convolução\n1. Vizinhanças e máscaras\n2. Máscaras para realçar imagens\n3. Máscaras para suavizar imagens\n4. Máscaras para detectar arestas\n2. Operações não lineares\n3. Introdução à morfologia matemática\n5. Segmentação de imagens\n1. Limiarização\n2. Segmentação baseada em contorno\n3. Segmentação baseada em região\n6. Representação e descrição de imagens\n1. Representação\n1. Código de cadeia\n2. Aproximação poligonal\n3. Assinaturas\n4. Esqueletos\n2. Descritores de contorno\n3. Descritores de região",
+  "bibliografiaBasica": "AZEVEDO, Eduardo; CONCI, Aura; LETA, Fabiana R. Computação gráfica: teoria e prática. Rio de Janeiro:\nElsevier, 2008. v. 2.\nGONZALEZ, Rafael C.; WOODS, Richard E. Processamento digital de imagens. 3. ed. São Paulo: Addison-\nWesley, 2010.\nRUSS, John C. The image processing handbook. 6. ed. Boca Raton: CRC Press, 2011.",
+  "bibliografiaComplementar": "BURGER, Wilhelm; BURGE, Mark J. Digital image processing: an algorithmic introduction using Java. New\nYork: Springer, 2008.\nGONZALEZ, Rafael C.; WOODS, Richard E.; EDDINS, Steven L. Digital image processing using MATLAB.\n[S.l.]: Gatesmark Pub., 2009.\nKOPANS, Daniel B. Diagnóstico por imagem da mama. 3ed. Guanabara Koogan, 2008. E-book. Disponível\nem: https://www.sistemas.ufu.br/biblioteca-gateway/minhabiblioteca/978-85-277-2529-3. Acesso em: 8\nde novembro 2022.\nPEDRINI, Hélio; SCHWARTZ, William R. Análise de imagens digitais: princípios, algoritmos e aplicações.\nSão Paulo: Thomson Learning, 2008. E-book. Disponível em: https://www.sistemas.ufu.br/biblioteca-\ngateway/minhabiblioteca/9788522128365. Acesso em: 17 ago. 2022.\nSOLOMON, Chris; BRECKON, Toby. Fundamentals of digital image processing: a practical approach with\nexamples in Matlab. Hoboken: John Wiley & Sons, 2011.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. AVISO DE EXTRAÇÃO: Nome no PDF (\"Processamento Digital de Imagens\") difere da página de fichas (\"Processamento Digiral de Imagens\"). Nome corrigido em 2026-10-20 para o da ficha e do PPC (antes 'Processamento Digiral de Imagens', erro de digitação). Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39030-processamento-digital-de-imagens.pdf",
+    "documento": "Ficha de componente curricular FACOM39030 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

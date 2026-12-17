@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39012",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Tópicos Especiais em Computação II: Resolução de Problemas Algorítmicos",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Noções de Lógica. Introdução a Algoritmos. Conceitos Básicos. Formas de Escrita de\nAlgoritmos.Resolução de problemas utilizando algoritmos e raciocínio lógico. Tipos de Dados.\nVariáveis e Constantes. Expressões e Operadores. Estruturas de Controle: Estruturas Básicas,\nEstruturas Condicionais e Estruturas de Repetição. Estruturas Básicas de Dados: Vetores e\nMatrizes. SubRotinas. Algoritmos Recursivos. Resolução de Problemas.",
+  "objetivos": "Ao final do curso o aluno será capaz de desenvolver algoritmos para a solução de problemas que\npoderão ser aplicados em qualquer linguagem de programação, respeitando as diferenças estruturais\nde cada paradigma. Na disciplina os algoritmos obtidos serão aplicados no desenvolvimento de\nprogramas em linguagens procedimentais, empregando adequadamente os recursos oferecidos por\nestas linguagens.",
+  "programa": "1 — Algoritmos\n• Definição\n• Tipos de Escrita (Narrativa, Fluxograma, Pseudo-código)\n2 - Linguagens Procedimentais\nItens Fundamentais:\n- Tipos de dados\n- Variáveis\nEntrada e Saída de Dados\nOperadores\nEstruturas de Controle\nEstruturas de Dados:\n- Variáveis Compostas Homogêneas\n- Variáveis Compostas Heterogêneas\nModulação de Programas:\n- Declaração e Manipulação de Módulos (sub-programas)\n- Escopo de Variáveis\n- Passagem de Parâmetros\nAlocação Dinâmica de Memória e Ponteiros\n3 — Resolução de Problemas\nDesenvolvimento de Programas através da implementação de:\n- Algoritmos Numéricos e Não Numéricos\n- Algoritmos Iterativos e Recursivos\n- Algoritmos que Manipulam Dados representados sob a forma de Tabelas:\n- Armazenamento das Tabelas\n- Busca nas Tabelas\n- Atualização das Tabelas",
+  "bibliografiaBasica": "ASCENCIO, A. F. G.; CAMPOS, E. A. V. Fundamentos da Programação de Computadores. 2. ed. [St]:\nPearson Prentice Hall. 2007.\nBARRY, P.; GRIFFITHS, D. Use a Cabeça! Programação. [S.l.]: Alta Books, 2010.\nSCHILDT, H. C Completo e Total. 3. ed. [S.l.]: Pearson Education do Brasil. 1997.",
+  "bibliografiaComplementar": "CORMEN, T. H. et. al. Algoritmos: Teoria e Prática. [S. l.]: Campus, 2002.\nLOPES, A.; GARCIA, G. Introdução a Programação. [S. l.]: Campus, 2002.\nSKIENA, S.S., REVILLA, M.A. Programming Challenges: the programming contest training manual. [S. l.]:\nSpringer, 2002.\nWIRTH, N. Algoritmos e Estruturas de Dados. [S. l.]: PHB. 1989.\nZIVIANI, N. Projeto de Algoritmos. [S. l.]: Nova Fronteira, 2004.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Grafia conferida na imagem escaneada em 2026-10-20 e restaurada onde a coleta ou a camada de OCR a tinham mudado: forma de '[S. l.]' como na imagem, que a coleta tinha uniformizado: '[S.l.]' (2x). Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'Homogê neas' por 'Homogêneas'; 'Heterogê neas' por 'Heterogêneas'; 'Nã o' por 'Não'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39012_-_topicos-especiais-em-computacao-2_resolucao-de-problemas-algoritmicos.pdf",
+    "documento": "Ficha de componente curricular FACOM39012, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

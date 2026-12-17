@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI021",
+  "versao": "bsi-2016-1",
+  "nome": "Banco de Dados 2",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "Banco de Dados1",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Arquitetura de um Sistema de Gerenciamento de Banco de Dados, organização de arquivos: arquivos de dados e de índice, armazenamento de dados: dispositivos e gerenciamento, estruturas de indexação em disco: Árvore B+ e Hash, ordenação de arquivos em disco, implementação de operadores relacionais. Implementação de SGBDs: tipos de dados, formas de armazenamento de dados; processamento de instruções de descrição e manipulação de dados (inserção, alteração, exclusão, consulta).",
+  "objetivos": "Ao final do curso o aluno estará apto a escolher métodos e implementar algoritmos adequados à solução de problemas que envolvem a organização de dados estruturados e armazenadas em disco e a recuperação de informações à partir destes dados, usando uma linguagem de consulta e técnicas de implementação de sistemas de gerenciamento de bancos de dados",
+  "programa": "1. Introdução ao gerenciamento de banco de dados\n1.1 Arquitetura de um Sistema de Gerenciamento de Banco de Dados (SGBD)\n1.2 Integridade de Dados: restrição de domínio; chave primária; e chave estrangeira\n1.3 O catálogo de um SGBD\n2. Organização de Arquivos e Índices\n2.1 Arquivos não ordenados (heap) e ordenados\n2.2 Índices e suas propriedades:\n2.3 Arquivos de acesso direto (hash)\n2.4 Arquivos indexados com base em Árvores B+\n2.5 Comparação de organizações de arquivos e índice\n2.6 Aplicação de organização de arquivos em ajuste (tunning) de banco de dados\n3. Armazenamento de Dados\n3.1 Hierarquia de memórias\n3.2 Gerenciamento de espaço em disco\n3.3 Gerenciamento do buffer pool\n3.4 Formatos de registros e de páginas\n4. Índices baseados em árvores\n4.1 ISAM:Propriedades; Criação bottom-up; Operações de busca, inserção e remoção\n4.2 Arvore B+:Propriedades; Operações e algoritmos de busca, inserção e remoção; Criação bottom-up\n4.3 Compressão de chaves\n5. Índices baseados em hash: Hash estático; Hash Extensível; Hash Linear\n6. Processamento de Consultas\n6.1 Ordenação de Dados em Disco\n6.2 Implementação dos operadores da álgebra relacional: Seleção; Projeção; Junção; Operações com conjuntos e agregações\n7. Otimização de consultas SQL",
+  "bibliografiaBasica": "RAMAKRISHNAN, R.; GEHRKE, J. Sistemas de Gerenciamento de Banco de Dados. Tradução de Acauan P. Fernades, Celia Taniwaki e João Tortello. São Paulo: McGraw Hill, 2008. Título original: Database management systems, 3. ed.\nELMASRI, R.; NAVATHE, S. B. Sistemas de Banco de Dados: Fundamentos e Aplicações. Tradução de Marília G. Pinheiro et al. São Paulo: Addison Wesley, 2005. Título original: Fundamentals of database systems, 4. ed.\nSILBERSCHATZ, A.; KORTH, H.; SUDARSCHAN, S. Sistema de Banco de Dados. Tradução de Daniel Vieira, Rio de janeiro: Elsevier, 2006. Título original: Database system concepts, 5. ed.",
+  "bibliografiaComplementar": "ELMASRI, R.; NAVATHE, S. B. Fundamentals of database systems, 5. ed. New York: Addison Wesley, 2006\nSILBERSCHATZ, A.; KORTH, H.; SUDARSCHAN, S. Sistema de Banco de Dados. Tradução de Daniel Vieira, Rio de janeiro: Elsevier, 2006. Título original: Database system concepts, 5. ed.\nDATE, C.J. Introdução a Sistemas de Bancos de Dados; Tradução de Rio de Janeiro: Campus, 2004. Título original: An introduction to database system, 8. ed.\nMULLER, R. Projeto de Banco de Dados: Usando UML para Modelagem de Dados, Berkeley, 2002\nGUIMARAES, Célio Cardoso; Fundamentos de Banco de Dados, Editora Unicamp, 2003.\nGARCIA-MOLINA, H.; ULLMAN, J. D.; WIDOM, J. Database System Implementation, Delhi-India: Pearson, 2006\nFOLK, M. J.; ZOELLICK, B.; RICCARDI, G. File Structures: An Object-Oriented Approach With C++, 3. ed. Addison-Wesley, 1997.\nFERRAZ, I. N. Programação com Arquivos. Manole, 2003.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 3 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, p. 23); a ficha não tem esse campo. A ementa do Anexo 1 do PPC 2016-1 (p. 51) tem outra redação; adotada a da ficha. Notas de leitura: ementa: a rubrica da aprovação cobre o sinal entre 'inserção' e 'alteração'; registrado como vírgula, leitura mais provável.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi021-banco-dados-2.pdf",
+    "documento": "Ficha de disciplina GSI021 do BSI, Currículo 2016-1 (PDF escaneado, 3 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

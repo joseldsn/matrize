@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39506",
+  "versao": "bsi-mc",
+  "nome": "Programação Funcional",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "O paradigma funcional: Tipos de objeto, expressões funcionais, operadores e funções, polimorfismo\nfuncional, tuplas, listas, tipos algébricos de dados, classes de tipos, funções de alta ordem, formas de\navaliação de programas, listas infinitas, entrada e saída, correção de programas e modularização.",
+  "objetivos": "Geral: Desenvolver programas em linguagens funcionais, dominando os recursos oferecidos pelas\nmesmas, como também utilizar o Cálculo-Lambda que é o modelo matemático deste paradigma de\nlinguagem.\nEspecíficos:\nConhecer o paradigma Funcional;\nAprender criação de programas usando uma linguagem funcional.",
+  "programa": "1. Introdução\n1. História\n2. Fundamentos do Cálculo-Lâmbda\n3. Funções\n4. Definições e expressões\n5. Tipos\n6. Coleta de lixo\n2. Linguagem Funcional\n1. Tipos básicos de Dados\n2. Estruturas de Dados\n1. Lista\n2. Compreensões\n3. Listas parciais e infinitas\n4. Pares e triplas\n3. Recursão\n1. Teorias\n2. Modelos e indução matemática\n3. Funções definidas por indução\n4. Funções recursivas sobre tipos escalares\n5. Conjuntos definidos por indução.\n4. Tipos Abstratos de Dados\n1. Tipos algébricos\n2. Tipos abstratos\n5. Eficiência, Módulos e Processos\n1. Memória e paralelismo\n2. Módulos e interfaces\n3. Entrada e saída\n4. Interações e “streams”\n5. Processos e linguagens funcionais",
+  "bibliografiaBasica": "HUTTON, Graham. Programming in haskell. Cambridge: Cambridge University Press, 2007\nSÁ, Claudio C. de; SILVA, Márcio F. da. Haskell: uma abordagem prática. São Paulo: Novatec, 2006.\nTHOMPSON, Simon. Haskell: the craft of functional programming. 3rd. ed. New York: Addison-Wesley,\n2011.",
+  "bibliografiaComplementar": "BIRD, Richard. Introduction to functional programming using haskell. 2nd. ed. London: Prentice Hall,\n1988.\nBIRD, Richard. Pearls of functional algorithm design. New York: Cambridge University Press, 2010.\nHUDAK, Paul. The haskell school of expression: learning functional programming through multimedia.\nNew York: Cambridge University Press, 2000.\nOKASAKI, Chris. Purely functional data structures. New York: Cambridge University Press, 1998.\nO’SULLIVAN, Bryan; STEWART, Don; GOERZEN, John. Real world haskell. Sebastopol: O’Reilly, 2009.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39506-programacao-funcional.pdf",
+    "documento": "Ficha de componente curricular FACOM39506 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

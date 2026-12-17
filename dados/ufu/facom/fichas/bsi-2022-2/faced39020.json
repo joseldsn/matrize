@@ -1,0 +1,26 @@
+{
+  "codigo": "FACED39020",
+  "versao": "bsi-2022-2",
+  "nome": "Língua Brasileira de Sinais - Libras II",
+  "unidadeOfertante": "FACED",
+  "chTeorica": 15,
+  "chPratica": 45,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Estudos Gramaticais e Fundamentos fonológicos, morfológicos, sintáticos, semânticos, pragmáticos e\nsociolinguísticos da Língua Brasileira de Sinais – Libras. Prática de conversação.",
+  "objetivos": "Geral: Compreender os fundamentos gramaticais com os aportes das estruturas fonológicas,\nmorfológicos, sintáticas, semânticas, pragmáticas e sociolinguísticos da Língua Brasileira de Sinais –\nLibras.\nEspecíficos:\nConhecer as estruturas gramaticais da Língua Brasileira de Sinais (Libras).\nUtilizar os conhecimentos básicos da Libras em contextos sociais.\nDesenvolver a conversação e prática em Libras.\nRequisito básico: Ter concluído a disciplina de LIBRAS01-FACED.",
+  "programa": "1. Os cinco parâmetros: configuração de mãos; orientação das palmas; pontos de articulação;\nmovimento; expressões faciais e não manuais.\n2. A Libras: uso de língua\nIdentidade e cultura surda\nComunidade Surda: espaço de uso da comunicação\nRegionalismo, Dialeto e variação linguística\n3. A Libras como um sistema linguístico:\nO aspecto fonético e fonológico do léxico em sinais: frases em libras e prática de tradução de texto\nem Língua Portuguesa para Libras;\nO aspecto morfológico: a composição e os significados dos sinais; O aspecto sintático: a estrutura\ngramatical em Libras;\nOs aspectos semânticos: metáforas;\nO aspecto pragmático: tradução cultural.\n4. A Libras como um sistema linguístico:\nLeitura e texto em Libras\nExpressão em Libras",
+  "bibliografiaBasica": "CAPOVILLA,F.C., RAPHAEL, W. D. (no prelo h). Sinais da LIBRAS e o universo da Educação. In:\nEnciclopédia da Língua de Sinais Brasileira: O Mundo do Surdo em LIBRAS. São Paulo: Edusp, 2004.\nv. 1, 340 pp.\nGESSER, A. LIBRAS? Que língua é essa? Crenças e preconceitos em torno da língua de sinais e da\nrealidade surda. São Paulo-SP: Parábola Editorial, 2009.\nQUADROS, R. M.; KARNOPP, L. B. Língua de sinais brasileira: Estudos linguísticos. Porto Alegre.\nArtes Médicas. 2004.",
+  "bibliografiaComplementar": "BRITO, L. F. Por uma gramática de línguas de sinais. 2ª ed. Rio de Janeiro-RJ: TB – Edições Tempo\nBrasileiro, 2010.\nGESSER, A. O ouvinte e a surdez: sobre ensinar e aprender a Libras. I. ed. São Paulo: Parábola\nEditorial, 2012. 200p .\nPERLIN, Gladis. Identidades Surdas. In: SKLIAR, Carlos. A Surdez – um olhar sobre as diferenças. 5ª\ned. Porto Alegre: Mediação, 1998.\nQUADROS, R. M. O tradutor e intérprete de língua brasileira de sinais e língua portuguesa. 2a ed.\nBrasília: MEC, 2004.\nQUADROS, Ronice M. Libras. São Paulo: Parábola, 2019. 190p. (Linguística para o Ensino Superior)",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. AVISO DE EXTRAÇÃO: Nome no PDF (\"LÍNGUA BRASILEIRA DE SINAIS – LIBRAS II\") difere da página de fichas (\"Língua Brasileira de Sinais - Libras II\"). Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/faced39020-lingua_brasileira_de_sinais_-_libras_ii.pdf",
+    "documento": "Ficha de componente curricular FACED39020 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

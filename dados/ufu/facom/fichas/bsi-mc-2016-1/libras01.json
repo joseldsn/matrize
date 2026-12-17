@@ -1,0 +1,26 @@
+{
+  "codigo": "LIBRAS01",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Língua Brasileira de Sinais - Libras 1",
+  "unidadeOfertante": "FACED",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Conceito de Libras, Fundamentos históricos da educação de surdos. Legislação específica. Aspectos\nLingüísticos da Libras.",
+  "objetivos": "Geral:\nCompreender os principais aspectos da Língua Brasileira de Sinais — Libras, língua oficial da comunidade\nsurda brasileira, contribuindo para a inclusão educacionais dos alunos surdos.\nEspecíficos:\nUtilizar a Língua Brasileira de Sinais (Libras) em contextos escolares e não escolares.\nReconhecer a importância, utilização e organização gramatical da Libras nos processos educacionais dos\nsurdos;\n• Compreender os fundamentos da educação de surdos;\nEstabelecer a comparação entre Libras e Língua Portuguesa, buscando semelhanças e diferenças;\nUtilizar metodologias de ensino destinadas à educação de alunos surdos, tendo a Libras como elemento de\ncomunicação, ensino e aprendizagem.",
+  "programa": "1—A Língua Brasileira de Sinais e a constituição dos sujeitos surdos.\nHistória das línguas de sinais.\nAs línguas de sinais como instrumentos de comunicação, ensino e avaliação da\naprendizagem em contexto educacional dos sujeitos surdos;\nA língua de sinais na constituição da identidade e cultura surdas\n2 — Legislação específica: a Lei n° 10.436, de 24/04/2002 e o Decreto n° 5.626, de 22/12/2005.\n3 — Introdução a Libras:\nCaracterísticas da língua, seu uso e variações regionais.\nNoções básicas da Libras: configurações de mão, movimento, locação, orientação da\nmão, expressões não-manuais, números; expressões socioculturais positivas:\ncumprimento, agradecimento, desculpas, expressões socioculturais negativas:\ndesagrado, verbos e pronomes, noções de tempo e de horas.\n4 — Prática introdutória em Libras:\nDiálogo e conversação com frases simples\nExpressão viso-espacial.",
+  "bibliografiaBasica": "GESSER, A. Libras? Que Língua é essa?. São Paulo: Parábola, 2009.\nPEREIRA, M. C. C. [et al]. Libras: Conhecimento além dos sinais. São Paulo: Pearson Prentice Hall, 2011.\nQUADROS, R. M.; KARNOPP, L. B. Língua de sinais brasileira: Estudos lingüísticos. Porto Alegre. Artes\nMédicas. 2004.",
+  "bibliografiaComplementar": "BARBOZA, H. H.; MELLO, A.C.P. T. O surdo, este desconhecido. Rio de Janeiro: Folha Carioca, 1997.\nBOTELHO, P. Segredos e Silêncios na Educação dos Surdos. Belo Horizonte: Autêntica, 1998.\nCAPOVILLA, F. C.; RAPHAEL, W. D. Dicionário Enciclopédico Ilustrado Trilíngüe da Língua de\nSinais Brasileira Sinais de A a L. 3. ed. São Paulo: Editora da Universidade de São Paulo, 2001. 1.v.\nHALL, S. Da diáspora: identidades e mediações culturais. Belo Horizonte. Editora UFMG, 2003.\nLUNARDI, M. L. Cartografando os Estudos Surdos: currículo e relação de poder. Porto Alegre: Mediação,\n1998. 2 v.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Rótulos OBJETIVOS, EMENTA e BIBLIOGRAFIA COMPLEMENTAR ilegíveis na camada OCR: os limites das seções foram definidos pela leitura visual das páginas 1 e 2. Correções pontuais de OCR conferidas na imagem: 'conto instrumentos' por 'como instrumentos'; '0 surdo' por 'O surdo'; 'W D Dicionário' por 'W. D. Dicionário'; 'desconhecido._Rio' por 'desconhecido. Rio'. A ficha e a resolução separam 'Libras 1' com meia-risca; gravado com hífen, como na página de fichas. Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'Legislação especifica' por 'Legislação específica'; 'Trilingüe' por 'Trilíngüe'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/libras01-lingua-brasileira-de-sinais_-_libras-1.pdf",
+    "documento": "Ficha de componente curricular LIBRAS01, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

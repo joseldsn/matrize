@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI050",
+  "versao": "bsi-2016-1",
+  "nome": "Inteligência Artificial",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Introdução a Inteligência Artificial; Solução de Problemas: Busca, Busca Informada; Representação do Conhecimento; Sistemas de Raciocínio Lógico; Aprendizagem; Tópicos Recentes em Inteligência Artificial.",
+  "objetivos": "Apresentar os fundamentos da Inteligência Artificial Simbólica e suas aplicações práticas.",
+  "programa": "1. Introdução à IA.\n• Visões da IA.\n• Definições.\n• Histórico.\n• Problemas Abordados pela IA.\n• IA versus Programação Convencional.\n• Subdivisões da IA: simbólico, conexionista, evolutivo, swarm, etc.\n• Principais paradigmas (visão geral).\n2. Linguagens de Programação.\n• Linguagens mais utilizadas.\n3. Representação do Conhecimento.\n3.1 Estados\n• Espaço de Estados.\n• Estratégias de Busca.\n• Jogos e Planejamento.\n3.2. Lógica.\n• Sistema de Raciocínio Lógico\n• Sistema de programação em lógica\n3.3 Regras\n• Regras de Produção.\n3.4. Casos\n• Estrutura do Caso.\n• Raciocínio Baseado em casos.\n• Exemplos de Aplicação.\n3.5 Outros formalismos: redes semânticas, frames, etc.\n4. Sistemas Baseados em Conhecimento e Sistemas Especialistas\n• Estrutura Básica.\n• Linguagens e Ambientes para desenvolvimento de SE.\n• Mecanismo de Inferência: encadeamentos progressivo e regressivo.\n• Resolução de Conflitos.\n5. Conhecimento e Raciocínio com a Introdução de Incerteza;\n6. Aprendizagem\n• Aprendizagem Supervisionada\n• Aprendizagem por Reforço;\n7. Tópicos Recentes em Inteligência Artificial.",
+  "bibliografiaBasica": "ARARIBÓIA, G. Inteligência Artificial, Um curso Prático. Rio de Janeiro, LTC, 1988.\nBITTENCOURT, G. Inteligência artificial: ferramentas e teoria. Florianópolis: Ed. da UFSC, 1998.\nRUSSELL, S. J. & NORVIG, P. Artificial Intelligence a Modern Approach. Englewood Cliffs, NJ; Prentice Hall, 1995.",
+  "bibliografiaComplementar": "REZENDE, S. O. Sistemas inteligentes: fundamentos e aplicações. Editora Manole, 2003.\nADELI, H. e HUNG, S.; Machine Learning, John Wiley and Sons, 1995.\nWALKER, A., McCORD, M., Sowa. John, Wilson, W.G., Knowledge Systems and Prolog- Addison Wesley, 1987.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 3 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, quadro de optativas sugeridas da Formação Tecnológica, pp. 23 e 24); a ficha não tem esse campo. A ementa do Anexo 1 do PPC 2016-1 (p. 57) tem outra redação; adotada a da ficha.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi050-inteligencia-artificial.pdf",
+    "documento": "Ficha de disciplina GSI050 do BSI, Currículo 2016-1 (PDF escaneado, 3 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

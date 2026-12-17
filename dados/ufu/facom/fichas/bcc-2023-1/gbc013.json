@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC013",
+  "versao": "bcc-2023-1",
+  "nome": "Geometria Analítica e Álgebra Linear",
+  "unidadeOfertante": "FAMAT",
+  "chTeorica": 90,
+  "chPratica": 0,
+  "chTotal": 90,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Geometria analítica no plano: vetores livres; sistemas de coordenadas; vetores no\nplano; reta e circunferência; mudança de eixos coordenados; coordenadas polares.\nGeometria analítica no espaço: sistema de coordenadas; vetores no espaço; retas e\nplanos; quádricas; superfícies cilíndricas e superfícies de rotação em torno dos eixos\ncartesianos. Matrizes e sistemas lineares; Espaços vetoriais; Transformações\nlineares; Autovalores e Autovetores de Matrizes Quadradas e de Operadores\nLineares, Produtos internos.",
+  "objetivos": "1. Utilizar vetores na solução de problemas de computação\n2. Utilizar sistemas de coordenadas mais adequados à solução de um problema\nespecífico;\n3. Resolver sistemas de equações lineares utilizando operações elementares;\n4. A partir de equações do primeiro e segundo graus, com duas ou três variáveis,\nidentificar e representar graficamente retas, planos, curvas cônicas, superfícies\nquádricas e cilíndricas;\n5. Demonstrar capacidade de dedução, raciocínio lógico, visão espacial e de\npromover abstrações.",
+  "programa": "1. VETORES NO PLANO E NO ESPAÇO\nSoma de Vetores e Multiplicação por Escalar\nProdutos de Vetores:\nNorma, Produto Escalar e Ângulo entre Vetores\nProduto Vetorial\n2. RETAS, PLANOS E DISTÂNCIAS\nRetas:\nEquação vetorial\nEquações paramétricas\nEquações simétricas\nEquações reduzidas\nPlanos:\nEquação vetorial\nEquações paramétricas\nEquação geral\nVetor normal a um plano\nDistâncias:\nEntre dois pontos\nEntre ponto e reta\nEntre ponto e plano\n3. CURVAS CÔNICAS\nDefinição como lugar geométrico, equação reduzida e propriedades de:\nCircunferência\nElipse\nParábola\nHipérbole\n4. SUPERFÍCIES\nSuperfícies esféricas\nSuperfícies cilíndricas\nSuperfícies cônicas\nSuperfícies de rotação em torno dos eixos cartesianos (caso particular de Superfícies\nde Revolução)\nSuperfícies quádricas e suas equações reduzidas\n5. MATRIZES E SISTEMAS LINEARES\nDefinição, classificação e escalonamento de sistemas lineares\nDefinição e operações com matrizes. Escalonamento e inversão de matrizes\nAutovalores e autovetores de matrizes quadradas\n6. ESPAÇOS VETORIAIS E TRANSFORMAÇÕES LINEARES\nDefinição e propriedades de espaços vetoriais e subespaços vetoriais\nBase e dimensão de um espaço vetorial\nDefinição e propriedades de transformações lineares\nA matriz de uma transformação linear\nNúcleo e imagem de uma transformação linear\nAutovalores e Autovetores de operadores Lineares (Sugestão de exemplo de\nAplicação: busca na Internet).\nObs.: Durante o desenvolvimento do conteúdo, e sempre que possível, sugere-se\nque os exemplos e exercícios sejam escolhidos de modo a terem conexões com\nproblemas de Computação.",
+  "bibliografiaBasica": "1. ANTON, H.; RORRES, C. Álgebra linear com aplicações. 8. ed. Porto Alegre:\nBookman, 2001.\n2. WINTERLE, P. Vetores e geometria analítica. São Paulo: Makron Books, 2000.\n3. CALLIOLI, C. A.; DOMINGOS, H. H.; COSTA, R. C. F. Álgebra linear e aplicações.\n6. ed. São Paulo: Atual, 1990.",
+  "bibliografiaComplementar": "1. SANTOS, N. M.. Vetores e matrizes. 2. ed. Rio de Janeiro: LTC, 1975.\n2. BOLDRINI, J. L. et al. G. Álgebra linear. 3. ed. São Paulo: Harbra, 1980.\n3. BOULOS, P.; CAMARGO, I. Geometria analítica: um tratamento vetorial. 2. ed.\nSão Paulo: Makron Books, 1987.\n4. LIMA, E. L. Geometria analítica e álgebra linear. Rio de Janeiro: Sociedade\nBrasileira de Matemática, 2001. (Coleção do Professor de Matemática).\n5. SILVA, V. W. Geometria analítica. Goiânia: Ed. UFG, 1981.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 28 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5110575_ficha_de_componente_curricular_gbc013_.pdf",
+    "documento": "Ficha de componente curricular GBC013, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

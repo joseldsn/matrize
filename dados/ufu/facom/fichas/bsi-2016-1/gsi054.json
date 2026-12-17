@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI054",
+  "versao": "bsi-2016-1",
+  "nome": "Métodos Computacionais",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Análise de erros. Teoria da aproximação: interpolação e aproximação de curvas. Resolução de equações não-lineares. Resolução de sistemas lineares. Resolução de sistemas não-lineares. Integração numérica. Resolução de equações diferenciais ordinárias. Resolução de equações diferenciais parciais. Redes Neurais Artificiais. Aplicação prática de redes neurais artificiais em interpolação.",
+  "objetivos": "Explicar os fundamentos dos principais métodos numéricos e empregá-los, com senso crítico, à solução de problemas de Computação fazendo uso de uma linguagem científica para programá-los. Apresentar uma introdução à otimização, com ênfase em programação linear.",
+  "programa": "1 - INTRODUÇÃO\n1.1 - Visão Geral da disciplina.\n1.2 - Motivação.\n1.3 - Análise de Erros.\n2 – TEORIA DA APROXIMAÇÃO\n2.1 - Interpolação polinomial: Fórmula de Lagrange e Fórmulas de Newton.\n2.2 - Splines.\n2.3 - Quadrados mínimos.\n3 – RESOLUÇÃO DE EQUAÇÕES NÃO LINEARES\n3.1 - Método de iteração linear.\n3.2 - Método de Newton – Raphson.\n4 - SISTEMAS LINEARES E NÃO LINEARES\n4.1 - Método de Eliminação de Gauss.\n4.2 - Método Iterativo de Gauss.\n4.3 - Método de Newton e Quasi-Newton.\n5 - INTEGRAÇÃO NUMÉRICA\n5.1 - Método de Newton – Cotes.\n6 - EQUAÇÕES DIFERENCIAIS ORDINÁRIAS\n6.1 - Método de Euler.\n6.2 - Método de Série de Taylor.\n6.3 - Método de Runge-Kutta.\n7 - RESOLUÇÃO DE EQUAÇÕES DIFERENCIAIS PARCIAIS\n7.1 - Diferenças finitas e solução de equações clássicas.\n8 - REDES NEURAIS ARTIFICIAIS\n8.1 - Neurônios e redes neurais naturais.\n8.2 - Modelo de Neurônio de McCullock e Pitts.\n8.3 - Histórico.\n8.4 - Arquiteturas: Perceptron, Múltiplas camadas, Hopfield, Kohonen.\n8.5 - Aprendizagem Supervisionada: regra delta e backpropagation\n8.6 - Aprendizagem Não-Supervisionada\n8.7 - Aplicação de redes neurais artificiais - Interpolação.",
+  "bibliografiaBasica": "S. Haykin (1998). Neural Networks: A Comprehensive Foundation, IEEE Press.\nM. H. Hassoun (1995) - Fundamentals of Artificial Neural Networks, MIT Press.\nJ.H. Mathews - Numerical Methods for Mathematics, Science, and Engineering, Prentice Hall, 1992",
+  "bibliografiaComplementar": "R.L. Burden, J.D. Faires - Numerical Analysis, 6th ed., Brooks/Cole Publishing Company, 1997\nCristina Cunha - Métodos Numéricos para as Engenharias e Ciências Aplicadas, Editora da UNICAMP, 1993\nMárcia Ruggiero, Vera Lopes - Cálculo Numérico : Aspectos Teóricos e Computacionais, Segunda Edição, Makron Books, 1997\nHAYKIN, S. - Redes Neurais - Princípios e Prática, Bookman Companhia Editora, 2ª. Edição, 2001.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 3 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, quadro de optativas sugeridas da Formação Tecnológica, pp. 23 e 24); a ficha não tem esse campo. A ementa do Anexo 1 do PPC 2016-1 (p. 60) tem outra redação; adotada a da ficha.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi054-metodos-computacionais.pdf",
+    "documento": "Ficha de disciplina GSI054 do BSI, Currículo 2016-1 (PDF escaneado, 3 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

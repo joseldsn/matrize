@@ -1,0 +1,37 @@
+@startuml
+skinparam dpi 220
+skinparam defaultFontName Arial
+skinparam defaultFontSize 12
+skinparam monochrome true
+skinparam shadowing false
+skinparam actorStyle awesome
+left to right direction
+
+actor "Aluno" as A
+
+rectangle "MATRIZE" {
+  usecase "RF005 Concluir os primeiros passos" as RF005
+  usecase "RF006 Alterar o perfil acadêmico" as RF006
+  usecase "RF007 Consultar a situação na matriz" as RF007
+  usecase "RF008 Registrar a situação de uma disciplina" as RF008
+  usecase "RF009 Importar o histórico escolar" as RF009
+  usecase "RF010 Consultar as ofertas do período" as RF010
+  usecase "RF011 Montar a grade horária" as RF011
+  usecase "RF012 Consultar onde mais cursar" as RF012
+  usecase "RF013 Consultar as equivalências" as RF013
+  usecase "RF014 Excluir a própria conta" as RF014
+}
+
+A -- RF005
+A -- RF006
+A -- RF007
+A -- RF008
+A -- RF009
+A -- RF010
+A -- RF011
+A -- RF012
+A -- RF013
+A -- RF014
+RF009 .> RF005 : <<extend>>
+RF012 .> RF011 : <<extend>>
+@enduml

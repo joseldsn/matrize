@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI547",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Computação Gráfica",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Introdução à Computação Gráfica; Geração de Primitivas Gráficas; Algoritmos de Recorte; Transformações\ngeométricas; Pipeline de exibição — malhas de polígonos; Processamento de sólidos; Cores; Rendering:\nRemoção de linhas e superficies ocultas, Modelos de Iluminação, Modelos de Tonalização, Modelos globais de\niluminação.",
+  "objetivos": "Apresentar aos alunos os tópicos essenciais para a compreensão dos conceitos de Computação Gráfica.\nApresentação dos principais algoritmos da área, das estruturas de dados e de modelos de representação de\nobjetos, iluminação e tonalização, a fim de demonstrar o uso dessas técnicas para a geração de imagens com\nrealismo (rendering).",
+  "programa": "1. Introdução à Computação Gráfica\n1. Conceito de Computação Gráfica\n2. Histórico e Aplicações\n3. Equipamentos para Computação Gráfica\n4. Equipamentos de entrada e saída\n2. Geração de Primitivas Gráficas\n1. Geração de linhas\n2. Geração de circunferências\n3. Preenchimento de polígonos\n3. Algoritmos de Recorte e Seleção\n• Algoritmo de Cohen-Sutherland e Cyrus-Beck: recorte de linhas\n• Suterland-Hodman e Liang-Barsky: recorte de polígonos\n• Seleção e Recorte de linhas e polígonos\n• Algoritmo de ponto médio\n4. Transformações geométricas\n- Transformações em 2D\nCoordenadas homogêneas\n— Escala, translação e rotação\nMatriz de transformação geométrica\n— Transformação em 3D\n5. Pipeline de exibição\n1. Câmera sintética e passos na visualização 3D\n2. Projeções perspectivas e paralelas\n3. Modelos poliedrais e malhas de polígonos.\n6. Processamento de sólidos\n• Modelagem de sólidos\n• Sólidos R-set\n• Esquemas de representação de sólidos\n7. Cores\n2. Diagrama cromático CIE\n3. Modelos de cor: RGB, CMY, HSV\n8. Rendering: Remoção de linhas e superfícies ocultas\n• Algoritmo de Depth-Buffer\n• Algoritmo Z-Buffer\n• Algoritmo Scan-Line\n9. Rendering: Modelos de Iluminação\n• Reflexão difusa e luz ambiente\n• Reflexão especular\n• Modelo de Phong\n• Múltiplas fontes de luz\n10. Rendering: Modelos de Tonalização\n4. Constante (Flat Shading)\n5. Interpolado\n6. Gouraud\n7. Phong\n8. Aplicação de Texturas e sombras\n11. Modelos globais de iluminação\n• Ray tracing, radiosity e modelos híbridos.",
+  "bibliografiaBasica": "COHEN, M.; MANSSOUR, I. H. OpenGL: uma abordagem prática e objetiva. São Paulo: Novatec, 2006.\nFOLEY, J. D. et al. Computer graphics: principles and practice. Mass.: Addison-Wesley, 1996.\nHEARN, D.; BAKER, M. Computer Graphics. 2. ed. Englewood Cliffs: Prentice Hall, 1994.",
+  "bibliografiaComplementar": "ANGEL, E. Interactive Computer Graphics: a top-down approach with OpenGL. 5nd. Boston:\nPearson/Addison-Wesley, 2009.\nAZEVEDO, E.; CONCI, A. Computação Gráfica: teoria e prática. Rio de Janeiro: Elsevier, 2008\nGOMES, J.; VELHO, L. Fundamentos da computação gráfica. Rio de Janeiro: IMPA, 2008.\nHETEM, A. J. Computação Gráfica. Rio de Janeiro: LTC, 2005.\nSCHROEDER,W.; MARTIN, K; LORENSEN, B. The Visualization Toolkit. 3rd. New York: Kitware Inc.,\n2004.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Rótulos OBJETIVOS e EMENTA ausentes da camada OCR: os limites das duas seções foram definidos pela leitura visual da página 1. Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'principies' por 'principles'; 'Introdução á Computação' por 'Introdução à Computação'; 'Il. Modelos globais' por '11. Modelos globais'; 'et al, Computer' por 'et al. Computer'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi547-computacao-grafica.pdf",
+    "documento": "Ficha de componente curricular GSI547, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

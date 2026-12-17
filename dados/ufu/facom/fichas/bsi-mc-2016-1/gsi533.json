@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI533",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Projeto e Desenvolvimento de Sistemas de Informação I",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Programação Orientada a Objetos II e Interação Humano-Computador, Banco de Dados II e Engenharia de Software (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Apresentação de um problema a ser solucionado através do uso do computador; Especificação do software a\nser implementado; Implementação do software especificado. Problemas e práticas recomendadas no\ndesenvolvimento de software; Visão geral do processo de desenvolvimento; planejamento e elaboração;\nAnálise e projeto; Implementação.",
+  "objetivos": "Identificar problemas do mundo real implementáveis computacionalmente, realizar a análise e projeto de\nsoluções em software, de forma padronizada e eficiente, para resolvê-los.",
+  "programa": "1. Identificação de um problema a ser implementado\n2. Análise\n2.1. Problemas e práticas recomendadas\n2.2. Levantamento de requisitos\n2.3. Custos relacionados\n2.4. Metodologias de análise\n2.5. Modelagem de bancos de dados\n2.6. Diagramas para análise\n2.7. Visão geral de ferramentas de análise\n3. Projeto\n3.1. Técnicas de projeto\n3.2. Projeto de interfaces/interações\n3.3. Projeto de banco de dados\n3.4. Escolha de ferramentas de desenvolvimento\n3.5. Modelos de construção de software\n3.6. Camadas de software\n3.7. Componentes / reutilização de software\n3.8. Criação de protótipos",
+  "bibliografiaBasica": "EVANS, E. Domain-Driven Design: atacando as complexidades no coração do software. 2. ed.\n[S.l.]: Alta Books, 2011.\nLARMAN, C. Utilizando UML e Padrões: uma introdução à análise e ao projeto orientados a\nobjetos e ao desenvolvimento interativo. 3. ed. São Paulo: Bookman, 2007.\nMCLAUGHLIN, B.; POLLICE, G.; WEST, D. Use a Cabeça: análise e projeto orientado ao\nobjeto. [S.l.]: Alta Books, 2007.",
+  "bibliografiaComplementar": "BOOCH, G.; MAKSIMCHUK, R. A.; ENGEL, M. W. Object-Oriented Analysis and Design\nwith Applications. 3. ed. [S.l.]: Addison-Wesley Professional, 2007.\nCOHN, M. Agile Estimating and Planning. Upper Saddle River: Prentice Hall, 2005.\nFOWLER, M. Padrões de Arquitetura de Aplicações Corporativas. São Paulo: Bookman, 2006.\nFREEMAN, S.; PRYCE, N. Desenvolvimento de Software Orientado a Objetos Guiado por\nTestes. Boston: Alta Books, 2012.\nWIEGERS, K. E.; BEATTY, J. Software Requirements 3. 3. ed. Redmond: Microsoft Press,\n2013.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Grafia conferida na imagem escaneada em 2026-10-20 e restaurada onde a coleta ou a camada de OCR a tinham mudado: forma de '[S. l.]' como na imagem, que a coleta tinha uniformizado: '[S.l.]' (3x). Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'MCLAUGHL1N' por 'MCLAUGHLIN'; 'Boolcrnan' por 'Bookman'; 'MAKS IMCHUK' por 'MAKSIMCHUK'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi533-projeto-e-desenvolvimento-de-sistemas-de-informacao-1.pdf",
+    "documento": "Ficha de componente curricular GSI533, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

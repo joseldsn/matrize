@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI528",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Gestão Empresarial",
+  "unidadeOfertante": "FAGEN",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Conceitos básicos de administração de empresas. Estrutura Organizacional. Departamentalização. Conceito\nbens e serviços, objetivos de desempenho. A função Produção e sua inter-relação com a estrutura da\nempresa. Administração sinérgica; conceitos de liderança. Sistemas de Gestão integrada; planos de gestão.\nAdministração por objetivos; conceitos de visão, missão, políticas e indicadores de desempenho.\nAdministração participativa. Visão sistêmica da empresa. Tecnologia da informação e as empresas\nmodernas. Administração estratégica; planejamento empresarial.",
+  "objetivos": "Prover ao futuro profissional de Sistema de Informação os conhecimentos básicos de gestão empresarial,\nestruturas organizacionais e formas de administração, com avaliação de seu desempenho através do\ngerenciamento de indicadores financeiros relativos a clientes e de qualidade e produtividade.",
+  "programa": "1 - A administração de empresa - conceitos.\n1.1 - Premissas básicas das escolas de administração.\n2 - Componentes, condicionantes e níveis de influencia da estrutura organizacional.\n2.1 - Tipos principais de organogramas.\n3 - Administração da produção. Entradas e saídas principais e secundárias da organização, seus bens e\nserviços.\n3.1 - Os 5 objetivos de desempenho da operação empresarial rapidez, flexibilidade, qualidade,\nconfiabilidade e custo.\n4 - Administração por objetivos - conceitos.\n4.1 - O conceito de cliente-fornecedor interno.\n5 - A gestão da qualidade.\n5.1 - O gerenciamento da qualidade total.\n6 - Administração estratégica.\n6.1 - Planejamento estratégico.\n6.2 - Planejamento empresarial.\n6.3 - Unidades estratégicas de negócios.\n7 - Administração participativa.\n7.1 - Concepções de participação.\n7.2 - Co-gestão.\n8 - As decisões na empresa e a utilização de indicadores de desempenho (financeiro, qualidade e\nprodutividade).\n8.1 - Balanced Scorecard.\n9 - Plano de gestão integrada.",
+  "bibliografiaBasica": "BETHLEM, A. Gestão empresarial. São Paulo: Atlas, 2010.\nCHIAVENATO, I. Introdução à teoria geral da administração. Rio de Janeiro: Campus, 2004.\nOLIVEIRA, D. P. R. Planejamento estratégico. São Paulo: Atlas, 2013.",
+  "bibliografiaComplementar": "BETHLEM, A. Gestão estratégia de empresas brasileiras. São Paulo: Atlas, 2005.\nCAMPOS, V. F. TQC. Nova Lima, MG: INDG Tecnologia e Serviços, 2004.\nMCGREGOR, D. Gerenciando o lado humano da empresa. Rio de Janeiro: Qualitymark, 2002.\nOLIVEIRA, D. P. R. Sistemas, organização e métodos. São Paulo: Atlas, 2011.\nSLACK, N.; CHAMBERS, S.; JOHNSTON, R. Administração da produção. São Paulo: Atlas, 2009.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'INDO Tecnologia' por 'INDG Tecnologia'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi528-gestao-empresarial.pdf",
+    "documento": "Ficha de componente curricular GSI528, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

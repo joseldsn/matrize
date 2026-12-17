@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI586",
+  "versao": "bsi-mc",
+  "nome": "Tópicos Especiais em Lógica",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "A disciplina apresenta ementa variável, fazendo uma abordagem de tópicos genéricos e/ou específicos\nsobre Lógica, conforme aprovação do Colegiado de Curso.",
+  "objetivos": "A lógica é a ciência que estuda o raciocínio, usualmente através de um sistema lógico que é um conjunto\nde axiomas e regras de inferência visando representar formalmente o raciocínio válido. Existem diversas\nlógicas classificadas em clássica e não-clássica. Objetiva-se cobrir um desses sistemas da lógica e sua\naplicação na computação com mais profundidade ou mesmo para abordar um assunto novo na área.",
+  "programa": "Programa será definido pelo Professor da disciplina mediante a aprovação do Colegiado de Curso.",
+  "bibliografiaBasica": "MORTARI, Cezar A. Introdução à lógica. São Paulo: Ed. da UNESP, 2001.\nSILVA, Flávio S. C. da; FINGER, Marcelo; MELO, Ana C. V. de. Lógica para computação. São Paulo: Cengage\nLearning, 2006.\nSOUZA, João N. Lógica para ciência da computação: uma introdução concisa. 2. ed. Rio de Janeiro:\nElsevier, 2008.",
+  "bibliografiaComplementar": "CLOCKSIN, William F; MELLISH, C. S. Programming in prolog. 5th. ed. Berlin: Springer, 2003.\nCOPI, Irving M.; COHEN, Carl; MCMAHON, Kenneth. Introduction to logic. 14th. ed. Upper Saddle River:\nPearson Education, 2011.\nKLENK, Virginia. Understanding symbolic logic. 5th. ed. Upper Saddle River: Prentice Hall, 2008.\nMENDELSON, Elliott. Introduction to mathematical logic. 5th. ed. Boca Raton: CRC Press, 2010.\nSIMPSON, R. L. Essentials of symbolic logic. 3rd. ed. Buffalo: Broadview, 2008.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi586-topicos-especiais-em-logica_0.pdf",
+    "documento": "Ficha de componente curricular GSI586 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

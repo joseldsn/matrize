@@ -1,0 +1,1209 @@
+{
+  "cursoOrigem": "bcc-udi",
+  "itens": [
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC011"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI001"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC011, Bloco 02 (p. 1). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC011"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FAGEN39050"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC011, Bloco 03 (p. 1). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC012"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FAMAT39214"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC012, Bloco 07 (p. 2). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC012"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bia-2026-1",
+          "codigo": "IMEMA39201"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC012, Bloco 08 (p. 2). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC016"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI005"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC016, Bloco 03 (p. 3, 4). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC016"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32105"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC016, Bloco 04 (p. 3, 4). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC021"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32101"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC021, Bloco 02 (p. 4). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC023"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI014"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC023, Bloco 02 (p. 5). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC023"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bia-2026-1",
+          "codigo": "IMEMA39101"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC023, Bloco 04 (p. 5). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC024"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI006"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC024, Bloco 02 (p. 5). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC025"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI010"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC025, Bloco 02 (p. 6). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC033"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI004"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC033, Bloco 02 (p. 7). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC034"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI011"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC034, Bloco 03 (p. 7). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC034"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32402"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC034, Bloco 05 (p. 7). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC035"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI015"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC035, Bloco 03 (p. 7, 8). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC035"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32305"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC035, Bloco 05 (p. 7, 8). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC036"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI013"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC036, Bloco 02 (p. 8). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC036"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32303"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC036, Bloco 04 (p. 8). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC041"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI017"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC041, Bloco 02 (p. 8). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC041"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FAMAT39505"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC041, Bloco 04 (p. 8). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC041"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bia-2026-1",
+          "codigo": "IMEMA39202"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC041, Bloco 05 (p. 8). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC043"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32304"
+        },
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32401"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC043, Bloco 03 (p. 9). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC045"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI018"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC045, Bloco 02 (p. 10). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC045"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32404"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC045, Bloco 04 (p. 10). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC053"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI021"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC053, Bloco 02 (p. 11, 12). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC054"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI025"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC054, Bloco 02 (p. 12). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC055"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI020"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC055, Bloco 02 (p. 12). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC061"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI026"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC061, Bloco 02 (p. 13). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC061"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FAGEN39531"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC061, Bloco 03 (p. 13). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC064"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI030"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC064, Bloco 02 (p. 14). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC066"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI023"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC066, Bloco 01 (p. 15). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC066"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32504"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC066, Bloco 02 (p. 15). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC074"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI028"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC074, Bloco 02 (p. 16). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC074"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32606"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC074, Bloco 03 (p. 16). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC081"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI036"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC081, Bloco 02 (p. 16). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC081"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FADIR39802"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC081, Bloco 03 (p. 16). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC083"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GBC101"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC083, Bloco 02 (p. 17). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC084"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI019"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC084, Bloco 02 (p. 17). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC202"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI042"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC202, Bloco 01 (p. 19). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC202"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39042"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC202, Bloco 02 (p. 19). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC205"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GBC100"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC205, Bloco 01 (p. 20). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC205"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32503"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC205, Bloco 03 (p. 20). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC208"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI033"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC208, Bloco 02 (p. 21). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC208"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32604"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC208, Bloco 03 (p. 21). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC211"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI037"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC211, Bloco 01 (p. 22). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC211"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32704"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC211, Bloco 02 (p. 22). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC214"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI024"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC214, Bloco 02 (p. 23). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC214"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32605"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC214, Bloco 03 (p. 23). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC216"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI058"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC216, Bloco 02 (p. 24). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bcc-2012-1",
+          "codigo": "GBC233"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32502"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Equivalência registrada no SIE, no currículo 2012-1B.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/graduacao/ciencia-da-computacao-campus-santa-monica/fichas-de-disciplina/curriculo-2012-1",
+        "documento": "Relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, equivalências de GBC233, Bloco 01 (p. 29). Linhas do mesmo bloco formam um conjunto exigido em conjunto; blocos distintos são alternativas. O relatório não tem endereço público: a URL é a da página de fichas do currículo, e a data e o sha256 dele estão na observacoesColeta de grades/bcc-2012-1.json.",
+        "coletadoEm": "2026-10-28",
+        "metodo": "pdf-texto"
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI054",
+  "versao": "bsi-2022-2",
+  "nome": "Métodos Computacionais",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Análise de erros. Teoria da aproximação: interpolação e aproximação de curvas. Resolução de equações\nnão-lineares. Resolução de sistemas lineares. Resolução de sistemas não-lineares. Integração numérica.\nResolução de equações diferenciais ordinárias. Resolução de equações diferenciais parciais. Redes\nNeurais Artificiais. Aplicação prática de redes neurais artificiais em interpolação.",
+  "objetivos": "Explicar os fundamentos dos principais métodos numéricos e empregá-los, com senso crítico, à solução\nde problemas de computação, fazendo uso de uma linguagem científica para programá-los. Apresentar\numa introdução à otimização, com ênfase em programação linear.",
+  "programa": "1. INTRODUÇÃO\nVisão Geral da disciplina.\nMotivação.\nAnálise de Erros.\n2. TEORIA DA APROXIMAÇÃO\nInterpolação polinomial: Fórmula de Lagrange e Fórmulas de Newton.\nSplines.\nQuadrados mínimos.\n3. RESOLUÇÃO DE EQUAÇÕES NÃO LINEARES\nMétodo de iteração linear.\nMétodo de Newton-Raphson.\n4. SISTEMAS LINEARES E NÃO LINEARES\nMétodo de Eliminação de Gauss.\nMétodo Iterativo de Gauss.\nMétodo de Newton e Quasi-Newton.\n5. INTEGRAÇÃO NUMÉRICA\nMétodo de Newton-Cotes.\n6. EQUAÇÕES DIFERENCIAIS ORDINÁRIAS\nMétodo de Euler.\nMétodo de Série de Taylor.\nMétodo de Runge-Kutta.\n7. RESOLUÇÃO DE EQUAÇÕES DIFERENCIAIS PARCIAIS\nDiferenças finitas e solução de equações clássicas.\n8. REDES NEURAIS ARTIFICIAIS\nNeurônios e redes neurais naturais.\nHistórico.\nModelo de Neurônio de McCullock e Pitts.\nArquiteturas: Perceptron, Múltiplas camadas, Hopfield, Kohonen.\nAprendizagem Supervisionada: regra delta e backpropagation\nAprendizagem Não-Supervisionada.\nAplicação de redes neurais artificiais - Interpolação.",
+  "bibliografiaBasica": "HASSOUN, M. H. Fundamentals of Artificial Neural Networks, MIT, 1995.\nHAYKIN, S. S. Neural Networks: A Comprehensive Foundation, 2nd ed. Upper Saddle River: Prentice\nHall, 1999.\nMATHEWS, J. H. Numerical Methods for Mathematics, Science and Engineering, Prentice Hall,\n1992.",
+  "bibliografiaComplementar": "BURDEN, R. L.; FAIRES, J. D. Numerical Analysis, 6th ed. Brooks/Cole Publishing Company, 1997.\nCUNHA, C. Métodos Numéricos para as Engenharias e Ciências Aplicadas, Campinas: Editora da\nUNICAMP, 1993.\nHAYKIN, S. S. Redes Neurais - Princípios e Prática, 2a ed. Porto Alegre: Bookman, 2001.\nHAYKIN, S. S. Neural networks and learning machines, 3rd ed. New York: Prentice Hall, 2009.\nRUGGIERO, M. A. G.; LOPES, V. L. da R. Cálculo Numérico: aspectos teóricos e computacionais, 2a\ned. São Paulo: Makron Books, 1997.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi054-metodos_computacionais.pdf",
+    "documento": "Ficha de componente curricular GSI054 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

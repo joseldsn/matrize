@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM31601",
+  "versao": "bcc-2023-1",
+  "nome": "Otimização",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Modelagem. Resolução Gráfica. Teoremas básicos. Algoritmo Simplex. Técnicas de\nInicialização. Método das Duas Fases. Problemas de Convergência e Degeneração.\nMétodo Simplex Revisado. Dualidade. Método Dual do Simplex. Análise de\nSensibilidade. O Problema do Transporte.",
+  "objetivos": "- Conhecer técnicas de modelagem de sistemas de tomada de decisões.\n- Conhecer modelo de programação linear: função-objetivo, restrições de igualdade\ne de desigualdade.\n- Formular modelos lineares para problemas de otimização.\n- Escolher o método de Programação Linear mais indicado para a resolução\nnumérica.lha do método de Programação Linear mais indicado para sua resolução\nnumérica.",
+  "programa": "1. Introdução: o problema de Programação Linear, modelos e exemplos, resolução\ngeométrica, espaço das restrições.\n2. O método SIMPLEX: pontos extremos e otimalidade, soluções básicas viáveis,\nmotivação geométrica, álgebra do método Simplex, parada - solução ótima e\nilimitada, método Simplex, formato tableau, pivoteamento.\n3. Inicialização e convergência: solução básica inicial, método das duas fases,\nmétodo do grande M, técnica da única variável artificial, degenerescência e\nciclagem, regras anti-ciclagem.\n4. Implementações e condições de otimalidade: método do Simplex Revisado,\nmétodo do Simplex para variáveis canalizadas, lema de Farkas, condições de\nKarush-Kuhn-Tucker.\n5. Dualidade e análise de sensibilidade: formulação do problema dual, realições\nprimal-duais, interpretação econômica do dual, método Dual-Simplex, obtenção de\numa solução inicial dual-viável - técnica da restrição artificial, análise de\nsensibilidade, análise paramétrica.\n6. O problema do transporte: definição do problema, propriedades da matriz,\nrepresentação de um vetor não-básico em termos dos básicos, método Simplex para\nproblemas de transporte, exemplos, degenerescência, tableau do Simplex associado\nao tableau do transporte.\n7. Modelagem de problemas de decisão por Programação Linear: modelos de PL,\ntécnicas de programação dos diversos métodos, crítica dos resultados obtidos,\nreformulação do modelo empregando análise de sensibilidade.",
+  "bibliografiaBasica": "1. GOLDBARG, Marco Cesar. Otimização combinatória e programação linear:\nmodelos e algoritmos. 2. ed. rev. e atual. Rio de Janeiro: Campus, 2005.\n2. PRADO, Darci Santos dos. Programação linear. 3. ed. Belo Horizonte: Ed. DG,\n2003.\n3. HILLIER, Frederick S. Introdução à pesquisa operacional. 8. ed. Porto Alegre:\nBookman: McGraw-Hill, 2010.",
+  "bibliografiaComplementar": "1. PIZZOLATO, Nelio Domingues. Técnicas de otimização. Rio de Janeiro: LTC,\nc2009.\n2. BEASLEY, J. E. (ed.). Advances in linear and integer programming. Oxford:\nOxford University Press, 1996.\n3. SIERKSMA, Gerard. Linear and integer programming: theory and practice. 2nd\ned. New York: Marcel Dekker, c2002.\n4. LUENBERGER, David G. Linear and nonlinear programming. 3rd ed. New York:\nSpringer, c2008.\n5. SULTAN, Alan. Linear programming: an introduction with applications. Boston:\nAcademic Press, 1993.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 29 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5116644_ficha_de_componente_curricular_facom31601.pdf",
+    "documento": "Ficha de componente curricular FACOM31601, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM33101",
+  "versao": "bsi-mc",
+  "nome": "Algoritmos e Programação I",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Introdução a algoritmos; Ambientes de programação; Fundamentos de testes e depuração; Linguagens\nprocedimentais: tipos de dados e estruturas de controle.",
+  "objetivos": "Geral: O objetivo geral é apresentar os conceitos básicos para o desenvolvimento de programas\ncomputacionais, utilizando uma linguagem de programação estruturada como apoio. Assim, o aluno\ndeverá ser capaz de compreender e aplicar os recursos lógicos para criação de algoritmos numa\nlinguagem de programação escolhida.\nEspecíficos:\nCompreender a sequência lógica para criação de um algoritmo;\nAprender uma linguagem de programação estruturada;\nAprender recursos lógicos básicos presentes nas linguagens de programação;\nEntender e assimilar a aplicação de estruturas de dados simples em problemas.",
+  "programa": "1. Introdução a Algoritmos\n1. Dado, informação e conhecimento\n2. Definições básicas sobre softwares e suas diferenças quanto às funcionalidades\n3. Caracterização entre dispositivos de entrada e saída\n2. Ambientes de Programação\n1. Compiladores e Interpretadores\n2. Estrutura Básica dos Programas\n3. Bibliotecas e Funções\n4. Edição e Execução dos Programas\n3. Fundamentos de Testes e Depuração\n1. Processo de Depuração (Debugging)\n2. Tipos e estratégias de teste\n4. Linguagens Procedimentais: tipos de dados e estruturas de controle\n1. Estrutura básica da linguagem\n2. Tipos de dados, variáveis, operadores aritméticos, lógicos e relacionais\n3. Entrada e Saída de Dados\n4. Estruturas de Controle\n1. Estruturas Condicionais\n2. Estruturas de Repetição\n5. Estruturas de Dados\n1. Variáveis Compostas Homogêneas (numéricas e literais)\n2. Variáveis Compostas Heterogêneas",
+  "bibliografiaBasica": "ASCENCIO, Ana F. G; CAMPOS, Edilene A. V. de. Fundamentos da programação de computadores:\nalgoritmos, Pascal, C/C++ (padrão ANSI) e Java. 3. ed. São Paulo: Pearson Education do Brasil, 2012.\nCELES, Waldemar; CERQUEIRA, Renato; RANGEL, José L. Introdução a estruturas de dados: com técnicas\nde programação em C. 2. ed. Rio de Janeiro: Elsevier, 2016.\nSEBESTA, Robert W. Conceitos de linguagens de programação. 9. ed. Porto Alegre: Bookman, 2011.",
+  "bibliografiaComplementar": "BACKES, André. Linguagem C: completa e descomplicada. Rio de Janeiro: Elsevier, 2013.\nGUIMARÃES, Ângelo M.; LAGES, NEWTON, Alberto de C. Algoritmos e estruturas de dados. Rio de\nJaneiro: LTC, 1985.\nLOPES, Anita; GARCIA, Guto. Introdução à programação: 500 algoritmos resolvidos. Rio de Janeiro:\nCampus, 2002.\nRIBEIRO, João A. Introdução à programação e aos algoritmos. Rio de Janeiro: LTC, 2019. E-book.\nDisponível em: https://www.sistemas.ufu.br/bibliotecagateway/minhabiblioteca/9788521636410. Acesso\nem: 04 jul. 2022.\nSEDGEWICK, Robert. Algorithms in C. 3. ed. Boston: Addison-Wesley, 2007.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33101-algoritmos-e-programacao-i.pdf",
+    "documento": "Ficha de componente curricular FACOM33101 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

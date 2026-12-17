@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM32604",
+  "versao": "bsi-2022-2",
+  "nome": "Gerência de Projetos em TI",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "As características de um projeto e as principais causas de insucesso. Gerência de Projetos: ciclo de vida e\ncomponentes críticos. Métodos, técnicas e ferramentas atuais indicadas para a gerência de projetos.",
+  "objetivos": "Geral\nAplicar métodos, técnicas e ferramentas para gerência de projetos.\nEspecíficos\nDiscutir sobre projeto: características, subdivisões e componentes;\nDiscutir sobre o ciclo de vida de um projeto;\nAplicar métodos, técnicas e ferramentas apropriadas à gerência de projetos;\nIdentificar os componentes críticos de um projeto.",
+  "programa": "1. O que é um projeto\n1.1. Definição e características\n1.2. Particionamento de projeto: subprojeto, fase, tarefa\n1.3. Componentes de um projeto\n1.3.1. Objetivo\n1.3.2. Requisitos\n1.3.3. Escopo\n1.3.4. Cronograma\n1.3.5. Recursos\n1.3.6. Orçamento\n1.3.7. Riscos\n1.4. Projeto de TI: características e peculiaridades\n1.5. Principais causas das falhas em projetos de TI\n2. Gerência de projeto de TI\n2.1. Particularidades da gerência de projeto de TI\n2.2. Ciclo de vida da gerência de projeto\n2.2.1. Iniciação\n2.2.2. Planejamento\n2.2.3. Execução\n2.2.4. Monitoramento/controle\n2.2.5. Fechamento\n2.3. Métodos de gerência\n2.4. Técnicas/ferramentas de gerência\n3. Componentes críticos na gerência de projetos de TI\n3.1 Pessoal\n3.1.1. Técnico: gerente, líder, desenvolvedor, testador\n3.1.2. Administrativo: nível decisório\n3.1.3. Usuário\n3.2. Engajamento do pessoal\n3.3. Comunicação\n3.4. Escopo bem definido\n3.5. Tarefas bem definidas\n3.6. Alocação adequada de tarefas\n3.7. Análise de riscos\n4. Modelo PMI (Project Management Institute)\n4.1. O que é PMI\n4.2. O que é PMBOK\n4.3. Áreas de conhecimento sobre gerência de projeto do PMBOK\n4.3.1. Gerência de integração\n4.3.2. Gerência de escopo\n4.3.3. Gerência de tempo\n4.3.4. Gerência de custos\n4.3.5. Gerência de qualidade\n4.3.6. Gerência de recursos humanos\n4.3.7. Gerência de comunicação\n4.3.8. Gerência de riscos\n4.3.9. Gerência de aquisições\n4.3.10. Gerência dos envolvidos com o projeto\n5. Estudo de caso",
+  "bibliografiaBasica": "MOURA, D. G. ; BARBOSA, E. F. Trabalhando com projetos: planejamento e gestão de projetos\neducacionais. 8. ed. Petrópolis: Vozes, 2013.\nVARGAS, R. Gerenciamento de projetos: estabelecendo diferenciais competitivos. 7. ed. Rio de Janeiro:\nBrasport; 2009.\nVIEIRA, M. Gerenciamento de projetos de tecnologia da informação. 2. ed. Rio de Janeiro: Elsevier;\n2007.",
+  "bibliografiaComplementar": "ALENCAR, J.; SCHMITZ, E. A. Análise de risco em gerência de projetos: com exemplos em @Risk. 2.ed.\nRio de Janeiro: Brasport; 2010.\nBARACAUI, A. B. et al. Gerenciamento do tempo em projetos. 3. ed. Rio de Janeiro: Editora FGV; 2010.\nCARAVALHAL, E. et al. Negociação e administração de conflitos. 4. ed. Rio de Janeiro: Editora FGV; 2014.\nCARVALHO, M. M.; RABECHINI JUNIIOR, R. Fundamentos em gestão de projetos: construindo\ncompetências para gerenciar projetos. São Paulo: Atlas, 2015.\nSOTILLE, M. A. et al. Gerenciamento do escopo em projetos. 2. ed. Rio de Janeiro: FGV, 2010.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32604-gerencia_de_projetos_em_ti.pdf",
+    "documento": "Ficha de componente curricular FACOM32604 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

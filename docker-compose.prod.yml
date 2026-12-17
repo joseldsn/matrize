@@ -1,0 +1,71 @@
+# Sobe o app e o PostgreSQL na mesma máquina, num servidor próprio.
+#
+# Crie um .env ao lado deste arquivo, fora do git, com pelo menos:
+#   AUTH_SECRET=...         obrigatório (openssl rand -base64 32)
+#   POSTGRES_PASSWORD=...   obrigatório, só com letras e números, porque entra na DATABASE_URL
+#                           (openssl rand -hex 24 serve)
+#   AUTH_URL=https://...    endereço público do sistema
+#   APP_URL=https://...     o mesmo endereço, usado nos links dos emails
+# As variáveis opcionais (proxies, limites, fila de PDF, pool do Prisma, SMTP) têm padrão no código.
+#
+#   docker compose -f docker-compose.prod.yml up -d --build      sobe a partir do código
+#   docker compose -f docker-compose.prod.yml up -d --no-build   sobe a imagem pronta (MATRIZE_IMAGEM)
+#   docker compose -f docker-compose.prod.yml logs -f app
+#   docker compose -f docker-compose.prod.yml down               para tudo e mantém o volume do banco
+
+# Nome próprio do projeto. Sem ele, o projeto teria o nome da pasta, o mesmo do docker-compose.yml,
+# e um down daqui pararia o banco de desenvolvimento.
+name: matrize-prod
+
+# Faz a rotação dos logs dos containers sem depender do /etc/docker/daemon.json do servidor.
+x-logs: &x-logs
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "5"
+
+services:
+  db:
+    image: postgres:16-bookworm
+    restart: unless-stopped
+    logging: *x-logs
+    environment:
+      POSTGRES_USER: matrize
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?defina POSTGRES_PASSWORD no .env}
+      POSTGRES_DB: matrize
+    # Sem porta publicada, só o app fala com o banco, pela rede interna do compose.
+    volumes:
+      - matrize_pgdata_prod:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U matrize -d matrize"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  app:
+    image: matrize-app:${MATRIZE_IMAGEM:-latest}
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    logging: *x-logs
+    depends_on:
+      db:
+        condition: service_healthy
+    # As variáveis opcionais vêm do .env como estão, e uma ausente continua ausente. As de baixo valem
+    # por cima delas.
+    env_file: .env
+    environment:
+      NODE_ENV: production
+      AUTH_TRUST_HOST: "true"
+      AUTH_SECRET: ${AUTH_SECRET:?defina AUTH_SECRET no .env}
+      # Pool do Prisma por processo, com 10 conexões e 10 s de espera como ponto de partida. O Postgres
+      # padrão aceita 100 conexões.
+      DATABASE_URL: postgresql://matrize:${POSTGRES_PASSWORD}@db:5432/matrize?schema=public&connection_limit=${PRISMA_CONEXOES:-10}&pool_timeout=${PRISMA_ESPERA_S:-10}
+    # Só a própria máquina alcança o app, porque o proxy reverso fica na frente. Com o proxy em outra
+    # máquina, use APP_PORTA=0.0.0.0:3000 e libere no firewall só o IP dele.
+    ports:
+      - "${APP_PORTA:-127.0.0.1:3000}:3000"
+
+volumes:
+  matrize_pgdata_prod:

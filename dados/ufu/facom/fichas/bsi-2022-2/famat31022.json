@@ -1,0 +1,26 @@
+{
+  "codigo": "FAMAT31022",
+  "versao": "bsi-2022-2",
+  "nome": "Álgebra Linear",
+  "unidadeOfertante": "FAMAT",
+  "chTeorica": 45,
+  "chPratica": 0,
+  "chTotal": 45,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Matrizes, determinantes, sistemas lineares, espaços vetoriais, transformações lineares, autovalores e\nautovetores, produto interno, norma e ortogonalidade.",
+  "objetivos": "Apresentar ao estudante a álgebra matricial e os fundamentos da álgebra linear, de modo que ele torne-\nse capaz de aplicar esses conceitos na resolução de problemas de natureza abstrata e prática.",
+  "programa": "1. SISTEMAS LINEARES\n1.1. Definição e classificação de sistemas lineares quanto às suas soluções\n1.2. Operações elementares sobre as equações de um sistema e equivalência entre sistemas\n1.3. Escalonamento de sistemas\n1.4. Espaço Solução de um sistema linear\n2. MATRIZES E DETERMINANTES\n2.1. Definição de matriz e operações matriciais\n2.2. Operações elementares sobre as linhas de uma matriz\n2.3. Determinante e suas propriedades\n2.4. Inversão de matrizes\n2.5. Método de Cramer para resolução de sistemas lineares\n2.6. Autovalores e autovetores de uma matriz\n3. ESPAÇOS VETORIAIS\n3.1. Definição e propriedades do espaço vetorial\n3.2. Subespaços vetoriais; conjunto de geradores de um subespaço\n3.3. Dependência e independência linear\n3.4. Base e dimensão de um espaço vetorial\n4. TRANSFORMAÇÕES LINEARES\n3.1. Definição e propriedades de transformações lineares\n3.2. Núcleo e imagem de uma transformação linear\n3.3. A matriz de uma transformação linear\n3.4. Autovalores e autovetores de um operador linear\n5. PRODUTO INTERNO\n5.1. Definição e propriedades de produto interno\n5.2. Norma\n5.3. Ortogonalidade",
+  "bibliografiaBasica": "ANTON, H. A.; RORRES, C. Álgebra Linear com Aplicações, 8ª ed. Porto Alegre: Bookman, 2001.\nBOLDRINI, J. L.; et al. Álgebra Linear, 3ª ed. São Paulo: Harbra, 1986.\nCALLIOLI, C. A.; DOMINGUES, H. H.; COSTA, R. C. F. Álgebra Linear e Aplicações, 6ª ed. São Paulo: Atual\nEditora, 1990.",
+  "bibliografiaComplementar": "COELHO, F. U.; LOURENÇO, M. L. Um curso de álgebra linear. São Paulo: EDUSP, 2005.\nFAINGUELERNT, E. K.; BORDINHÃO, N. C. Álgebra Linear e Geometria Analítica. São Paulo: Moderna,\n1982.\nLIMA, E. L. Geometria analítica e álgebra linear. Rio de Janeiro: SBM, 2001.\nLIPSCHUTZ, S. Álgebra linear. 3ª ed. Porto Alegre: Bookmam, 2003.\nSTEINBRUCH A.; WINTERLE, A. Álgebra Linear. 2ª ed. São Paulo: Pearson Education, 1987.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/famat31022-algebra_linear.pdf",
+    "documento": "Ficha de componente curricular FAMAT31022 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

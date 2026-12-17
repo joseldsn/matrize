@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM32301",
+  "versao": "bsi-2022-2",
+  "nome": "Atividades Curriculares de Extensão: Informática e Sociedade",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 0,
+  "chPratica": 105,
+  "chTotal": 105,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Iniciativas de ações extensionistas que promovam o conhecimento da informática existente em diversos\nserviços de apoio aos cidadãos. Desenvolvimento de ações extensionistas em temáticas que promovam o\nconhecimento da informática existente em serviços de apoio aos cidadãos. Avaliação de resultados dos\nprojetos de extensão desenvolvidos.",
+  "objetivos": "Objetivo Geral:\nDesenvolver ações extensionistas visando ampliar a interação entre os estudantes do curso e sociedade em\ngeral, por meio da troca de conhecimentos e práticas, da participação e do contato com as questões\ncomplexas contemporâneas presentes no contexto social relacionadas à informática.\nObjetivos Específicos:\nCapacitar o discente no desenvolvimento e implementação de ações extensionistas voltadas ao\nconhecimento da informática pelos cidadãos;\nProporcionar uma formação cidadã aos estudantes, tornando-os agentes de transformação social;\nParticipar de ações extensionistas promovidas pela Faculdade de Computação como forma de\ncompartilhamento de conhecimentos entre a Universidade e a Sociedade;\nEfetivar a missão de ação integral da Universidade – ensino, pesquisa e extensão",
+  "programa": "1. Iniciativas de ações extensionistas que promovam o conhecimento da informática existente em\ndiversos serviços de apoio aos cidadãos, tais como:\nInformática e Educação\nInformática e Comunicação\nInformática e Saúde\nInformática aplicada à geração de trabalho e renda\nInformática aplicada ao esporte e lazer\nInformática e Entretenimento\n2. Desenvolvimento de ações extensionistas em temáticas que promovam o conhecimento da informática\nem serviços tais como aqueles explicitados no item 1.\n3. Avaliação de resultados dos projetos de extensão desenvolvidos\n3.1. Construção de apresentações e relatórios\n3.2. Divulgação dos resultados",
+  "bibliografiaBasica": "MASIERO, P. C. Ética em Computação. São Paulo: Edusp, 2000.\nONÇA, Luciano Alves; CAMARGO, Eder dos Santos; PINHEIRO Alexandre, Cultura e extensão\nuniversitária : democratização do conhecimento, São João del-Rei : Malta, 2010.\nTURBAN, E.; RAINER JUNIOR, R. K.; POTTER, R. E. Introdução a Sistemas de Informação: uma\nAbordagem Gerencial. Rio de Janeiro: Elsevier, 2007.",
+  "bibliografiaComplementar": "CALGARO NETO, S. Extensão e universidade: a construção de transições paradigmáticas por meio\ndas realidades sociais. Curitiba: Appris, 2016. 185 p.\nFONSECA, M. V. et al. Relações Étnico-raciais e Educação no Brasil. Belo Horizonte: Man, 2011.\nFRANCIS, David George; GONÇALVES, Rogério; PESSÔA, Vera Lúcia Salazar. Comunicação\nprofissional: o ensino, a extensão e a pesquisa como práticas de construção do conhecimento,\nUberlândia : UNIMINAS, 2004.\nMACIEL, Alderlandia da Silva. A universidade e o princípio da indissociabilidade: entre ensino,\npesquisa e extensão: utopia ou realidade?. Rio Branco: EDUFAC, 2018. 181 p., il. Inclui bibliografia.\nISBN 9788582360859.\nNOGUEIRA, Maria das Dores Pimentel. Extensão universitária: diretrizes conceituais e políticas, Belo\nHorizonte: Ed. da UFMG, 2000.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32301-atividades_curriculares_de_extensao_informatica_e_sociedade.pdf",
+    "documento": "Ficha de componente curricular FACOM32301 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

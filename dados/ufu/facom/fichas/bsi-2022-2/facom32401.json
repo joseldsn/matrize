@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM32401",
+  "versao": "bsi-2022-2",
+  "nome": "Banco de Dados I",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Visão geral sobre SGBD. Arquitetura de um Sistema de Banco de Dados. Modelo Conceitual de Dados:\nModelo Entidade-Relacionamento. Modelo Lógico de Dados: Modelo Relacional. Projeto de Banco de\nDados Relacional: dependência funcional, chaves, normalização. Linguagem de Bancos de Dados\nRelacionais: Linguagem de Definição de Dados (SQL DDL), Linguagem de Manipulação de Dados (SQL\nDML), Visões e Transações em SQL.",
+  "objetivos": "Capacitar o aluno a utilizar princípios e ferramentas teóricas para modelar a semântica de uma aplicação\ncom abordagem de banco de dados e para criar e manipular bancos de dados utilizando um gerenciador\nde banco de dados que inclua as principais tecnologias disponíveis na área.",
+  "programa": "1. Introdução a sistemas de banco de dados\n1. Interação com um SGBD\n2. Histórico\n3. Vantagens e desvantagens\n4. Arquitetura\n5. Visão geral da estrutura de um SGBD\n6. Exemplos de aplicações\n2. Modelo entidade-relacionamento\n1. Construtores do modelo entidade-relacionamento básico\n2. Construtores do modelo entidade-relacionamento estendido\n3. Ferramenta de modelagem de dados\n3. Modelo relacional\n1. Conceitos básicos\n2. Mapeamento do modelo entidade-relacionamento para o modelo relacional\n3. Ferramenta de modelagem de dados\n4. Projeto de um banco de dados relacional: dependências funcionais e formas normais\n5. Linguagens de bancos de dados relacionais: SQL\n1. Criação de banco de dados usando a linguagem de descrição de dados de um SGBD (SQL\nDDL)\n2. Implementação de restrições de integridade básicas\n3. Linguagem de manipulação de dados: inserção e carga de um banco de dados\n4. Linguagem de manipulação de dados: consultas simples (estrutura SELECT-FROM-WHERE)\n5. Linguagem de manipulação de dados: consultas avançadas (consultas aninhadas e funções\nagregadas)\n6. Visões\n7. Visão geral sobre transações: transações em SQL",
+  "bibliografiaBasica": "ELMASRI, R.; NAVATHE, S. B. Sistemas de Banco de Dados: Fundamentos e Aplicações. São Paulo:\nAddison Wesley, 2011\nRAMAKRISHNAN, R.; GEHRKE, J. Sistemas de Gerenciamento de Banco de Dados. São Paulo: McGraw\nHill, 2008.\nSILBERSCHATZ, A.; KORTH, H.; SUDARSCHAN, S. Sistema de Banco de Dados. Rio de janeiro: Elsevier,\n2012.",
+  "bibliografiaComplementar": "DATE, C. J. Introdução a Sistemas de Bancos de Dados. Rio de Janeiro: Campus, 2003.\nGUIMARÃES, C. C. Fundamentos de Banco de Dados. Campinas: Editora Unicamp, 2003.\nHEUSER, C. A. Projeto de Banco de Dados. Porto Alegre: Bookman, 2009.\nLEMAHIEU, W.; BAESENS, B.; BROUCKE S. V. Principles of Database Management: The Practical Guide to\nStoring, Managing and Analyzing Big and Small Data. Cambridge: Cambridge University Press, 2018.\nULLMAN, J. D.; WIDOM, J. A. first course in database systems. Upper Saddle River: Prentice Hall, 1997.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32401-banco_de_dados_i.pdf",
+    "documento": "Ficha de componente curricular FACOM32401 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

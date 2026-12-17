@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI555",
+  "versao": "bsi-mc",
+  "nome": "Métodos Computacionais",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Análise de erros. Teoria da aproximação: interpolação e aproximação de curvas. Resolução de equações\nnão-lineares. Resolução de sistemas lineares. Resolução de sistemas não-lineares. Integração numérica.\nResolução de equações diferenciais ordinárias. Resolução de equações diferenciais parciais. Redes\nNeurais Artificiais. Aplicação prática de redes neurais artificiais em interpolação.",
+  "objetivos": "Geral: Explicar os fundamentos dos principais métodos numéricos e empregá-los, com senso crítico, à\nsolução de problemas de Computação fazendo uso de uma linguagem científica para programá-los.\nApresentar uma introdução à otimização, com ênfase em programação linear.\nEspecíficos:\nConhecer métodos numéricos para prática na computação\nAprender sobre otimização;\nConhecimento sobre sistemas Lineares e Não Lineares",
+  "programa": "1. Introdução\n1. Visão Geral da disciplina.\n2. Motivação\n3. Análise de Erros.\n2. Teoria da Aproximação\n1. Interpolação polinomial: Fórmula de Lagrange e Fórmulas de Newton.\n2. Splines\n3. Quadrados mínimos\n3. Resolução de equações não lineares\n1. Método de iteração linear.\n2. Método de Newton – Raphson.\n4. Sistemas Lineares e Não Lineares\n1. Método de Eliminação de Gauss.\n2. Método Iterativo de Gauss.\n3. Método de Newton e Quasi-Newton.\n5. Integração Numérica\n1. Definição\n2. Método de Newton – Cotes.\n6. Equações Diferenciais Ordinárias\n1. Método de Euler.\n2. Método de Série de Taylor.\n3. Método de Runge-Kutta.\n7. Resolução de Equações Diferenciais Parciais\n1. Diferenças finitas\n2. Solução de equações clássicas.\n8. Redes Neurais Artificiais\n1. Neurônios e redes neurais naturais.\n2. Modelo de Neurônio de McCullock e Pitts.\n3. Histórico.\n4. Arquiteturas: Perceptron, Múltiplas camadas, Hopfield, Kohonen.\n5. Aprendizagem Supervisionada: regra delta e backpropagation\n6. Aprendizagem Não-Supervisionada\n7. Aplicação de redes neurais artificiais - Interpolação.",
+  "bibliografiaBasica": "GILAT, Amos; SUBRAMANIAM, Vish. Numerical methods for engineers and scientists: an introduction\nwith applications using matlab. 3rd. ed. Hoboken: Wiley, 2014.\nHAMMING, Richard W. Numerical methods for scientists and engineers. 2nd. ed. New York: Dover, 1986.\nHAYKIN, Simon S. Neural networks and learning machines. 3rd. ed. New York: Prentice Hall, 2009.",
+  "bibliografiaComplementar": "ARENALES, Selma; DAREZZO, Artur. Cálculo numérico: aprendizagem com apoio de software. 2. ed. São\nPaulo: Cengage Learning, 2016. E-book. Disponível em: https://www.sistemas.ufu.br/biblioteca-\ngateway/minhabiblioteca/9788522112821. Acesso em: 17 ago. 2022.\nFRANCO, Neide M. B. Cálculo numérico. São Paulo: Prentice Hall, 2006.\nLEON, Steven J. Álgebra linear com aplicações. 9. ed. Rio de Janeiro: LTC, 2018. E-book. Disponível em:\nhttps://www.sistemas.ufu.br/biblioteca-gateway/minhabiblioteca/9788521635789. Acesso em: 25 out.\n2022.\nSAMARASINGHE, Sandhya. Neural networks for applied sciences and engineering: from fundamentals to\ncomplex pattern recognition. Boca Raton: Auerbach, 2007.\nSAUER, Timothy. Numerical analysis. 2nd. ed. Boston: Pearson, 2012.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi555-metodos-computacionais_0.pdf",
+    "documento": "Ficha de componente curricular GSI555 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

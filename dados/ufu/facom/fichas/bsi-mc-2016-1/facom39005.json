@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39005",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Processamento Digital de Imagens",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Fundamentos de Processamento Digital de Imagens. Noções de Percepção visual. Ajuste nos valores\ndos pixels. Operações sobre uma vizinhança. Segmentação de imagens. Representação e descrição de\nimagem.",
+  "objetivos": "Ao final do curso o aluno conhecerá os conceitos básicos sobre o processamento digital de imagens e\nserá capaz de implementar vários recursos para processamento e análise de imagens monocromáticas\ne coloridas.",
+  "programa": "1.Introdução\n1. O que é processamento digital de imagens e suas origens\n2. Algumas áreas de aplicação\n3. Etapas fundamentais no processamento digital de imagens\n4. Componentes de um sistema de processamento de imagens\n2.Fudamentos da imagem digital\n1. Elementos da percepção visual\n2. A luz e o espectro eletromagnético\n3. Sensores e aquisição da imagem digital\n4. Um modelo simples para a formação da imagem\n5. Amostragem e quantização da imagem\n6. Relacionamento básico entre pixels\n3.Ajuste nos valores dos pixels\n— Otimização de contraste\n— Histograma da imagem\n— Introduçao a modelos de cor\n— RGB\n— HSI/HSV/HLS\n— Maximização de contraste em imagens monocromáticas e em imagens\ncoloridas\n— Correção de cor\n— Correção de iluminação não uniforme\n— Remoção do fundo da imagem\n— Operações lógicas e aritméticas\n4.Operações sobre uma vizinhança\n1. Operaçoes lineares e o conceito de convolução\n2. Vizinhaças e mascaras\n3. Mascaras para realçar imagens\n4. Mascaras para suavizar imagens\n5. Mascaras para detectar arestas\n6. Operações não lineares\n7. Introdução à morfologia matemática\n5.Segmentação de imagens\n• Limiarização\n• Segmentação baseada em contorno\n• Segmentação baseada em região\n6.Representaçao e descrição de imagens\n2. Representação\n3. Código de cadeia\n4. Aproximação poligonal\n5. Assinaturas\n6. Esqueletos\n7. Descritores de contorno\n8. Descritores de região",
+  "bibliografiaBasica": "AZEVEDO, E.; CONCI, A.; LETA, F. Computação gráfica: processamento de imagens digitais. Rio de\nJaneiro: Campus-Elsevier, 2008. v. 2.\nGONZALEZ, R. C.; WOODS, R. E. Processamento Digital de Imagens 3. ed. São Paulo: Addison-Wesley,\n2010.\nRUSS, J. C. The image processing handbook. Boca Raton: CRC Press, 2007.",
+  "bibliografiaComplementar": "BURGER, W.; BURGE, M.J. Digital Image Processing: an algorithmic introduction using java. New York:\nSpringer, 2008.\nGONZALEZ, R. C. A.; WOODS, R. E. A.; EDDINS, S. L. A. Digital Image Processing Using MATLAB.\nKnoxville: Gatesmark Publishing, 2009.\nPEDRINI, H; SCHWARTZ, W.R. Análise de imagens digitais: princípios, algoritmos e aplicações. São\nPaulo: Thomson Learning, 2008.\nROSENFELD, A.; KARK, A. C. Digital image processing. San Diego: Academic Press, 1982.\nSOLOMON, C; BRECKON, T. Fundamentals of Digital Image Processing: a practical approach with\nexamples in matlab. New York: Wiley-Blackwell, 2010.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Os dois blocos de bibliografia têm só o rótulo 'BIBLIOGRAFIA': o primeiro foi gravado como básica e o segundo como complementar, pela ordem. Correções pontuais de OCR conferidas na imagem: 'EDD1NS' por 'EDDINS'; 'PEDRIN1' por 'PEDRINI'; 'Academie Press' por 'Academic Press'; 'Fundamentais of Digital' por 'Fundamentals of Digital'; 'Wiley-Blackwel I' por 'Wiley-Blackwell'. Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: '0perações' por 'Operações'; ' 5. Segmentação de imagens' por ' 5.Segmentação de imagens'; ' I. Elementos da percepção' por ' 1. Elementos da percepção'; ' I. Operaçoes lineares' por ' 1. Operaçoes lineares'; 'contraste Histograma da imagem' por 'contraste — Histograma da imagem' (marcador de lista que a camada de OCR não leu); ' - Maximização' por ' — Maximização' (marcador igual ao dos outros itens da lista).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39005-processamento-digital-de-imagens.pdf",
+    "documento": "Ficha de componente curricular FACOM39005, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

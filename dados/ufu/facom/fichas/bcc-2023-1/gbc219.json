@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC219",
+  "versao": "bcc-2023-1",
+  "nome": "Projeto de Redes de Computadores",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 45,
+  "chPratica": 15,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Integralização de todas as disciplinas até o terceiro (3º) período (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Taxonomia e Classificação de Redes; Introdução aos Padrões em LAN, MAN e WAN;\nAspectos Organizacionais; Projeto Físico; Projeto Lógico; Projeto de Gerenciamento;\nPrática em Planejamento de Projeto de Redes.",
+  "objetivos": "Reconhecer e compreender as principais tecnologias aplicadas em LAN, MAN e WAN;\ncompreender os fundamentos da interconexão de redes; conhecer as etapas de\nelaboração de um plano de projeto de redes; realizar o planejamento de um projeto\nde redes.",
+  "programa": "Unidade I – Introdução\nTaxonomia e Classificação de Redes (LAN, MAN, WAN).\nUnidades II – Padrões e Tecnologias\nPrincipais Padrões e Tecnologias em LAN, MAN e WAN.\nUnidade III – Aspectos Organizacionais\nTopologias;\nOrganização & Hierarquia (acesso, backbone, CDNs);\nInterconexão de Redes (conceitos e tecnologias).\nUnidade IV – Projeto Físico\nCabeamento Estruturado;\nPlanejamento de configuração, capacidade/desempenho, segurança,\nconfiabilidade, disponibilidade, outros;\nPadrões de projeto.\nUnidade V – Projeto Lógico\nPlano de endereçamento e roteamento IP;\nPlanejamento de configuração, capacidade/desempenho, segurança,\nconfiabilidade, disponibilidade, outros;\nPadrões de projeto.\nUnidade VI – Projeto de Gerenciamento\nIntrodução ao Gerenciamento de Redes;\nÁreas Funcionais (FCAPS);\nPadrões de projeto.\nUnidade VII – Prática em Planejamento de Projetos de Redes:\nEstudos de Caso;\nVisitas Técnicas;\nElaboração de um projeto de redes englobando todas as etapas estudadas.",
+  "bibliografiaBasica": "1. LACERDA, Paulo S. Pádua de et al. Projeto de redes de computadores. Porto\nAlegre: SAGAH, 2021. E-book. Disponível em: https://www.sistemas.ufu.br/biblioteca-\ngateway/minhabiblioteca/9786556902074. Acesso em 10 jul. 2023.\n2. SOARES, L. F. G.; COLCHER, S.; LEMOS, G. Redes de computadores: das LANs,\nMANs e WANs as redes ATM. 2. ed. Rio de Janeiro: Campus, 1995.\n3. MAIA, Luiz P. Arquitetura de redes de computadores. 2. ed. Rio de Janeiro:\nLTC, 2013. E-book. Disponível em: https://www.sistemas.ufu.br/biblioteca-\ngateway/minhabiblioteca/978-85-216-2436-3. Acesso em 10 jul. 2023.",
+  "bibliografiaComplementar": "1. KESIDIS, G. An introduction to communication network analysis. Hoboken:\nJohn Wiley & Sons, 2007. E-book. Disponível em:\nhttps://ieeexplore.ieee.org/book/5201523. Acesso em: 22 ago. 2023.\n2. TANENBAUM, A. S. et al. Redes de computadores. 6. ed. São Paulo: Pearson\nEducation, 2021.\n3. SHOREY, R. Mobile, wireless, and sensor networks: technology, applications,\nand future directions. Piscataway: IEEE Press, 2006. E-book. Disponível em:\nhttps://ieeexplore.ieee.org/book/5201918. Acesso em 10 jul. 2023.\n4. WADLOW, T. A. Segurança de redes: projeto e gerenciamento de redes seguras.\nRio de Janeiro: Campus, 2001.\n5. PETERSON, L. L.; DAVIE, B. S. Redes de computadores: uma abordagem de\nsistemas. Rio de Janeiro: Campus, 2013.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 30 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134661_ficha_de_componente_curricular_gbc219.pdf",
+    "documento": "Ficha de componente curricular GBC219, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

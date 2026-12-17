@@ -1,0 +1,65 @@
+@startuml
+skinparam dpi 220
+skinparam defaultFontName Arial
+skinparam defaultFontSize 12
+skinparam monochrome true
+skinparam shadowing false
+skinparam maxMessageSize 150
+skinparam linetype polyline
+skinparam nodesep 14
+skinparam ranksep 40
+
+node "Navegador" as NAV
+
+frame "Ambiente de\ntestes" as TESTES {
+  node "Máquina do autor" as AUTOR {
+    artifact "CLI da plataforma" as CLI
+  }
+  node "Compilação\nnext build" as COMP
+  node "Funções Node.js" as FUNC {
+    artifact "Next.js 15.5<U+2003><U+2003>" as NEXT
+  }
+  node "Banco gerenciado" as BANCO {
+    database "PostgreSQL" as PG
+  }
+}
+
+node "<i>Proxy</i> da FACOM" as PROXY
+node "Servidor SMTP\na definir" as SMTP #line.dashed
+node "Máquina virtual\nUbuntu 22.04.5" as MAQV {
+  node "nginx 1.18" as NGINX
+  note "sharp 0.35.5\nnão carrega" as SHARP
+  node "Docker Compose\nmatrize-prod" as COMPOSE #line.dashed {
+    node "app: Node 22\nusuário node" as APP #line.dashed {
+      artifact "migrate deploy\ne next start" as INICIO #line.dashed
+    }
+    node "db\nPostgreSQL 16" as DB #line.dashed {
+      database "volume de dados" as VOL #line.dashed
+    }
+  }
+}
+
+legend bottom right
+  Tracejado: não
+  implantado
+endlegend
+
+NAV -[hidden]down-> CLI
+NAV -down-> FUNC : HTTPS
+CLI -down-> COMP : arquivos da lista\nde liberação
+COMP -right-> FUNC : publica
+COMP -down-> PG : migrate deploy\nconexão direta
+FUNC -down-> PG : Prisma Client
+
+NAV -right-> PROXY : HTTPS
+PROXY -[hidden]right- SMTP
+PROXY -down-> NGINX : <U+2002>porta 80
+NGINX .down.> APP : 127.0.0.1:3000
+VOL -[hidden]- VOL : .
+APP .down.> DB : db:5432\nrede interna
+APP .up.> "só com\nSMTP_HOST" SMTP
+NGINX -[hidden]right- SHARP : (espaçador)
+SHARP .. APP
+NGINX -[hidden]down- INICIO
+NGINX -[hidden]down- DB
+@enduml

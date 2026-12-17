@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM32501",
+  "versao": "bsi-2022-2",
+  "nome": "Atividades Curriculares de Extensão: Popularização de Ciência e Tecnologia",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 0,
+  "chPratica": 105,
+  "chTotal": 105,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Iniciativas para a popularização de ciência e tecnologia redes publicas de educacao basica e profissional, bem\ncomo para o setor produtivo em seu contexto local, regional e nacional. Desenvolvimento de ações\nextensionistas em temáticas que envolvem popularização de Ciência e Tecnologia. Avaliação de resultados\ndas ações de extensão desenvolvidas.",
+  "objetivos": "Objetivo Geral:\nDesenvolver ações extensionistas de popularização da ciência e da tecnologia voltadas às redes públicas de\neducação básica e profissional, setor produtivo, e difusão em centros e museus de ciências, museus\nuniversitários, planetários, jardins botânicos, aquários e zoológicos.\nObjetivos Específicos:\nCapacitar o discente no desenvolvimento e implementação de ações extensionistas voltadas para a\ndivulgação e popularização de pesquisas científicas e de tecnologias;\nProporcionar uma formação cidadã aos estudantes, tornando-os agentes de transformação social;\nParticipar de ações extensionistas promovidas pela Faculdade de Computação como forma de\ncompartilhamento de conhecimentos entre a Universidade e a Sociedade;\nEfetivar a missão de ação integral da Universidade – ensino, pesquisa e extensão.",
+  "programa": "1. Iniciativas para popularização de ciência e tecnologia voltadas para a educação básica e profissional\nbem como para o setor produtivo\n2. Desenvolvimento de ações extensionistas, sejam elas advindas de projetos, programas, cursos e\noficinas, eventos e prestação de serviços, para apoiar e assessorar tecnicamente a realizacao de\natividades de popularizacao da ciencia e da tecnologia voltados as redes publicas de educacao basica e\nprofissional tais como:\nFeiras de ciências;\nSemana Nacional de C&T;\nMostras de ciência e tecnologias;\nCompetições apoiadas em determinadas tecnologias;\nOutras.\n3. Desenvolvimento de ações extensionistas para apoiar e assessorar tecnicamente a realizacao de\natividades de popularizacao da ciencia e da tecnologia junto ao setor produtivo considerando os\ncontextos local, regional e global\n4. Avaliação de resultados das atividades de extensão desenvolvidas\nConstrução de apresentações e relatórios\nDivulgação dos resultados",
+  "bibliografiaBasica": "MASIERO, P. C. Ética em Computação. São Paulo: Edusp, 2000.\nONÇA, Luciano Alves; CAMARGO, Eder dos Santos; PINHEIRO Alexandre, Cultura e extensão\nuniversitária : democratização do conhecimento, São João del-Rei : Malta, 2010.\nTURBAN, E.; RAINER JUNIOR, R. K.; POTTER, R. E. Introdução a Sistemas de Informação: uma\nAbordagem Gerencial. Rio de Janeiro: Elsevier, 2007.",
+  "bibliografiaComplementar": "CALGARO NETO, S. Extensão e universidade: a construção de transições paradigmáticas por meio\ndas realidades sociais. Curitiba: Appris, 2016. 185 p.\nFONSECA, M. V. et al. Relações Étnico-raciais e Educação no Brasil. Belo Horizonte: Man, 2011.\nFRANCIS, David George; GONÇALVES, Rogério; PESSÔA, Vera Lúcia Salazar. Comunicação\nprofissional: o ensino, a extensão e a pesquisa como práticas de construção do conhecimento,\nUberlândia : UNIMINAS, 2004.\nMACIEL, Alderlandia da Silva. A universidade e o princípio da indissociabilidade: entre ensino,\npesquisa e extensão: utopia ou realidade?. Rio Branco: EDUFAC, 2018. 181 p., il. Inclui bibliografia.\nISBN 9788582360859.\nNOGUEIRA, Maria das Dores Pimentel. Extensão universitária: diretrizes conceituais e políticas, Belo\nHorizonte: Ed. da UFMG, 2000.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32501-atividades_curriculares_de_extensao_popularizacao_de_ciencia_e_tecnologia.pdf",
+    "documento": "Ficha de componente curricular FACOM32501 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

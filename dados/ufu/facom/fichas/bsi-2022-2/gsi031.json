@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI031",
+  "versao": "bsi-2022-2",
+  "nome": "Economia",
+  "unidadeOfertante": "IERI",
+  "chTeorica": 45,
+  "chPratica": 0,
+  "chTotal": 45,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Princípios fundamentais das Ciências Econômicas. Introdução a microeconomia. Introdução a\nmacroeconomia. Setor público e política econômica.",
+  "objetivos": "Interpretar os princípios fundamentais das Ciências Econômicas, em suas linhas mais importantes.\nIntroduzir os conceitos básicos de micro, macroeconomia e política econômica, com o intuito de tornar-\nse consciente dos problemas econômicos atuais, em seus aspectos mais simples.",
+  "programa": "1. PRINCÍPIOS\n1.1. O que estudam as ciências econômicas?\n1.2. Oferta e demanda\n1.3. Economia de mercado e preços\n1.4. Produção\n1.5. Divisão social do trabalho\n2. MICROECONOMIA\n2.1. Utilidade\n2.2. Elasticidade\n2.3. O consumidor racional\n2.4. A firma capitalista\n2.5. Estruturas de mercado\n2.6. Externalidades\n2.7. Inovação e progresso técnico\n3. MACROECONOMIA\n3.1. Conceitos básicos de contabilidade nacional\n3.2. Investimento e Poupança\n3.3. Mercado de trabalho e desemprego\n3.4. Moeda, bancos e sistema financeiro\n3.5. Economia aberta: conceitos básicos\n3.6. Balanço de pagamentos e taxa de câmbio",
+  "bibliografiaBasica": "AMADO, A. M.; MOLLO, M. L. R. Noções de macroeconomia: razões teóricas para as divergências entre\nos economistas. Editora Manole, 2003.\nGREMAUD, A. P.; VASCONCELLOS, M. A. S.; TONETO JR., R. Economia brasileira contemporânea. São\nPaulo: Atlas, 8ª. ed., 2017.\nMANKIW, N. G. Introdução à Economia. São Paulo: Thomson Learning, 6ª. ed., 2014.",
+  "bibliografiaComplementar": "CANO, Wilson. Introdução à Economia: uma abordagem crítica. 2. ed. rev., atual. e ampl São Paulo: Ed.\nda UNESP, 2007.\nOBSTFELD, M.; KRUGMAN, P. Economia Internacional: teoria e política. São Paulo: Pearson Addison\nWesley, 6ª ed., 2005.\nPASSOS, C. R. M.; NOGAMI, O. Princípios de Economia. São Paulo: Thomson, 5ª. ed., 2005.\nROSSETTI, J. P. Introdução à Economia. São Paulo: Atlas, 21ª. ed., 2016.\nVASCONCELLOS, M. A. S. Economia: micro e macro. São Paulo: Atlas, 6ª ed., 2015.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi031-economia_0.pdf",
+    "documento": "Ficha de componente curricular GSI031 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

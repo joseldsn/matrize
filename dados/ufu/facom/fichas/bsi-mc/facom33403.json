@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM33403",
+  "versao": "bsi-mc",
+  "nome": "Programação para Web I",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 15,
+  "chPratica": 45,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Banco de Dados I; Programação Orientada a Objetos I (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Introdução aos sistemas Web, Desenvolvimento de interfaces front-end para Sistemas Web, Bibliotecas\natuais utilizadas na construção de páginas Web, Introdução à Servidores Web, Introdução ao\ndesenvolvimento de aplicações back-end para Sistemas Web.",
+  "objetivos": "Geral: Capacitar o aluno a compreender os principais fundamentos e características inerentes à\nconstrução de sistemas para Web, com foco no desenvolvimento do front-end.\nEspecíficos:\nFornecer uma visão geral do funcionamento de sistemas na Web e os protocolos envolvidos, bem\ncomo suas arquiteturas;\nIntroduzir linguagens de programação no contexto do desenvolvimento para a Web;\nCapacitar o aluno a desenvolver interfaces gráficas para sistemas Web por meio de tecnologias\nmais utilizadas;\nIntroduzir tecnologias de programação back-end para sistemas Web;\nQualificar profissionais para o desenvolvimento de aplicações voltadas para a Web com\npersistência de dados;\nConsolidar os conteúdos vistos pela realização e apresentação de projetos práticos.",
+  "programa": "1. Introdução aos sistemas Web\n1. Aspectos históricos da Internet\n2. Sistemas Estáticos versus Dinâmicos\n3. Arquitetura de sistemas na Web\n4. Linguagens e ambientes de concepção de projeto de sistemas Web interativos.\n5. Inovações de projeto e utilização de ferramentas\n2. Desenvolvimento de interfaces front-end para Sistemas Web\n1. Estrutura das páginas Web com linguagens de marcação\n2. Folhas de estilo\n3. Elementos interativos com linguagens de programação Web Cliente\n4. Aplicações com uso de multimídia (som, imagem, vídeo, animação)\n5. Responsividade\n3. Bibliotecas atuais utilizadas na construção de páginas Web\n1. JQuery\n2. Bootstrap\n4. Introdução à Servidores Web\n1. O ambiente Web: o protocolo HTTP\n2. Servidores Web - Container Web\n5. Introdução ao desenvolvimento de aplicações back-end para Sistemas Web\n1. Instalação e configuração\n2. Estruturas básicas da linguagem\n3. Manipulação de dados através de formulários\n4. Persistência de dados usando um SGBD",
+  "bibliografiaBasica": "DEITEL, Paul J.; DEITEL, Harvey M. Ajax, Rich Internet applications e desenvolvimento Web para\nprogramadores. São Paulo: Prentice Hall, 2008.\nFREEMAN, Eric.; ROBSON, Elisabeth. Head first HTML5 programming: building web apps with javascript.\nSebastopol: O’Reilly, 2011.\nMILANI, André. Construindo aplicações web com PHP e MySQL. São Paulo: Novatec, 2010.",
+  "bibliografiaComplementar": "BUDD, Andy; MOLL, Cameron; COLLISON, Simon. Criando páginas web com CSS: soluções avançadas para\npadrões web. São Paulo: Prentice Hall, 2007.\nDUCKETT, Jon. HTML and CSS: design and build websites. Indianápolis: John Wiley & Sons, 2011.\nFREEMAN, Elisabeth; FREEMAN, Eric. Use a cabeça!: HTML com CSS e XHTML. 2. ed. Rio de Janeiro: Alta\nBooks, 2008.\nOEHLMAN, Damon; BLANC, Sébastien. Aplicativos Web pro Android: desenvolvimento Pro Android\nusando HTML5, CSS 3 e JavaScript. Rio de Janeiro: Ciência Moderna, 2012.\nPRESSMAN, Roger S.; LOWE, David. Engenharia web. Rio de Janeiro: LTC, 2009",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33403-programacao-para-web-i.pdf",
+    "documento": "Ficha de componente curricular FACOM33403 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM32504",
+  "versao": "bsi-2022-2",
+  "nome": "Redes de Computadores",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Introdução às redes de computadores e Internet; Visão Geral de Redes Locais: redes cabeadas e sem fio;\nArquitetura TCP/IP: camadas, serviços e principais protocolos; Endereçamento e Roteamento TCP/IP e\nAnálise de problemas/soluções em redes TCP/IP.",
+  "objetivos": "Abordar os princípios básicos da área de redes de computadores com uma ênfase nos conceitos de\nsistemas de computação, usando uma visão voltada para redes TCP/IP. Ao final da unidade curricular, o\naluno estará apto a identificar os principais elementos operando em rede de computadores, analisar\ncompromissos no desenvolvimento de soluções para problemas como contenção de recursos, controle\nde fluxo, roteamento e endereçamento, bem como descrever os princípios de operação da rede Internet\ncom relação a esses fatores.",
+  "programa": "1 Redes de Computadores e Internet\n1.1 Breve história das redes de computadores e da Internet\n1.2 O que é um protocolo de comunicação?\n1.3 A periferia da rede\n1.4 O núcleo da rede\n1.5 Redes de acesso e meios físicos\n1.6 Atraso e perda em redes de comutação de pacotes\n1.7 Arquitetura TCP/IP: camadas, serviços e principais protocolos\n1.8 Backbones da Internet, NAPs, e ISPs\n2. Visão Geral de Redes Locais\n2.1 Introdução (histórico)\n2.2 Principais características\n2.3 Elementos de rede (ativos/passivos)\n2.4 Interconexão de redes locais\n2.5 Topologias e suas propriedades\n2.6 Visão geral da Arquitetura IEEE 802\n2.6.1 O padrão\n2.6.2 IEEE 802.3 e Ethernet\n3. Arquitetura TCP/IP\n3.1 Camada de Enlace\n3.1.1 Introdução e serviços da camada\n3.1.2 Técnicas de detecção e correção de erros\n3.1.3 Endereços LAN e o protocolo ARP\n3.1.4 PPP: O protocolo fim-a-fim\n3.2 Camada de Rede e Roteamento\n3.2.1 Introdução e serviços da camada\n3.2.2 Princípios de Roteamento\n3.2.3 Roteamento hierárquico\n3.2.4 Protocolo IP\n3.2.5 Endereçamento IP\n3.2.6 Roteamento na Internet\n3.2.7 O que há dentro de um roteador?\n3.2.8 Roteamento multicast\n3.2.9 Protocolo IPv6\n3.3 Camada de Transporte\n3.3.1 Introdução e serviços da camada\n3.3.2 Multiplexação e demultiplexação de conexões\n3.3.3 Transporte não orientado à conexão: UDP\n3.3.4 Princípios da transferência confiável de dados\n3.3.5 Transporte orientado à conexão: TCP\n3.3.6 Controle de congestionamento TCP\n3.4 Camada de Aplicação\n3.4.1 Introdução e serviços da camada\n3.4.2 Protocolos de aplicação\n3.4.2.1 A World Wide Web: HTTP\n3.4.2.2 Transferência de arquivo: FTP\n3.4.2.3 Correio eletrônico na Internet\n3.4.2.4 DNS — O serviço de diretório da Internet",
+  "bibliografiaBasica": "FOROUZAN, B. A. Protocolo TCP/IP. 3. ed. São Paulo: McGraw-Hill, 2008.\nKUROSE, JAMES F. & ROSS, K. W. Redes de Computadores e a Internet. São Paulo: Pearson Education do\nBrasil, 2013.\nTANENBAUM, ANDREW .S. Redes de Computadores. 5. edição. Editora Pearson Education,, 2011.",
+  "bibliografiaComplementar": "COMER, D. E. Interligação de redes com TCP/IP. Rio de Janeiro: Campus, Elsevier, 2006. 435 p.\nCOMER, D. E. Redes de Computadores e Internet. 4ª ed, Ed. Artmed/Bookman, 2007.\nPETERSON, L. L.; DAVIE, B. S. Computer Networks, A Systems Approach. 5th edition,, 2012.\nSTALLINGS, W. Data and computer communications. Upper Saddle River, NJ : Pearson Education, 2004.\nSTALLINGS, W. High-speed networks and internets: performance and quality of service. Upper Saddle\nRive: Prentice-Hall, 2. ed., 2002. 715 p.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32504-redes_de_computadores.pdf",
+    "documento": "Ficha de componente curricular FACOM32504 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM31306",
+  "versao": "bcc-2023-1",
+  "nome": "Programação Orientada a Objetos",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Programação Procedimental (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Introdução dos conceitos fundamentais de programação orientada a objetos, como\nclasses, objetos, encapsulamento, herança e polimorfismo. Conhecimento dos\nmembros que tipicamente compõem classes: construtores, destrutores, variáveis e\nmétodos. Entendimento e aplicação dos conceitos de orientação a objetos em\nlinguagens de programação que suportem tal paradigma. Desenvolvimento de\nsistemas usando programação orientada a objetos.",
+  "objetivos": "Analisar problemas computacionais e propor soluções utilizando conceitos de\nprogramação orientada a objetos, como classes, objetos, herança e polimorfismo;\ndesenvolver programas em uma linguagem de programação orientada a objetos.",
+  "programa": "1. Introdução à programação orientada a objetos\n1. Histórico da programação orientada a objetos\n2. Programação procedimental versus programação orientada a objetos\n2. Conceitos fundamentais de programação orientada a objetos\n1. Classes concretas, classes abstratas e interfaces\n2. Objetos, atributos, métodos, construtores e destrutores\n3. Membros de classe e membros de objetos\n4. Métodos concretos e métodos abstratos\n5. Pacotes, visibilidade e encapsulamento\n6. Generalização, especialização e herança\n7. Polimorfismo\n8. Ligação estática e ligação dinâmica\n3. Uso de bibliotecas em linguagens orientadas a objetos\n1. Tratamento de exceções\n2. Uso de API básica (e.g., java.lang e java.util)\n3. Manipulação de arquivos (e.g., java.io)\n4. Interfaces gráficas simples (e.g., java.awt e javax.swing)\n5. Acessos ao banco de dados\n4. Desenvolvimento de um sistema orientado a objetos\n1. Implementação usando programação orientada a objetos\n2. Documentação do sistema desenvolvido",
+  "bibliografiaBasica": "1. DEITEL, H. M.; DEITEL P. J. Java: como programar. 8.. ed. São Paulo: Pearson,\n2010.\n2. BARNES, David J.; Kölling, Michael. Programação orientada a objetos com\nJava: uma introdução prática usando o BlueJ. São Paulo: Prentice Hall, c2009.\n3. CARDOSO, Caíque. Orientação a objetos na prática: aprendendo orientação a\nobjetos com Java. Rio de Janeiro: Ciência Moderna, 2006.",
+  "bibliografiaComplementar": "1. HORSTMANN, Cay S.; CORNELL, Gary. Core Java. 8th ed. Upper Saddle River:\nPrentice Hall/Sun Microsystems Press, c2008.\n2. SILVA FILHO, Antonio Mendes da. Introdução à programação orientada a\nobjetos com C++. Rio de Janeiro: Campus, 2010.\n3. ARNOLD, Ken; GOSLING, James. The Java programming language. 2nd. ed.\nReading: Addison-Wesley, c1997.\n4. BLOCH, Joshua. Java efetivo. Rio de Janeiro: Alta Books, 2010.\n5. GOSLING, James; YELLIN, Frank. The java application programming interface.\nReading: Addison-Wesley, 1996.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 29 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5114778_ficha_de_componente_curricular_facom31306.pdf",
+    "documento": "Ficha de componente curricular FACOM31306, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

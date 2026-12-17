@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC204",
+  "versao": "bcc-2023-1",
+  "nome": "Computação Gráfica",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Introdução à Computação Gráfica; Geração de Primitivas Gráficas; Algoritmos de\nRecorte; Transformações geométricas; Pipeline de exibição – malhas de polígonos;\nProcessamento de sólidos; Cores; Rendering: Remoção de linhas e superfícies\nocultas, Modelos de Iluminação, Modelos de Tonalização, Modelos globais de\niluminação.",
+  "objetivos": "Discursar sobre os conceitos de Computação Gráfica.\nAplicar os principais algoritmos da área, das estruturas de dados e de modelos de\nrepresentação de objetos, iluminação e tonalização, para a geração de imagens com\nrealismo (rendering).",
+  "programa": "1. Introdução à Computação Gráfica\nConceito de Computação Gráfica\nHistórico e Aplicações\nEquipamentos para Computação Gráfica\nEquipamentos de entrada e saída\n2. Geração de Primitivas Gráficas\nGeração de linhas\nGeração de circunferências\nPreenchimento de polígonos\n3. Algoritmos de Recorte\nAlgoritmo de Cohen-Sutherland\nAlgoritmo de ponto médio\nRecorte de polígonos\n4. Transformações geométricas\nTransformações em 2D\nCoordenadas homogêneas\nEscala, translação e rotação\nMatriz de transformação geométrica\nTransformação em 3D\n5. Pipeline de exibição\nCâmera sintética e passos na visualização 3D\nProjeções perspectivas e paralelas\nModelos poliedrais e malhas de polígonos.\n6. Processamento de sólidos\nModelagem de sólidos\nSólidos R-set\nEsquemas de representação de sólidos\n7. Cores\nDiagrama cromático CIE\nModelos de cor: RGB, CMY, HSV\n8. Rendering: Remoção de linhas e superfícies ocultas\nAlgoritmo de Depth-Buffer\nAlgoritmo Z-Buffer\nAlgoritmo Scan-Line\n9. Rendering: Modelos de Iluminação\nReflexão difusa e luz ambiente\nReflexão especular\nModelo de Phong\nMúltiplas fontes de luz\n10. Rendering: Modelos de Tonalização\nConstante (Flat Shading)\nInterpolado\nGouraud\nPhong\nAplicação de Texturas e sombras\n11. Modelos globais de iluminação\nRay tracing, radiosity e modelos híbridos.",
+  "bibliografiaBasica": "1. HETEM JUNIOR, Annibal. Computação gráfica. Rio de Janeiro: LTC, 2006.\n2. CONCI, Aura. Computação gráfica: teoria e prática. Rio de Janeiro: Elsevier,\nc2008.\n3. GOMES, Jonas de Miranda. Fundamentos da computação gráfica. Rio de\nJaneiro: IMPA, 2008.",
+  "bibliografiaComplementar": "1. BANON, Gerald J. F. Bases da computação gráfica. Rio de Janeiro: Campus,\nc1989.\n2. GOMES, Jonas de Miranda. Computação gráfica: imagem. Rio de Janeiro: IMPA:\nSBM, 1994.\n3. MAGALHÃES, Leo Pini. Computação gráfica: interfaces em sistemas de\ncomputação gráfica. Campinas: Ed. da UNICAMP, 1986.\n4. VENETIANER, Tomas. Desmistificando a computação gráfica. São Paulo:\nMcGraw-Hill, c1988.\n5. PERSIANO, Ronaldo Cesar Marinho. Introdução a modelagem de curvas e\nsuperficies em computação gráfica.; Uberlândia: SBC: EDUFU, 1989.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 29 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5129012_ficha_de_componente_curricular_gbc204.pdf",
+    "documento": "Ficha de componente curricular GBC204, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

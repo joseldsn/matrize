@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI049",
+  "versao": "bsi-2022-2",
+  "nome": "Estruturas Algébricas e Teoria das Categorias",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Elementos da teoria dos conjuntos. Relações e funções. Estruturas algébricas. Definição e exemplos de\ncategorias; morfismos; produtos e coprodutos; funtores. Aplicações.",
+  "objetivos": "Ao final do curso, o aluno deverá ser capaz de discutir sobre os conceitos envolvidos em teoria de\ncategorias, bem como ser capaz de aplicar adequadamente esta teoria na formalização da especificação\nde sistemas.",
+  "programa": "1. Elementos da teoria dos conjuntos.\n2. Relações e funções. Conjuntos parcialmente ordenados\n3. Estruturas algébricas.\n3.1. Assinaturas, álgebras, variáveis e equações.\n3.2. Grupos, semigrupos, monoides.\n4. Definição e exemplos de categorias.\n4.1. Diagramas\n5. Morfismos.\n5.1. Tipos de morfismos.\n5.2. Objetos especiais.\n6. Produtos e coprodutos.\n6.1. Aplicação como combinadores de sistemas.\n7. Funtores.\n7.1. Transformações naturais\n7.2. Adjunções.\n8. Aplicações: modelagem de computação, autômatos e redes de Petri, modelagem de arquitetura de\nsistemas.",
+  "bibliografiaBasica": "BARR, M.; WELLS, C. Category theory for computing science. [s.l.]: Prentice-Hall, 1990.\nMENEZES, P. B.; HAEUSLER, E. H. Teoria das categorias para ciência da computação. Porto Alegre:\nSagra, 2001.",
+  "bibliografiaComplementar": "ASPERTI, A.; LONGO, G. Categories, types and structures: an introduction to category theory for the\nworking computer scientist. Cambridge: MIT Press, 1991.\nDOMINGUES, H. H.; IEZZI, G. Álgebra moderna. 3. ed. São Paulo: Atual, 1995.\nFIADEIRO, J. L. Categories for software engineering. Berlin: Springer, c2005.\nMONTEIRO, L. H. J. Elementos de álgebra. 2. ed. Rio de Janeiro: LTC, 1978.\nPIERCE, B. J. Basic category theory for computer scientists. Cambridge: MIT Press, 1991.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi049-estruturas_algebricas_e_teoria_das_categorias.pdf",
+    "documento": "Ficha de componente curricular GSI049 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

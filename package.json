@@ -1,0 +1,91 @@
+{
+  "name": "matrize",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Plataforma centralizada de matrizes curriculares, horários oficiais e planejamento acadêmico",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev -p 3010",
+    "build": "next build",
+    "start": "next start -p 3010",
+    "lint": "eslint src --max-warnings 0",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "pnpm typecheck && pnpm lint && pnpm test",
+    "format": "prettier --write .",
+    "tokens": "node scripts/gerar-tokens.mjs",
+    "db:generate": "prisma generate",
+    "db:migrate": "prisma migrate dev",
+    "db:migrate:deploy": "prisma migrate deploy",
+    "db:reset": "prisma migrate reset",
+    "db:seed": "tsx prisma/seed.ts",
+    "db:seed:demo": "cross-env SEED_DEMO=full tsx prisma/seed.ts",
+    "db:seed:demo:reset": "cross-env SEED_DEMO=reset tsx prisma/seed.ts",
+    "db:facom": "tsx scripts/importar-facom.ts",
+    "db:facom:aplicar": "tsx scripts/importar-facom.ts --aplicar",
+    "db:facom:reset": "tsx scripts/importar-facom.ts --reset",
+    "db:equivalencias-bsi": "tsx scripts/equivalencias-bsi-antigo.ts",
+    "db:equivalencias-bsi:aplicar": "tsx scripts/equivalencias-bsi-antigo.ts --aplicar",
+    "db:equivalencias-bsi:remover": "tsx scripts/equivalencias-bsi-antigo.ts --remover --aplicar",
+    "db:ofertas-quadro": "tsx scripts/ofertas-quadro.ts",
+    "db:ofertas-quadro:aplicar": "tsx scripts/ofertas-quadro.ts --aplicar --publicar",
+    "db:ofertas-quadro:verificar": "tsx scripts/ofertas-quadro.ts --verificar",
+    "db:ficticios": "tsx scripts/dados-ficticios.ts",
+    "db:ficticios:aplicar": "tsx scripts/dados-ficticios.ts --aplicar",
+    "db:ficticios:remover": "tsx scripts/dados-ficticios.ts --remover --aplicar",
+    "carga": "tsx scripts/carga/rodar.ts tudo",
+    "carga:rapido": "tsx scripts/carga/rodar.ts tudo --rapido",
+    "carga:descer": "tsx scripts/carga/rodar.ts descer",
+    "coleta:curriculo": "tsx scripts/coleta-facom/extrair-curriculo-pdf.ts",
+    "db:studio": "prisma studio",
+    "diagramas": "pwsh scripts/gerar-diagramas.ps1"
+  },
+  "prisma": {
+    "seed": "tsx prisma/seed.ts"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "@prisma/client",
+      "@prisma/engines",
+      "prisma",
+      "esbuild",
+      "sharp",
+      "unrs-resolver"
+    ],
+    "overrides": {
+      "postcss": "^8.5.28"
+    }
+  },
+  "dependencies": {
+    "@node-rs/bcrypt": "1.10.9",
+    "@prisma/client": "5.22.0",
+    "bcryptjs": "2.4.3",
+    "next": "15.5.27",
+    "next-auth": "5.0.0-beta.32",
+    "nodemailer": "^10.0.13",
+    "pdf-parse": "^2.4.5",
+    "pdfjs-dist": "5.4.296",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "zod": "3.23.8"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "3.2.0",
+    "@types/bcryptjs": "2.4.6",
+    "@types/node": "22.9.0",
+    "@types/pdf-parse": "^1.1.5",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "cross-env": "^10.1.0",
+    "eslint": "9.15.0",
+    "eslint-config-next": "15.5.27",
+    "postcss": "8.5.28",
+    "prettier": "3.3.3",
+    "prisma": "5.22.0",
+    "tailwindcss": "3.4.15",
+    "tsx": "4.19.2",
+    "typescript": "5.6.3",
+    "vitest": "3.2.4"
+  }
+}

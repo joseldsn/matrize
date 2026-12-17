@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC052",
+  "versao": "bcc-2023-1",
+  "nome": "Análise de Algoritmos",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Elementos de análise assintótica (notações assintóticas O, Ω e θ). Solução de somas\ne recorrências. Análise do desempenho de algoritmos iterativos. Análise do\ndesempenho de algoritmos recursivos. Análise de pior caso e análise probabilística\n(caso médio). Algoritmos de busca e ordenação. Algoritmos de programação\ndinâmica. Algoritmos gulosos. Algoritmos para problemas em grafos. Algoritmos\nAproximados.",
+  "objetivos": "Analisar a eficiência computacional de algoritmos utilizando formalismo\napropriado;\nAplicar técnicas de projeto de algoritmos; e\nProjetar algoritmos eficientes de acordo com a técnica mais adequada ao\nproblema.",
+  "programa": "1 – INTRODUÇÃO\n1.1 – Conceitos de Algoritmo, Análise, Modelo de Computação\n1.2 – Análise de Algoritmos Iterativos\n1.2.1 – Exemplo de análise de um algoritmo para um problema simples\n1.3 – Fundamentos Matemáticos\n1.3.1 – Recorrência, Somas e Notação Assintótica\n1.3.2 – Relação entre Recorrências e Notação Assintótica\n1.3.3 – Relação entre Somas e Notação Assintótica\n1.3.4 – Classes de Comportamento\n1.3.5 – Operações com Notação Assintótica\n2 – ANÁLISE DE ALGORITMOS RECURSIVOS\n2.1 – Algoritmos de Ordenação: Mergesort, Quicksort e Heapsort\n2.2 – Algoritmos para Estatísticas Ordenadas\n3 – PROGRAMAÇÃO DINÂMICA\n3.1 – Princípios Básicos para Programação Dinâmica\n3.2 – Exemplos de Aplicação da técnica\n4 – ALGORITMOS GULOSOS\n4.1 – Princípios Básicos da Técnica\n4.2 – Exemplos de Aplicação da técnica\n5 – ALGORITMOS EM GRAFOS\n5.1 – Algoritmos para Árvore Geradora de Custo Mínimo\n5.2 – Algoritmo do Menor Caminho\n6 – ALGORITMOS APROXIMADOS\n6.1 – Definição\n6.2 – Exemplos utilizando as técnicas anteriores.",
+  "bibliografiaBasica": "1. DOBRUSHKIN, V. A. Métodos para análise de algoritmos. Rio de Janeiro: LTC,\n2012.\n2. TOSCANI, Laira Vieira. Complexidade de algoritmos: análise, projeto e\nmétodos. 2. ed. Porto Alegre: Sagra, 2001.\n3. ZIVIANI, Nivio. Projeto de algoritmos: com implementações em Pascal e C. 3.\ned., rev. e ampl. São Paulo: Cengage Learning, c2011.",
+  "bibliografiaComplementar": "1. CORMEN, Thomas H. et al. Algoritmos: teoria e prática. Rio de Janeiro: Elsevier,\n2012.\n2. KLEINBERG, Jon. Algorithm design. Boston: Addison-Wesley, c2006.\n3. SEDGEWICK, Robert. An introduction to the analysis of algorithms. Reading:\nAddison-Wesley, c1996.\n4. SEDGEWICK, Robert. Algorithms. 4th ed. Upper Saddle River: Addison-Wesley,\nc2011.\n5. WILF, Herbert S. Algorithms and complexity. 2nd ed. Natick: A.K. Peters,\nc2002.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 29 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5116603_ficha_de_componente_curricular_gbc052.pdf",
+    "documento": "Ficha de componente curricular GBC052, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

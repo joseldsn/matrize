@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI585",
+  "versao": "bsi-mc",
+  "nome": "Tópicos Especiais em Gestão de Projetos",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "A ementa será definida pelo professor responsável pela disciplina no momento em que esta for ofertada.",
+  "objetivos": "Apresentar e discutir tópicos relativos à temática de gerência de projetos.",
+  "programa": "O programa será definido pelo professor responsável por ministrar a disciplina no momento em que esta\nfor ofertada.",
+  "bibliografiaBasica": "PRESSMAN, Roger S. Engenharia de software: uma abordagem profissional. 7. ed. Porto Alegre: McGraw-\nHill, 2011.\nSOMMERVILLE, Ian. Engenharia de software. 9. ed. São Paulo: Prentice Hall, 2011.\nVARGAS, Ricardo V. Gerenciamento de projetos. 7. ed. Rio de Janeiro: Brasport, 2009.",
+  "bibliografiaComplementar": "JORDAN, Lee. Gerenciamento de projetos com dotProject: guia de instalação, configuração,\ncustomização e administração do dotProject. São Paulo: Prentice Hall, 2008.\nMENEZES, Luís C. M. Gestão de projetos. 3. ed. São Paulo: Atlas, 2009.\nNEWTON, Richard. O gestor de projetos. São Paulo: Prentice Hall, 2011.\nPFLEEGER, Shari L. Engenharia de software: teoria e prática. 2. ed. São Paulo: Prentice Hall, 2004.\nUM GUIA do conjunto de conhecimentos em gerenciamento de projetos: guia PMBOK. 3. ed. Newtown:\nProject Management Institute, 2004.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi585-topicos-especiais-em-gestao-de-projetos_0.pdf",
+    "documento": "Ficha de componente curricular GSI585 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

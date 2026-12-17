@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC212",
+  "versao": "bcc-2023-1",
+  "nome": "Mineração de Dados",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Introdução e Motivação ao Processo de Descoberta de Conhecimento em Bases de\nDados (KDD). Etapas do Processo de KDD. Técnicas de Pré-processamento dos\nDados. Tarefas, Algoritmos e Paradigmas de Mineração de Dados: Associações,\nClassificação, Agrupamentos, Detecção de Outliers. Pós-processamento dos\nResultados: Análise, Interpretação e Visualização. Ferramentas de Mineração de\nDados.",
+  "objetivos": "Discutir sobre as principais tarefas e técnicas de Mineração de Dados.\nAplicar ferramentas de Mineração de Dados em problemas práticos.\nImplementar suas próprias ferramentas de Mineração de Dados.",
+  "programa": "1. Introdução\nO que é Mineração de Dados - o que é Descoberta de Conhecimento (KDD)\nAs fases do processo de KDD : pré-processamento dos dados (limpeza,\ntransformação, seleção de atributos), mineração dos dados, pós-\nprocessamento dos resultados (análise, interpretação, visualização)\nPrincipais Tarefas de Mineração de Dados.\n2. Preparação dos Dados\nSumarização dos dados: medindo a tendência central e a dispersão dos\ndados\nLimpeza dos dados: valores ausentes, tratamento de ruídos\nIntegração e Transformação dos dados\nRedução dos dados: seleção de atributos, redução de dimensionalidade.\nDiscretização, Normalização.\n3. Associação\nMineração de Regras de Associação – Algoritmo Apriori e variantes\nMineração de Sequências – Algoritmos GSP e Prefix-Span.\n4. Classificação\nO que é um classificador\nArvore de Decisão\nClassificadores baseados nos vizinhos mais próximos (KNN)\nClassificadores baseados em Redes Bayesianas de Crença\nClassificadores baseados em Redes Neurais\nAvaliação de Performance: Método Holdout, Cross-Validation, Bootstrap\nTécnicas de classificação para classes não-balanceadas: métricas\nalternativas, precisão, recall, Curva Roc.\n5. Agrupamentos (clusters)\nDiferentes tipos de clusters : bem separados, baseados em centróides,\nbaseados em grafos, baseados em densidade.\nDiferentes tipos de clusterização : por particionamento, hierárquico,\nexclusivos, fuzzy, com justaposição, completas, parciais\nMétodo K-Means e K-Medóides – análise de performance, complexidade\nMétodo hierárquico aglomerativo – análise de performance, complexidade\nMétodo DBSCAN – análise de performance, complexidade\n6. Análise de Clusters\nmedidas: coesão, separação, SSE, coeficiente de silhueta\ntécnicas para determinar o número correto de clusters\ntécnicas para determinar a tendência de clusters nos dados\n7. Detecção de Anomalias (Outliers)\nIntrodução: causas de anomalias\nTécnicas para detecção de anomalias: estatísticas e baseadas em\nproximidade\n8. Pós-Processamento: Análise, Interpretação e Visualização.\n9. Aplicações: utilização de ferramentas de Mineração de Dados (ao\nlongo de todo o componente curricular)",
+  "bibliografiaBasica": "1. TAN, Pang-Ning. Introdução ao Datamining: mineração de dados. Rio de\nJaneiro: Ciência Moderna, 2009.\n2. AMARAL, Fernando. Aprenda mineração de dados: teoria e prática_. Rio de\nJaneiro: Alta Books, 2019.\n3. CASTRO, Leandro Nunes de. Introdução à mineração de dados: conceitos\nbásicos, algoritmos e aplicações. São Paulo: Saraiva, 2016.",
+  "bibliografiaComplementar": "1. CARVALHO, Luís Alfredo Vidal de. Datamining: a mineração de dados no\nmarketing, medicina, economia, engenharia e administração. Rio de Janeiro: Ciência\nModerna, 2005.\n2. SILVA, Leandro Augusto da. Introdução à mineração de dados: com aplicações\nem R. Rio de Janeiro: GEN LTC, 2016.\n3. HAN, Jiawei. Data mining: concepts and techniques. 2nd ed. Amsterdam; Boston;\nSan Francisco: Morgan Kaufmann, c2006.\n4. WITTEN, I. H. Data mining: practical machine learning tools and techniques with\nJava implementations. San Francisco: Morgan Kaufman, c2000.\n5. KANTARDZIC, Mehmed. Data mining: concepts, models, methods, and\nalgorithms. 2. ed. Hoboken; Piscataway: John Wiley & Sons: IEEE Press, 2011.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 29 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5129248_ficha_de_componente_curricular_gbc212.pdf",
+    "documento": "Ficha de componente curricular GBC212, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

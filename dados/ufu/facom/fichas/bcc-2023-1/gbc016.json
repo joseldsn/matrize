@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC016",
+  "versao": "bcc-2023-1",
+  "nome": "Lógica Para Computação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Lógica Proposicional: linguagem, semântica, propriedades semânticas, métodos\npara determinação da validade de fórmulas, sistema axiomático, tableux semânticos\ne resolução.\nLógica de Predicados: linguagem, semântica, propriedades semânticas, métodos\npara determinação da validade de fórmulas e programação lógica.",
+  "objetivos": "Discutir os fundamentos da Lógica Proposicional e de Predicados, bem como os\nfundamentos de suas aplicações à Ciência da Computação.",
+  "programa": "1. Lógica Proposicional:\n1.1 A linguagem da Lógica Proposicional,\n1.2 A semântica da Lógica Proposicional,\n1.3 Propriedades semânticas da Lógica Proposicional,\n1.4 Métodos para determinação de propriedades semânticas de fórmulas da Lógica\nProposicional\n1.5 Relações semânticas entre os conectivos da Lógica Proposicional,\n1.6 Um sistema axiomático formal na Lógica Proposicional,\n1.7 Tableaux semânticos na Lógica Proposicional,\n1.8 Resolução na Lógica Proposicional.\n2. Lógica de Predicados:\n2.1 A linguagem da Lógica de Predicados,\n2.2 A semântica da Lógica de Predicados,\n2.3 Propriedades semânticas da Lógica de Predicados,\n2.4 Programação Lógica.",
+  "bibliografiaBasica": "1. SOUZA, J. N. Lógica para Ciência da Computação. Rio de Janeiro: Campus,\n2002.\n2. SILVA, Flávio Soares Corrêa da.; FINGER, Marcelo. MELO, Ana Cristina Vieira de.\nLógica para computação. São Paulo: Thomson, 2006.\n3. BARBIERI FILHO, P. Lógica para computação. Rio de Janeiro: LTC; 2013.",
+  "bibliografiaComplementar": "1. DALEN, D. van. Logic and structure. 5th ed. London: Springer, 2013.\n2. FITTING, M. First-order logic and automated theorem proving. New York:\nSpringer, 1990.\n3. CHANG, C. L; LEE, R. C. T. Symbolic logic and lechanical theorem proving,\nNew York: Academic Press, 1973.\n4. MANNA, Zohar; WALDINGER, Richard. The logical basis for computer\nprogramming. Reading: Addison-Wesley, 1985.\n5. PAULSON, Lawrence C. Logic and computation: interactive proof with\nCambridge LCF. Cambridge: Cambridge University Press, 1990.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 28 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5110927_ficha_de_componente_curricular_gbc016.pdf",
+    "documento": "Ficha de componente curricular GBC016, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

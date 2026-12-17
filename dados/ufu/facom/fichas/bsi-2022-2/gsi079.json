@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI079",
+  "versao": "bsi-2022-2",
+  "nome": "Tópicos Especiais em Algoritmos",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "A disciplina apresenta ementa variável, fazendo uma abordagem de tópicos genéricos e/ou específicos\nsobre algoritmos, conforme aprovação do Colegiado de Curso.",
+  "objetivos": "Analisar a eficiência computacional de algoritmos utilizando formalismo apropriado; aplicar técnicas de\nprojeto de algoritmos; e projetar algoritmos eficientes de acordo com a técnica mais adequada ao\nproblema. Objetiva-se cobrir um tema no assunto algoritmos com mais profundidade ou mesmo para\nabordar um assunto novo na área.",
+  "programa": "Programa a ser definido a partir da definição da ementa, ambos conforme aprovação do Colegiado de\nCurso.",
+  "bibliografiaBasica": "Livros e artigos a serem definidos a partir da definição da ementa e programa, conforme aprovação do\nColegiado de Curso.",
+  "bibliografiaComplementar": "Livros e artigos a serem definidos a partir da definição da ementa e programa, conforme aprovação do\nColegiado de Curso.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi079-topicos_especiais_em_algoritmos.pdf",
+    "documento": "Ficha de componente curricular GSI079 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

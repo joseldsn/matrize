@@ -1,0 +1,38 @@
+@startuml
+skinparam dpi 220
+skinparam defaultFontName Arial
+skinparam defaultFontSize 12
+skinparam monochrome true
+skinparam shadowing false
+skinparam actorStyle awesome
+skinparam maxMessageSize 150
+hide footbox
+autonumber
+
+actor "Administrador\ngeral" as AD
+participant "Tela Vincular\ncoordenação" as T
+participant "Ações de\nservidor" as A
+participant "Serviços admin e\ncoordenacoes" as S
+database "Banco de\ndados" as DB
+
+AD -> T : abre Vincular\ncoordenação
+T -> S : opcoesDoVinculo()
+S -> DB : curso.findMany(),\nusuario.findMany()
+AD -> T : escolhe o curso e\n"Conta existente"\nou "Nova conta";\nconfirma
+T -> A : vincularCoordenacao\nAction(estado,\nformData)
+A -> A : novaCoordenacao\nSchema.safeParse()
+A -> S : criarCoordenacao(\ndados,\nrequisitanteId)
+S -> DB : curso.findUnique()
+alt Nova conta
+  S -> DB : usuario.findUnique(\n{ email }),\ngerarHashSenha(),\nusuario.create()
+else Conta existente
+  S -> DB : usuario.findUnique(\n{ id }): perfil\nCOORDENACAO, ativa
+end
+S -> DB : coordenacaoCurso\n.create(); auditar()
+alt recusa: campo inválido, curso inativo,\ne-mail já cadastrado, conta sem perfil\nou inativa, ou vínculo repetido
+  A --> T : { erros } no campo\nou { erro }
+else vínculo gravado
+  A --> T : redirect para\n/admin/coordenacoes
+  T --> AD : volta à lista com\n"Coordenação\nvinculada."
+end
+@enduml

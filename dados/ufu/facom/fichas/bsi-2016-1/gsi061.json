@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI061",
+  "versao": "bsi-2016-1",
+  "nome": "Projeto de Protocolos de Comunicação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Conceitos Básicos sobre Protocolos: Hierarquia de protocolos; Diferenciação entre Serviços, Interfaces e Protocolos; Protocolos Internet; Especificação Formal e Técnicas de Verificação de Protocolos; Estratégias para a Implementação de Protocolos; Análise de Protocolos Simples; Projeto: Construção e teste de um protocolo.",
+  "objetivos": "Os sistemas embarcados tem aumentado consideravelmente o nível de complexidade, criando um desafio de construir uma comunicação rápida e eficiente entre vários subsistemas que compreendem um sistema embarcado. Face a esse desafio, essa disciplina apresenta um metodologia prática para desenvolvimento de protocolos de comunicação efetivos para sistemas de larga escala.",
+  "programa": "1) Conceitos Básicos sobre Protocolos\nHierarquia de protocolos;\nDiferenciação entre Serviços,\nInterfaces e Protocolos;\n2) Requisitos e Análise\nDiagrama de Caso de Uso\nDiagrama de Colaboração\nExemplo: SIP - Domínio, Modelo de Requisitos, Modelo de Análise\n3) Design (Projeto)\nDiagrama de Classe\nDiagrama de Objetos\nDiagrama de Sequência\nDiagrama de Atividades\nDiagrama de Estado\nDiagrama de Deplyoment\nOutras Linguagens de Projeto:\n  Linguagem de Especificação e Descrição (SDL)\n  message sequence charts (MSCs)\n  tree and tabular combined notation (TTCN)\nExemplo: Processamento de chamada telefônica.\n4) Implementação\nDiagrama de Components\nO uso de implementação de FSM (Finite State Machines)\nState Design Pattern\nExemplos de aplicação\n5) Teste e Verificação\nTestes Unitários\nVerificação formal - prova automática de teoremas\nTestes Estatísticos\nExemplos de testes\n6) Desenvolvimento de aplicação\nConstrução e teste de um protocolo.",
+  "bibliografiaBasica": "- POPOVIC, Miroslav. Communication Protocol Engineering. CRC Press, 2006.\n- James F. Kurose & Keith W. Ross, Redes de Computadores e a Internet. Addison-Wesley, 2007.\n- TANENBAUM, A.S. Redes de Computadores. Quarta edição. Editora Campus, 2003",
+  "bibliografiaComplementar": "- PETERSON, L. L.; DAVIE, B. S. Redes de Computadores (Uma Abordagem Sistêmica). Segunda Edição. Morgan Kaufmann Publishers. 2004.\n- COMER, D. E. Redes de Computadores e Internet, 4ª ed, Ed. Artmed/Bookman, 2007.\n- STALLINGS, William. High-speed networks and internets: performance and quality of service. Upper Saddle Rive: Prentice-Hall, 2. ed., 2002. 715 p. ISBN: 9780130322210\n- STALLINGS, William. Computer networking with Internet protocols. Upper Saddle River: Prentice Hall, 2004. 656 p. ISBN: 9780131410985\n- FOROUZAN, Behrouz A. Comunicação de Dados e Redes de Computadores. 3. ed., Porto Alegre: Editora Bookman, 2006.\n- DANTAS, M. Tecnologias de Redes de Comunicação e Computadores. Axcel Books ISBN :85-7323-169-6. 2002.\n- COMER, Douglas. Interligação em rede com TCP/IP. Volume 1: princípios, protocolos e arquitetura. Rio de Janeiro: Campus, Elsevier, 2006. 435 p. ISBN 139788535220179.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 3 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, quadro de optativas sugeridas da Formação Tecnológica, pp. 23 e 24); a ficha não tem esse campo.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi061-projeto-de-protocolos-de-comunicacao.pdf",
+    "documento": "Ficha de disciplina GSI061 do BSI, Currículo 2016-1 (PDF escaneado, 3 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

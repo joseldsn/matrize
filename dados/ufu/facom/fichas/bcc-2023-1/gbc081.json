@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC081",
+  "versao": "bcc-2023-1",
+  "nome": "Direito e Legislação",
+  "unidadeOfertante": "FADIR",
+  "chTeorica": 45,
+  "chPratica": 0,
+  "chTotal": 45,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Estrutura do Estado. Poder do Estado. Direitos e garantias fundamentais. Contratos\ntelemáticos – Código de Defesa do Consumidor. Noções gerais dos direitos autorais.\nLei do Software. Direito e a Internet. Crimes cibernéticos.",
+  "objetivos": "Discutir sobre uma visão da legislação aplicada à Computação através de noções\ngerais de Direito.\nPraticar a cidadania e a responsabilidade social. Avaliar a importância da segurança\nda informação e da aplicação de normas e leis nas atividades profissionais.\nDesenvolver seu espírito crítico e de análise para o exercício da atividade\nprofissional futura, em face da responsabilidade civil e penal, contratual e\nextracontratual, conhecendo as consequências jurídicas relacionadas ao\ndescumprimento ou não da observação da legislação vigente.",
+  "programa": "1 - Estrutura do Estado\n2 - Poder do Estado\n3 - Direitos e garantias fundamentais\n4 - Contratos telemáticos\n- Código de Defesa do Consumidor\n- Conceitos e Noções gerais\n- Legislação aplicada ao código de defesa do consumidor\n5 - Noções gerais dos direitos autorais\n6 - Lei do Software\n7 - Direito e a Internet\n- Leis vigentes relacionados a internet\n- Contratos realizados na internet\n- Direitos e deveres\n8 - Crimes cibernéticos\n- Tipos de crimes cibernéticos\n- Responsabilidades legais",
+  "bibliografiaBasica": "1. DE LUCCA, Newton. Aspectos jurídicos da contratação informática e\ntelemática. São Paulo: Saraiva, 2003.\n2. LUCCA, Newton de; SIMÃO FILHO, Adalberto (coord.). Direito & internet:\naspectos juridicos relevantes. Bauru: Edipro, 2000.\n3. NUNES, Rizzatto. Manual de introdução ao estudo do direito: com exercícios\npara sala de aula e lições de casa. 12. ed. rev. e ampl. São Paulo: Saraiva, 2014.",
+  "bibliografiaComplementar": "1. BRASIL. Código Civil. São Paulo: Saraiva, 2005.\n2. BRASIL. [Constituição (1988)]. Constituição Federal. São Paulo: Lex, [1988].\n3. CARVALHO, Ana Paula Gambogi. Contratos via internet: segundo os\nordenamentos jurídicos alemão e brasileiro. Belo Horizonte: Del Rey, 2001.\n4. SARLET, Ingo Wolfgang. Curso de direito constitucional. 11. ed. rev., atual.\nSão Paulo: Saraiva Jur, 2022.\n5.BRASIL. [Código de defesa do consumidor (1990)]. Código de defesa do\nconsumidor: Lei 8.078, de 11 de setembro de 1990. 38ª. ed. São Paulo: Atlas,\n2022. E-book. ISBN 9786559773442. Disponível em:\nhttps://www.sistemas.ufu.br/biblioteca-gateway/minhabiblioteca/9786559773442.\nAcesso em: 21 ago. 2023.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 29 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5129176_ficha_de_componente_curricular_gbc081.pdf",
+    "documento": "Ficha de componente curricular GBC081, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

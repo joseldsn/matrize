@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC233",
+  "versao": "bcc-2023-1",
+  "nome": "Tópicos Especiais de Projeto de Software",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Integralização de todas as disciplinas até o terceiro (3º) período (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "O processo contemporâneo de desenvolvimento de software. Projeto de software\nutilizando práticas do estado-da-arte.",
+  "objetivos": "Familiarizar e capacitar o aluno com as principais técnicas contemporâneas de\nprojeto e desenvolvimento de software.",
+  "programa": "Visão geral da evolução do projeto de software.\nTécnicas contemporâneas de projeto de software.\nReuso em projeto de software.\nQualidade do projeto de software.\nEvolução do projeto de software.",
+  "bibliografiaBasica": "1. PRESSMAN, R. S., & MAXIM, B. R. (2021). Engenharia de software: uma\nabordagem profissional. 9. ed. Porto Alegre: AMGH. Disponível em:\nhttps://www.sistemas.ufu.br/biblioteca-gateway/minhabiblioteca/9786558040118.\nAcesso em: 15 dez. 2023\n2. SOMMERVILLE, I. Engenharia de software. São Paulo: Prentice Hall, 2011.\n3. PAULA FILHO, W. de P. Engenharia de software: produtos. 4. ed. Rio de Janeiro:\nLTC, 2019. V. 1. Disponível em: https://www.sistemas.ufu.br/biblioteca-\ngateway/minhabiblioteca/9788521636724. Acesso em: 15 dez. 2023.",
+  "bibliografiaComplementar": "1. GAMMA, E. et al. Padrões de projeto: soluções reutilizáveis de software\norientado a objetos. Porto Alegre: Bookman, 2000.\n2. GOMAA, Hassan. Designing software product lines with UML: from use cases\nto pattern-based software architectures. Boston: Addison-Wesley, c2005.\n3. EVANS, Eric. Domain-driven design: atacando as complexidades no coração do\nsoftware. 2. ed. rev Rio de Janeiro: Alta Books, 2010.\n4. HORSTMANN, Cay S. Padrões e projeto orientados a objetos. Porto Alegre:\nBookman, 2007.\n5. BUSCHMANN, F. Pattern-oriented software architecture. New York: John\nWiley & Sons, c2007.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 30 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134899_ficha_de_componente_curricular_gbc233.pdf",
+    "documento": "Ficha de componente curricular GBC233, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

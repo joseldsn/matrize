@@ -1,0 +1,61 @@
+@startuml
+skinparam dpi 220
+skinparam defaultFontName Arial
+skinparam defaultFontSize 12
+skinparam monochrome true
+skinparam shadowing false
+skinparam linetype ortho
+skinparam ranksep 45
+hide circle
+hide stereotype
+
+entity "HistoricoAlunoDisciplina" as HistoricoAlunoDisciplina {
+  * id : String <<PK>>
+  --
+  * alunoId : String <<FK>>
+  * disciplinaId : String <<FK>>
+  * status : StatusHistorico
+  nota : Decimal?
+  frequencia : Int?
+  periodoCursado : String?
+  situacaoDocumento : String?
+  ..
+  {field} UQ (alunoId, disciplinaId)
+}
+entity "ImportacaoHistorico" as ImportacaoHistorico {
+  * id : String <<PK>>
+  --
+  * alunoId : String <<FK>>
+  * status : StatusImportacaoHistorico
+  * versaoLeitor : Int
+  * extraido : Json
+  resultado : Json?
+  aplicadaEm : DateTime?
+  ..
+  {field} UQ (alunoId, status)
+}
+entity "DocumentoHistorico" as DocumentoHistorico {
+  * id : String <<PK>>
+  --
+  * importacaoId : String <<FK>>
+  * tipo : TipoDocumentoHistorico
+  * nomeArquivo : String
+  * tamanho : Int
+  * sha256 : String
+  * conteudo : Bytes
+  emitidoEm : DateTime?
+  ..
+  {field} UQ (importacaoId, tipo)
+}
+entity "Usuario" as Usuario <<outra área>> #line.dashed {
+  * id : String <<PK>>
+}
+entity "Disciplina" as Disciplina <<outra área>> #line.dashed {
+  * id : String <<PK>>
+}
+
+HistoricoAlunoDisciplina }o--|| Usuario
+HistoricoAlunoDisciplina }o--|| Disciplina
+ImportacaoHistorico }o--|| Usuario
+DocumentoHistorico }o--|| ImportacaoHistorico
+@enduml

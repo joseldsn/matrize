@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC232",
+  "versao": "bcc-2023-1",
+  "nome": "Tópicos Especiais de Programação para Internet",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Integralização de todas as disciplinas até o terceiro (3º) período (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Abordagem de tópicos genéricos e/ou específicos sobre Programação para Internet,\nconforme aprovação do Colegiado de Curso.",
+  "objetivos": "Desenvolver sistemas complexos para internet.",
+  "programa": "1 - Desenvolvimento de sistemas avançados para internet\n2 - Conceitos avançados aplicados ao desenvolvimento de sistemas para internet\n3 - Tecnologias modernas utilizadas no desenvolvimento de sistemas para internet",
+  "bibliografiaBasica": "1. DEITEL, H. M.; DEITEL P. Ajax, Rich Internet applications e desenvolvimento\nWeb para programadores. São Paulo: Prentice Hall, 2008.\n2. HEMRAJANI, Anil. Desenvolvimento ágil em Java com Spring, Hibernate e\nEclipse. São Paulo: Prentice Hall, 2007.\n3. BIRMAN, Kenneth P. Reliable distributed systems: technologies, Web services,\nand applications. New York: Springer, 2010.",
+  "bibliografiaComplementar": "1. ZHANG, Liang-Jie. Web services research and practices. Hershey: Cybertech\nPub., 2008.\n2. GABARRO, Steven A. Web application design and implementation: Apache 2,\nPHP5, MySQL, JavaScript, and Linux/Unix. Hoboken: John Wiley & Sons: IEEE Press,\n2007.\n3. ALONSO, Gustavo. Web services: concepts, architectures, and applications. New\nYork: Springer, 2004.\n4. SILVA, Maurício Samy. CSS3: desenvolva aplicações WEB profissionais com uso\ndos poderosos recursos de estilização das CSS. São Paulo: Novatec, 2011.\n5. ALVES, William P. Java para Web: desenvolvimento de aplicações. São Paulo:\nÉrica, 2015. E-book. Disponível em: https://www.sistemas.ufu.br/biblioteca-\ngateway/minhabiblioteca/9788536519357. Acesso em: 22 ago. 2023.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 30 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134896_ficha_de_componente_curricular_gbc232.pdf",
+    "documento": "Ficha de componente curricular GBC232, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

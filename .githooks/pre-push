@@ -1,0 +1,4 @@
+#!/bin/sh
+# Roda o mesmo pnpm check do CI antes de cada push. Para ativar: git config core.hooksPath .githooks
+# Para pular uma vez: git push --no-verify
+exec pnpm check

@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39006",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Tópicos Especiais em Computação III: Realidade Virtual e Aumentada",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Introdução a realidade Virtual e Aumentada. Dispositivos Adequados à Realidade Virtual e Aumentada.\nProcesso de Desenvolvimento de Sistemas de Realidade Virtual e Aumentada (SRVA). Linguagens.\nExemplos de Aplicações. Interação em Ambientes Virtuais. Jogos aliados a Realidade Virtual e\nRealidade Aumentada.",
+  "objetivos": "Fornecer aos estudantes os conceitos de realidade virtual e aumentada para a identificação,\nentendimento e construção de ambientes virtuais e/ou aumentados",
+  "programa": "1. Introdução a Realidade Virtual e Aumentada\n1.1. Histórico da RVA\n1.2. Caracterização de RVA\n1.3. Sistemas de RVA\n1.4. Realidade Misturada\n1.5. Realidade Aumentada\n1.6. Virtualidade Aumentada\n2. Dispositivos Adequados à Realidade Virtual e Aumentada\n2.1. Dispositivos de Entrada de Dados\n2.2. Dispositivos de Saída de Dados\n3. Processo de Desenvolvimento de Sistemas de Realidade Virtual e Aumentada (SRVA)\n3.1. Sistemas de Realidade Virtual e Aumentada\n3.2. Desenvolvimento de SRVA\n3.3. Processo de Desenvolvimento de SRVA\n3.4. Modelagem e Programação de Ambientes Virtuais Interativos\n3.5. Grafo de Cena e Gerenciadores\n4. Linguagens\n5. Exemplos de Aplicação\n5.1. Aplicação da Realidade Virtual e Realidade Aumentada nas áreas de:\n5.1.1. Educação\n5.1.2. Treinamento\n5.1.3. Artes\n5.1.4. Industria de Exploração e Produção de Petróleo\n5.1.5. Ambientes Virtuais Colaborativos\n5.1.6. Saúde\n5.1.7. Turismo e entretenimento\n6. Interação em Ambientes Virtuais\n7. Jogos aliados a Realidade Virtual e Realidade Aumentada",
+  "bibliografiaBasica": "BURDEA, G., COIFFET, P. Virtual reality technology. Presence: Teleoperators and virtual\nenvironments, 2013.\nCARDOSO, A. LAMOUNIER, E. Realidade Virtual uma Abordagem Prática. São Paulo: Mania de\nLivro, 2004.\nROMERO, T. KIRNER, C. SISCOUTTO, R. Fundamentos e Tecnologia de Realidade Virtual e\nAumentada. Porto Alegre: Editora SBC, 2006.",
+  "bibliografiaComplementar": "AZEVEDO, E. Computação Gráfica: teoria e prática. Rio de Janeiro: Campus, 2003.\nCOIFFET, G. C. P. Virtual Reality Technology. 2. ed. New York: JOHN WILEY, 2003.\nKIRNER, C. KIRNER, T. Virtual Reality and Augmented Reality Applied to Simulation Visualization.\nPiracicaba: Warsaw University, 2008. 3 v.\nMACHADO, L. N. OLIVEIRA, A. Realidade Virtual: fundamentos e aplicações. Florianópolis: Visual\nBooks, 2004.\nTORI, R. KIRNER, C. Realidade Virtual: Conceitos e Tendências. [S. l.]: SENAC, 2004.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'Vrtual' por 'Virtual'; ' 5.13. Artes' por ' 5.1.3. Artes'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39006-topicos-especiais-em-computacao-3_realidade-virtual-e-aumentada.pdf",
+    "documento": "Ficha de componente curricular FACOM39006, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

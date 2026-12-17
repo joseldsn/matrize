@@ -1,0 +1,26 @@
+{
+  "codigo": "FAMAT33304",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Álgebra Linear",
+  "unidadeOfertante": "FAMAT",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Matrizes; Espaços Vetoriais; Transformações Lineares; Produtos Internos.",
+  "objetivos": "Apresentar conteúdos ao estudante de forma que ele adquira experiência no cálculo com matrizes e na\nresolução de sistemas, e ao final da disciplina seja capaz de identificar e aplicar conceitos envolvendo\nlinearidade na resolução de problemas de natureza tanto abstrata quanto prática.",
+  "programa": "1. MATRIZES REAIS\n1.1 Escalonamento.\n1.2 Matrizes elementares: inversão de matrizes.\n1.3 Determinantes: definição; regra de Laplace.\n1.4 Resolução de sistemas lineares.\n2. ESPAÇOS VETORIAIS\n2.1 Definição e propriedades\n2.2 Subespaços vetoriais: soma e interseção; subespaços gerados.\n2.3. Base e dimensão.\n2.4. Coordenadas.\n2.5. Mudança de base.\n2.6. Algoritmo relacionando linha equivalência de matrizes e operações algébricas em\nsubespaços.\n3. TRANSFORMAÇÕES LINEARES\n3.1. Definição e propriedades de transformações lineares.\n3.2. Núcleo e imagem de uma transformação linear.\n3.3. Isomorfismo e automorfismo.\n4. PRODUTO INTERNO\n4.1.Definição e propriedades de produto interno\n4.2.Norma\n4.3.Ortogonalidade\n4.4.Bases ortonormais e processo de ortonormalização de Gram-Schmidt",
+  "bibliografiaBasica": "BOLDRINI, J. L. et al. Álgebra Linear. 3 ed. São Paulo: Harbra, 1986.\nCALLIOLI, C. A. et al. Álgebra Linear e suas aplicações. 6 ed. São Paulo: Atual, 1990.\nLIPSCHUTZ, S. Álgebra Linear: teoria e problemas. 3 ed. São Paulo: Makron Books, 2010.",
+  "bibliografiaComplementar": "ANTON, H.; RORRES, C. Álgebra Linear com Aplicações. 8 ed. Porto Alegre: Bookman, 2001.\nLIMA, E. L. Geometria Analítica e Álgebra Linear. 2 ed. Rio de Janeiro: IMPA, 2006.\nSANTOS, N. M.; ANDRADE, D.; GARCIA, N. M. Vetores e Matrizes: uma introdução à Álgebra Linear.\n4 ed. São Paulo: Cengage Learning, 2007.\nSTEINBRUCH, A.; WINTERLE, P. Introdução à Álgebra Linear. São Paulo: McGraw Hill, 1987.\nSTRANG, G. Álgebra Linear e suas Aplicações. 4 ed. São Paulo: Cengage Learning, 2010.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: '0rtogonalidade' por 'Ortogonalidade'; '4.1.Defmição' por '4.1.Definição'; 'e rocesso de ortonormalizasão' por 'e processo de ortonormalização'; 'WTNTERLE' por 'WINTERLE'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/famat33304-algebra-linear.pdf",
+    "documento": "Ficha de componente curricular FAMAT33304, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

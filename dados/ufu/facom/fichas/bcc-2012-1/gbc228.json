@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC228",
+  "versao": "bcc-2012-1",
+  "nome": "Tópicos Especiais de Comércio Eletrônico",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (PPC 2010-2, Tabela 4). Optativas só depois da aprovação em todas as disciplinas dos três primeiros períodos (PPC 2010-2, Integralização Curricular).",
+  "coRequisitosTexto": null,
+  "ementa": null,
+  "objetivos": null,
+  "programa": null,
+  "bibliografiaBasica": null,
+  "bibliografiaComplementar": null,
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": null,
+  "observacoesColeta": "Nome, CH e unidade da Tabela 4 do PPC BCC 2010-2 (p. 33 do PDF), em texto. A Tabela 4 não traz núcleo de formação. Ficha da página do Currículo 2012-1 não lida nesta coleta (https://facom.ufu.br/system/files/conteudo/gbc228-topicos-em-comercio-eletronico.pdf); ementa e demais campos pendentes.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/ppc_cc-2010_facom.pdf",
+    "documento": "PPC BCC Currículo 2010-2, Tabela 4 (Disciplinas Optativas Sugeridas), p. 32-33 do PDF",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

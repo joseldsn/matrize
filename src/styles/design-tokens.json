@@ -1,0 +1,862 @@
+{
+  "name": "MATRIZE",
+  "version": 1,
+  "meta": {
+    "source": "Paleta, tipografia e escalas do design system do MATRIZE, alinhadas à identidade visual do portal ufu.br.",
+    "formato": "Formato próprio: scripts/gerar-tokens.mjs gera src/styles/tokens.css e src/styles/tokens.ts a partir deste arquivo."
+  },
+  "color": {
+    "themes": [
+      {
+        "id": "light",
+        "name": "Claro"
+      }
+    ],
+    "tokens": [
+      {
+        "name": "fundo",
+        "value": "#F8F9FA",
+        "usage": "Fundo da página (cinza-claro do portal da UFU)."
+      },
+      {
+        "name": "superficie",
+        "value": "#FFFFFF",
+        "usage": "Cartões, folhas, barras e tabelas."
+      },
+      {
+        "name": "superficie-sutil",
+        "value": "#F1F3F5",
+        "usage": "Cabeçalho de tabela, grupo de lista, campo de busca do cabeçalho e área de soltar arquivo."
+      },
+      {
+        "name": "borda",
+        "value": "#DEE2E6",
+        "usage": "Divisórias e contorno de superfícies."
+      },
+      {
+        "name": "borda-controle",
+        "value": "#7B8494",
+        "usage": "Contorno de campos, caixas de seleção, chips e segmentados (3,8:1 no branco, 3,6:1 no fundo, 3,4:1 em superficie-sutil). O #CED4DA do portal fica abaixo de 3:1 e não serve para campo."
+      },
+      {
+        "name": "texto",
+        "value": "#212529",
+        "usage": "Texto principal sobre fundo e superficie (15,4:1 no branco)."
+      },
+      {
+        "name": "texto-secundario",
+        "value": "#495057",
+        "usage": "Descrições e metadados (8,2:1 no branco)."
+      },
+      {
+        "name": "texto-terciario",
+        "value": "#626A72",
+        "usage": "Ajuda de campo, legendas e placeholder (5,5:1 no branco, 4,9:1 em superficie-sutil). O #6C757D do portal fica abaixo de 4,5:1 nos fundos cinza."
+      },
+      {
+        "name": "texto-desabilitado",
+        "value": "#8A94A3",
+        "usage": "Só controle desabilitado (isento de contraste); motivo de bloqueio e ajuda usam texto-terciario."
+      },
+      {
+        "name": "acento",
+        "value": "#155BCB",
+        "usage": "Azul do portal da UFU: ação principal, link, seleção e anel de foco (6,2:1 no branco, 4,9:1 em acento-suave)."
+      },
+      {
+        "name": "acento-forte",
+        "value": "#1351B4",
+        "usage": "Hover e pressionado do acento (7,3:1 no branco)."
+      },
+      {
+        "name": "acento-suave",
+        "value": "#D4E5FF",
+        "usage": "Azul-claro do portal: blocos de acesso rápido, item de navegação ativo e reforço de seleção, nunca o único sinal; texto acento sobre ele tem 4,9:1 e texto, 12:1."
+      },
+      {
+        "name": "borda-acento",
+        "value": "#ADCDFF",
+        "usage": "Contorno dos blocos de acesso rápido e dos avisos em azul-claro; decorativo, porque o texto do bloco carrega a informação."
+      },
+      {
+        "name": "acento-selecao",
+        "value": "#EAF2FF",
+        "usage": "Fundo de linha de tabela selecionada, sempre com a barra de 2 px em acento; mais claro que acento-suave para o texto de status e o texto-terciario passarem de 4,5:1."
+      },
+      {
+        "name": "sobre-acento",
+        "value": "#FFFFFF",
+        "usage": "Texto e ícone sobre acento, sucesso e perigo."
+      },
+      {
+        "name": "institucional",
+        "value": "#3B3174",
+        "usage": "Cor única da marca UFU (manual de 2011): só no nome MATRIZE da Marca e na assinatura; nunca em ação, link ou status (11,2:1 no branco)."
+      },
+      {
+        "name": "sucesso",
+        "value": "#1B7A2F",
+        "usage": "Aprovada, publicada, salvo: texto e ícone."
+      },
+      {
+        "name": "sucesso-fundo",
+        "value": "#E6F3E9",
+        "usage": "Fundo de selo e aviso de sucesso."
+      },
+      {
+        "name": "atencao",
+        "value": "#9A5A0F",
+        "usage": "Rascunho, em análise, aviso: texto e ícone."
+      },
+      {
+        "name": "atencao-fundo",
+        "value": "#FBF1E1",
+        "usage": "Fundo de selo, aviso e faixa de rascunho."
+      },
+      {
+        "name": "perigo",
+        "value": "#C62828",
+        "usage": "Reprovada, conflito, rejeitada, erro e ação destrutiva."
+      },
+      {
+        "name": "perigo-fundo",
+        "value": "#FBE9E9",
+        "usage": "Fundo de selo e aviso de perigo."
+      },
+      {
+        "name": "info",
+        "value": "#1B6A85",
+        "usage": "Cursando e informação neutra: texto e ícone."
+      },
+      {
+        "name": "info-fundo",
+        "value": "#E4F0F4",
+        "usage": "Fundo de selo e aviso informativo."
+      },
+      {
+        "name": "status-aprovada",
+        "value": "{sucesso}",
+        "usage": "Selo Aprovada (ícone circle-check)."
+      },
+      {
+        "name": "status-cursando",
+        "value": "{info}",
+        "usage": "Selo Cursando (ícone clock)."
+      },
+      {
+        "name": "status-pode-cursar",
+        "value": "{acento}",
+        "usage": "Selo Pode cursar, com contorno (ícone lock-open)."
+      },
+      {
+        "name": "status-bloqueada",
+        "value": "{texto-secundario}",
+        "usage": "Selo Bloqueada, neutro (ícone lock)."
+      },
+      {
+        "name": "status-reprovada",
+        "value": "{perigo}",
+        "usage": "Selo Reprovada (ícone circle-x)."
+      },
+      {
+        "name": "status-conflito",
+        "value": "{perigo}",
+        "usage": "Conflito de horário, sala ou professor (ícone triangle-alert)."
+      },
+      {
+        "name": "status-pendente",
+        "value": "{texto-secundario}",
+        "usage": "Selo Pendente, neutro (ícone circle-dashed)."
+      },
+      {
+        "name": "status-rascunho",
+        "value": "{atencao}",
+        "usage": "Selo Rascunho de matriz e período (ícone pencil-line)."
+      },
+      {
+        "name": "status-publicada",
+        "value": "{sucesso}",
+        "usage": "Selo Publicada ou publicado (ícone circle-check)."
+      },
+      {
+        "name": "status-arquivada",
+        "value": "{texto-secundario}",
+        "usage": "Selo Arquivada ou arquivado, neutro (ícone archive)."
+      },
+      {
+        "name": "status-em-analise",
+        "value": "{atencao}",
+        "usage": "Selo Em análise de equivalência (ícone hourglass)."
+      },
+      {
+        "name": "status-rejeitada",
+        "value": "{perigo}",
+        "usage": "Selo Rejeitada de equivalência (ícone circle-x)."
+      },
+      {
+        "name": "status-inativa",
+        "value": "{texto-secundario}",
+        "usage": "Selo Inativa ou inativo, neutro (ícone circle-off); o item mantém texto-secundario, sem opacity."
+      },
+      {
+        "name": "foco",
+        "value": "{acento}",
+        "usage": "Anel de foco de 2 px com 2 px de afastamento, em todos os controles."
+      },
+      {
+        "name": "scrim",
+        "value": "#2125297A",
+        "usage": "Véu atrás de folha e diálogo modal (texto a 48%)."
+      },
+      {
+        "name": "toast",
+        "value": "{superficie}",
+        "usage": "Fundo do toast, com borda e sombra-sobreposicao; Desfazer em acento (6,2:1)."
+      },
+      {
+        "name": "aresta-obrigatorio",
+        "value": "#334155",
+        "usage": "Grafo: pré-requisito obrigatório, linha contínua."
+      },
+      {
+        "name": "aresta-recomendado",
+        "value": "#7B8494",
+        "usage": "Pré-requisito recomendado, linha tracejada 6 4 (3,6:1 no fundo)."
+      },
+      {
+        "name": "aresta-corequisito",
+        "value": "#155BCB",
+        "usage": "Grafo: co-requisito, pontilhado 2 4."
+      },
+      {
+        "name": "grafo-pontos",
+        "value": "#DEE2E6",
+        "usage": "Grafo: fundo pontilhado do canvas."
+      },
+      {
+        "name": "caminho-1",
+        "value": "#B91C1C",
+        "usage": "Grafo: 1ª cadeia do caminho crítico, nó, seta e ponto do chip (6,5:1 no fundo)."
+      },
+      {
+        "name": "caminho-2",
+        "value": "#C2410C",
+        "usage": "Grafo: 2ª cadeia do caminho crítico (5,2:1 no fundo)."
+      },
+      {
+        "name": "caminho-3",
+        "value": "#A16207",
+        "usage": "Grafo: 3ª cadeia do caminho crítico (4,9:1 no fundo)."
+      },
+      {
+        "name": "disc-rose",
+        "value": "#E11D48",
+        "usage": "Disciplina ROSE: marcador de 8 px, nó do grafo e borda do bloco de agenda."
+      },
+      {
+        "name": "disc-rose-fundo",
+        "value": "#FFE4E6",
+        "usage": "Disciplina ROSE: fundo do bloco de agenda."
+      },
+      {
+        "name": "disc-rose-texto",
+        "value": "#9F1239",
+        "usage": "Disciplina ROSE: texto sobre disc-rose-fundo."
+      },
+      {
+        "name": "disc-pink",
+        "value": "#DB2777",
+        "usage": "Disciplina PINK: marcador de 8 px, nó do grafo e borda do bloco de agenda."
+      },
+      {
+        "name": "disc-pink-fundo",
+        "value": "#FCE7F3",
+        "usage": "Disciplina PINK: fundo do bloco de agenda."
+      },
+      {
+        "name": "disc-pink-texto",
+        "value": "#9D174D",
+        "usage": "Disciplina PINK: texto sobre disc-pink-fundo."
+      },
+      {
+        "name": "disc-fuchsia",
+        "value": "#C026D3",
+        "usage": "Disciplina FUCHSIA: marcador de 8 px, nó do grafo e borda do bloco de agenda."
+      },
+      {
+        "name": "disc-fuchsia-fundo",
+        "value": "#FAE8FF",
+        "usage": "Disciplina FUCHSIA: fundo do bloco de agenda."
+      },
+      {
+        "name": "disc-fuchsia-texto",
+        "value": "#86198F",
+        "usage": "Disciplina FUCHSIA: texto sobre disc-fuchsia-fundo."
+      },
+      {
+        "name": "disc-purple",
+        "value": "#9333EA",
+        "usage": "Disciplina PURPLE: marcador de 8 px, nó do grafo e borda do bloco de agenda."
+      },
+      {
+        "name": "disc-purple-fundo",
+        "value": "#F3E8FF",
+        "usage": "Disciplina PURPLE: fundo do bloco de agenda."
+      },
+      {
+        "name": "disc-purple-texto",
+        "value": "#6B21A8",
+        "usage": "Disciplina PURPLE: texto sobre disc-purple-fundo."
+      },
+      {
+        "name": "disc-violet",
+        "value": "#7C3AED",
+        "usage": "Disciplina VIOLET: marcador de 8 px, nó do grafo e borda do bloco de agenda."
+      },
+      {
+        "name": "disc-violet-fundo",
+        "value": "#EDE9FE",
+        "usage": "Disciplina VIOLET: fundo do bloco de agenda."
+      },
+      {
+        "name": "disc-violet-texto",
+        "value": "#5B21B6",
+        "usage": "Disciplina VIOLET: texto sobre disc-violet-fundo."
+      },
+      {
+        "name": "disc-indigo",
+        "value": "#4F46E5",
+        "usage": "Disciplina INDIGO: marcador de 8 px, nó do grafo e borda do bloco de agenda."
+      },
+      {
+        "name": "disc-indigo-fundo",
+        "value": "#E0E7FF",
+        "usage": "Disciplina INDIGO: fundo do bloco de agenda."
+      },
+      {
+        "name": "disc-indigo-texto",
+        "value": "#3730A3",
+        "usage": "Disciplina INDIGO: texto sobre disc-indigo-fundo."
+      },
+      {
+        "name": "disc-blue",
+        "value": "#2563EB",
+        "usage": "Disciplina BLUE: marcador de 8 px, nó do grafo e borda do bloco de agenda."
+      },
+      {
+        "name": "disc-blue-fundo",
+        "value": "#DBEAFE",
+        "usage": "Disciplina BLUE: fundo do bloco de agenda."
+      },
+      {
+        "name": "disc-blue-texto",
+        "value": "#1E40AF",
+        "usage": "Disciplina BLUE: texto sobre disc-blue-fundo."
+      },
+      {
+        "name": "disc-sky",
+        "value": "#0284C7",
+        "usage": "Disciplina SKY: marcador de 8 px, nó do grafo e borda do bloco de agenda."
+      },
+      {
+        "name": "disc-sky-fundo",
+        "value": "#E0F2FE",
+        "usage": "Disciplina SKY: fundo do bloco de agenda."
+      },
+      {
+        "name": "disc-sky-texto",
+        "value": "#075985",
+        "usage": "Disciplina SKY: texto sobre disc-sky-fundo."
+      },
+      {
+        "name": "disc-cyan",
+        "value": "#0891B2",
+        "usage": "Disciplina CYAN: marcador de 8 px, nó do grafo e borda do bloco de agenda."
+      },
+      {
+        "name": "disc-cyan-fundo",
+        "value": "#CFFAFE",
+        "usage": "Disciplina CYAN: fundo do bloco de agenda."
+      },
+      {
+        "name": "disc-cyan-texto",
+        "value": "#155E75",
+        "usage": "Disciplina CYAN: texto sobre disc-cyan-fundo."
+      },
+      {
+        "name": "disc-teal",
+        "value": "#0D9488",
+        "usage": "Disciplina TEAL: marcador de 8 px, nó do grafo e borda do bloco de agenda."
+      },
+      {
+        "name": "disc-teal-fundo",
+        "value": "#CCFBF1",
+        "usage": "Disciplina TEAL: fundo do bloco de agenda."
+      },
+      {
+        "name": "disc-teal-texto",
+        "value": "#115E59",
+        "usage": "Disciplina TEAL: texto sobre disc-teal-fundo."
+      },
+      {
+        "name": "disc-emerald",
+        "value": "#059669",
+        "usage": "Disciplina EMERALD: marcador de 8 px, nó do grafo e borda do bloco de agenda."
+      },
+      {
+        "name": "disc-emerald-fundo",
+        "value": "#D1FAE5",
+        "usage": "Disciplina EMERALD: fundo do bloco de agenda."
+      },
+      {
+        "name": "disc-emerald-texto",
+        "value": "#065F46",
+        "usage": "Disciplina EMERALD: texto sobre disc-emerald-fundo."
+      },
+      {
+        "name": "disc-green",
+        "value": "#16A34A",
+        "usage": "Disciplina GREEN: marcador de 8 px, nó do grafo e borda do bloco de agenda."
+      },
+      {
+        "name": "disc-green-fundo",
+        "value": "#DCFCE7",
+        "usage": "Disciplina GREEN: fundo do bloco de agenda."
+      },
+      {
+        "name": "disc-green-texto",
+        "value": "#166534",
+        "usage": "Disciplina GREEN: texto sobre disc-green-fundo."
+      },
+      {
+        "name": "disc-lime",
+        "value": "#65A30D",
+        "usage": "Disciplina LIME: marcador de 8 px, nó do grafo e borda do bloco de agenda."
+      },
+      {
+        "name": "disc-lime-fundo",
+        "value": "#ECFCCB",
+        "usage": "Disciplina LIME: fundo do bloco de agenda."
+      },
+      {
+        "name": "disc-lime-texto",
+        "value": "#3F6212",
+        "usage": "Disciplina LIME: texto sobre disc-lime-fundo."
+      },
+      {
+        "name": "disc-yellow",
+        "value": "#CA8A04",
+        "usage": "Disciplina YELLOW: marcador de 8 px, nó do grafo e borda do bloco de agenda."
+      },
+      {
+        "name": "disc-yellow-fundo",
+        "value": "#FEF9C3",
+        "usage": "Disciplina YELLOW: fundo do bloco de agenda."
+      },
+      {
+        "name": "disc-yellow-texto",
+        "value": "#854D0E",
+        "usage": "Disciplina YELLOW: texto sobre disc-yellow-fundo."
+      },
+      {
+        "name": "disc-amber",
+        "value": "#D97706",
+        "usage": "Disciplina AMBER: marcador de 8 px, nó do grafo e borda do bloco de agenda."
+      },
+      {
+        "name": "disc-amber-fundo",
+        "value": "#FEF3C7",
+        "usage": "Disciplina AMBER: fundo do bloco de agenda."
+      },
+      {
+        "name": "disc-amber-texto",
+        "value": "#92400E",
+        "usage": "Disciplina AMBER: texto sobre disc-amber-fundo."
+      },
+      {
+        "name": "disc-orange",
+        "value": "#EA580C",
+        "usage": "Disciplina ORANGE: marcador de 8 px, nó do grafo e borda do bloco de agenda."
+      },
+      {
+        "name": "disc-orange-fundo",
+        "value": "#FFEDD5",
+        "usage": "Disciplina ORANGE: fundo do bloco de agenda."
+      },
+      {
+        "name": "disc-orange-texto",
+        "value": "#9A3412",
+        "usage": "Disciplina ORANGE: texto sobre disc-orange-fundo."
+      },
+      {
+        "name": "disc-red",
+        "value": "#DC2626",
+        "usage": "Disciplina RED: marcador de 8 px, nó do grafo e borda do bloco de agenda."
+      },
+      {
+        "name": "disc-red-fundo",
+        "value": "#FEE2E2",
+        "usage": "Disciplina RED: fundo do bloco de agenda."
+      },
+      {
+        "name": "disc-red-texto",
+        "value": "#991B1B",
+        "usage": "Disciplina RED: texto sobre disc-red-fundo."
+      },
+      {
+        "name": "disc-slate",
+        "value": "#475569",
+        "usage": "Disciplina SLATE: marcador de 8 px, nó do grafo e borda do bloco de agenda."
+      },
+      {
+        "name": "disc-slate-fundo",
+        "value": "#F1F5F9",
+        "usage": "Disciplina SLATE: fundo do bloco de agenda."
+      },
+      {
+        "name": "disc-slate-texto",
+        "value": "#1E293B",
+        "usage": "Disciplina SLATE: texto sobre disc-slate-fundo."
+      }
+    ]
+  },
+  "type": {
+    "fonts": [
+      {
+        "family": "Noto Sans",
+        "weights": [
+          400,
+          500,
+          600,
+          700
+        ],
+        "source": "Google Fonts (OFL), via next/font; a mesma família do portal ufu.br"
+      },
+      {
+        "family": "Noto Sans Mono",
+        "weights": [
+          400,
+          500
+        ],
+        "source": "Google Fonts (OFL), via next/font"
+      }
+    ],
+    "families": {
+      "sans": "\"Noto Sans\", system-ui, sans-serif",
+      "mono": "\"Noto Sans Mono\", ui-monospace, monospace"
+    },
+    "groups": [
+      {
+        "name": "Títulos",
+        "family": "sans",
+        "styles": [
+          {
+            "name": "titulo-display",
+            "fontSize": "40px",
+            "lineHeight": "48px",
+            "fontWeight": 700
+          },
+          {
+            "name": "titulo-display-movel",
+            "fontSize": "32px",
+            "lineHeight": "40px",
+            "fontWeight": 700
+          },
+          {
+            "name": "titulo-pagina",
+            "fontSize": "28px",
+            "lineHeight": "36px",
+            "fontWeight": 700
+          },
+          {
+            "name": "titulo-pagina-movel",
+            "fontSize": "24px",
+            "lineHeight": "32px",
+            "fontWeight": 700
+          }
+        ]
+      },
+      {
+        "name": "Interface",
+        "family": "sans",
+        "styles": [
+          {
+            "name": "titulo-secao",
+            "fontSize": "20px",
+            "lineHeight": "28px",
+            "fontWeight": 600
+          },
+          {
+            "name": "titulo-secao-movel",
+            "fontSize": "18px",
+            "lineHeight": "26px",
+            "fontWeight": 600
+          },
+          {
+            "name": "titulo-bloco",
+            "fontSize": "16px",
+            "lineHeight": "24px",
+            "fontWeight": 600
+          },
+          {
+            "name": "corpo",
+            "fontSize": "16px",
+            "lineHeight": "24px",
+            "fontWeight": 400
+          },
+          {
+            "name": "corpo-compacto",
+            "fontSize": "14px",
+            "lineHeight": "20px",
+            "fontWeight": 400
+          },
+          {
+            "name": "rotulo",
+            "fontSize": "14px",
+            "lineHeight": "20px",
+            "fontWeight": 500
+          },
+          {
+            "name": "botao",
+            "fontSize": "15px",
+            "lineHeight": "20px",
+            "fontWeight": 500
+          },
+          {
+            "name": "legenda",
+            "fontSize": "13px",
+            "lineHeight": "18px",
+            "fontWeight": 400
+          },
+          {
+            "name": "micro",
+            "fontSize": "12px",
+            "lineHeight": "16px",
+            "fontWeight": 500
+          },
+          {
+            "name": "numero",
+            "fontSize": "32px",
+            "lineHeight": "40px",
+            "fontWeight": 600
+          },
+          {
+            "name": "numero-movel",
+            "fontSize": "28px",
+            "lineHeight": "32px",
+            "fontWeight": 600
+          }
+        ]
+      },
+      {
+        "name": "Dados",
+        "family": "mono",
+        "styles": [
+          {
+            "name": "codigo",
+            "fontSize": "13px",
+            "lineHeight": "18px",
+            "fontWeight": 500
+          },
+          {
+            "name": "dado-mono",
+            "fontSize": "14px",
+            "lineHeight": "20px",
+            "fontWeight": 400
+          }
+        ]
+      }
+    ]
+  },
+  "spacing": {
+    "tokens": [
+      {
+        "name": "espaco-1",
+        "value": "4px",
+        "usage": "Entre ícone e texto; dentro de selos."
+      },
+      {
+        "name": "espaco-2",
+        "value": "8px",
+        "usage": "Entre itens de um grupo compacto."
+      },
+      {
+        "name": "espaco-3",
+        "value": "12px",
+        "usage": "Entre colunas no celular; entre campos relacionados."
+      },
+      {
+        "name": "espaco-4",
+        "value": "16px",
+        "usage": "Margem lateral no celular; preenchimento de cartão e folha."
+      },
+      {
+        "name": "espaco-5",
+        "value": "20px",
+        "usage": "Preenchimento de painel no desktop."
+      },
+      {
+        "name": "espaco-6",
+        "value": "24px",
+        "usage": "Entre seções no celular; entre colunas no desktop."
+      },
+      {
+        "name": "espaco-8",
+        "value": "32px",
+        "usage": "Margem do conteúdo e entre seções no desktop."
+      },
+      {
+        "name": "espaco-10",
+        "value": "40px",
+        "usage": "Separação de blocos grandes."
+      },
+      {
+        "name": "espaco-12",
+        "value": "48px",
+        "usage": "Topo de páginas de entrada."
+      },
+      {
+        "name": "espaco-16",
+        "value": "64px",
+        "usage": "Respiro em telas públicas no desktop."
+      }
+    ]
+  },
+  "radius": {
+    "tokens": [
+      {
+        "name": "raio-1",
+        "value": "4px",
+        "usage": "Etiqueta de código e marcadores."
+      },
+      {
+        "name": "raio-2",
+        "value": "6px",
+        "usage": "Controles, campos, cartões, linhas destacadas, blocos de acesso rápido e de agenda, diálogos e painéis (6 px, como o portal da UFU)."
+      },
+      {
+        "name": "raio-3",
+        "value": "12px",
+        "usage": "Só a folha do celular, nos cantos de cima."
+      },
+      {
+        "name": "raio-pilula",
+        "value": "999px",
+        "usage": "Botões, selos, chips e atalhos (pílula, como o portal da UFU)."
+      }
+    ]
+  },
+  "shadow": {
+    "tokens": [
+      {
+        "name": "sombra-cabecalho",
+        "value": "0 1px 3px rgba(33, 37, 41, 0.08)",
+        "usage": "Barra superior, abaixo do filete, como o cabeçalho do portal."
+      },
+      {
+        "name": "sombra-sobreposicao",
+        "value": "0 8px 24px rgba(33, 37, 41, 0.12), 0 2px 6px rgba(33, 37, 41, 0.08)",
+        "usage": "Menus, toasts e popovers."
+      },
+      {
+        "name": "sombra-folha",
+        "value": "0 16px 40px rgba(33, 37, 41, 0.18)",
+        "usage": "Folhas e diálogos; o painel lateral do desktop não tem sombra, só borda."
+      },
+      {
+        "name": "sombra-arrasto",
+        "value": "0 20px 25px rgba(33, 37, 41, 0.10), 0 8px 10px rgba(33, 37, 41, 0.10)",
+        "usage": "Cartão de disciplina sendo arrastado no quadro."
+      }
+    ]
+  },
+  "size": {
+    "tokens": [
+      {
+        "name": "alvo-toque",
+        "value": "44px",
+        "usage": "Área mínima de toque no celular."
+      },
+      {
+        "name": "campo-movel",
+        "value": "48px",
+        "usage": "Altura de campo e botão no celular."
+      },
+      {
+        "name": "campo",
+        "value": "40px",
+        "usage": "Altura de campo e botão no desktop."
+      },
+      {
+        "name": "botao-denso",
+        "value": "32px",
+        "usage": "Botão em tabela densa no desktop."
+      },
+      {
+        "name": "barra-superior",
+        "value": "56px",
+        "usage": "Barra superior (celular e desktop)."
+      },
+      {
+        "name": "barra-inferior",
+        "value": "64px",
+        "usage": "Barra inferior do celular, sem a área segura."
+      },
+      {
+        "name": "barra-lateral",
+        "value": "248px",
+        "usage": "Barra lateral fixa do desktop."
+      },
+      {
+        "name": "painel-detalhe",
+        "value": "400px",
+        "usage": "Painel de detalhe à direita (desktop, a partir de 1280 px)."
+      },
+      {
+        "name": "dialogo",
+        "value": "480px",
+        "usage": "Diálogo de confirmação no desktop."
+      },
+      {
+        "name": "dialogo-largo",
+        "value": "720px",
+        "usage": "Diálogo com formulário curto no desktop."
+      },
+      {
+        "name": "cartao-quadro",
+        "value": "200px",
+        "usage": "Largura do cartão de disciplina no quadro do desktop."
+      },
+      {
+        "name": "icone",
+        "value": "20px",
+        "usage": "Ícone no conteúdo."
+      },
+      {
+        "name": "icone-navegacao",
+        "value": "24px",
+        "usage": "Ícone da barra inferior."
+      },
+      {
+        "name": "dialogo-medio",
+        "value": "560px",
+        "usage": "Diálogo de detalhe e formulário de 600 a 1023 px."
+      },
+      {
+        "name": "chip",
+        "value": "32px",
+        "usage": "Pílula visível de chip e segmento; o alvo de toque continua 44 px."
+      },
+      {
+        "name": "selo",
+        "value": "24px",
+        "usage": "Altura do selo de status."
+      },
+      {
+        "name": "fab",
+        "value": "56px",
+        "usage": "Botão flutuante estendido."
+      }
+    ]
+  }
+}

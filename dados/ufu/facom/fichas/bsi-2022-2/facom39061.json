@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39061",
+  "versao": "bsi-2022-2",
+  "nome": "Tópicos Especiais em Computação III",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Entende-se que o campo da computação é formado por áreas de conhecimento específicas, com seus\nrespectivos conteúdos, que podem ser distribuídas em diversas matérias. O corpo de conhecimento\ndacomputação, segundo ACM/IEEE Computi ng Curricula(2001):\n1. Estruturas discretas\n2. Fundamentos de programação\n3. Algoritmos e complexidade\n4. Linguagens de programação\n5. Arquitetura e organização\n6. Sistemas operacionais\n7. Computação centrada-em-redes\n8. Interação humano-computador\n9. Computação gráfica e visual\n10. Sistemas inteligentes\n11. Gerenciamento da informação\n12. Engenharia de software\n13. Aspectos sociais e profi ssionais\n14. Métodos numéricos e ciência computacional\nA disciplina apresenta ementa variável, fazendo uma abordagem de tópicos genéricos e/ou específicos\nsobre computação, conforme aprovação do Colegiado de Curso, considerando o corpo de\nconhecimentoda computação.",
+  "objetivos": "Cobrir um tema de computação com mais profundidade ou mesmo para abordar um assunto novo na\nárea. À medida que uma disciplina de tópicos especiais em computação se consagra em audiência e\ninteresse, ela é incorporada ao currículo como optativa com ementa definida, recebendo código próprio.",
+  "programa": "Programa a ser definido a partir da definição da ementa, ambos conforme aprovação do Colegiado de\nCurso.",
+  "bibliografiaBasica": "Livros e artigos a serem definidos a partir da definição da ementa e programa, conforme aprovação do\nColegiado de Curso.",
+  "bibliografiaComplementar": "Livros e artigos a serem definidos a partir da definição da ementa e programa, conforme aprovação do\nColegiado de Curso.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39061-topicos_especiais_em_computacao_iii.pdf",
+    "documento": "Ficha de componente curricular FACOM39061 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

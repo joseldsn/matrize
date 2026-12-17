@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC202",
+  "versao": "bcc-2023-1",
+  "nome": "Bioinformática",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Integralização de todas as disciplinas até o terceiro (3º) período (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Introdução geral à genômica e à bioinformática modernas, cobrindo os vários\nprojetos de sequenciamento, genômica comparativa e evolutiva, incluindo analise de\ndados de sequenciamento. Módulos teóricos e computacionais: os módulos básicos\ncompreendem o estudo de genomas e biologia computacional genômica e pós-\ngenômica, e mineração de bases de dados; módulos suplementares são adicionados\nem concordância com os avanços da área, e cobertos com a apresentação de uma\npequena monografia em um dos seguintes tópicos: evolução microbiana molecular;\ngenes e doenças; biologia estrutural; mineração de bases de dados avançados;\nprogramação e algoritmos para bioinformática.",
+  "objetivos": "Possibilitar aos alunos conhecer as estratégias e algoritmos computacionais usados\ncomo suporte na teoria da evolução e biologia molecular.",
+  "programa": "1. Introdução à Biologia Molecular e a Teoria da Evolução\nHistórico\nOrganização da vida e evolução\nDogma central da biologia molecular\nFerramentas da biologia molecular\nDefinição de bioinformática\n2. Alinhamento de Pares de Sequência\nIntrodução, tipos e significância de alinhamento de sequências\nMatriz DOT\nAlgoritmos de programação dinâmica para alinhamento de pares de\nsequência\nAnálise dos gaps\nMatrizes substituição\nAnálise da significância de um alinhamento de sequências\nAplicações\n3. Alinhamento Múltiplo de Sequências\nIntrodução\nMétodos progressivos para o alinhamento múltiplo de sequências\nMétodos iterativos para o alinhamento múltiplo de sequências\n4. Predição da Estrutura Secundária de RNA\nIntrodução\nMétodos baseados na energia-livre mínima\n5. Algoritmos Heurísticos para alinhamento rápido de sequências\nBLAST\nFASTA\n6. Predição de Genes\nGenomas de Micróbios vs. Genoma de eucariotos\nPredição de ORFs\nPredição de Promotores\nUso de métodos de Aprendizado de Máquina\n7. Predição de estrutura de proteína\nIntrodução à estrutura de proteínas\nClassificação de proteínas baseada na estruturais\nAlgoritmos para alinhamento de estruturas de proteína\n8. Assembly e análise de genomas\nAlgoritmos para assembly de sequências de DNA\nIntrodução à genômica comparativa",
+  "bibliografiaBasica": "1. LESK, A. M. Introdução à Bioinformática. Artmed, 2008.\n2. CAMPBELL, A. Malcolm. Discovering genomics, proteomics, and\nbioinformatics. 2nd ed. San Francisco: Benjamin Cummings, 2007.\n3. MOUNT, David W. Bioinformatics: sequence and genome analysis. 2nd ed. Cold\nSpring Harbor: Cold Spring Harbor Laboratory Press, 2004.",
+  "bibliografiaComplementar": "1. KRANE, Dan E. Fundamental concepts of bioinformatics. San Francisco:\nBenjamin Cummings, c2003.\n2. GENTLEMAN, Robert. R programming for bioinformatics. Boca Raton: CRC\nPress, 2009.\n3. GIBAS, Cynthia. Desenvolvendo bioinformática. Rio de Janeiro: Campus, 2001.\n4. HASTIE, Trevor. The elements of statistical learning: data mining, inference,\nand prediction. 2nd ed. New York: Springer, 2009.\n5. ZVELEBIL, Marketa J. Understanding bioinformatics. New York: Garland\nScience, 2008.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 30 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5133707_ficha_de_componente_curricular_gbc202.pdf",
+    "documento": "Ficha de componente curricular GBC202, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

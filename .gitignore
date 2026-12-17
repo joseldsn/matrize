@@ -1,0 +1,74 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# Testing
+/coverage
+
+# Next.js
+/.next/
+/out/
+next-env.d.ts
+
+# Production
+/build
+/dist
+
+# Misc
+.DS_Store
+*.pem
+Thumbs.db
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Local env files
+.env
+.env*.local
+.env.development
+.env.production
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+
+# IDE / editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Prisma
+prisma/*.db
+prisma/*.db-journal
+
+# Logs
+logs
+*.log
+
+# OS
+.DS_Store
+ehthumbs.db
+Desktop.ini
+
+# Cópias do banco
+dump*.sql
+
+# PDFs oficiais baixados. A origem e o sha256 de cada um ficam em dados/ufu/facom/fontes.lock.json.
+/dados/ufu/facom/fontes/
+
+# Saídas do teste de carga: resultados, PDFs sintéticos, senhas do ensaio e estado da imagem.
+/carga/resultados/
+/carga/pdfs/
+/carga/.env.carga
+/carga/.estado.json
+
+# PDFs sintéticos gerados pelo db:ficticios.
+/scripts/dados-ficticios/saida/

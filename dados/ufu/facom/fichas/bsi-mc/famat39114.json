@@ -1,0 +1,26 @@
+{
+  "codigo": "FAMAT39114",
+  "versao": "bsi-mc",
+  "nome": "Matemática Discreta",
+  "unidadeOfertante": "FAMAT",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Conjuntos; Funções; Relações; Demonstrações; Recursão; Teoria dos Números; Contagem.",
+  "objetivos": "Geral: O objetivo geral é apresentar conceitos básicos de matemática discreta que são relevantes para o\naprendizado da área de Computação, e desenvolver o raciocínio formal rigoroso e habilidades analíticas.\nEspecíficos:\nPermitir ao aluno entender a argumentação matemática para ler, compreender e construir\nargumentos matemáticos através das técnicas de demonstração;\nDesenvolver no aluno a habilidade de contar ou enumerar objetos em um determinado conjunto\npor meio das técnicas básicas de contagem.",
+  "programa": "1. Conjuntos\n1.1. Pertinência, continência e principais conjuntos\n1.2. Operações entre Conjuntos\n1.3. Cardinalidade\n1.4. Conjuntos enumeráveis e não-enumeráveis\n1.5. Conjuntos infinitos\n2. Funções\n2.1. Tipos de função\n2.2. Composição de funções\n3. Relações\n3.1. Representação como grafos e matrizes, propriedades, partição\n3.2. Classes de equivalência\n3.3. Fechos, relação de ordem\n4. Demonstrações\n4.1. Conceitos básicos de lógica\n4.2. Visão geral das técnicas de demonstração\n4.3. Indução Matemática\n5. Recursão\n5.1. Sequências\n5.2. Somatórios\n6. Teoria dos Números\n6.1. MDC\n6.2. Teste de primos\n6.2. Modularidade\n7. Contagem\n7.1. Arranjo\n7.2. Permutação\n7.3. Combinação",
+  "bibliografiaBasica": "GERSTING, Judith L. Fundamentos matemáticos para a ciência da computação. 5. ed. Rio de Janeiro: LTC,\n2004.\nGRAHAM, Ronald L.; KNUTH, Donald E.; PATASHNIK, Oren. Matemática concreta: fundamentos para\nciência da computação. 2. ed. Rio de Janeiro: LTC, 1995.\nROSEN, Kenneth H. Matemática discreta e suas aplicações. 6. ed. São Paulo: McGraw Hill, 2009.",
+  "bibliografiaComplementar": "LIPSCHUTZ, Seymour; LIPSON, Marc L. Schaum's outline of discrete mathematics. 3. ed. London:\nMcGraw-Hill, 2007.\nMENEZES, Paulo B. Matemática discreta para computação e informática. 3. ed. Porto Alegre: Bookman,\n2010. v. 16.\nMORGADO, Augusto C. de O. et al. Análise combinatória e probabilidade: com as soluções dos\nexercícios. 9. ed. Rio de Janeiro: Sociedade Brasileira de Matemática, 2006.\nMUNIZ NETO, Antônio C. Tópicos de matemática elementar: teoria dos números. Rio de Janeiro:\nSociedade Brasileira de Matemática, 2012. v. 5.\nSCHEINERMAN, Edward R. Matemática discreta: uma introdução. 2. ed. São Paulo: Cengage Learning,\n2011.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. AVISO DE EXTRAÇÃO: Nome no PDF (\"Matemá ca Discreta\") difere da página de fichas (\"Matemática Discreta\"). Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/famat39114-matematica-discreta.pdf",
+    "documento": "Ficha de componente curricular FAMAT39114 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

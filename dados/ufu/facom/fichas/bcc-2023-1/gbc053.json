@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC053",
+  "versao": "bcc-2023-1",
+  "nome": "Gerenciamento de Banco de Dados",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Sistemas de Banco de Dados (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Arquitetura de um Sistema de Gerenciamento de Banco de Dados, organização de\narquivos: arquivos de dados e de índice, armazenamento de dados: dispositivos e\ngerenciamento, estruturas de indexação em disco: Árvore B+ e Hash, ordenação de\narquivos em disco, implementação de operadores relacionais. Implementação de\nSGBDs: tipos de dados, formas de armazenamento de dados; processamento de\ninstruções de descrição e manipulação de dados (inserção, alteração, exclusão,\nconsulta).",
+  "objetivos": "Escolher métodos e implementar algoritmos adequados à solução de problemas que\nenvolvem a organização de dados estruturados e armazenadas em disco e a\nrecuperação de informações à partir destes dados, usando uma linguagem de\nconsulta e técnicas de implementação de sistemas de gerenciamento de bancos de\ndados.",
+  "programa": "1. Introdução ao gerenciamento de banco de dados\n1.1 Arquitetura de um Sistema de Gerenciamento de Banco de Dados (SGBD)\n1.2 Integridade de Dados: restrição de domínio; chave primária; e chave\nestrangeira\n1.3 O catálogo de um SGBD\n2. Organização de Arquivos e Índices\n2.1 Arquivos não ordenados (heap) e ordenados\n2.2 Índices e suas propriedades:\n2.3 Arquivos de acesso direto (hash)\n2.4 Arquivos indexados com base em Árvores B+\n2.5 Comparação de organizações de arquivos e índice\n2.6 Aplicação de organização de arquivos em ajuste (tunning) de banco de\ndados\n3. Armazenamento de Dados\n3.1 Hierarquia de memórias\n3.2 Gerenciamento de espaço em disco\n3.3 Gerenciamento do buffer pool\n3.4 Formatos de registros e de páginas\n4. Índices baseados em árvores\n4.1 ISAM: Propriedades; Criação bottom-up; Operações de busca, inserção e\nremoção\n4.2 Arvore B+:Propriedades; Operações e algoritmos de busca, inserção e\nremoção; Criação bottom-up\n4.3 Compressão de chaves\n5. Índices baseados em hash: Hash estático; Hash Extensível; Hash Linear\n6. Processamento de Consultas\n6.1 Ordenação de Dados em Disco\n6.2 Implementação dos operadores da álgebra relacional: Seleção; Projeção;\nJunção; Operações com conjuntos e agregações\n6.3 Otimização de consultas SQL",
+  "bibliografiaBasica": "1. RAMAKRISHNAN, Raghu. Sistemas de gerenciamento de banco de dados.\nSão Paulo: McGraw-Hill, 2008.\n2. SILBERSCHATZ, Abraham. Sistema de banco de dados. Rio de Janeiro: Campus,\nc2006.\n3. ELMASRI, Ramez; NAVATHE, Sham. Sistemas de banco de dados. 7. ed. São\nPaulo: Pearson Education do Brasil, 2018.",
+  "bibliografiaComplementar": "1. HEUSER, Carlos Alberto. Projeto de banco de dados. 6. ed. Porto Alegre:\nBookman, 2011.\n2. MELO, Rubens Nascimento. Bancos de dados não convencionais: a tecnologia\ndo BD e suas novas áreas de aplicação. Campinas: Ed. da UNICAMP, 1988.\n3. DATE, C. J. Bancos de dados: tópicos avançados. Rio de Janeiro: Campus, 1988.\n4. KROENKE, D. M. Banco de dados: fundamentos, projeto e implementação. 6. ed.\nRio de Janeiro: LTC, c1999.\n5. SETZER, V. W. Bancos de dados: conceitos, modelos, gerenciadores, projeto\nlógico, projeto fisico. 2. ed. rev. São Paulo: Blucher, 1987.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 29 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5116632_ficha_de_componente_curricular_gbc053.pdf",
+    "documento": "Ficha de componente curricular GBC053, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

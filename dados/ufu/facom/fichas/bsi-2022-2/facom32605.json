@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM32605",
+  "versao": "bsi-2022-2",
+  "nome": "Organização e Recuperação da Informação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Conceitos de documento, palavra e termo. Indexação de documentos: extração de termos, stopwords,\nstemming, criação de índices. Thesauri. Modelos clássicos de processamento de consultas. Avaliação de\nSistemas de RI. RI em Documentos semiestruturados. Classificação de documentos. RI na Web.",
+  "objetivos": "Ao final do curso o aluno estará apto a propor soluções para o problema de recuperar informações (RI)\nnos documentos da coleção que melhor atendam às necessidades do usuário, a partir de uma consulta\nformulada pelo próprio usuário e de uma coleção documentos não estruturados ou semiestruturados,\ncomo por exemplo uma base de dados em XML ou de textos. Além disso, o aluno será apto a avaliar a\nqualidade de sistemas de recuperação de informação por meio de medidas propostas na literatura.",
+  "programa": "1. Introdução à Recuperação da Informação\n2. Modelos de RI: caracterização de um modelo, taxonomia de modelos de RI\n3. Modelo Booleano\n4. Ponderação de termos: TF, IDF, TF-IDF\n5. Modelo Vetorial\n6. Modelo Probabilístico\n7. Modelos alternativos: BM25\n8. Indexação de documentos: termos, stopwords, stemming, Thesauri\n9. Avaliação de sistemas de recuperação de informação\n10. Realimentação de relevantes e expansão de consultas\n11. Recuperação em documentos semiestruturados (XML)\n12. Classificação de documentos\n13. Agrupamento de documentos\n14. Web: busca, crawling, indexação, análise de links\n15. PageRank e Aprendizado de Ranking",
+  "bibliografiaBasica": "BAEZA-YATES, R.; RIBEIRO-NETO, B. Recuperação de Informação: Conceitos e Tecnologia das Máquinas de\nBusca. Bookman Editora, 2013.\nBÜTTCHER, S.; CLARKE, C.; CORMACK, G. Information retrieval: Implementing and evaluating search\nengines. Cambridge: MIT Press, 2010.\nMANNING, C.; RAGHAVAN, P.; SCHÜTZE, H. Introduction to information retrieval. England: Cambridge\nUniversity Press, 2008.",
+  "bibliografiaComplementar": "BAEZA-YATES, R.; RIBEIRO-NETO, B. Modern information retrieval. 2nd ed. New York: Addison-Wesley,\n2011.\nCHOWDHURY, G.; Introduction to modern information retrieval. 2nd ed. London: Facet, 2004.\nGROSSMAN, D.; FRIEDER, O.; Information retrieval: Algorithms and heuristics. Boston: Kluwer, 1998.\nKOWALSKI, G.; Information retrieval architecture and algorithms. 2nd ed. London: Facet, 2004.\nZIVIANI, N. Projeto de algoritmos: com implementações em Pascal e C. Thomson. 3. ed., rev. e ampl. São\nPaulo: Cengage Learning, 2011.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32605-_organizacao_e_recuperacao_da_informacao.pdf",
+    "documento": "Ficha de componente curricular FACOM32605 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

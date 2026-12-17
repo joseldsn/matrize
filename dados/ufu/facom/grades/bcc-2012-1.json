@@ -1,0 +1,499 @@
+{
+  "curso": "bcc-udi",
+  "anoInicio": 2012,
+  "nomeMatriz": "BCC 2012-1",
+  "qtdePeriodos": 8,
+  "cargaHoraria": {
+    "total": 3300,
+    "optativas": 180,
+    "complementares": 90
+  },
+  "limitesSemestre": {
+    "chMaxima": 612
+  },
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "ESTRUTURA: Tabela 1 (Estrutura Curricular por Período, p. 29-30 do PDF) e Tabela 4 (Disciplinas Optativas Sugeridas, p. 32-33) do PPC BCC Currículo 2010-2, com as alterações da Resolução CONGRAD nº 41/2011 (09/12/2011): Estatística passa do 4º para o 3º período, obrigatória; Física para Computação passa a optativa oferecida pela FACOM; entra Estatística Computacional no 4º período, oferecida pela FAMAT, obrigatória; carga total mantida em 3.300 h. A página de fichas da FACOM traz essa versão alterada como Currículo 2012-1. O PPC não traz códigos na Tabela 1 nem na 4: os códigos são os da página oficial de fichas do Currículo 2012-1, conferidos com a Tabela 7 do PPC (p. 72-74), que usa GCC0xx com o mesmo número dos GBC0xx e GCC100 a GCC137 nas optativas (GCC1xx = GBC2xx; GCC136 e GCC137 = Libras 1 e 2), e com o Ofício nº 24/2025/COCOM/DIRFACOM/FACOM-UFU (SEI 6243288). PRÉ-REQUISITOS: o PPC (Integralização Curricular, p. 28 do PDF) diz que a precedência por período substitui o conceito de pré-requisito: para cursar disciplina do período P, o aluno deve ter cursado com aprovação, ou cursar junto, todas as disciplinas de períodos anteriores; a regra não vira aresta. Arestas em texto: Cálculo Diferencial e Integral 1 -> 2 e 2 -> 3 (Tabela 1, que usa os códigos GCC012 e GCC022; a Tabela 7 os identifica). A seta Estatística (GBC041) -> Estatística Computacional (FAMAT31041) do quadro da grade (grade_2010-1.jpg, que a página de grade curricular associa ao currículo 2012 apesar do nome do arquivo; leitura visual, a fonte mais fraca) deixou de ser aresta em 28/10/2026: o relatório de currículo do SIE descrito no fim desta nota não traz pré-requisito para FAMAT31041 (p. 9), e a resolução e a ficha da FAMAT não tratam disso. A ficha de GBC217 indica Sistemas Digitais como pré-requisito, mas a Tabela 4 diz Livre: sem aresta. Correquisitos: nenhum. DIVERGÊNCIA RESOLVIDA: o quadro grade_2010-1.jpg rotula Estatística como GBC031 (3º) e Estatística Computacional como GBC041 (4º), com os códigos posicionais do currículo 2010-2 (Tabela 7: GCC031 Física para Computação, GCC041 Estatística). A página de fichas (GBC041 Estatística, FAMAT31041 Estatística Computacional, GBC031 Física para Computação optativa), o Ofício 24/2025 (3º período: GBC041 Estatística) e a resolução sustentam os códigos adotados. OPTATIVAS: as 38 da Tabela 4 (GBC200 a GBC235, LIBRAS01 e LIBRAS02) e GBC031 (optativa pela resolução). GBC214 (Recuperação da Informação) não está na página de fichas; o código vem do Ofício 24/2025, que a lista entre as optativas do currículo 2012, e o nome e a CH da Tabela 4. O aluno precisa de 180 h de optativas, só depois da aprovação em todas as disciplinas dos três primeiros períodos (PPC, p. 28). Os espaços reservados 'Optativa 1', 'Optativa 2', 'Optativa 3' e Atividades Complementares (90 h), das Tabelas 1 e 5 do PPC, não entram. ESTÁGIO (GBC095): o PPC e a ficha dão do 6º ao 8º período; ficou no 8º, como o Período Ideal do relatório SIE de oferta 2026-1 e 2026-2. Exige aprovação em todas as disciplinas do 1º ao 5º período (ficha e Normas de Estágio do PPC, art. 3º, p. 86), registrado como texto. CH: Tabelas 1 e 4 do PPC, exceto onde a ficha foi lida (ficha > PPC): GBC084 30/30/60 (Tabela 1: 60/00/60), LIBRAS01 e LIBRAS02 com unidade FACED (Tabela 4: FACOM). GBC219 fica 45/15/60, da Tabela 4 e do relatório de currículo do SIE descrito no fim desta nota (p. 25), contra 30/30/60 da ficha: o SIE é o que a matrícula usa. Divergências internas do PPC registradas nas fichas (Tabela 7: GBC072 30/30/60, GBC095 180 h, GBC217 60/00/60). GBC034 corrigida para 60/00/60 (a versão anterior trazia 60/30/90, erro de leitura do quadro). NÚCLEO DE FORMAÇÃO: a Tabela 1 abrevia 'Tecn./Prof.', gravado como 'Tecnológica / Profissional' (grafia das fichas da FACOM); a Tabela 4 não traz núcleo, que fica null nas optativas sem ficha lida. INTEGRALIZAÇÃO: Tabela 2 do PPC, mínimo de 8 e máximo de 14 semestres; a página atual de grade curricular diz 3,5 anos (7 períodos) e 6 anos (12 períodos). Divergência registrada, sem efeito na grade. VERSÕES: o dados.ufu.br conta alunos em 2012-1 e 2012-1A e o Ofício 24/2025 cita 'Versão do Curso: 2012/1B'; nenhuma fonte pública encontrada explica as versões A e B (páginas da FACOM, resoluções da FACOM, Guias Acadêmicos PROGRAD 2016-2 e 2019-1, que trazem uma só matriz). O banco aceita uma matriz por curso e ano: esta grade é o currículo 2010-2 com a alteração da CONGRAD 41/2011. CARGA EXIGIDA (cargaHoraria): 3.300 h no total, mínimo de 180 h em optativas e 90 h de atividades complementares (PPC, Tabela 2, p. 31 do PDF). REQUISITOS E LIMITE POR SEMESTRE (limitesSemestre): relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2012-1B, gerado em 23/10/2026 (sha256 9a8930f68b47f50d3a78a42a0675d9d88d29f5c22a6525a122a1812f482e037e): máximo de 612 h por semestre (p. 1 do PDF); nesta versão, nenhuma disciplina exige horas ou períodos vencidos.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/ppc_cc-2010_facom.pdf",
+    "documento": "PPC BCC Currículo 2010-2 (Tabelas 1 e 4, p. 29-33 do PDF) com as alterações da Resolução CONGRAD nº 41/2011",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  },
+  "itens": [
+    {
+      "codigoFicha": "GBC011@bcc-2012-1",
+      "periodo": 1,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC012@bcc-2012-1",
+      "periodo": 1,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC013@bcc-2012-1",
+      "periodo": 1,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC014@bcc-2012-1",
+      "periodo": 1,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC015@bcc-2012-1",
+      "periodo": 1,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC016@bcc-2012-1",
+      "periodo": 1,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC021@bcc-2012-1",
+      "periodo": 2,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC022@bcc-2012-1",
+      "periodo": 2,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "GBC012",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "GBC023@bcc-2012-1",
+      "periodo": 2,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC024@bcc-2012-1",
+      "periodo": 2,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC025@bcc-2012-1",
+      "periodo": 2,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC026@bcc-2012-1",
+      "periodo": 2,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC041@bcc-2012-1",
+      "periodo": 3,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC032@bcc-2012-1",
+      "periodo": 3,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "GBC022",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "GBC033@bcc-2012-1",
+      "periodo": 3,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC034@bcc-2012-1",
+      "periodo": 3,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC035@bcc-2012-1",
+      "periodo": 3,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC036@bcc-2012-1",
+      "periodo": 3,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "FAMAT31041@bcc-2012-1",
+      "periodo": 4,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC042@bcc-2012-1",
+      "periodo": 4,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC043@bcc-2012-1",
+      "periodo": 4,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC044@bcc-2012-1",
+      "periodo": 4,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC045@bcc-2012-1",
+      "periodo": 4,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC046@bcc-2012-1",
+      "periodo": 4,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC051@bcc-2012-1",
+      "periodo": 5,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC052@bcc-2012-1",
+      "periodo": 5,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC053@bcc-2012-1",
+      "periodo": 5,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC054@bcc-2012-1",
+      "periodo": 5,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC055@bcc-2012-1",
+      "periodo": 5,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC056@bcc-2012-1",
+      "periodo": 5,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC061@bcc-2012-1",
+      "periodo": 6,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC062@bcc-2012-1",
+      "periodo": 6,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC063@bcc-2012-1",
+      "periodo": 6,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC064@bcc-2012-1",
+      "periodo": 6,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC065@bcc-2012-1",
+      "periodo": 6,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC066@bcc-2012-1",
+      "periodo": 6,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC071@bcc-2012-1",
+      "periodo": 7,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC072@bcc-2012-1",
+      "periodo": 7,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC073@bcc-2012-1",
+      "periodo": 7,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC074@bcc-2012-1",
+      "periodo": 7,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC081@bcc-2012-1",
+      "periodo": 8,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC082@bcc-2012-1",
+      "periodo": 8,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC083@bcc-2012-1",
+      "periodo": 8,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC084@bcc-2012-1",
+      "periodo": 8,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC095@bcc-2012-1",
+      "periodo": 8,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC031@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC200@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC201@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC202@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC203@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC204@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC205@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC206@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC207@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC208@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC209@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC210@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC211@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC212@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC213@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC214@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC215@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC216@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC217@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC218@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC219@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC220@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC221@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC222@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC223@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC224@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC225@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC226@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC227@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC228@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC229@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC230@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC231@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC232@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC233@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC234@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC235@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "LIBRAS01@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "LIBRAS02@bcc-2012-1",
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    }
+  ]
+}

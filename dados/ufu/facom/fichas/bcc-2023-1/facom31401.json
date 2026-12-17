@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM31401",
+  "versao": "bcc-2023-1",
+  "nome": "Princípios e Padrões de Projeto",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Programação Orientada a Objetos (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Conceitos avançados de programação orientada a objetos, reuso de software,\naspectos de qualidade do projeto de software, problemas relacionados ao projeto de\nsoftware (design smells), princípios e padrões de projeto, e refatoração de software.",
+  "objetivos": "Capacitar o aluno a: aplicar corretamente princípios de projeto no desenvolvimento\nde projetos de software altamente flexíveis, de fácil manutenção e reúso; identificar\nproblemas e aplicar padrões de projeto específicos na solução destes problemas;\nidentificar problemas de qualidade do projeto (design smells) e refatorar sistemas\napropriadamente, reduzindo, assim, o débito técnico existente no projeto.",
+  "programa": "1. Introdução\n1.1. O que é um padrão de projeto\n1.2. Padrões de Projeto X Padrões Arquiteturais\n1.3. Princípios de Projeto\n1.4. Aspectos da Qualidade do Projeto\n1.5. Design Smells\n1.6. Débito técnico\n1.7 Refatoração\n2. Padrões de Projeto Criacionais\n2.1. Abstract Factory\n2.2. Builder\n2.3. Factory Method\n2.4. Prototype\n2.5. Singleton\n3. Padrões de Projeto Estruturais\n3.1. Adapter\n3.2. Bridge\n3.3. Composite\n3.4. Decorator\n3.5. Facade\n3.6. Flyweight\n3.7. Proxy\n4. Padrões de Projeto Comportamentais\n4.1. Chain of Responsibility\n4.2. Command\n4.3. Interpreter\n4.4. Iterator\n4.5. Mediator\n4.6. Memento\n4.7. Observer\n4.8. State\n4.9. Strategy\n4.10. Template Method\n4.11. Visitor\n5. Estudo de Caso\n5.1 Desenvolvimento de um sistema orientado a objetos\n5.2 Documentação do sistema desenvolvido",
+  "bibliografiaBasica": "1. FREEMAN, E. Use a cabeça!: padrões e projetos. 2. ed. rev Rio de Janeiro: Alta\nBooks, 2009.\n2. GAMMA, Erich. Padrões de projeto: soluções reutilizáveis de software orientado\na objetos. Porto Alegre: Bookman, 2000.\n3. HORSTMANN, Cay S. Padrões e projeto orientados a objetos. Porto Alegre:\nBookman, 2007.",
+  "bibliografiaComplementar": "1. NUDELMAN, Greg. Padrões de projeto para o Android: soluções de projetos de\ninteração para desenvolvedores. São Paulo: Novatec, c2013.\n2. LARMAN, Craig. Utilizando UML e padrões: uma introdução à análise e ao\nprojeto orientados a objetos e ao desenvolvimento iterativo. Porto Alegre: Bookman,\n2007.\n3. YOURDON, Edward. Analise e projeto orientados a objetos: estudos de casos.\nSão Paulo: Makron Books, 1999.\n4. DEITEL, Harvey M. Java: como programar. 6. ed. São Paulo: Prentice Hall, c2005.\n5. MEDEIROS, Ernani. Desenvolvendo software com UML 2.0: definitivo. São\nPaulo: Pearson Makron Books, 2004.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 29 do PDF; as arestas estão no arquivo da grade). AVISO DE EXTRAÇÃO: Nome no PDF (\"PRINCÍPIOS E PADRÕES DE PROJETO\") difere da página de fichas (\"Princípios e Padrões de Projetos\"). DIVERGÊNCIA DE GRAFIA: Nome adotado da ficha SEI e do fluxo curricular (Projeto, singular); a página de listagem grafa Projetos (plural). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5115996_ficha_de_componente_curricular_facom31401.pdf",
+    "documento": "Ficha de componente curricular FACOM31401, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

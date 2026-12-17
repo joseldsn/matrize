@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC226",
+  "versao": "bcc-2023-1",
+  "nome": "Tópicos em Tecnologias da Internet",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Integralização de todas as disciplinas até o terceiro (3º) período (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "XML,Web services, Computação em Nuvem, Media Streamming, Redes Sociais, Web\nSemântica. Outras tecnologias para Internet.",
+  "objetivos": "Apresentar e discutir tópicos avançados relacionados com a Internet através do\nestudo dos conceitos, características e tecnologias envolvidas, bem como\ntendências e desafios.",
+  "programa": "1. XML (eXtensible Markup Language)\nDefinição\nPadrões\nProcessamento\n2. Web Services\nConceitos e Tecnologias\nTendências e Desafios\n3. Computação em Nuvem\nConceitos e Tecnologias\nInfra-estrutura\nServiços\nTendências e Desafios\n4. Media Streamming\nConceitos e Tecnologias\nProtocolos\nVoz sobre IP\nVídeo sobre IP\nTendências e Desafios\n5. Redes Sociais\nConceitos e Tecnologias\nTendências e Desafios\n6. Web Semântica\nConceitos e Tecnologias\nTendências e Desafios",
+  "bibliografiaBasica": "1. ABITEBOUL, S.; BUNEMAN, P.; SUCIU, D. Data on the Web: from relations to\nsemistructured data and XML. San Francisco: Morgan Kaufmann, 2000.\n2. ALONSO, G. et al. Web services: concepts, architectures, and applications.\nBerlin; New York: Springer, 2004.\n3. SILVA, Fernanda R. et al. Cloud Computing. Porto Alegre: Sagah, 2020. E-book.\nDisponível em: https://www.sistemas.ufu.br/biblioteca-\ngateway/minhabiblioteca/9786556900193. Acesso em: 25 set. 2023.",
+  "bibliografiaComplementar": "1. ANTONIOU, G.; VAN HARMELEN, Frank. A semantic web primer. Cambridge: MIT\nPress, 2004.\n2. DEITEL, H. M. et al. XML: como programar. Porto Alegre: Bookman, 2003.\n3. KATZ, H.; CHAMBERLIN, D. D. XQuery from the experts: a guide to the W3C\nXML query language. Boston: Addison-Wesley, 2004.\n4. MINOLI, Daniel. Voice over IPv6: architectures for next generation VoIP\nnetworks. Burlington, : Elsevier: Newnes, 2006.\n5. PERKINS, Colin. RTP: audio and video for the Internet. Boston: Addison-Wesley,\n2003.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 30 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134832_ficha_de_componente_curricular_gbc226.pdf",
+    "documento": "Ficha de componente curricular GBC226, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

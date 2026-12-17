@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC216",
+  "versao": "bcc-2023-1",
+  "nome": "Processamento Digital de Imagens",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Fundamentos de Processamento Digital de Imagens. Noções de Percepção visual.\nAjuste nos valores dos pixels. Operações sobre uma vizinhança. Segmentação de\nimagens. Representação e descrição de imagem.",
+  "objetivos": "- Conhecer os conceitos básicos sobre o processamento digital de imagens\n- Implementar vários recursos para processamento e análise de imagens\nmonocromáticas e coloridas.",
+  "programa": "1. Introdução\nO que é processamento digital de imagens e suas origens\nAlgumas áreas de aplicação\nEtapas fundamentais no processamento digital de imagens\nComponentes de um sistema de processamento de imagens\n2. Fundamentos da imagem digital\nElementos da percepção visual\nA luz e o espectro eletromagnético\nSensores e aquisição da imagem digital\nUm modelo simples para a formação da imagem\nAmostragem e quantização da imagem\nRelacionamento básico entre pixels\n3. Ajuste nos valores dos pixels\nOtimização de contraste\nHistograma da imagem\nIntroduçao a modelos de cor\nRGB\nHSI/HSV/HLS\nYIQ\nL*a*b*\nMaximização de contraste em imagens monocromáticas e em imagens\ncoloridas\nCorreção de cor\nCorreção de iluminação não uniforme\nRemoção do fundo da imagem\nTransformações geométricas\nMudança de escala e Interpolação\nRotação\nTranslação\nAlinhamento\nOperações lógicas e aritméticas\n4. Operações sobre uma vizinhança\nOperações lineares e o conceito de convolução\nVizinhanças e máscaras\nMáscaras para realçar imagens\nMáscaras para suavizar imagens\nMáscaras para detectar arestas\nOperações não lineares\nIntrodução à morfologia matemática\n5. Segmentação de imagens\nLimiarização\nSegmentação baseada em contorno\nSegmentação baseada em região\n6. Representaçao e descrição de imagens\nRepresentação\nCódigo de cadeia\nAproximação polygonal\nAssinaturas\nEsqueletos\nDescritores de contorno\nDescritores de região",
+  "bibliografiaBasica": "1. GONZALEZ, Rafael C. Processamento digital de imagens. São Paulo: Addison-\nWesley: Pearson Education do Brasil, c2010.\n2. PEDRINI, Hélio. Análise de imagens digitais: princípios, algoritmos e\naplicações. São Paulo: Thomson Learning, c2008.\n3. SOLOMON, Chris. Fundamentos de processamento digital de imagens: uma\nabordagem prática com exemplos em Matlab. Rio de Janeiro: LTC, 2013.",
+  "bibliografiaComplementar": "1. UMBAUGH, Scott E. Computer imaging: digital image analysis and processing.\nBoca Raton: Taylor & Francis, c2005.\n2. PRATT, William K. Digital image processing: PIKS Scientific inside. 4th ed.\nHoboken: John Wiley & Sons, c2007.\n3. CASTLEMAN, Kenneth R. Digital image processing. Upper Saddle River:\nPrentice Hall, c1996.\n4. SCHALKOFF, Robert J. Digital image processing and computer vision. New\nYork: John Wiley & Sons, c1989.\n5. JENSEN, John R. Introductory digital image processing: a remote sensing\nperspective. 3rd ed. Upper Saddle River: Prentice Hall, c2005.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 29 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5116658_ficha_de_componente_curricular_gbc216.pdf",
+    "documento": "Ficha de componente curricular GBC216, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

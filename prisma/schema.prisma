@@ -1,0 +1,717 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  ADMIN_GERAL
+  COORDENACAO
+  ALUNO
+}
+
+enum StatusMatriz {
+  RASCUNHO
+  PUBLICADA
+  ARQUIVADA
+}
+
+enum TipoDisciplina {
+  OBRIGATORIA
+  OPTATIVA
+}
+
+enum TipoPreRequisito {
+  OBRIGATORIO
+  RECOMENDADO
+  CO_REQUISITO
+}
+
+enum CorDisciplina {
+  ROSE
+  PINK
+  FUCHSIA
+  PURPLE
+  VIOLET
+  INDIGO
+  BLUE
+  SKY
+  CYAN
+  TEAL
+  EMERALD
+  GREEN
+  LIME
+  YELLOW
+  AMBER
+  ORANGE
+  RED
+  SLATE
+}
+
+enum StatusPeriodo {
+  RASCUNHO
+  PUBLICADO
+  ARQUIVADO
+}
+
+enum DiaSemana {
+  SEGUNDA
+  TERCA
+  QUARTA
+  QUINTA
+  SEXTA
+  SABADO
+}
+
+enum Modalidade {
+  PRESENCIAL
+  REMOTA
+  HIBRIDA
+}
+
+enum StatusHistorico {
+  APROVADA
+  REPROVADA
+  CURSANDO
+  PENDENTE
+}
+
+enum StatusImportacaoHistorico {
+  PREVIA
+  APLICADA
+}
+
+enum TipoDocumentoHistorico {
+  VALIDAVEL
+  VISUAL
+}
+
+enum TipoEquivalencia {
+  TOTAL
+  PARCIAL
+}
+
+enum LadoEquivalencia {
+  ORIGEM
+  EQUIVALENTE
+}
+
+enum MotivoEquivalenciaDoSie {
+  SEM_MATRIZ
+  OUTRO_CAMPUS
+  MATRIZES_DIFERENTES
+  ORIGEM_EM_RASCUNHO
+}
+
+enum StatusEquivalencia {
+  EM_ANALISE
+  APROVADA
+  REJEITADA
+}
+
+enum EscopoEquivalencia {
+  INTERNA
+  EXTERNA
+}
+
+enum StatusValidacaoDado {
+  OFICIAL_CONFERIDO
+  PENDENTE_CONFERENCIA
+  DADO_DEMO
+}
+
+model Usuario {
+  id                String    @id @default(uuid())
+  email             String    @unique
+  senhaHash         String
+  nome              String
+  role              Role
+  cursoAtualId      String?
+  matrizCurricularId String?
+  anoIngresso       Int?
+  semestreIngresso  Int?
+  ativo             Boolean   @default(true)
+  emailVerificadoEm DateTime?
+  primeirosPassosEm DateTime?
+  senhaProvisoria   Boolean   @default(false)
+  criadoEm          DateTime  @default(now())
+  atualizadoEm      DateTime  @updatedAt
+
+  cursoAtual       Curso?            @relation("AlunoCursoAtual", fields: [cursoAtualId], references: [id], onDelete: SetNull)
+  matrizCurricular MatrizCurricular? @relation("AlunoMatriz", fields: [matrizCurricularId], references: [id], onDelete: SetNull)
+  emailTokens    EmailVerificationToken[]
+  passwordTokens PasswordResetToken[]
+  coordenacoes   CoordenacaoCurso[]
+  planejamentos  PlanejamentoAluno[]
+  historicos     HistoricoAlunoDisciplina[]
+  importacoesHistorico ImportacaoHistorico[]
+  auditorias     AuditoriaLog[]
+  filasEspera    FilaEspera[]
+
+  @@index([role])
+  @@index([cursoAtualId])
+  @@index([matrizCurricularId])
+}
+
+model EmailVerificationToken {
+  id        String    @id @default(uuid())
+  usuarioId String
+  token     String    @unique
+  expiraEm  DateTime
+  usadoEm   DateTime?
+  criadoEm  DateTime  @default(now())
+
+  usuario Usuario @relation(fields: [usuarioId], references: [id], onDelete: Cascade)
+
+  @@index([usuarioId])
+}
+
+model PasswordResetToken {
+  id        String    @id @default(uuid())
+  usuarioId String
+  token     String    @unique
+  expiraEm  DateTime
+  usadoEm   DateTime?
+  criadoEm  DateTime  @default(now())
+
+  usuario Usuario @relation(fields: [usuarioId], references: [id], onDelete: Cascade)
+
+  @@index([usuarioId])
+}
+
+/// A janela de cada chave fica no banco, e não na memória, porque cada instância do app teria a sua.
+/// A chave é o tipo do limite mais um HMAC do email, do IP ou da conta.
+model LimiteTentativa {
+  chave      String   @id
+  inicio     DateTime @db.Timestamptz(3)
+  tentativas Int
+
+  @@index([inicio])
+}
+
+model Universidade {
+  id           String   @id @default(uuid())
+  nome         String
+  sigla        String   @unique
+  cidade       String?
+  estado       String?  @db.Char(2)
+  ativa        Boolean  @default(true)
+  criadoEm     DateTime @default(now())
+  atualizadoEm DateTime @updatedAt
+
+  cursos Curso[]
+}
+
+model Curso {
+  id             String   @id @default(uuid())
+  universidadeId String
+  nome           String
+  codigo         String?
+  grau           String?
+  turno          String?
+  campus         String?
+  ativo          Boolean  @default(true)
+  criadoEm       DateTime @default(now())
+  atualizadoEm   DateTime @updatedAt
+
+  universidade   Universidade       @relation(fields: [universidadeId], references: [id], onDelete: Restrict)
+  coordenacoes   CoordenacaoCurso[]
+  alunosAtuais   Usuario[]          @relation("AlunoCursoAtual")
+  matrizes       MatrizCurricular[]
+  periodosLetivos PeriodoLetivo[]
+  equivalencias  Equivalencia[]
+
+  @@unique([universidadeId, nome])
+  @@index([universidadeId])
+}
+
+model MatrizCurricular {
+  id           String       @id @default(uuid())
+  cursoId      String
+  nome         String
+  anoInicio    Int
+  qtdePeriodos Int          @default(8)
+  status       StatusMatriz @default(RASCUNHO)
+  ativa        Boolean      @default(true)
+  publicadoEm  DateTime?
+  criadoEm     DateTime     @default(now())
+  atualizadoEm DateTime     @updatedAt
+
+  chExigida        Int?
+  chOptativas      Int?
+  chComplementares Int?
+  chMaximaSemestre Int?
+
+  statusValidacao  StatusValidacaoDado?
+  fonteUrl         String?
+  fonteDocumento   String?
+  coletadoEm       DateTime?
+  importacaoLoteId String?
+
+  curso       Curso        @relation(fields: [cursoId], references: [id], onDelete: Restrict)
+  disciplinas Disciplina[]
+  preRequisitos PreRequisitoDisciplina[]
+  alunos      Usuario[]    @relation("AlunoMatriz")
+  importacaoLote ImportacaoLote? @relation(fields: [importacaoLoteId], references: [id], onDelete: SetNull)
+
+  @@unique([cursoId, anoInicio])
+  @@index([cursoId, status])
+  @@index([importacaoLoteId])
+}
+
+model Disciplina {
+  id                 String         @id @default(uuid())
+  matrizCurricularId String
+  codigo             String
+  nome               String
+  periodoRecomendado Int
+  periodoVisual      Int            @default(0)
+  ordemVisual        Int            @default(0)
+  cargaHoraria       Int
+  tipo               TipoDisciplina @default(OBRIGATORIA)
+  cor                CorDisciplina?
+  ativa              Boolean        @default(true)
+  criadoEm           DateTime       @default(now())
+  atualizadoEm       DateTime       @updatedAt
+
+  chTeorica        Int?
+  chPratica        Int?
+  /// Sigla da unidade ofertante, como "FACOM" ou "FAMAT". É validada no Zod do dataset, e não no banco,
+  /// para que uma sigla nova não exija migração.
+  unidadeOfertante String?
+  chVencidaMinima        Int?
+  periodosVencidosMinimo Int?
+
+  statusValidacao  StatusValidacaoDado?
+  fonteUrl         String?
+  fonteDocumento   String?
+  coletadoEm       DateTime?
+  importacaoLoteId String?
+
+  matriz       MatrizCurricular         @relation(fields: [matrizCurricularId], references: [id], onDelete: Cascade)
+  preReqOrigem PreRequisitoDisciplina[] @relation("PreReqOrigem")
+  preReqDestino PreRequisitoDisciplina[] @relation("PreReqDestino")
+  ofertas      OfertaDisciplina[]
+  historicos   HistoricoAlunoDisciplina[]
+  equivalenciaItens EquivalenciaItem[]
+  equivalenciasDoSie EquivalenciaDoSie[]
+  detalhe      DisciplinaDetalhe?
+  importacaoLote ImportacaoLote? @relation(fields: [importacaoLoteId], references: [id], onDelete: SetNull)
+
+  @@unique([matrizCurricularId, codigo])
+  /// Permite a FK composta de PreRequisitoDisciplina (id, matrizCurricularId), com a qual o banco
+  /// garante que o pré-requisito não cruza matrizes.
+  @@unique([id, matrizCurricularId])
+  @@index([matrizCurricularId, periodoRecomendado])
+  @@index([matrizCurricularId, periodoVisual, ordemVisual])
+  @@index([importacaoLoteId])
+}
+
+model DisciplinaDetalhe {
+  id                       String               @id @default(uuid())
+  disciplinaId             String               @unique
+  ementa                   String?              @db.Text
+  objetivos                String?              @db.Text
+  programa                 String?              @db.Text
+  bibliografiaBasica       String?              @db.Text
+  bibliografiaComplementar String?              @db.Text
+  nucleoFormacao           String?
+  preRequisitosTexto       String?
+  coRequisitosTexto        String?
+  statusValidacao          StatusValidacaoDado?
+  criadoEm                 DateTime             @default(now())
+  atualizadoEm             DateTime             @updatedAt
+
+  disciplina Disciplina @relation(fields: [disciplinaId], references: [id], onDelete: Cascade)
+}
+
+model PreRequisitoDisciplina {
+  id                  String           @id @default(uuid())
+  matrizCurricularId  String
+  disciplinaOrigemId  String
+  disciplinaDestinoId String
+  tipo                TipoPreRequisito @default(OBRIGATORIO)
+  criadoEm            DateTime         @default(now())
+  atualizadoEm        DateTime         @updatedAt
+
+  matriz   MatrizCurricular @relation(fields: [matrizCurricularId], references: [id], onDelete: Cascade)
+  origem   Disciplina       @relation("PreReqOrigem", fields: [disciplinaOrigemId, matrizCurricularId], references: [id, matrizCurricularId], onDelete: Cascade)
+  destino  Disciplina       @relation("PreReqDestino", fields: [disciplinaDestinoId, matrizCurricularId], references: [id, matrizCurricularId], onDelete: Cascade)
+
+  @@unique([matrizCurricularId, disciplinaOrigemId, disciplinaDestinoId])
+  @@index([matrizCurricularId])
+  @@index([disciplinaOrigemId])
+  @@index([disciplinaDestinoId])
+}
+
+model PeriodoLetivo {
+  id           String        @id @default(uuid())
+  cursoId      String
+  nome         String
+  ano          Int
+  semestre     Int
+  status       StatusPeriodo @default(RASCUNHO)
+  publicadoEm  DateTime?
+  criadoEm     DateTime      @default(now())
+  atualizadoEm DateTime      @updatedAt
+
+  vagasAtualizadasEm DateTime?
+
+  statusValidacao  StatusValidacaoDado?
+  fonteUrl         String?
+  fonteDocumento   String?
+  coletadoEm       DateTime?
+  importacaoLoteId String?
+
+  curso          Curso               @relation(fields: [cursoId], references: [id], onDelete: Restrict)
+  importacaoLote ImportacaoLote?     @relation(fields: [importacaoLoteId], references: [id], onDelete: SetNull)
+  ofertas        OfertaDisciplina[]
+  planejamentos  PlanejamentoAluno[]
+
+  @@unique([cursoId, ano, semestre])
+  @@index([cursoId, status])
+  @@index([importacaoLoteId])
+}
+
+model OfertaDisciplina {
+  id              String      @id @default(uuid())
+  periodoLetivoId String
+  disciplinaId    String
+  turma           String
+  professor       String?
+  sala            String?
+  campus          String?
+  modalidade      Modalidade?
+  observacoes     String?
+  vagas           Int?
+  vagasOcupadas   Int?
+  escopoMatricula String?
+  ativa           Boolean     @default(true)
+  criadoEm        DateTime    @default(now())
+  atualizadoEm    DateTime    @updatedAt
+
+  statusValidacao  StatusValidacaoDado?
+  fonteUrl         String?
+  fonteDocumento   String?
+  coletadoEm       DateTime?
+  importacaoLoteId String?
+
+  periodoLetivo  PeriodoLetivo            @relation(fields: [periodoLetivoId], references: [id], onDelete: Cascade)
+  disciplina     Disciplina               @relation(fields: [disciplinaId], references: [id], onDelete: Restrict)
+  importacaoLote ImportacaoLote?          @relation(fields: [importacaoLoteId], references: [id], onDelete: SetNull)
+  horarios       HorarioAula[]
+  planejamentos  PlanejamentoAlunoOferta[]
+  filasEspera    FilaEspera[]
+
+  @@unique([periodoLetivoId, disciplinaId, turma])
+  @@index([periodoLetivoId, ativa])
+  @@index([disciplinaId])
+  @@index([importacaoLoteId])
+}
+
+model HorarioAula {
+  id                 String    @id @default(uuid())
+  ofertaDisciplinaId String
+  diaSemana          DiaSemana
+  horaInicio         String // "HH:MM" em texto, e não no tipo time do Postgres, porque assim serializa direto em JSON.
+  horaFim            String
+  sala               String?
+  criadoEm           DateTime  @default(now())
+  atualizadoEm       DateTime  @updatedAt
+
+  oferta OfertaDisciplina @relation(fields: [ofertaDisciplinaId], references: [id], onDelete: Cascade)
+
+  @@index([ofertaDisciplinaId])
+  @@index([diaSemana, horaInicio, horaFim])
+}
+
+model PlanejamentoAluno {
+  id              String   @id @default(uuid())
+  alunoId         String
+  periodoLetivoId String
+  nome            String?
+  criadoEm        DateTime @default(now())
+  atualizadoEm    DateTime @updatedAt
+
+  aluno         Usuario                    @relation(fields: [alunoId], references: [id], onDelete: Cascade)
+  periodoLetivo PeriodoLetivo              @relation(fields: [periodoLetivoId], references: [id], onDelete: Restrict)
+  ofertas       PlanejamentoAlunoOferta[]
+
+  @@unique([alunoId, periodoLetivoId])
+  @@index([alunoId])
+}
+
+model HistoricoAlunoDisciplina {
+  id                String          @id @default(uuid())
+  alunoId           String
+  disciplinaId      String
+  status            StatusHistorico
+  nota              Decimal?        @db.Decimal(5, 2)
+  frequencia        Int?
+  periodoCursado    String?
+  situacaoDocumento String?
+  criadoEm          DateTime        @default(now())
+  atualizadoEm      DateTime        @updatedAt
+
+  aluno      Usuario    @relation(fields: [alunoId], references: [id], onDelete: Cascade)
+  disciplina Disciplina @relation(fields: [disciplinaId], references: [id], onDelete: Restrict)
+
+  @@unique([alunoId, disciplinaId])
+  @@index([alunoId])
+  @@index([disciplinaId])
+}
+
+model ImportacaoHistorico {
+  id           String                    @id @default(uuid())
+  alunoId      String
+  status       StatusImportacaoHistorico @default(PREVIA)
+  versaoLeitor Int
+  extraido     Json
+  resultado    Json?
+  criadoEm     DateTime                  @default(now())
+  aplicadaEm   DateTime?
+
+  aluno      Usuario              @relation(fields: [alunoId], references: [id], onDelete: Cascade)
+  documentos DocumentoHistorico[]
+
+  @@unique([alunoId, status])
+}
+
+model DocumentoHistorico {
+  id           String                 @id @default(uuid())
+  importacaoId String
+  tipo         TipoDocumentoHistorico
+  nomeArquivo  String                 @db.VarChar(255)
+  tamanho      Int
+  sha256       String                 @db.Char(64)
+  conteudo     Bytes
+  emitidoEm    DateTime?              @db.Date
+  criadoEm     DateTime               @default(now())
+
+  importacao ImportacaoHistorico @relation(fields: [importacaoId], references: [id], onDelete: Cascade)
+
+  @@unique([importacaoId, tipo])
+}
+
+/// O cursoId é desnormalizado para a coordenação filtrar os registros do curso sem JOIN. Os campos
+/// valorAnterior e valorNovo nunca guardam senha, token ou dado pessoal sensível.
+model AuditoriaLog {
+  id            String   @id @default(uuid())
+  usuarioId     String
+  role          Role
+  acao          String
+  entidade      String
+  entidadeId    String
+  cursoId       String?
+  valorAnterior Json?
+  valorNovo     Json?
+  criadoEm      DateTime @default(now())
+
+  usuario Usuario @relation(fields: [usuarioId], references: [id], onDelete: Restrict)
+
+  @@index([criadoEm(sort: Desc)])
+  @@index([usuarioId, criadoEm(sort: Desc)])
+  @@index([entidade, entidadeId])
+  @@index([cursoId, criadoEm(sort: Desc)])
+}
+
+model PlanejamentoAlunoOferta {
+  id                  String   @id @default(uuid())
+  planejamentoAlunoId String
+  ofertaDisciplinaId  String
+  criadoEm            DateTime @default(now())
+
+  planejamento PlanejamentoAluno @relation(fields: [planejamentoAlunoId], references: [id], onDelete: Cascade)
+  oferta       OfertaDisciplina  @relation(fields: [ofertaDisciplinaId], references: [id], onDelete: Restrict)
+
+  @@unique([planejamentoAlunoId, ofertaDisciplinaId])
+  @@index([planejamentoAlunoId])
+  @@index([ofertaDisciplinaId])
+}
+
+model FilaEspera {
+  id       String   @id @default(uuid())
+  ofertaId String
+  alunoId  String
+  criadoEm DateTime @default(now())
+
+  oferta OfertaDisciplina @relation(fields: [ofertaId], references: [id], onDelete: Restrict)
+  aluno  Usuario          @relation(fields: [alunoId], references: [id], onDelete: Cascade)
+
+  @@unique([ofertaId, alunoId])
+  @@index([ofertaId, criadoEm])
+  @@index([alunoId])
+}
+
+model CoordenacaoCurso {
+  id           String   @id @default(uuid())
+  usuarioId    String
+  cursoId      String
+  ativa        Boolean  @default(true)
+  criadoEm     DateTime @default(now())
+  atualizadoEm DateTime @updatedAt
+
+  usuario Usuario @relation(fields: [usuarioId], references: [id], onDelete: Restrict)
+  curso   Curso   @relation(fields: [cursoId], references: [id], onDelete: Restrict)
+
+  @@unique([usuarioId, cursoId])
+  @@index([usuarioId])
+  @@index([cursoId])
+}
+
+model Equivalencia {
+  id           String           @id @default(uuid())
+  cursoId      String
+  tipo         TipoEquivalencia @default(TOTAL)
+  cargaHoraria Int?
+  observacoes  String?
+  ativa        Boolean          @default(true)
+  criadoEm     DateTime         @default(now())
+  atualizadoEm DateTime         @updatedAt
+
+  status      StatusEquivalencia @default(EM_ANALISE)
+  parecer     String?
+  analisadoEm DateTime?
+
+  escopo EscopoEquivalencia @default(INTERNA)
+
+  chaveImportacao  String?              @unique
+  statusValidacao  StatusValidacaoDado?
+  fonteUrl         String?
+  coletadoEm       DateTime?
+  importacaoLoteId String?
+
+  curso Curso             @relation(fields: [cursoId], references: [id], onDelete: Restrict)
+  itens EquivalenciaItem[]
+  importacaoLote ImportacaoLote? @relation(fields: [importacaoLoteId], references: [id], onDelete: SetNull)
+
+  @@index([cursoId, ativa])
+  @@index([escopo, status, ativa])
+  @@index([importacaoLoteId])
+}
+
+/// A referência é polimórfica: aponta para uma disciplina interna ou externa, nunca para as duas, e
+/// a externa só aparece no lado EQUIVALENTE (CHECKs na migração). As FKs usam Restrict para que a
+/// análise não suma junto com o catálogo, e os NULLs distintos nos uniques são de propósito, então
+/// não troque por NULLS NOT DISTINCT.
+model EquivalenciaItem {
+  id                  String           @id @default(uuid())
+  equivalenciaId      String
+  disciplinaId        String?
+  disciplinaExternaId String?
+  lado                LadoEquivalencia
+  criadoEm            DateTime         @default(now())
+  atualizadoEm        DateTime         @updatedAt
+
+  equivalencia      Equivalencia       @relation(fields: [equivalenciaId], references: [id], onDelete: Cascade)
+  disciplina        Disciplina?        @relation(fields: [disciplinaId], references: [id], onDelete: Restrict)
+  disciplinaExterna DisciplinaExterna? @relation(fields: [disciplinaExternaId], references: [id], onDelete: Restrict)
+
+  @@unique([equivalenciaId, disciplinaId])
+  @@unique([equivalenciaId, disciplinaExternaId])
+  @@index([equivalenciaId])
+  @@index([disciplinaId, lado])
+  @@index([disciplinaExternaId, lado])
+}
+
+model EquivalenciaDoSie {
+  id               String                  @id @default(uuid())
+  origemId         String
+  conjunto         String                  @db.VarChar(255)
+  motivo           MotivoEquivalenciaDoSie
+  campus           String?
+  bloco            String                  @db.VarChar(20)
+  coletadoEm       DateTime
+  importacaoLoteId String?
+
+  origem         Disciplina              @relation(fields: [origemId], references: [id], onDelete: Cascade)
+  importacaoLote ImportacaoLote?         @relation(fields: [importacaoLoteId], references: [id], onDelete: SetNull)
+  itens          EquivalenciaDoSieItem[]
+
+  @@unique([origemId, conjunto])
+  @@index([importacaoLoteId])
+}
+
+model EquivalenciaDoSieItem {
+  id             String @id @default(uuid())
+  equivalenciaId String
+  codigo         String
+  nome           String
+
+  equivalencia EquivalenciaDoSie @relation(fields: [equivalenciaId], references: [id], onDelete: Cascade)
+
+  @@index([equivalenciaId])
+  @@index([codigo])
+}
+
+model InstituicaoExterna {
+  id           String   @id @default(uuid())
+  nome         String   @unique
+  sigla        String?
+  cidade       String?
+  estado       String?  @db.Char(2)
+  observacoes  String?
+  ativa        Boolean  @default(true)
+  criadoEm     DateTime @default(now())
+  atualizadoEm DateTime @updatedAt
+
+  cursos CursoExterno[]
+}
+
+model CursoExterno {
+  id                   String   @id @default(uuid())
+  instituicaoExternaId String
+  nome                 String
+  grau                 String?
+  ativo                Boolean  @default(true)
+  criadoEm             DateTime @default(now())
+  atualizadoEm         DateTime @updatedAt
+
+  instituicao InstituicaoExterna  @relation(fields: [instituicaoExternaId], references: [id], onDelete: Restrict)
+  disciplinas DisciplinaExterna[]
+
+  @@unique([instituicaoExternaId, nome])
+  @@index([instituicaoExternaId])
+}
+
+model DisciplinaExterna {
+  id                 String   @id @default(uuid())
+  cursoExternoId     String
+  codigo             String?
+  nome               String
+  cargaHoraria       Int
+  ementa             String?
+  periodoRecomendado Int?
+  anoReferencia      Int?
+  ativa              Boolean  @default(true)
+  criadoEm           DateTime @default(now())
+  atualizadoEm       DateTime @updatedAt
+
+  cursoExterno      CursoExterno       @relation(fields: [cursoExternoId], references: [id], onDelete: Restrict)
+  equivalenciaItens EquivalenciaItem[]
+
+  @@unique([cursoExternoId, codigo])
+  @@index([cursoExternoId])
+  @@index([nome])
+}
+
+model ImportacaoLote {
+  id          String   @id @default(uuid())
+  dataset     String
+  versao      String
+  executadoEm DateTime @default(now())
+  executor    String?
+  resumo      Json
+
+  matrizes        MatrizCurricular[]
+  disciplinas     Disciplina[]
+  equivalencias   Equivalencia[]
+  equivalenciasDoSie EquivalenciaDoSie[]
+  periodosLetivos PeriodoLetivo[]
+  ofertas         OfertaDisciplina[]
+
+  @@index([dataset, executadoEm(sort: Desc)])
+}

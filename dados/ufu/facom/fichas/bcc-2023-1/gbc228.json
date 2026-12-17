@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC228",
+  "versao": "bcc-2023-1",
+  "nome": "Tópicos Especiais de Comércio Eletrônico",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Integralização de todas as disciplinas até o terceiro (3º) período (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Abordagem de tópicos genéricos e/ou específicos sobre Comércio Eletrônico,\nconforme aprovação do Colegiado de Curso.",
+  "objetivos": "Discutir tópicos avançados em Comércio Eletrônico incluindo conceitos e\ncaracterísticas de negócios eletrônicos, tecnologias envolvidas, tendências e\ndesafios.",
+  "programa": "Os tópicos de interesse da disciplina incluem as duas unidades seguintes e seus\nitens, mas não se restringem aos mesmos.\nUNIDADE 1 – O Comércio eletrônico e a tecnologia de informação.\n1. Organização e tecnologia da informação.\n2. Modelos de negócios na era digital.\n3. Estrutura e aplicações de comércio eletrônico.\n4. Organização virtual.\n5. Marketing e mercado eletrônico.\n6. Implementação.\nUNIDADE 2 – Tópicos do Comércio eletrônico: tecnologias, tendências e desafios.\n1. Segurança, privacidade e ética.\n2. Sistemas eletrônicos de pagamento.\n3. Logística.\n4. Questões legais e tributárias.\n5. Redes.\n6. Internet.\n7. Projeto eficiente de web sites.\n8. Bancos de dados e padrões para intercâmbio de dados.\n9. Usabilidade de dispositivos móveis (m-commerce)\n10. Desafios e novas tecnologias.",
+  "bibliografiaBasica": "1. TURBAN, Efraim; KING, David. Comércio eletrônico: estratégia e gestão.\nPrentice-Hall, 2004.\n2. GRAFF, Jon C. Cryptography and e-commerce: a Wiley tech brief. New York:\nJohn Wiley & Sons, 2001. 222p.\n3. DEITEL, H. M.; DEITEL P. Ajax, Rich Internet applications e desenvolvimento\nWeb para programadores. São Paulo: Prentice Hall, 2008.",
+  "bibliografiaComplementar": "1. ALBERTIN, Alberto Luiz. Comércio eletrônico: modelo, aspectos e contribuições\nde sua aplicação. 5. ed. Atlas, 2004.\n2. FRANCO JUNIOR, Carlos F. E-Business na infoera: o impacto da infoera na\nadministração de empresas. 4. ed. São Paulo: Atlas, 2006. 363p.\n3. CHESHER, Michael; KAURA, Rukesh. Electronic commerce and business\ncommunications. Berlin: Springer, 1998. 274p.\n4. ALONSO, Gustavo. Web services: concepts, architectures, and applications. New\nYork: Springer, 2004. 354 p.\n5. GABARRO, Steven A. Web application design and implementation: Apache 2,\nPHP5, MySQL, JavaScript, and Linux/Unix. Hoboken: John Wiley & Sons: IEEE Press,\n2007. 295 p. Disponível em: https://ieeexplore.ieee.org/book/5989430. Acesso em:\n15 dez. 2023.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 30 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134839_ficha_de_componente_curricular_gbc228.pdf",
+    "documento": "Ficha de componente curricular GBC228, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

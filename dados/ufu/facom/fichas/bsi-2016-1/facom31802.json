@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM31802",
+  "versao": "bsi-2016-1",
+  "nome": "Trabalho de Conclusão de Curso 2",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 15,
+  "chPratica": 105,
+  "chTotal": 120,
+  "nucleoFormacao": "Formação Básica",
+  "preRequisitosTexto": "Trabalho de Conclusão de Curso I",
+  "coRequisitosTexto": null,
+  "ementa": "Elaboração de trabalho monográfico, sob a orientação de um professor, sobre temática relevante à área de Sistemas de Informação, cuja aprovação se dará pelo aproveitamento na disciplina e por meio de defesa pública.",
+  "objetivos": "Objetivos Gerais: Iniciar o aluno em trabalho de pesquisa, estimulando sua capacidade investigativa e produtiva, contribuindo para sua formação básica, profissional e científica.\nObjetivos Específicos: Concluir o desenvolvimento do segundo e último momento do Trabalho de Conclusão de Curso. O aluno deve fazer uma apresentação oral pública sobre o trabalho de conclusão de curso.",
+  "programa": "Introdução\nAnálise do anteprojeto realizado na disciplina TCC I para guiar toda a execução da Monografia, bem como permitir que o orientador convidado pelo aluno verifique se a proposta pode ser cumprida.\nRegulamento para elaboração da monografia – TCC.\nExecução da pesquisa\nPrimeira avaliação do cronograma, para verificar eventuais necessidades de ajustes\nContato inicial com o orientador do projeto\nAcompanhamento semanal das tarefas realizadas\nPreparação da apresentação oral\nSeleção de dados para exposição perante a banca\nComplementos gráficos para dinamizar a defesa pública\nSuportes adicionais (equipamentos, recursos humanos etc)\nConclusão do trabalho monográfico\nRevisão conceitual e gramatical de textos\nApresentação gráfica\nDetalhes finais\nEscolha dos membros da banca\nSugestão de professor/profissional a ser convidado\nVerificação do cronograma para cumprimento de datas na entrega da monografia - TCC\nFinalização da pesquisa o do relatório monográfico\nLinguagem acadêmica e regras da ABNT\nFormatação gráfica\nConclusão\nDefesa oral da monografia\nCorreção de eventuais erros apontados pela banca\nEntrega de cópia definitiva para arquivamento na biblioteca",
+  "bibliografiaBasica": "BEZZON, L. C.. Guia Prático de Monografias, Dissertações e Teses: Elaboração e Apresentação. Campinas: Alinea, 2004.\nLUCKESI, C. C.. Fazer universidade e uma proposta metodológica. São Paulo:Cortez, 1997.\nECO, U.. Como se faz uma Tese. São Paulo: Perspectiva, 2002.",
+  "bibliografiaComplementar": "ECO, H. Como se faz uma tese. São Paulo: Editora Perspectiva, 1983.\nLUNA, S.V. Planejamento de Pesquisa: Uma introdução. São Paulo, EDUC, 1996.\nSILVA, A.M. et al., Guia para normalização de trabalhos técnico-científicos: projetos de pesquisa, monografias, dissertações e teses. Uberlândia: UFU, 2000.\nSEVERINO, A.J. Metodologia do trabalho científico. São Paulo: Cortez – Autores Associados, 1986.\nTHIOLLENT, M. Metodologia da Pesquisa – Ação. Ed. Autores Ass., 1992.\nGIL, A. C.. Como Elaborar Projetos de Pesquisa. São Paulo: Atlas, 1996.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha publicada como GSI040 (Trabalho de Conclusão de Curso 2) na página de fichas do Currículo 2016-1, com o código GSI040 impresso. Código adotado: FACOM31802, o usado pelo fluxograma oficial do currículo antigo (fluxograma_curricular_do_bacharelado_em_si_0.pdf, mesmo nome, CH 15-105-120 e 8º período), pelo quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026, linha 212), pelo PPC BSI 2022 (Quadro 12, p. 40) e pelo quadro de horários 2026-2 do currículo antigo (pp. 4 e 5). CH 15/105/120 confere com a Res. CONGRAD 16/2015 (Art. 11) e com o PPC 2016-1 (Fluxo Curricular, p. 27). Transcrição visual feita por IA a partir das imagens das 3 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE COMPONENTE CURRICULAR, em 2026-10-20; aguardando conferência humana contra o PDF. O modelo não tem campos de período, natureza (obrigatória ou optativa) nem pré e correquisitos. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, p. 22); a ficha não tem esse campo. Pré-requisito pelo PPC 2016-1 (Fluxo Curricular, p. 27, e Anexo 1, p. 73), porque o modelo da ficha não tem o campo. A ementa do Anexo 1 do PPC 2016-1 (p. 73) tem outra redação; adotada a da ficha.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi040.pdf",
+    "documento": "Ficha de componente curricular GSI040 do BSI, Currículo 2016-1 (PDF escaneado, 3 p.), ligada na página oficial de fichas do Currículo 2016-1; código adotado FACOM31802",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

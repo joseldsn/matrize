@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39057",
+  "versao": "bsi-2022-2",
+  "nome": "Tópicos Especiais de Banco de Dados",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Banco de dados multimídia distribuídos; Banco de dados em dispositivos móveis; Banco de dados XML\nNativo e linguagens de manipulação de dados em arquivos XML; Data Warehouse e OLAP.",
+  "objetivos": "Capacitar o aluno a resolver problemas em Banco de Dados de grande complexidade envolvendo, por\nexemplo, banco de dados multimídia distribuído e outras tecnologias emergentes.",
+  "programa": "Banco de dados multimídia distribuídos\nModelagem e projeto\nProblemas de armazenamento\nConsultas\nProblemas de Desempenho\nBanco de dados em dispositivos móveis\nPlataformas móveis\nProblemas de particionamento de redes móveis\nModelos de transações\nConsultas\nSegurança\nBanco de dados XML Nativo\nModelo de dados hierárquico\nDefinição de esquemas\nConsultas\nData Warehouse e OLAP\nOLAP: Modelo de Dados Multidimensional – Projeto de Banco de Dados Multidimensional\nConsultas de Agregação Multidimensionais: ROLLUP e CUBE\nConsultas de Janela - Consultas Top N - Agregação Online\nData Warehouse: Criação e Manutenção de Data Warehouses\nVisões e Apoio à Decisão\nTópicos emergentes em Banco de dados",
+  "bibliografiaBasica": "RAMAKRISHNAN, R.; GEHRKE, J. Sistemas de gerenciamento de banco de dados. 3. ed. São Paulo:\nMcGraw Hill, 2008.\nSILBERSCHATZ, A.; KORTH, H.; SUDARSCHAN, S. Sistema de Banco de Dados. 5. ed. Rio de janeiro:\nElsevier, 2006.",
+  "bibliografiaComplementar": "DATE, C. J. Introdução a sistemas de bancos de dados. Rio de Janeiro: Campus, 2004.\nELMASRI, R.; NAVATHE, S. B. Fundamentals of database systems. 5. ed. New York: Addison Wesley, 2006.\nWITTEN, I. H.; MOFFAT, A. Managing gigabytes: compressing and indexing documents and images. New\nYork: Van Nostrand Reihold, 1994.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39057-topicos_especiais_de_banco_de_dados.pdf",
+    "documento": "Ficha de componente curricular FACOM39057 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

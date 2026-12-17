@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC065",
+  "versao": "bcc-2023-1",
+  "nome": "Modelagem e Simulação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Cadeias de Markov; Processo de Poisson; Processo de Nascimento e Morte; Processo\nde ramificação; Geração de Números Aleatórios e Teste de Aleatorização; Introdução\nà Teoria das Filas; Estudos de tipos especiais de Filas. Aplicações de simulação em\ncomputação.",
+  "objetivos": "Introduzir o aluno nas problemáticas dos processos estocásticos com ênfase na\nteoria das filas e da Simulação.",
+  "programa": "1. Generalidades sobre os processos estocásticos (apresentação informal, definição\nformal, exemplos de processos estocásticos discretos e contínuos)\n2. Processos Markovianos de Parâmetro Discreto (tempo discreto) (hipótese\nMarkoviana, grafo das transições e matriz estocástica, probabilidades de estado\npara o regime transitório e estacionário, equação de Chapman-Kolmogorov,\nverificação da existência de distribuições estacionárias)\n3. Processo de chegada (Processo de Poisson): (definição do processo de chegada,\nexemplos de processos de Poisson, superposição de dois ou mais processos de\nPoisson, cálculo do valor médio associado ao número de chegada (esperança\nmatemática), tempo de espera entre chegadas, tempo de serviço exponencial)\n4. Notação de Kendall\n5. Fila M/M/1 (definição, equação de Kolmogorov de um processo de\nnascimento/morte, noção de fluxo de probabilidade e regime estacionário, número\nmédio de clientes no sistema ou na fila de espera, Lei de Little, tempo médio que um\ncliente fica no sistema ou na fila de espera, exemplos de sistemas do tipo M/M/1)\n6. Fila M/M/1/N\n7. Fila M/M/μ\n8. Fila M/M/m\n9. Fila M/M/m/m\n10. Redes de Filas M/M/1 para o regime estacionário\n11. Estudo relacionado com uma central telefônica e com um provedor de internet\n12. Processos de Nascimento/Morte (estudo de exemplos que não podem ser\nrepresentados por modelos de filas convencionais, estudo de uma rede de\ncomputadores, introdução à tolerância as Falhas)\n13. Cadeias Markovianas de parâmetro contínuo (tempo contínuo) (atendimento em\ngrupo, cliente prioritário, definição e estudo de alguns casos)\n14. Modelos de Simulação (geração de números pseudo aleatórios, teste de\naleatorização, distribuição exponencial negativo e transformada inversa, distribuição\nde probabilidades diferentes da exponencial negativa, apresentação das Redes de\nPetri estocásticas: regras de disparo de transições temporizadas e princípio da\nsimulação de um modelo gráfico, grafo das marcações acessíveis, algoritmo de\ntransformação de uma rede de Petri estocástica numa cadeia Markoviana ,\napresentação de um Simulador (StpnPlay por exemplo) e exercícios de simulação\nem laboratório dos diversos modelos de fila apresentados durante a aula,\ncomparação entre os resultados analíticos e de simulação, exemplos de simulação\nno caso não-Markoviano/sem memória)",
+  "bibliografiaBasica": "1. FREITAS FILHO, Paulo José de. Introdução à modelagem e simulação de\nsistemas com aplicações em Arena. 2. ed. Florianópolis: Visual Books, 2008.\n2. FOGLIATTI, Maria Cristina. Teoria de filas. Rio de Janeiro: Interciência, 2007.\n3. ALBUQUERQUE, José Paulo de Almeida e. Probabilidade, variáveis aleatórias\ne processos estocásticos. Rio de Janeiro: Interciência: Ed. da PUC Rio, 2008.",
+  "bibliografiaComplementar": "1. SOUZA, Antonio Carlos Zambroni de. Introdução à modelagem, análise e\nsimulação de sistemas dinâmicos. Rio de Janeiro: Interciência, 2008.\n2. ROBERTAZZI, Thomas G. Computer networks and systems: queueing theory\nand performance evaluation. 2nd. ed New York: Springer, 1994.\n3. AALST, Wil van der. Workflow management: models, methods, and systems.\nCambridge: MIT Press, 2002.\n4. GNEDENKO, Boris Vladimirovich. A teoria da probalidade. Rio de Janeiro:\nCiência Moderna, 2008.\n5. DASGUPTA, Anirban. Asymptotic theory of statistics and probability. New\nYork: Springer, c2008.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 29 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5116654_ficha_de_componente_curricular_gbc065.pdf",
+    "documento": "Ficha de componente curricular GBC065, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

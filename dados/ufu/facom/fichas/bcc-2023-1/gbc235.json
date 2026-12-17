@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC235",
+  "versao": "bcc-2023-1",
+  "nome": "Tópicos Especiais de Segurança da Informação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Integralização de todas as disciplinas até o terceiro (3º) período (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Segurança e Criptografia – Conceitos Básicos. JCE (Java Cryptographic Extension)\nAplicação e Uso. Algoritimos Simétricos. Algoritmos Assimétricos. Message\nAuthentication Codes. Funções Hash. Certificados X509.",
+  "objetivos": "Conhecer os principais serviços relacionados com a segurança da informação e\nsua implentação através de técnicas de criptografia\nUtilizar na prática algoritmos simétricos e assimétricos\nConhecer e implementar serviços de segurança utilizado a JCE (Java\nCryptographic Extension)",
+  "programa": "1. Introdução\n2. Serviços de Segurança\n3. Algoritmos Simétricos\n4. Algoritmos Assimétricos\n5. Message Authentication Codes (MAC)\n6. Funções Hash\n7. Java Cryptographic Extension\n7.1. Conceitos e Provedores\n7.2. Engines\n7.3. Cifradores\n7.4. Representação de Chaves\n7.5. Geração de Chaves\n7.6. Certificados X509 – Armazenamento e Representação\n8. Implentação Serviços de Segurança utilizando JCA",
+  "bibliografiaBasica": "1. STALLINGS, William. Criptografia e segurança de redes: princípios e práticas.\n6. ed. São Paulo: Pearson, 2015.\n2. PAAR, Christof; PELZL, Jan. Understanding cryptography: a textbook for\nstudents and practitioners. New York: Springer, c2010.\n3. MORAES, Alexandre Fernandes de. Segurança em redes: fundamentos. São\nPaulo: Erica, 2010. E-book. Disponível em: https://www.sistemas.ufu.br/biblioteca-\ngateway/minhabiblioteca/9788536522081. Acesso em: 26 set. 2023.",
+  "bibliografiaComplementar": "1. STALLINGS, W. Cryptography and network security: principles and practice.\nUpper Saddle River: Prentice Hall, 2006.\n2. MORENO, Edward David. Criptografia em software e hardware. São Paulo:\nNovatec, 2005.\n3. STINSON, Douglas R. Cryptography: theory and practice. 3rd ed. Boca Raton:\nChapman & Hall/CRC Press, 2006.\n4. BALDONI, M. Welleda. Elementary number theory, cryptography, and codes.\nBerlin: Springer, c2009.\n5. MCCLURE, Stuart. Hackers expostos: segredos e soluções para a segurança de\nredes. Porto Alegre: Bookman, 2014. E-book. Disponível em:\nhttps://www.sistemas.ufu.br/biblioteca-gateway/minhabiblioteca/9788582601426.\nAcesso em 26 set. 2023.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 30 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134901_ficha_de_componente_curricular_gbc235.pdf",
+    "documento": "Ficha de componente curricular GBC235, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

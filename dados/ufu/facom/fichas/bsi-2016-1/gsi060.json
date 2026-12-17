@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI060",
+  "versao": "bsi-2016-1",
+  "nome": "Projeto de Interface de Software",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Apresentar e discutir o processo de criação de interfaces Web segundo os passos:\ni. Obtenção e classificação dos elementos gráficos\nii. Conceitos e técnicas de layout\niii. Montagem de interface na Web com uso de ferramentas computacionais.",
+  "objetivos": "– Fornecer subsídios conceituais, métodos e técnicas para a concepção de interfaces do usuário na Web.\n- Abordar conhecimentos de design gráfico, conceitos, criação de metáforas, tecnologias e por fim a implementação.\n- Capacitar o aluno a entender todas as etapas básicas de um design gráfico para Web.\n- Desenvolver no aluno senso crítico sobre o desenvolvimento de design gráfico na Web, considerando conceitos do processo de design gráfico e as tendências tecnológicas envolvidas.",
+  "programa": "1) Importância do Layout\n- O que é Layout\n- Como construir um Layout\n- Aplicações do Layout e exercícios práticos\n2) Conceito: princípios de design/técnicas visuais\n- Princípios de design (exercícios/prática)\n- Orientação e exercícios\n- Técnicas visuais e exercícios\n3) Conceito de Diagramação (debate)\n4) Análise visual de um sítio para análise e proposta de design de diagramação da Interface Web;\n- Reconhecimento das áreas e os elementos de um sítio\n- Exercício: criar 3 Layouts de um site já existente\n5) Introdução ao uso de uma ferramenta de montagem de página Web\n- Noções básicas das funcionalidades da ferramenta (dreamwaver)\n- Uso das tabelas/Ferramentas e Exercícios\n- Uso de frames\n6) Edição\n- Imagens\n- Como elaborar grelha\n- Diagrama\n7) Links e âncoras\n8) Estilos (CSS)\n9) Conceito: Design de um site\n- Desenvolvimento de aplicação\n10) Implementação (ferramentas)\n- Desenvolvimento de aplicação",
+  "bibliografiaBasica": "ROCHA, Heloisa, BARANAUSKAS, Maria. Design e Avaliação de Interfaces Humano-Computador, Campinas, NIED/UNICAMP, 2003\nORTH. A. I. Interface Homem-Máquina. Porto Alegre: AIO, 2005.\nHICKSON, R Projeto de Sistemas WEB Orientados a Interface. Rio de Janeiro: Campus, 2003.\nOLIVEIRA NETTO e ALVIM ANTONIO; IHC - Modelagem E Gerencia De Interfaces Com o Usuário; Editora Visual Books, 2008;",
+  "bibliografiaComplementar": "DIX,A.; FINLAY,J.; ABOWD,G.; BEALE,R.; Human-Computer Interaction. 3ª edição, Prentice-Hall, 2003.\nSHNEIDERMAN, Ben. Designing the User Interface: Strategies for effective Humam-Computer Interaction, 3º Ed, 1998.\nCAIRNS, P; COX,; A. Research Methods for Human-Computer Interaction. 1a. edição. Cambridge, 2008.\nSHNEIDERMAN, Ben. Designing the User Interface: Strategies for effective Humam-Computer Interaction, 3a. Ed, 1998.\nSEARS, A.; JACKO, J.; The Human-Computer Interaction Handbook: Fundamentals, Evolving Technologies and Emerging Applications, Second Edition (Human Factors and Ergonomics). 2a edição, CRC, 2007.\nSHARP, H.; ROGERS, Y.; PREECE, J.; Interaction Design: Beyond Human-Computer Interaction. 2a. edição, Wiley, 2007.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 3 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, quadro de optativas sugeridas da Formação Tecnológica, pp. 23 e 24); a ficha não tem esse campo. O Anexo 1 do PPC 2016-1 (Ementário) não tem entrada para esta disciplina.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi060-projeto-de-interface-de-software.pdf",
+    "documento": "Ficha de disciplina GSI060 do BSI, Currículo 2016-1 (PDF escaneado, 3 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

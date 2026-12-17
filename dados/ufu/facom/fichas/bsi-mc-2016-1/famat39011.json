@@ -1,0 +1,26 @@
+{
+  "codigo": "FAMAT39011",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Tópicos Especiais em Computação I: Matemática Básica",
+  "unidadeOfertante": "FAMAT",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Conjuntos, operações de conjuntos; Frações, Potenciação, MDC e MMC; Equações do 1° e 2° graus;\nSistemas lineares; Inequações do 1° e 2° graus; Função, principais funções; Regra de três, porcentagem,\njuros simples e composto; Áreas e volumes; Trigonometria.",
+  "objetivos": "Objetivo Geral: Desenvolver a capacidade de ler, interpretar, generalizar, abstrair e de analisar a realidade\ndo que nos cerca através da resolução de problemas.\nObjetivos específicos: Desenvolver noções, conceitos e princípios essenciais da Matemática Básica.",
+  "programa": "CONJUNTOS\nConjuntos numéricos, operações de conjuntos.\nPROPRIEDADES DA ÁLGEBRA\nOperações de frações, potenciação.\nMDC e MMC.\nIntervalos.\nRegra de três.\nEQUAÇÕES\nEquações do 1° e do 2° graus.\nInequações do 1° e do 2° graus.\nSISTEMAS LINEARES\nFUNÇÕES\nDomínio e imagem.\nPrincipais funções.\nFunções exponencial e logarítmica.\nJUROS\nPorcentagem.\nJuros simples e composto.\nÁREAS E VOLUMES\nTRIGONOMETRIA\nSeno, cosseno e tangente.",
+  "bibliografiaBasica": "IEZZI, G.; MURAKAMI, C.; DOLCE, O. Fundamentos de Matemática Elementar. 5. ed. São Paulo:\nAtual , 2005. v.2.\nIEZZI, G.; MURAKAMI, C. Fundamentos de Matemática Elementar 8. ed. São Paulo: Atual , 2004. v.1.\nIEZZI, G. Fundamentos de Matemática Elementar 5. ed. São Paulo: Atual , 1993. v.3.",
+  "bibliografiaComplementar": "IEZZI, G.; HAZZAN, S. Fundamentos de Matemática Elementar 5. ed. São Paulo: Atual , 2005. v.4.\nIEZZI, G.; POMPEO, J. N. Fundamentos de Matemática Elementar 8. ed. São Paulo: Atual , 2004. v.9.\n______. Fundamentos de Matemática Elementar. 5. ed. São Paulo: Atual, 1993. v.10.\nIEZZI, G; HAZZAN, S.; DEGENSZAJN D. M. Fundamentos de Matemática Elementar. São Paulo:\nAtual, 2005. v.11.\nDEMANA, F. D.et al. Pré-Cálculo. 7. ed. São Paulo: Pearson, 2009.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'Seno cosseno e taivente.' por 'Seno, cosseno e tangente.'; 'Inequações do P e 2° graus' por 'Inequações do 1° e 2° graus'; ' . Fundamentos de Matemática Elementar. 5. ed. São Paulo: Atual, 1993.' por ' ______. Fundamentos de Matemática Elementar. 5. ed. São Paulo: Atual, 1993.' (traço de autor repetido, que a camada de OCR não leu); 'Atual ,2005. v.2.' por 'Atual , 2005. v.2.'; 'Atual ,2004. v.1.' por 'Atual , 2004. v.1.'; 'Atual, 1993. v.3.' por 'Atual , 1993. v.3.'; 'Atual, 2005. v.4.' por 'Atual , 2005. v.4.' (espaço antes da vírgula que a normalização da coleta tinha tirado); 'Atual, 2004. v.9.' por 'Atual , 2004. v.9.' (espaço antes da vírgula que a normalização da coleta tinha tirado).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/famat39011_-_topicos-especiais-em-computacao-1_matematica-basica.pdf",
+    "documento": "Ficha de componente curricular FAMAT39011, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

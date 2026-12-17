@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI072",
+  "versao": "bsi-2016-1",
+  "nome": "Tópicos Especiais de Engenharia de Software",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Aspectos avançados de Modelagem de Sistemas, Projeto de Software, Teste de Software, Manutenção de Software.",
+  "objetivos": "O objetivo desta disciplina é aprofundar em temas de Engenharia de Software, tais como, Modelagem de Sistemas, Projeto de Software, Teste de Software, Manutenção de Software.",
+  "programa": "Modelagem de Software\nModelagem de Domínio\nLinguagens de Domínio Específico\nDesenvolvimento Dirigido por Modelos\nProjeto de Software\nModularização Moderna de Software\nProjeto Baseado em Componentes\nSeparação de Interesses Transversais\nLinhas de Produto de Software\nTeste de Software\nTécnicas de Automatização de Teste de Software\nManutenção de Software\nGerência de Mudanças\nEngenharia Reversa de Software\nReengenharia de Software\nEvolução de Software\nRequisitos de Software\nModelagem de requisitos\nControle de requisitos\nRelação com a arquitetura de software\nArquitetura de Software\nPadrões de arquitetura e de projeto\nModelagem de arquitetura de software",
+  "bibliografiaBasica": "PRESSMAN, R. Engenharia de Software McGrawHill 6ª. Edição\nSOMMERVILLE; Engenharia de Software. Addison-Wesley. 8ª. ed.",
+  "bibliografiaComplementar": "CZARNECKI, K., EISENECKER, U. Generative Programming Addison-Wesley. 2000\nDELAMARO, M., MALDONALDO, J., JINO, M. Introdução ao Teste de Software Campus. 2007.\nArtigos IEEE, ACM, Springer, Wiley.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, quadro de optativas sugeridas da Formação Tecnológica, pp. 23 e 24); a ficha não tem esse campo. A ementa do Anexo 1 do PPC 2016-1 (p. 70) tem outra redação; adotada a da ficha.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi072-topicos-especiais-de-engenharia-de-software.pdf",
+    "documento": "Ficha de disciplina GSI072 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

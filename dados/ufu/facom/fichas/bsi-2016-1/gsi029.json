@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI029",
+  "versao": "bsi-2016-1",
+  "nome": "Contabilidade e Análise de Balanços",
+  "unidadeOfertante": "FACIC",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Gerencial",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Campo de atuação e objeto da contabilidade. Conceitos básicos: ativo, passivo e patrimônio líquido. Noções básicas de contabilização. Patrimônio. Estrutura. Variação. Registros contábeis. Despesas e receitas. Plano de contas. Análise de custos nas empresas. Ponto de equilíbrio: análise custos-volume-lucro. Custeio padrão. Custeio variável. Custeio por absorção. A margem de contribuição.",
+  "objetivos": "Fornecer ao aluno instrumental básico sobre contabilidade de forma acessível e capaz de fornecer informações úteis à análise e interpretação das demonstrações contábeis, que possibilite o entendimento da linguagem contábil gerencial moderna.",
+  "programa": "NOÇÕES DE CONTABILIDADE\n- A Contabilidade como instrumento de decisões, o campo de atuação e objeto da contabilidade\n- Conceitos básicos: ativo, passivo e patrimônio líquido\n- Conceito e objetivos da contabilidade\n- Patrimônio - definição e equação patrimonial\n- Relatório contábeis: obrigatórios e de auxilio à gerência\nPROCESSO CONTÁBIL E VARIAÇÕES DO PATRIMÔNIO LÍQUIDO\n- Plano de contas\n- Método das partidas dobradas\n- Registro de operações\n- Balancetes de verificação\n- Operações decorrentes do regime de competência de exercício\nESTRUTURA E ANÁLISE DE BALANÇOS\n- Noções preliminares de análise de balanços\n- Reclassificação das principais demonstrações utilizadas na análise\n- Técnicas de análise de balanços\n- Análise dinâmica da situação financeira de empresas\n- Avaliação da situação econômico-financeira de empresas\n- Análise de custos nas empresas.\n- Ponto de equilíbrio: análise custos-volume-lucro.\n- Custei: padrão, variável, por absorção.\n- A margem de contribuição.",
+  "bibliografiaBasica": "MATARAZZO, Dante C. Análise Financeira de Balanços: abordagem básica e gerencial. 6.ed., São Paulo: Atlas, 2007.\nIUDÍCIBUS, Sérgio de. Contabilidade Introdutória. 10.ed., São Paulo: Atlas, 2006.\nMARION, José Carlos. Contabilidade Empresarial. 13. ed São Paulo: Atlas, 2007.",
+  "bibliografiaComplementar": "BLATT, Adriano. Análise de Balanços: estruturação e avaliação das demonstrações financeiras e contábeis. São Paulo, Makron Books, 2001.\nBRAGA, Hugo Rocha. Demonstrações Contábeis: Estrutura, Análise e Interpretação. 5ª ed. São Paulo: Atlas, 2003.\nIUDÍCIBUS, Sérgio de. Análise de Balanços. 8.ed., São Paulo: Atlas, 2007.\nMARION, José Carlos. Análise das Demonstrações Contábeis: contabilidade empresarial. 3.ed., São Paulo: Atlas, 2007.\nSILVA, José Pereira da. Análise Financeira das Empresas. 6.ed., São Paulo: Atlas, 2004.\nZDANOWICZ, José Eduardo. Fluxo de Caixa: uma decisão de planejamento e controle financeiro.10.ed., Porto Alegre: Sagra Luzzatto, 2004.\nSANTOS, José Luiz dos; SCHIMIDIT,Paulo; FERNANDES, Luciane Alves. Contabilidade Avançada: aspectos societários e tributários. 1 ed São Paulo: Atlas , 2003.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 3 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, p. 24); a ficha não tem esse campo.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi029-contabilidade-analise-balancos.pdf",
+    "documento": "Ficha de disciplina GSI029 do BSI, Currículo 2016-1 (PDF escaneado, 3 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

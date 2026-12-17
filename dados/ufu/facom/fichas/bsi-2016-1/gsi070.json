@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI070",
+  "versao": "bsi-2016-1",
+  "nome": "Tópicos Especiais de Banco de Dados",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Banco de dados multimídia distribuídos; Banco de dados em dispositivos móveis; Banco de dados XML Nativo e linguagens de manipulação de dados em arquivos XML; Data Warehouse e OLAP.",
+  "objetivos": "Capacitar o aluno a resolver problemas em Banco de Dados de grande complexidade envolvendo, por exemplo, banco de dados multimídia distribuído e outras tecnologias emergentes.",
+  "programa": "Banco de dados multimídia distribuídos\nModelagem e projeto\nProblemas de armazenamento\nConsultas\nProblemas de Desempenho\nBanco de dados em dispositivos móveis\nPlataformas móveis\nProblemas de particionamento de redes móveis\nModelos de transações\nConsultas\nSegurança\nBanco de dados XML Nativo\nModelo de dados hierárquico\nDefnição de esquemas\nConsultas\nData Warehouse e OLAP\nOLAP: Modelo de Dados Multidimensional – Projeto de Bnco de Ddos Multidimensional\nConsultas de Agregação Multidimensionais: ROLLUP e CUBE\nConsultas de Janela – Consultas Top N – Agregação Online\nData Warehouse: Criação e Manutenção de Data Warehouses\nVisões e Apoio à Decisão\nTópicos emergentes em Banco de dados",
+  "bibliografiaBasica": "RAMAKRISHNAN, R.; GEHRKE, J. Sistemas de Gerenciamento de Banco de Dados. Tradução de Acauan P. Fernandes, Celia Taniwaki e João Tortello. São Paulo: McGraw Hill, 2008. Título original: Database management systems, 3. ed.\nSILBERSCHATZ, A.; KORTH, H.; SUDARSCHAN, S. Sistema de Banco de Dados. Tradução de Daniel Vieira, Rio de janeiro: Elsevier, 2006. Título original: Database system concepts, 5. ed.",
+  "bibliografiaComplementar": "WITTEN, I. H.; MOFFAT, A., Managing gigabytes: compressing and indexing documents and images. New York: Van Nostrand Reihold, 1994.\nELMASRI, R.; NAVATHE, S. B. Fundamentals of database systems, 5. ed. New York: Addison Wesley, 2006\nDATE, C. J. Introdução a Sistemas de Bancos de Dados. Rio de Janeiro: Campus, 2004, Título",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, quadro de optativas sugeridas da Formação Tecnológica, pp. 23 e 24); a ficha não tem esse campo. A ementa do Anexo 1 do PPC 2016-1 (p. 69) tem outra redação; adotada a da ficha. Notas de leitura: bibliografiaComplementar: a referência DATE termina em \"Título\" na borda do quadro e não continua na ficha (texto truncado no próprio documento).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi070-topicos-especiais-banco-de-dados.pdf",
+    "documento": "Ficha de disciplina GSI070 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM32105",
+  "versao": "bsi-2022-2",
+  "nome": "Lógica para Computação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Lógica Proposicional: linguagem, sintaxe, semântica, propriedades semânticas, métodos para\ndeterminação da validade de fórmulas, sistemas de dedução. Lógica de Predicados de Primeira Ordem:\nlinguagem, quantificadores, sintaxe, semântica, propriedades semânticas.",
+  "objetivos": "Ao final desta disciplina, o discente deverá dominar os conceitos lógicos fundamentais de dedução,\nvalidade, correção e completude do cálculo proposicional e de predicados de primeira ordem.",
+  "programa": "1. Sintaxe e semântica da Lógica Proposicional\n1.1. A linguagem da Lógica Proposicional\n1.2. Propriedades semânticas da Lógica Proposicional\n1.3. Métodos para determinação da validade de fórmulas da Lógica Proposicional\n2. Sistemas de conectivos completos e não-completos\n2.1. Conjunto de conectivos completos\n2.2. Conjunto de conectivos não-completos\n2.3. Formas normais\n3. Sistemas de Dedução na Lógica Proposicional\n4. Sintaxe e semântica da Lógica de Predicados\n4.1. A linguagem da Lógica de Predicados\n4.2. A semântica das fórmulas da Lógica de Predicados\n4.3. Propriedades semânticas\n4.4. A sintaxe da Programação Lógica",
+  "bibliografiaBasica": "BARBIERI FILHO, P.; HETEM JÚNIOR, A. Lógica para computação. Rio de Janeiro: LTC, 2013.\nSILVA, F. S. C. da; FINGER, M; MELO, A. C. V. de. Lógica para computação. São Paulo: Cengage Learning,\n2006.\nSOUZA, J. N. de. Lógica para ciência da computação: uma introdução concisa. 2. ed. Rio de Janeiro:\nElsevier, 2008.",
+  "bibliografiaComplementar": "ABE, J. M.; SCALZITTI, A.; SILVA FILHO, J. I. Introdução à lógica para a ciência da computação. 2. ed. São\nPaulo: Arte & Ciência, 2002.\nBEN-ARI, M. Mathematical Logic for Computer Science. 3 ed. London: Springer-Verlag, 2012.\nCHANG, C. L.; LEE, R. C. T. Symbolic logic and mechanical theorem proving. New York: Academic Press,\n1973.\nDALEN, D. van. Logic and structure. 4. ed. London: Springer, 2014. Disponível em: https://doi-\norg.ez34.periodicos.capes.gov.br/10.1007/978-3-540-85108-0. Acesso em: 23 set. 2021.\nFITTING, M. First-order logic and automated theorem proving. 2. ed. New York: Springer, 1996.\nDisponível em: https://doi-org.ez34.periodicos.capes.gov.br/10.1007/978-1-4612-2360-3. Acesso em: 23\nset. 2021.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32105-logica_para_computacao.pdf",
+    "documento": "Ficha de componente curricular FACOM32105 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

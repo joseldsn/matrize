@@ -1,0 +1,26 @@
+{
+  "codigo": "LIBRAS01",
+  "versao": "bcc-2012-1",
+  "nome": "Língua Brasileira de Sinais - LIBRAS I",
+  "unidadeOfertante": "FACED",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": "Humanística",
+  "preRequisitosTexto": "Livre (PPC 2010-2, Tabela 4). Optativas só depois da aprovação em todas as disciplinas dos três primeiros períodos (PPC 2010-2, Integralização Curricular).",
+  "coRequisitosTexto": "Não há (ficha da disciplina).",
+  "ementa": null,
+  "objetivos": null,
+  "programa": null,
+  "bibliografiaBasica": null,
+  "bibliografiaComplementar": null,
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": null,
+  "observacoesColeta": "Ficha: 'Língua Brasileira de Sinais - Libras I', código 'LIBRAS 01', FACED (Faculdade de Educação), optativa, 30/30/60, núcleo Humanística, pré e correquisitos 'não há'. DIVERGÊNCIA: a Tabela 4 do PPC 2010-2 dá a unidade FACOM; adotada a ficha. Nome da página de fichas ('FACED - Linguagem Brasileira de Sinais 1') substituído pelo da ficha.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/libras01-faced-linguagem-brasileira-de-sinais_1.pdf",
+    "documento": "Ficha de disciplina LIBRAS01, BCC Currículo 2012-1 (página oficial de fichas)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI043",
+  "versao": "bsi-2016-1",
+  "nome": "Comércio Eletrônico e Portais Corporativos",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Este curso é dividido em dois módulos. A primeira parte fornece os conceitos, características, modalidades, evolução e desafios inerentes ao comércio eletrônico; bem como os aspectos de projeto e implementação dos servidores de comércio eletrônico; a modelagem, implementação e personalização dos serviços de comércio eletrônico; e a avaliação de desempenho do sistema. A segunda parte introduz alguns conceitos sobre Gestão do Conhecimento (GC), assim como contempla os conceitos, definições e um breve histórico sobre os portais corporativos e sua utilização na gestão do conhecimento; apresenta os tipos dos portais corporativos; e trata os aspectos de seu desenvolvimento, englobando suas necessidades, arquiteturas, políticas e sistemas. Os conceitos teóricos fornecidos em cada módulo serão fundamentados através de estudos de casos.",
+  "objetivos": "Capacitar o aluno a desenvolver sistemas de comércio eletrônico e portais corporativos. Para isto, serão estudados os aspectos inerentes ao projeto, implementação e avaliação de desempenho dos servidores de comércio eletrônico e ao desenvolvimento de sistemas de comércio eletrônico, bem como os conceitos relacionados com a gestão do conhecimento e com os tipos, projeto e desenvolvimento de portais de conhecimento corporativos.",
+  "programa": "1- Comércio eletrônico\n1.1. Introdução\n1.1.1. Conceitos e características\n1.1.2. Modalidades de negócio eletrônico\n1.1.3. Arquitetura Web: componentes e protocolos\n1.1.4. Histórico, evolução, desafios atuais\n1.2. Servidores de comércio eletrônico\n1.2.1. Tipos de arquitetura\n1.2.2. Funcionamento\n1.2.3. Aspectos de Implementação\n1.3. Serviços de comércio eletrônico\n1.3.1. Modelagem e implementação de serviços\n1.3.2. Processamento e monitoramento de transações\n1.3.2.1. Integridade dos dados\n1.3.2.2. Segurança\n1.3.2.3. Tratamento de falhas\n1.3.3. Sistemas de pagamento eletrônico\n1.3.4. Distribuição dos serviços\n1.3.5. Personalização de serviços\n1.4. Desempenho do Sistema\n1.4.1. Metodologia, métricas e técnicas de avaliação\n1.4.2. Caracterização de carga\n1.4.3. Medição de desempenho de servidores\n1.4.4. Calibração do desempenho\n1.5. Estudos de caso\n1.5.1. Lojas virtuais\n1.5.2. Leilões eletrônicos\n2- Portais corporativos\n2.1. Gestão do Conhecimento (GC)\n2.1.1. Conhecimento, informação e exclusão social\n2.1.2. Comunidades de conhecimento\n2.1.3. Públicos da Informação\n2.1.4. Criação do conhecimento organizacional\n2.2. Portais de conhecimento corporativos\n2.2.1. Conceitos e características\n2.2.2. Papel dos portais corporativos na GC\n2.2.3. Histórico e evolução\n2.3. Tipos de portais\n2.3.1. Quanto à utilização\n2.3.2. Quanto à função\n2.4. Desenvolvimento de portais\n2.4.1. Arquitetura e componentes\n2.4.2. Requisitos mínimos\n2.4.3. Políticas e sistemas\n2.5. Estudo de casos",
+  "bibliografiaBasica": "W. Meira Jr., C. Murta, S. Campos, D. Guedes. Comércio Eletrônico: Projeto e Desenvolvimento de Sistemas , Editora Campus, 2002.\nJ.C.C. Terra e C. Gordon. Portais corporativos: a revolução na gestão do conhecimento. São Paulo: Negócio Editora, 2002.",
+  "bibliografiaComplementar": "E. DaCosta. Global E-Commerce Strategies for Small Businesses, MIT Press, 2001.\nW. Meira Jr., C. Murta e R. Resende. Comércio Eletrônico na WWW , Escola de Computação, São Paulo, Julho, 2000.\nR.V. da Silva e A. Neves (eds). Gestão de Empresas na Era do Conhecimento, Portugal, Editora Silabo, 2003.\nL.C.S. Azevedo. Gestão do Conhecimento em Organizações Públicas. Rio Estudos n.67, Instituto Pereira Passos/Dir.de Informações Geográficas, agosto 2002. (Coleção Estudos da Cidade).",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 3 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, quadro de optativas sugeridas da Formação Tecnológica, pp. 23 e 24); a ficha não tem esse campo. A ementa do Anexo 1 do PPC 2016-1 (p. 52) tem outra redação; adotada a da ficha.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi043-comercio-eletronico-portais-corporativos.pdf",
+    "documento": "Ficha de disciplina GSI043 do BSI, Currículo 2016-1 (PDF escaneado, 3 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

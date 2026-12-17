@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI002",
+  "versao": "bsi-2016-1",
+  "nome": "Introdução à Programação de Computadores",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Básica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Noções de Lógica. Introdução a Algoritmos. Conceitos Básicos. Resolução de problemas utilizando algoritmos e raciocínio lógico. Tipos de Dados. Variáveis e Constantes. Expressões e Operadores. Estruturas de Controle: Estruturas Básicas, Estruturas Condicionais e Estruturas de Repetição. Estruturas Básicas de Dados: Vetores e Matrizes. Algoritmos de Ordenação. Algoritmos de Pesquisa. Algoritmos Recursivos.",
+  "objetivos": "Ao final do curso o aluno será capaz de desenvolver programas em linguagens procedimentais, empregando adequadamente os recursos oferecidos por estas linguagens.",
+  "programa": "1 – Linguagens Procedimentais\n- Itens Fundamentais:\n- Tipos de dados\n- Variáveis\n- Entrada e Saída de Dados\n- Operadores\n- Estruturas de Controle\n- Estruturas de Dados:\n- Variáveis Compostas Homogêneas\n- Variáveis Compostas Heterogêneas\n- Modulação de Programas:\n- Declaração e Manipulação de Módulos (sub-programas)\n- Escopo de Variáveis\n- Passagem de Parâmetros\n- Alocação Dinâmica de Memória e Ponteiros\n2 – Ambientes de Programação\n- Compiladores e Interpretadores\n- Estrutura Básica dos Programas\n- Edição e Execução dos Programas\n3 – Resolução de Problemas\n- Desenvolvimento de Programas através da implementação de:\n- Algoritmos Numéricos e Não Numéricos\n- Algoritmos Iterativos e Recursivos\n- Algoritmos que Manipulam Dados representados sob a forma de Tabelas:\n- Armazenamento das Tabelas\n- Busca nas Tabelas\n- Atualização das Tabelas\n- Algoritmos de ordenação",
+  "bibliografiaBasica": "Lopes, Anita e Garcia, Guto. Introdução a Programação. Editora Campus, 2002.\nZiviani, Nivio. Projeto de Algoritmos. Editora Nova Fronteira, 2004.\nFábio Mokarzel e Nei Soma. Introdução à Ciência da Computação. Editora Campus Elsevier, 2008.",
+  "bibliografiaComplementar": "Sebesta, Robert W. Conceitos de Linguagens de Programação. Bookman, 2001.\nCormen, Thomas H. et. al. Algoritmos: Teoria e Prática. Editora Campus, 2002.\nWIRTH, N. Algoritmos e Estruturas de Dados, 1989. PHB.\nBrian W. Kernigham e Dennis M. Ritchie. A Linguagem de Programação C ANSI. Editora Elsevier, 1989.\nCELES, W., CERQUEIRA, R.; RANGEL, J. L.. Introdução a Estruturas de Dados: com técnicas de programação em C. Campus, 2004.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, p. 22); a ficha não tem esse campo.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi002.pdf",
+    "documento": "Ficha de disciplina GSI002 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

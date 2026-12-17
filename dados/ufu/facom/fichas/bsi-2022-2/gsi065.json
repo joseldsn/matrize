@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI065",
+  "versao": "bsi-2022-2",
+  "nome": "Simulação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Cadeias de Markov; Processo de Poisson; Processo de Nascimento e Morte; Processo de ramificação;\nGeração de Números Aleatórios e Teste de Aleatorização; Introdução à Teoria das Filas; Estudos de tipos\nespeciais de Filas. Aplicações de simulação em computação.",
+  "objetivos": "Introduzir o aluno nas problemáticas dos processos estocásticos com ênfase na teoria das filas e da\nsimulação.",
+  "programa": "Generalidades sobre os processos estocásticos (apresentação informal, definição formal, exemplos\nde processos estocásticos discretos e contínuos) (2 horas)\nProcessos markovianos de Parâmetro Discreto (tempo discreto) (hipótese markoviana, grafo das\ntransições e matriz estocástica, probabilidades de estado para o regime transitório e estacionário,\nequação de Chapman-Kolmogorov, verificação da existência de distribuições estacionárias) (10\nhoras)\nProcesso de chegada (Processo de Poisson) : (definição do processo de chegada, exemplos de\nprocessos de Poisson, superposição de dois ou mais processos de Poisson, cálculo do valor médio\nassociado ao número de chegada (esperança matemática), tempo de espera entre chegadas,\ntempo de serviço exponencial) (10 horas)\nNotação de Kendall (2 horas)\nFila M/M/1 (definição, equação de Kolmogorov de um processo de nascimento/morte, noção de\nfluxo de probabilidade e regime estacionário, número médio de clientes no sistema ou na fila de\nespera, Lei de Little, tempo médio que um cliente fica no sistema ou na fila de espera, exemplos de\nsistemas do tipo M/M/1) (10 horas)\nFila MM/I/N (1 hora)\nFila M/M/<< (1 hora)\nFila M/M/m (1 hora)\nFila M/M/m/m (1 hora)\nRedes de Filas M/M/1 para o regime estacionário (2 horas)\nEstudo relacionado com uma central telefônica e com um provedor de internet (2 horas)\nProcessos de nascimento/morte (estudo de exemplos que não podem ser representados por\nmodelos de filas convencionais, estudo de uma rede de computadores, introdução à tolerância às\nFalhas) (4 horas)\nCadeias markovianas de parâmetro contínuo (tempo contínuo) (atendimento em grupo, cliente\nprioritário, definição e estudo de alguns casos) (4 horas)\nModelos de Simulação (geração de números pseudo aleatórios, teste de aleatorização, distribuição\nexponencial negativo e transformada inversa, distribuição de probabilidades diferentes da\nexponencial negativa, apresentação das redes de Petri estocásticas: regras de disparo de transições\ntemporizadas e princípio da simulação de um modelo gráfico, grafo das marcações acessíveis,\nalgoritmo de transformação de uma rede de Petri estocástica numa cadeia markoviana ,\napresentação de um Simulador (StpnPlay, por exemplo) e exercícios de simulação em laboratório\ndos diversos modelos de fila apresentados durante a aula, comparação entre os resultados\nanalíticos e de simulação, exemplos de simulação no caso não-Markoviano/sem memória) (10\nhoras)",
+  "bibliografiaBasica": "CLARKE, A. B. , DISNEY, R. L., Probabilidades e Processos Estocásticos, Livros técnicos e científicos.\nEditora S.A., 1979.\nCLARKE, A. B. , DISNEY, R. L., Probability and Random Processes: A First Course with Applications. 2.\ned. Wiley Series in Probability and Statistics, 1985.",
+  "bibliografiaComplementar": "van der AALST, W.; van HEE, K. M. Workflow management: models, methods and systems. Cooperative\nInformation Systems. Cambridge: The MIT Press, 2004.\nDAVID, R.; ALLA, H. Discrete, continuous, and hybrid Petri nets. Berlin: Springer, 2005.\nHILLIER, F. S.; LIEBERMAN, G. J. Introdução à pesquisa operacional. 8. ed. Porto Alegre: McGraw-Hill,\n2010.\nLARSON, H. J. Introduction to probability theory and statistical inference. 3. ed. Hoboken: John Wiley &\nSons, 1991.\nPRADO, D. Teoria das Filas e da Simulação. Nova Lima: Editora DG, 1999.\nROBERTAZZI, T. G. Computer networks and systems: queueing theory and performance evaluation,\nSpringer Verlag, 2000.\nTRIVERDI, K. S. Probability and statistics with reliability, queuing and computer science applications. 2.\ned. Hoboken: John Wiley & Sons, 2016.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi065-simulacao_0.pdf",
+    "documento": "Ficha de componente curricular GSI065 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

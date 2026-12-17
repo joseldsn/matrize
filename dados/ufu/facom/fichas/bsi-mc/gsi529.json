@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI529",
+  "versao": "bsi-mc",
+  "nome": "Sistemas Distribuídos",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Redes de Computadores; Sistemas Operacionais (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Introdução e modelos de Sistemas Distribuídos; comunicação entre processos distribuídos; consistência\nglobal; memória compartilhada distribuída; tolerância à falhas; sistemas de arquivos distribuídos; serviço\nde nomes e Sistemas distribuídos baseados na Internet.",
+  "objetivos": "Geral: O objetivo geral é capacitar o aluno a compreender conceitos primordiais e tecnologias existentes\nem sistemas distribuídos, para que possa implementar ou agregar elementos num projeto distribuído.\nEspecíficos:\nIdentificar as principais propriedades e modelos de sistemas distribuídos;\nCompreender os componentes essenciais para a construção de sistemas distribuídos, como a\ncomunicação entre processos distribuídos;\nEntender os principais problemas e soluções inerentes aos sistemas distribuídos, como a\nsincronização e o compartilhamento de recursos;\nEstudar os sistemas distribuídos baseados na Internet.",
+  "programa": "1. Introdução aos Sistemas Distribuídos\n1. Histórico\n2. Caracterização\n3. Exemplos\n2. Modelos de Sistemas Distribuídos\n1. Principais Arquiteturas, Serviços e Componentes\n2. Exemplos\n3. Comunicação entre Processos Distribuídos\n1. Mecanismos de IPC/RPC\n2. Comunicação em Grupo\n3. APIs e Frameworks\n4. Consistência Global\n1. Tempo, Relógio e Ordenação de Eventos\n2. Sincronização de Relógios (Físicos e Lógicos)\n3. Exclusão Mútua Distribuída\n4. Coordenação e Consenso\n5. Algoritmos de Eleição\n5. Memória Compartilhada Distribuída\n1. DSM vs. Mensagens\n2. Problemas e Soluções de Consistência\n6. Sistemas de Arquivos Distribuídos\n1. Conceitos\n2. Arquiteturas\n3. Implementações (ex. NFS, AFS, GFS).\n7. Serviço de Nomes/Diretórios\n1. Conceitos\n2. Arquiteturas\n3. Implementações (ex. DNS, X500, GNS)\n8. Sistemas distribuídos baseados na Internet\n1. Computação em Nuvem\n2. Internet das Coisas",
+  "bibliografiaBasica": "COULOURIS, George et al. Distributed systems: concepts and design. 5th. ed. Boston: Addison-Wesley,\n2012.\nTANENBAUM, Andrew S.; STEEN, Maarten V. Sistemas distribuídos: princípios e paradigmas. 2. ed. São\nPaulo: Prentice Hall, 2007.\nTEL, Gerald. Introduction to distributed algorithms. 2nd. ed. New York: Cambridge University Press,\n2000.",
+  "bibliografiaComplementar": "ANDERSON, Ross J. Security engineering: a guide to building dependable distributed systems. 2nd. ed.\nIndianápolis: John Wiley & Sons, 2008.\nBIRMAN, Kenneth. P. Reliable distributed systems: technologies, Web services, and applications. New\nYork: Springer, 2010.\nGOETZ, Brian et al. Java concorrente na prática. Rio de Janeiro: Alta Books, 2008.\nHERLIHY, Maurice; SHAVIT, Nir. The art of multiprocessor programming. Amsterdam: Morgan Kaufmann,\n2012.\nLYNCH, Nancy A. Distributed algorithms. São Francisco: Morgan Kaufmann, 1997.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi529-sistemas-distribuidos_0.pdf",
+    "documento": "Ficha de componente curricular GSI529 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

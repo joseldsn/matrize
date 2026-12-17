@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI046",
+  "versao": "bsi-2016-1",
+  "nome": "Computação Móvel",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Neste curso serão apresentadas as bases tecnológicas da computação ubíqua; os tipos e aplicações dos dispositivos móveis; os sistemas de comunicação sem fio; os serviços de localização e posicionamento; e os aspectos sobre interfaces dos dispositivos móveis. Por fim, o conhecimento adquirido será consolidado através da implementação de aplicações de computação móvel, integradas a Ciência da Computação.",
+  "objetivos": "Proporcionar ao aluno uma formação em computação móvel e tecnologias associadas, essenciais ao desenvolvimento de aplicações através de dispositivos móveis. Para isto, serão estudados os problemas específicos de comunicação/roteamento, gerenciamento de mobilidade, gerenciamento de dados e projeto de software, decorrentes da mobilidade de usuários, das limitações da interface sem fio e dos dispositivos.",
+  "programa": "1- Bases tecnológicas (computação ubíqua)\n1.1. Histórico\n1.2. Infra-estrutura\n1.3. Aplicações atuais\n2- Dispositivos Móveis\n2.1. Aplicações embarcadas\n2.2. Redes sem fio\n3- Visão geral de J2ME\n3.1. Arquitetura e ambientes de desenvolvimento para J2ME\n3.2. Programação para dispositivos portáteis\n3.2.1. MIDP\n3.2.2. MIDlets\n3.3. Melhores práticas e padrões para J2ME\n4- Interface com o usuário\n4.1. Comandos, itens e processamento de eventos\n4.2. Interface gráfica\n5- Armazenamento persistente de dados\n5.1. Sistema de gerenciamento de registros (RecordStore)\n5.2. Bancos de dados\n6- Rede e serviços WEB\n6.1. Arcabouço genérico de conexão\n6.2. Serviços de localização\n6.3. Serviços de posicionamento\n6.4. Serviços web\n6.5. Noções de criptografia e segurança de rede\n7- Implementação de aplicações de computação móvel\n7.1. Projeto\n7.2. Implementação",
+  "bibliografiaBasica": "ADELSTEIN, F. et al. Fundamentals of Mobile and Pervasive Computing. McGraw-Hill, 2005.\nMOCHOW, J. W. Core J2ME - Tecnologia e MIDP.. 1 ed. São Paulo. Makron Books. 2004.",
+  "bibliografiaComplementar": "KEOGH, J. J2ME - The Complete Reference. 1. ed. Osborn. 2003.\nKNUDSEN, J. Wireless Java - Developing with J2ME. 2. ed. Berkeley - CA. Apress. 2003.\nStallings, W. Wireless Communications and Networks, Pretice-Hall, 2002.\nHETAL, A., et al. Any Time, Anywhere Computing, Mobile Computing Concepts and Tecnology, Kluwer Academic Publishers, 1999.\nPitoura, E., Samaras, G. Data Management for Mobile Computing, Kluwer Academic Publichers, 1998.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 3 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, quadro de optativas sugeridas da Formação Tecnológica, pp. 23 e 24); a ficha não tem esse campo. A ementa do Anexo 1 do PPC 2016-1 (p. 52) tem outra redação; adotada a da ficha.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi046-computacao-movel.pdf",
+    "documento": "Ficha de disciplina GSI046 do BSI, Currículo 2016-1 (PDF escaneado, 3 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

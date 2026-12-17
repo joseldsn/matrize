@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM33407",
+  "versao": "bsi-mc",
+  "nome": "Estrutura de Dados II",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Estrutura de Dados I (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Introdução à Teoria da Complexidade; Algoritmos de Busca; Compressão de Dados; Grafos; Estratégias de\nProjeto de Algoritmos.",
+  "objetivos": "Geral: Aplicar algoritmos e estruturas de dados adequados à solução eficiente de problemas\ncomputacionais.\nEspecíficos:\nDiscutir o custo computacional de algoritmos;\nUtilizar adequadamente solução iterativa e recursiva;\nEstudar diferentes técnicas para problemas de busca;\nDiscutir e aplicar soluções para compressão de dados;\nEntender e aplicar a estrutura de dados de grafos para solucionar problemas de busca e\nconectividade;\nDiscutir cenários e aplicações de diferentes estratégias de projeto de algoritmos.",
+  "programa": "1. Introdução à Teoria da Complexidade\n1. Problemas NP-Difíceis\n2. Problemas NP-Completos\n2. Algoritmos de Busca\n1. Busca em texto\n2. Hashing\n3. Compressão de Dados\n1. Tipos de compressão de dados\n2. Algoritmo de Huffman\n4. Grafos\n1. Terminologia\n2. Matriz de adjacência\n3. Lista de adjacência\n4. Busca em profundidade e em largura\n5. Algoritmos comuns de Grafos: Dijkstra, Ordenação Topológica, Coloração, Euleriano e\nHamiltoniano, Árvore Geradora Mínima\n5. Estratégias de Projeto de Algoritmos\n1. Força-bruta\n2. Divisão e Conquista\n3. Algoritmos Gulosos\n4. Programação Dinâmica",
+  "bibliografiaBasica": "CELES, Waldemar; CERQUEIRA, Renato; RANGEL, José L. Introdução a estruturas de dados: com técnicas\nde programação em C. 2. ed. Rio de Janeiro: Elsevier, 2016.\nCORMEN, Thomas H. et al. Algoritmos: teoria e prática. 3. ed. Rio de Janeiro: Elsevier, 2012.\nZIVIANI, Nivio. Projeto de algoritmos: com implementações em Pascal e C. 3. ed. São Paulo: Cengage\nLearning,\n2011.\nE-book.\nDisponível\nem:\nhttps://www.sistemas.ufu.br/biblioteca-\ngateway/minhabiblioteca/9788522126590. Acesso em: 21 jul. 2022.",
+  "bibliografiaComplementar": "ASCENCIO, Ana F. G.; ARAÚJO, Graziela S. de. Estruturas de dados: algoritmos, análise da complexidade e\nimplementações em Java e C/C++. São Paulo: Pearson, 2011.\nKNUTH, Donald E. The art of computer programming: fundamental algorithms. 2nd. ed. Reading:\nAddison-Wesley, 1973. v.1.\nSEDGEWICK, Robert. Algorithms in C. 3rd. ed. Boston: Addison-Wesley, 2007.\nSZWARCFITER, Jayme L.; MARKENZON, Lilian. Estruturas de dados e seus algoritmos. 3. ed. Rio de\nJaneiro:\nLTC,\n2010.\nE-book.\nDisponível\nem:\nhttps://www.sistemas.ufu.br/biblioteca-\ngateway/minhabiblioteca/978-85-216-2995-5. Acesso em: 21 jul. 2022.\nTENENBAUM, Aron M.; LANGSAM, Yedidyah; AUGENSTEIN, Moshe J. Estrutura de dados usando C. São\nPaulo: Makron Books, 1995.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33407-estrutura-de-dados-ii.pdf",
+    "documento": "Ficha de componente curricular FACOM33407 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

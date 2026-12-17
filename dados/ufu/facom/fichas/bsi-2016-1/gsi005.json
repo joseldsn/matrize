@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI005",
+  "versao": "bsi-2016-1",
+  "nome": "Lógica para Computação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Básica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Lógica Proposicional: a linguagem, a sintaxe, a semântica, as propriedades semânticas, métodos para determinação da validade de fórmulas e um sistema axiomático na lógica de proposicional. Lógica de Predicados de Primeira Ordem: a linguagem, quantificadores, a sintaxe, a semântica, as propriedades semânticas, métodos para determinação da validade de fórmulas e um sistema axiomático na lógica de Predicados de Primeira Ordem.",
+  "objetivos": "Dominar os conceitos lógicos fundamentais de dedução e validade, correção e completude do Cálculo Proposicional e de Predicados de Primeira Ordem.",
+  "programa": "1- Sintaxe e Semântica da Lógica Proposicional\nA Linguagem da Lógica Proposicional\nPropriedades semânticas da Lógica Proposicional\nMétodos para determinação da validade de fórmulas da Lógica Proposional\n2- Sistemas de Conectivos Completos e não Completos\nConjunto de conectivos completos\nConjuntos de conectivos não completos\nFormas Normais\n3- Dedução Axiomática na Lógica Proposicional\nUm sistema de dedução axiomática\nRegras de Inferência\nConsequência Lógica\nTeoremas da Dedução, Correção e Completude\n4 – Sintaxe e Semântica da Lógica de Predicados\n- A linguagem da Lógica de Predicados\n- A semântica das fórmulas da Lógica de Predicados\n- Propriedades semânticas\n- Sintaxe da Programação Lógica\n5 – Unificação\n- Teoria das substituições\n- Unificadores\n- Algoritmo da unificação\n6 – Método da Resolução SLD\n- Árvore SLD\n- Regras de seleção\n- Estratégias de busca\n7- Dedução Axiomática na Lógica de Predicados de 1ª Ordem\nUm sistema de dedução axiomática\nRegras de Inferência\nConsequência Lógica\nTeoremas da Dedução, Correção e Completude",
+  "bibliografiaBasica": "João Nunes de Souza, Lógica para Ciência da Computação, Editora Campus, 2002.\nGuilherme Bittencourt, Inteligência Artificial: Ferramentas e Teorias, Editora da UFSC, 1998.\nSilva , Flávio. S. C.; Finger, Marcelo. e Melo, Ana Cristina V. de M.: Lógica para Computação; Editora Thomson, 2006.",
+  "bibliografiaComplementar": "Melvin Fitting, First-order Logic and Automated Theorem Proving, Springer Verlag, 1990.\nC. Chang, R. Lee, Symbolic Logic and Mechanical Theorem Proving, Academic Press, 1973.\nBarwise, J. e Etchemendy, J.:Language, Proof and Logic, CSLI Publications, 2000.\nVan Dalen, D.:Logic and Structure, Springer-Verlag, 3rd edition, 1994.\nMortari, C. A. Introdução à Lógica. Ed. UNESP, 2001",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, p. 22); a ficha não tem esse campo.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi005.pdf",
+    "documento": "Ficha de disciplina GSI005 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

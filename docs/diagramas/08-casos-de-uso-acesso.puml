@@ -1,0 +1,27 @@
+@startuml
+skinparam dpi 220
+skinparam defaultFontName Arial
+skinparam defaultFontSize 12
+skinparam monochrome true
+skinparam shadowing false
+skinparam actorStyle awesome
+left to right direction
+
+actor "Usuário" as V
+actor "Servidor de e-mail" as SMTP <<sistema>>
+
+rectangle "MATRIZE" {
+  usecase "RF001 Criar conta de aluno" as RF001
+  usecase "RF002 Confirmar o e-mail" as RF002
+  usecase "RF003 Entrar no sistema" as RF003
+  usecase "RF004 Recuperar a senha" as RF004
+}
+
+V -- RF001
+V -- RF002
+V -- RF003
+V -- RF004
+RF001 -- SMTP
+RF002 -- SMTP
+RF004 -- SMTP
+@enduml

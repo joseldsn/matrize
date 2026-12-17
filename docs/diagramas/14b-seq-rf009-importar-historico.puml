@@ -1,0 +1,40 @@
+@startuml
+skinparam dpi 220
+skinparam defaultFontName Arial
+skinparam defaultFontSize 12
+skinparam maxMessageSize 150
+skinparam monochrome true
+skinparam shadowing false
+skinparam actorStyle awesome
+hide footbox
+autonumber
+
+actor "Aluno" as AL
+participant "Tela\nHistóricos" as T
+participant "Ações de\nservidor" as A
+participant "Serviço historico-\nimportacao" as S
+database "Banco de\ndados" as DB
+
+AL -> T : envia os PDFs
+T -> A : lerHistoricosAction()
+A -> S : lerHistoricos()
+S -> S : lerHistoricoValidavel(),\nlerHistoricoVisual()
+alt arquivo errado, ilegível ou trocado de campo
+  A --> T : { ok: false, erro, campos }
+else históricos lidos
+  S -> DB : $transaction: prévia\n(importacaoHistorico)
+  S -> DB : montarPrevia():\nconferirHistoricos();\nlê perfil, matriz,\nequivalências e\nhistórico do aluno
+  S -> S : planejarMescla(\nconsolidarTentativas())
+  T --> AL : prévia para conferir
+end
+AL -> T : pede "Confirmar e\ngravar N disciplinas"
+T -> A : confirmarHistoricosAction()
+A -> S : confirmarImportacao()
+S -> DB : findFirst da prévia;\nde novo,\nmontarPrevia()
+alt impressão da nova prévia é outra
+  A --> T : { ok: false, erro, previa },\ncom "Seu histórico mudou\ndesde a prévia. [...]"
+else mesma impressão
+  S -> DB : $transaction: prévia\nAPLICADA, perfil e\nupsert no histórico;\ndepois, auditar()
+  T --> AL : "Históricos\nimportados: N\ndisciplinas\ngravadas."
+end
+@enduml

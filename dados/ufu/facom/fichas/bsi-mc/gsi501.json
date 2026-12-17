@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI501",
+  "versao": "bsi-mc",
+  "nome": "Empreendedorismo em Informática",
+  "unidadeOfertante": "FAGEN",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Criatividade. O conceito de criatividade. Abordagens teóricas sobre criatividade. Ferramentas de geração\nde ideias e desenvolvimento da criatividade. Fundamentos e processo da inovação em organizações.\nAnatomia do processo criativo, individual e no ambiente das organizações. A visão do futuro.\nLevantamento de expectativas. Empreendedorismo: conceito, perfil, tipos e mitos. Empresas emergentes.\nNoções de Plano de Negócios. Criação de uma empresa: plano de negócios simplificado.",
+  "objetivos": "Geral: Determinar oportunidades empreendedoras em computação, utilizando técnicas de criatividade,\nnegociação e organização. Estudar a viabilidade inicial de um novo negócio por meio do plano de\nnegócio.\nEspecíficos:\nOrientar alunos quanto a realidade do ambiente de negócios atual\nCapacitar o acadêmico a entender quais são os diferentes setores organizacionais\nAnalisar características do chamado “perfil empreendedor”\nAuxiliar o aluno a entender como funciona o plano de negócio e a como o estruturar\nPossibilitar maior reflexão acerca do tema “criatividade” e suas diferentes técnicas",
+  "programa": "1. Introdução\n1. O que é empreendedorismo\n2. Como surge o empreendedorismo\n3. O perfil do empreendedor\n4. Tipos de empreendedores\n5. Mitos e realidades sobre o empreendedorismo\n6. O processo empreendedor\n7. O reconhecimento de oportunidades de mercado\n8. A concepção de novas visões e relações\n2. Estrutura de um plano de negócios\n1. Planejamento estratégico (análise do ambiente competitivo e análise SWOT)\n2. Sumário executivo – visão, missão e valores\n3. Criatividade\n1. Conceito e diferenças entre criatividade e geração de ideias.\n2. Abordagem teórica e ferramentas para o desenvolvimento da criatividade/ Brainstorming e\nexercícios práticos\n4. Plano de negócio simplificado\n1. Conceito, benefícios e roteiro/ Exemplo de plano de negócio\n2. Estruturação mercadológica/ Estruturação organizacional e operacional/ Estudo econômico e\nfinanceiro\n5. A empresa emergente\n1. Novos modelos de negócios/ O conceito e as startups/ A criação e o lançamento de uma\nempresa.\n2. Avaliação e decisão: iniciar ou comprar empresa já existente/ Franquias",
+  "bibliografiaBasica": "COZZI, Afonso et al. (org.). Empreendedorismo de base tecnológica: spin-off : criação de novos negócios\na partir de empresas constituídas, universidade e centros de pesquisa. Rio de Janeiro: Campus, 2008.\nDEGEN, Ronald J. O empreendedor: empreender como opção de carreira. São Paulo: Pearson Prentice\nHall, 2009.\nDORNELAS, José C. A. Empreendedorismo: transformando ideias em negócios. 6. ed. São Paulo: Atlas,\n2016.",
+  "bibliografiaComplementar": "BESSANT, John; TIDD, Joe. Inovação e empreendedorismo. Porto Alegre: Bookman, 2019. E-book:\nDisponível\nem:\nhttps://www.sistemas.ufu.br/biblioteca-gateway/minhabiblioteca/9788582605189\n.\nAcesso em 13 out. 2022.\nBODEN, Margaret A. (org.). Dimensões da criatividade. Porto Alegre: Artmed, 1999.\nDOLABELA, Fernando. O segredo de Luísa: uma ideia, uma paixão e um plano de negócios: como nasce o\nempreendedor e se cria uma empresa. Rio de Janeiro: Sextante, 2008.\nDRUCKER, Peter F. Inovação e espírito empreendedor (entrepreneurship): prática e princípios. São\nPaulo: Cengage Learning, 1986.\nKUAZAQUI, Edmir (org). Liderança e criatividade em negócios. São Paulo: Thomson Learning, 2006. E-\nbook. Disponível em: https://www.sistemas.ufu.br/biblioteca-gateway/minhabiblioteca/9788522108435.\nAcesso em: 03 ago. 2022.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. AVISO DE EXTRAÇÃO: Nome no PDF (\"Empreendedorismo em Informá ca\") difere da página de fichas (\"Empreendedorismo em Informática\"). Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi501-empreendedorismo-em-informatica.pdf",
+    "documento": "Ficha de componente curricular GSI501 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

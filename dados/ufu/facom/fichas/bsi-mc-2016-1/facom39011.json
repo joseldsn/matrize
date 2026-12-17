@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39011",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Programação Lógica",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Resolução em Lógica Proposicional e Lógica de Predicados de Primeira Ordem, o Paradigma\nDeclarativo, Fatos e Regras, Recursão, Controle, Estrutura e Operadores, Desenvolvimento de\nAplicações.",
+  "objetivos": "Ter completa noção sobre as características estruturais, sintaxe e lógica da linguagem PROLOG,\ndevendo ainda estar apto a desenvolver programas aplicativos.",
+  "programa": "1. Introdução à Programação Lógica\nLinguagem Prolog\nExemplos básicos de programas Prolog\nFundamentos: fatos, regras e consultas\nRelação entre Lógica e Prolog\nTermos válidos em Prolog\nUnificação\nResolução e construção de árvores de busca\n2. Estruturas básicas em Prolog\nRecursão\nListas (básico): representação, manipulação e operadores\nVariáveis anônimas\nOperadores aritméticos e relacionais\nListas (intermediário): concatenação, inversão, técnicas de processamento, representação interna\n(operadores “.” e “[]”)\nRepresentação de cadeias de caracteres (“strings”)\n3. Conceitos intermediários e estruturas de controle\nAnálise de termos com predicados pré-definidos (functor, arg, var, nonvar, dentre outros)\nDefinição de novos operadores\nConceito de “backtracking” (retrocesso)\nCorte e negação\n4. Bases de conhecimento\nConceito de “base de conhecimento”\nManipulação de bases com predicados assert/retract/retractall\nConceito de “memorização”\n5. Predicados para busca de conjuntos de soluções: setof, bagof e findall\n6. Trabalhando com arquivos\nPredicados para entrada/saída: open, write, close, get, put, see, tell\nPredicados para formatação da saída: format, tab, nl\n7. Modularidade, Estilos e Técnicas de Programação em Prolog\nConceito de módulo\nPredicados para definição e utilização de módulos: use_module, module, operadores ”{}” e ”-:[]”\nEstilos e Técnicas de Programação\n8. Ordenação em Prolog\nAlgoritmos de ordenação clássicos: bubble sort, insertion sort e quicksort\n9. Árvores Binárias em Prolog\nConceitos e representação de Árvores Binárias\nOperações básicas sobre os elementos: busca, inserção, remoção",
+  "bibliografiaBasica": "BRATKO, I. Prolog Programming for Artificial Intelligence. 4. ed. Canada: Addison Wesley,\n2011.\nCLOCKSIN, W. F.; MELLISH, C. S. Programming in Prolog: using the iso standard. 5. ed. New\nYork: Springer, 2003.\nLE, T. V., Techniques of Prolog Programming: with implementation of logical negation and\nquantified goals. [S. l.]: John Wiley & Sons, Inc., 1992.",
+  "bibliografiaComplementar": "ARTERO, A. Inteligência Artificial: teoria e prática. São Paulo: Livraria da Física, 2009.\nBLACKBURN, P.; BOS, J.; STRIEGNITZ, K. Learn Prolog Now!. [S. l.]: College\nPublications, 2006.\nBRAMER, M. Logic Programming With Prolog.[S. l]: Springer Verlag, 2005.\nNORVIG, P.; RUSSELL, S. Inteligência Artificial. 3. ed. Rio de Janeiro: Campus, 2013.\nROSA, J. L. G. Fundamentos da Inteligencia Artificial. Rio de Janeiro: LTC, 2011.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Correções pontuais de OCR conferidas na imagem: '\"-:[j\"' por '\"-:[]\"'. Grafia conferida na imagem escaneada em 2026-10-20 e restaurada onde a coleta ou a camada de OCR a tinham mudado: forma de '[S. l.]' como na imagem, que a coleta tinha uniformizado: '[S. l]' (1x); aspas retas por aspas curvas, como na imagem (6 pares; em '”{}” e ”-:[]”', aspas de fechamento dos dois lados, como na imagem). Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'insertion soa' por 'insertion sort'; 'format, tab, n1' por 'format, tab, nl'; 'ARTERO, A Inteligência' por 'ARTERO, A. Inteligência' (ponto apagado no escaneamento, visível na imagem ampliada); '“0”' por '“[]”'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39011_-_programacao-logica.pdf",
+    "documento": "Ficha de componente curricular FACOM39011, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM32102",
+  "versao": "bsi-2022-2",
+  "nome": "Algoritmos e Programação I",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Introdução à Computação. Sistemas de Numeração. Resolução de problemas utilizando algoritmos e\nraciocínio lógico. Introdução à programação. Tipos de Dados. Variáveis e Constantes. Expressões e\nOperadores. Estruturas condicionais. Estruturas de repetição. Tipos de dados homogêneos: vetores e\nmatrizes. Tipos de dados heterogêneos: estruturas.",
+  "objetivos": "Ao final do curso o estudante deverá ser capaz de:\n1. Identificar todos os componentes de um computador, bem como a interoperação entre eles;\n2. Desenvolver programas em linguagens procedimentais, empregando adequadamente os recursos\noferecidos por essas linguagens.",
+  "programa": "1. Conceitos básicos\n1.1. Hardware. Organização básica dos computadores atuais: Diagrama de um microcomputador;\nUnidades de Processamento; Memórias (ROM, RAM e auxiliares); Dispositivos de interfaceamento\n1.2. Software. Sistema Operacional. Programas aplicativos.\n1.3. A internet e a Web\n2. Introdução à Computação\n2.1. Conceito de: bit, byte e palavra;\n2.2. Representação de informações não numéricas: códigos ASCII, EBCDIC\n2.3. Sistemas de Numeração: decimal, binário e hexadecimal. Operações elementares.\n2.4. Linguagens: de máquina e de alto nível\n2.5. Interpretadores e compiladores\n2.6. Definindo e analisando algoritmos\n3. Algoritmos e lógica de programação\n3.1. Conceito de lógica de programação\n3.2. Conceito, estrutura e propriedades de algoritmos\n3.3. Formalização de algoritmos: sintaxe e semântica\n3.4. Tipos de algoritmos: descrição narrativa, fluxograma, pseudocódigo\n3.5. Técnica de construção de algoritmos: refinamento “top-down” por etapas\n3.6. Resolução de problemas através de algoritmos\n4. Introdução à programação\n4.1. Estrutura básica de um programa\n4.2. Tipos de dados\n4.3. Constantes e variáveis\n4.4. Escopo de Variáveis\n4.5. Entrada e Saída de Dados\n4.6. Declarações de atribuição\n4.7. Expressões\n4.8. Operadores aritméticos, relacionais e lógicos\n5. Estruturas condicionais\n5.1. O comando if\n5.2. Os comandos if-else e else-if\n5.3. Os comandos switch e break\n5.4. Aninhamento de estruturas condicionais\n6. Estruturas de repetição\n6.1. O laço while\n6.2. O laço do-while\n6.3. O laço for\n6.4. Aninhamento de estruturas de repetição\n6.5. Os comandos continue e break\n7. Tipos de dados homogêneos: Vetores e matrizes\n7.1. Declaração do vetor\n7.2. Acesso aos elementos do vetor\n7.3. Inicialização do vetor\n7.4. Declaração da matriz\n7.5. Acesso aos elementos da matriz\n7.6. Inicialização da matriz\n8. Strings\n8.1. Funções para manipulação de strings\n9. Tipos de dados heterogêneos: Estruturas\n9.1. Declaração da estrutura\n9.2. Acesso aos elementos da estrutura\n9.3. Atribuições entre estruturas\n9.4. Operações entre estruturas\n9.5. Inicialização da estrutura\n9.6. Estruturas aninhadas\n9.7. Vetores de estruturas",
+  "bibliografiaBasica": "BACKES, A. R. Linguagem C: completa e descomplicada. Rio de Janeiro: Elsevier, 2013.\nCORMEN, T. H. et al. Algoritmos: teoria e prática. 3. ed. Rio de Janeiro: Campus, 2012.\nMIZRAHI, V. V. Treinamento em linguagem C. 2. ed. São Paulo: Prentice Hall, 2008.\nSCHILDT, H. C completo e total. 3. ed. São Paulo: Makron Books, 1997.",
+  "bibliografiaComplementar": "FEOFILOFF, P. Algoritmos em linguagem C. Rio de Janeiro: Campus, 2009.\nKERNIGHAN, B. W.; RITCHIE, D. M. C, a linguagem de programação: padrão ANSI. Rio de Janeiro: Campus,\n1989.\nLOPES, A.; GARCIA, G. Introdução à programação: 500 algoritmos resolvidos. Rio de Janeiro: Campus,\n2002.\nMOKARZEL, F.; SOMA, N. Introdução à Ciência da Computação. Rio de Janeiro: Elsevier, 2008.\nSEBESTA, R. W. Conceitos de Linguagens de Programação. Porto Alegre: Bookman, 2011.\nSEDGEWICK, R. Algorithms in C. 3. ed. Boston: Addison-Wesley, c1998-2002.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32102-algoritmos_e_programacao_i.pdf",
+    "documento": "Ficha de componente curricular FACOM32102 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

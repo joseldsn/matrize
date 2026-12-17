@@ -1,0 +1,39 @@
+@startuml
+skinparam dpi 220
+skinparam defaultFontName Arial
+skinparam defaultFontSize 12
+skinparam monochrome true
+skinparam shadowing false
+skinparam actorStyle awesome
+skinparam maxMessageSize 150
+hide footbox
+autonumber
+
+actor "Coordenação\nde curso" as C
+participant "Tela\nImportar matriz" as T
+participant "Ações de\nservidor" as A
+participant "Serviços de\nimportação" as S
+database "Banco de\ndados" as DB
+
+C -> T : envia o PDF do\nCurrículo dos Cursos
+T -> A : previaGradeAction(\nformData)
+A -> S : gerarPreviaGrade():\nlê o PDF e consulta\ncurso e destino
+alt arquivo ou relatório recusado
+  A --> T : { ok: false, erro,\noQueFazer }
+else Currículo dos Cursos reconhecido
+  C -> T : revisa a prévia\ne importa
+  T -> A : importarMatriz\nAction(formData)
+  A -> S : lerCurriculoDoPdf()\nde novo
+  alt matriz do ano publicada\nou arquivada
+    A -> S : importarGrade\nEmCopia()
+    S -> DB : duplicarMatriz():\ncópia em rascunho
+  else rascunho do mesmo ano\nou matriz nova
+    A -> S : aplicarImportacao\nGrade()
+  end
+  S -> DB : $transaction: matriz,\ndisciplinas e\npré-requisitos;\nauditar()
+  A -> S : atualizarEquivalencias\nDaMatriz()
+  S -> DB : planejarEquivalencias()\ne gravarPlano();\nauditar()
+  A --> T : { ok: true,\nmatrizId, ... }
+  T --> C : "Confira a matriz e\nmarque como conferida\nantes de publicar."
+end
+@enduml

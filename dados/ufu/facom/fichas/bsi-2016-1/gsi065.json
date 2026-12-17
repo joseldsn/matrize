@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI065",
+  "versao": "bsi-2016-1",
+  "nome": "Simulação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Cadeias de Markov; Processo de Poisson; Processo de Nascimento e Morte; Processo de ramificação; Geração de Números Aleatórios e Teste de Aleatorização; Introdução à Teoria das Filas; Estudos de tipos especiais de Filas. Aplicações de simulação em computação.",
+  "objetivos": "Introduzir o aluno nas problemáticas dos processos estocásticos com ênfase na teoria das filas e da Simulação.",
+  "programa": "- Generalidades sobre os processos estocásticos (apresentação informal, definição formal, exemplos de processos estocásticos discretos e contínuos) (2 horas)\n- Processos Markovianos de Parâmetro Discreto (tempo discreto) (hipótese Markoviana, grafo das transições e matriz estocástica, probabilidades de estado para o regime transitório e estacionário, equação de Chapman-Kolmogorov, verificação da existência de distribuições estacionárias) (10 horas)\n- Processo de chegada (Processo de Poisson) : (definição do processo de chegada, exemplos de processos de Poisson, superposição de dois ou mais processos de Poisson, cálculo do valor médio associado ao número de chegada (esperança matemática), tempo de espera entre chegadas, tempo de serviço exponencial) (10 horas)\n- Notação de Kendall (2 horas)\n- Fila M/M/1 (definição, equação de Kolmogorov de um processo de nascimento/morte, noção de fluxo de probabilidade e regime estacionário, número médio de clientes no sistema ou na fila de espera, Lei de Little, tempo médio que um cliente fica no sistema ou na fila de espera, exemplos de sistemas do tipo M/M/1) (10 horas)\n- Fila M/M/1/N (1 hora)\n- Fila M/M/∝ (1 hora)\n- Fila M/M/m (1 hora)\n- Fila M/M/m/m (1 hora)\n- Redes de Filas M/M/1 para o regime estacionário (2 horas)\n- Estudo relacionado com uma central telefônica e com um provedor de internet (2 horas)\n- Processos de Nascimento/Morte (estudo de exemplos que não podem ser representados por modelos de filas convencionais, estudo de uma rede de computadores, introdução à tolerância as Falhas) (4 horas)\n- Cadeias Markovianas de parâmetro contínuo (tempo contínuo) (atendimento em grupo, cliente prioritário, definição e estudo de alguns casos) (4 horas)\n- Modelos de Simulação (geração de números pseudo aleatórios, teste de aleatorização, distribuição exponencial negativo e transformada inversa, distribuição de probabilidades diferentes da exponencial negativa, apresentação das Redes de Petri estocásticas: regras de disparo de transições temporizadas e princípio da simulação de um modelo gráfico, grafo das marcações acessíveis, algoritmo de transformação de uma rede de Petri estocástica numa cadeia Markoviana , apresentação de um Simulador (StpnPlay por exemplo) e exercícios de simulação em laboratório dos diversos modelos de fila apresentados durante a aula, comparação entre os resultados analíticos e de simulação, exemplos de simulação no caso não-Markoviano/sem memória) (10 horas)",
+  "bibliografiaBasica": "CLARKE, A. B. , DISNEY, R. L., Probability and Random Processes: A First Course with Applications, 2nd Edition (Wiley Series in Probability and Statistics), 1985.\nCLARKE, A. B. , DISNEY, R. L., Probabilidades e Processos Estocásticos, Livros técnicos e científicos Editora S.A., 1979.",
+  "bibliografiaComplementar": "ROBERTAZZI, T. G., Computer Networks and Systems – Queueing theory and Performance Evaluation, Springer Verlag, 2000.\nvan AALST, W., van HEE, K., Workflow Management: Models, methods and systems (Cooperative Information Systems), The MIT Press, 2004.\nDAVID, R., ALLA, H. , Discrete, Continuous, and Hybrid Petri Nets,Springer, 2004\nTRIVERDI, K. S., Probability and statistics with reability, quening and computer science applications.- Prentice-Hall.\nLARSON, H. J.- Introduction to probability theory and statistical inference. -\nLIEBERMAN, H. Introduction to operational research.\nPRADO, D.– Teoria das Filas e da Simulação – Editora DG – 1999.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 3 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, quadro de optativas sugeridas da Formação Tecnológica, pp. 23 e 24); a ficha não tem esse campo. Notas de leitura: programa: em 'Fila M/M/∝' o símbolo impresso é ∝ (proporcional), provavelmente no lugar de ∞; mantido como impresso.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi065-simulacao.pdf",
+    "documento": "Ficha de disciplina GSI065 do BSI, Currículo 2016-1 (PDF escaneado, 3 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

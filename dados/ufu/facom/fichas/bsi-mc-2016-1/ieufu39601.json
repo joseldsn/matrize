@@ -1,0 +1,26 @@
+{
+  "codigo": "IEUFU39601",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Economia Aplicada I",
+  "unidadeOfertante": "IEUFU",
+  "chTeorica": 45,
+  "chPratica": 0,
+  "chTotal": 45,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "1. Introdução aos problemas econômicos\n2. Demanda, oferta, equilíbrio de mercado\n3. Abordagem das elasticidades\n4. Teoria da produção e dos custos\n5. Estruturas de mercado e formação de preços: concorrência perfeita, monopólio, concorrência\nmonopolista e oligopólio.\n6. Gestão da inovação",
+  "objetivos": "Oferecer aos alunos as condições básicas para entender o objeto de estudo da ciência econômica no\nque tange aos seus aspectos microeconômicos. Ao final da disciplina, o aluno será capaz de entender:\ni) as características gerais de funcionamento dos mercados e a determinação da demanda, da oferta e\ndo ponto de equilíbrio de mercado; ii) a empresa como unidade produtiva; iii) as diversas estruturas de\nmercado e os respectivos processos de formação de preços e de maximização do lucro; e iv) receberá\nnoções de gestão da inovação.",
+  "programa": "Aula Inicial\nIntegração entre professor e alunos e apresentação dos objetivos e propostas da disciplina.\nUNIDADE I — INTRODUÇÃO A ECONOMIA\n1.1. A economia como ciência social;\n1.2. Conceito de economia;\n1.3. O problema fundamental da economia;\n1.4. A curva de possibilidades de produção;\n1.5. Os fatores de produção;\n1.6. Os agentes econômicos;\n1.7. O sistema econômico.\nUNIDADE II — FUNDAMENTOS DA ANÁLISE DE OFERTA E DEMANDA E MERCADOS\n2.1. Estruturas de mercado;\n2.2. Curva de demanda, Curva de Oferta, ponto de equilíbrio, deslocamento das curvas e funções\nmatemáticas;\n2.3. Aplicações do modelo de oferta e demanda;\n2.4. Introdução ao estudo de elasticidade da Oferta e da Demanda;\n2.5. Comportamento do Consumidor.\nUNIDADE III - O MERCADO\n3.1. O preço de equilíbrio;\n3.2. Classificação dos mercados.\n3.2.1. Estruturas de Mercado (concorrência pura e perfeita; monopólio; oligopólio e concorrência\nmonopolista).\nUNIDADE IV — TEORIA DA PRODUÇÃO\n4.1. Função de produção;\n4.2. Fatores de produção fixos e variáveis;\n4.3. Produção com um fator de produção fixo: uma análise de curto prazo;\n4.4. Produto médio e produto marginal;\n4.5. Lei dos Rendimentos Decrescentes;\n4.6. Produção com dois fatores de produção variáveis: uma análise de longo prazo;\n4.7. Isoquantas;\n4.8. Rendimentos crescentes, constantes e decrescentes de escala.\nUNIDADE V - TEORIA DOS CUSTOS DE PRODUÇÃO\n5.1. Custo de oportunidade (econômico) versus custos contábeis;\n5.2. Custos a curto prazo versus longo prazo;\n5.3. Custo total, custo variável e custo fixo;\n5.4. Custo total médio, custo variável médio, custo fixo médio;\n5.5. Custo marginal.\nUNIDADE VI - Tópicos especiais (Gestão da inovação)\n6.1. Inovação e difusão tecnológica;\n6.2 Fontes de inovação na empresa;\n6.3 Gestão da inovação na economia do conhecimento.",
+  "bibliografiaBasica": "MANKIW, N. G. Introdução à Economia. 3. ed. São Paulo: Thomson Learning, 2006.\nMORCHÓN, F. Princípios de Economia. São Paulo: Pearson Prentice Hall, 2007.\nVASCONCELOS, M. A. S. Economia: Micro e Macro. 4. ed. São Paulo: Atlas, 2006.",
+  "bibliografiaComplementar": "TIGRE, P. B. Gestão da inovação: a economia da tecnologia no Brasil. Rio de Janeiro:\nElsevier, 2006.\nPASSOS, C. R. M.; NOGAMI, O. Princípios de Economia. 5. ed. São Paulo: Thomson\nLearning, 2005.\nPINDYCK, R. S.; RUBINFELD, D. L. Microeconomia. 6. ed. São Paulo: Prentice Hall, 2006.\nVARIAN, R.H. Microeconomia. Rio de Janeiro: Campus, 1997.\nVICENCONTI, P. E. V.; NEVES, S. Introdução à Economia. 8. ed. São Paulo: Frase Editora, 2007.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'Leaming' por 'Learning'; 'UNIDADE 1— INTRODUÇÃO' por 'UNIDADE I — INTRODUÇÃO'; 'UNIDADE Il —' por 'UNIDADE II —'; '3.1.0 preço' por '3.1. O preço'; 'curto prazo: 4.4.' por 'curto prazo; 4.4.'; '5 3 Custo total' por '5.3. Custo total'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/ieufu39601-economia-aplicada-1.pdf",
+    "documento": "Ficha de componente curricular IEUFU39601, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

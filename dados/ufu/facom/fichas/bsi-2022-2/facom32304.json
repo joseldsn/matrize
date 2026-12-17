@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM32304",
+  "versao": "bsi-2022-2",
+  "nome": "Banco de Dados II",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Bancos de dados Relacionais: Procedimentos Armazenados; Gatilhos; Administração e Gerência de\nBancos de Dados; Desenvolvimento de Aplicações de Banco de Dados. Dados Massivos: Armazéns de\ndados NoSQL; Bancos de dados NewSQL; e Aplicações.",
+  "objetivos": "Capacitar o aluno com o conhecimento necessário para desenvolver/administrar sistemas de banco de\ndados incluindo a manipulação de dados massivos.",
+  "programa": "1. Bancos de Dados Relacionais:\na) Linguagens de bancos de dados relacionais: SQL\ni. Procedimentos Armazenados\nii. Gatilhos\nb) Administração e Gerência de Bancos de Dados\ni. Segurança\nii. Otimização de consultas SQL\niii. Índices\nc) Desenvolvimento de Aplicações de Bancos de Dados\ni. Acesso ao Banco de Dados por meio de linguagens de programação\n2. Dados Massivos\na) Sistemas de Bancos de Dados NoSQL\ni. Tipos de Bancos de Dados NoSQL: armazenamento baseado em documento armazenamento baseado\nem chave-valor, bancos de dados de grafos, entre outros\nii. Estudo de Caso\nb) Sistemas de Bancos de Dados NewSQL\ni. Tipos de sistemas NewSQL\nii. Estudo de Caso\nc) Aplicações",
+  "bibliografiaBasica": "ELMASRI, R.; NAVATHE, S. B. Sistemas de Banco de Dados. 7ª edição. São Paulo: Pearson, 2019.\nRAMAKRISHNAN, R.; GEHRKE, J. Sistemas de Gerenciamento de Banco de Dados. Tradução de Acauan P.\nFernades, Celia Taniwaki e João Tortello. São Paulo: McGraw Hill, 2008.\nSILBERSCHATZ, A.; KORTH, H.; SUDARSCHAN, S. Sistema de Banco de Dados. Tradução de Daniel Vieira;\nrevisão técnica Daniel Sadoc Menasche. Rio de janeiro: Elsevier, 2012.",
+  "bibliografiaComplementar": "DATE, C.J. Introdução a Sistemas de Bancos de Dados. Tradução de tradução Daniel Vieira ; revisão\ntécnica Sergio Lifschitz. Rio de Janeiro: Campus, 2003.\nGARCIA-MOLINA, H.; ULLMAN, J. D.; WIDOM, J. Implementação de sistemas de bancos de\ndados. Tradução: Vandenberg D. de Souza. Rio de Janeiro: Campus, 2001.\nGUIMARAES, C. C.; Fundamentos de Banco de Dados. Campinas: Editora Unicamp, 2003.\nLEMAHIEU, W.; BAESENS, B.; BROUCKE S. V. Principles of Database Management: The Practical Guide to\nStoring, Managing and Analyzing Big and Small Data. Cambridge, UK: Cambridge University Press, 2018.\nSHASHA, D. E; BONNET, P. Database tuning : principles, experiments, and troubleshooting techniques.\nSan Francisco, CA : Morgan Kaufman, 2003.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32304-banco_de_dados_ii.pdf",
+    "documento": "Ficha de componente curricular FACOM32304 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

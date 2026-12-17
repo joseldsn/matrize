@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC229",
+  "versao": "bcc-2023-1",
+  "nome": "Tópicos Especiais de Engenharia de Software",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Integralização de todas as disciplinas até o terceiro (3º) período (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Aspectos avançados de Processos de Software e/ou Modelagem de Sistemas e/ou\nProjeto de Software, e/ou Teste de Software e/ou Manutenção de Software.",
+  "objetivos": "O objetivo desta disciplina é aprofundar em temas de Engenharia de Software, tais\ncomo, Processos de Software, Modelagem de Sistemas, Projeto de Software, Teste\nde Software, Manutenção de Software.",
+  "programa": "Visão geral da Engenharia de Software contemporânea\nTemas Especiais sobre a Engenharia de Software contemporânea, podendo incluir,\nmas não se limitando:\n1 - Processos de Software\n2 – Requisitos e Modelagem de Sistemas\n3 - Projeto de Software\n4 - Teste de Software\n5- Manutenção de Software",
+  "bibliografiaBasica": "1. PRESSMAN, Roger; MAXIM, Bruce. Engenharia de software. 8. ed. Porto Alegre:\nAMGH Ed., 2016. E-book. Disponível em: https://www.sistemas.ufu.br/biblioteca-\ngateway/minhabiblioteca/9788580555349. Acesso em: 15 dez. 2023.\n2. SOMMERVILLE, Ian. Engenharia de software. 8. ed. São Paulo: Prentice Hall,\n2007.\n3. PAULA FILHO, Wilson de Pádua. Engenharia de software: fundamentos,\nmétodos e padrões. 3. ed. Rio de Janeiro: LTC, 2009.",
+  "bibliografiaComplementar": "1. CRISPIN, Lisa. Agile testing: a practical guide for testers and agile teams. Upper\nSaddle River: Addison-Wesley, c2009.\n2. YOURDON, Edward. Analise e projeto orientados a objetos: estudos de casos.\nSão Paulo: Makron Books, 1999.\n3. NUDELMAN, Greg. Android design patterns: interaction design solutions for\ndevelopers. Indianápolis: John Wiley & Sons, c2013.\n4. JURISTO, Natalia. Basics of software engineering experimentation. Boston:\nKluwer Academic Publishers, c2010.\n5. ENCYCLOPEDIA of software engineering. 2nd ed New York: John Wiley & Sons,\n2002. 2v., il. ISBN 0471210080 v.1 (enc.): v.2 0471210072 (enc.).",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 30 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134846_ficha_de_componente_curricular_gbc229.pdf",
+    "documento": "Ficha de componente curricular GBC229, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

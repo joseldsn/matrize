@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39036",
+  "versao": "bsi-mc",
+  "nome": "Multimídia",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Não possui pré-requisito (relatório 11.02.01.99.13 do SIE, versão 2022-2, gerado em 23/10/2026 (p. 20)).",
+  "coRequisitosTexto": null,
+  "ementa": null,
+  "objetivos": null,
+  "programa": null,
+  "bibliografiaBasica": null,
+  "bibliografiaComplementar": null,
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "FICHA NÃO PUBLICADA: a página de fichas do BSI-MC não traz esta disciplina, que o quadro da Resolução CONGRAD nº 79/2022 lista como optativa sem código. Código, nome, CH 60/0/60, unidade (Faculdade de Computação) e a falta de pré-requisito vêm do relatório 11.02.01.99.13 do SIE, versão 2022-2, gerado em 23/10/2026 (p. 20). Ementa, objetivos, programa e bibliografias ficam nulos.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/resolucao_congrad_79-2022.pdf",
+    "documento": "Resolução CONGRAD/UFU nº 79/2022, art. 2º, que traz a optativa Multimídia sem código; código, CH e unidade do relatório 11.02.01.99.13 do SIE, versão 2022-2, gerado em 23/10/2026 (p. 20)",
+    "coletadoEm": "2026-10-28",
+    "metodo": "pdf-texto"
+  }
+}

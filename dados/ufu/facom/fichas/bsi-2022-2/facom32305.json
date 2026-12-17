@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM32305",
+  "versao": "bsi-2022-2",
+  "nome": "Programação Orientada a Objetos",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Introdução dos conceitos fundamentais de programação orientada a objetos, como classes, objetos,\nencapsulamento, herança e polimorfismo. Conhecimento dos membros que tipicamente compõem\nclasses: construtores, destrutores, variáveis e métodos. Entendimento e aplicação dos conceitos de\norientação a objetos em linguagens de programação que suportem tal paradigma. Desenvolvimento de\nsistemas usando programação orientada a objetos.",
+  "objetivos": "Ao final do curso o aluno será capaz de:\nAnalisar problemas computacionais e propor soluções utilizando conceitos de programação\norientada a objetos, como classes, objetos, herança e polimorfismo\nDesenvolver programas em uma linguagem de programação orientada a objetos.",
+  "programa": "I. Introdução à programação orientada a objetos\n1. Histórico da programação orientada a objetos\n2. Programação procedimental versus programação orientada a objetos\nII.\nConceitos fundamentais de programação orientada a objetos\n1. Classes, objetos, atributos, métodos, construtores e destrutores\n2. Interação entre objetos\n3. Classes concretas, classes abstratas e interfaces\n4. Classes autorreferenciais\n5. Membros de classe e membros de objetos\n6. Métodos concretos e métodos abstratos\n7. Pacotes, visibilidade e encapsulamento\n8. Generalização, especialização e herança\n9. Classes, métodos e atributos finais\n10. Herança múltipla e interfaces\n11. Sobrecarregamento e sobrescrita de métodos\n12. Polimorfismo\n13. Ligação estática e ligação dinâmica\n14. Composição, agregação, associação, herança x composição\n15. Classes e métodos genéricos\nIII. Uso de bibliotecas em linguagens orientadas a objetos\n1. Uso de API básica (e.g., java.lang e java.util)\n2. Tratamento e manipulação de exceções (e.g., java.lang.Exception)\n3. Arquivos, fluxos e serialização de objetos (e.g., java.io)\n4. Interfaces gráficas (e.g., java.awt e javax.swing)\nIV. Desenvolvimento de um sistema orientado a objetos\n1. Estudo de caso\n2. Implementação usando programação orientada a objetos\n3. Documentação do sistema desenvolvido",
+  "bibliografiaBasica": "BARNES, D. J.; KÖLLING, M. Programação orientada a objetos com Java: uma introdução prática usando o\nBlueJ. São Paulo: Prentice Hall, 2009.\nCARDOSO, C. Orientação a objetos na prática: aprendendo orientação a objetos com Java. Rio de Janeiro:\nCiência Moderna, 2006.\nDEITEL, H. M.; DEITEL, P. J. Java: Como Programar. 8a ed. São Paulo: Pearson, 2010.\nSIERRA, K.; BATES, B. Use a cabeça! Java. Rio de Janeiro: Alta Books, 2005.",
+  "bibliografiaComplementar": "GOLDWASSER, M. H.; LETSCHER, D. Object-oriented programming in Python. Upper Saddle River:\nPrentice Hall, 2008.\nHORSTMANN, C. S. Big Java. Porto Alegre: Bookman, 2004.\nHORSTMANN, C. S. Padrões e projeto orientados a objetos. Porto Alegre: Bookman, 2007.\nSILVA FILHO, A. M. Introdução à programação orientada a objetos com C++. Rio de Janeiro: Campus,\n2010.\nSWAN, T. Aprendendo C++. Rio de Janeiro: Campus, 1993..\nWIENER, Richard S. An introduction to object-oriented programming and C++. Reading: Addison-Wesley,\n1988.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32305-programacao_orientada_a_objetos.pdf",
+    "documento": "Ficha de componente curricular FACOM32305 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI075",
+  "versao": "bsi-2016-1",
+  "nome": "Tópicos Especiais de Programação para Internet",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Abordagem de tópicos genéricos e/ou específicos sobre Programação para Internet, conforme aprovação do Colegiado de Curso.",
+  "objetivos": "Capacitar o aluno a desenvolver sistemas complexos para internet.",
+  "programa": "1 - Desenvolvimento de portais\n2 - Programação de banco de dados baseada em web\n3 - Componentes interativos para web\n4 - Ferramentas para Colaboração",
+  "bibliografiaBasica": "DEITEL, H. M., DEITEL P. J. Java: como programar. 6. ed. Pearson, 2005.\nDEITEL, H. M., DEITEL P. Ajax, Rich Internet applications e desenvolvimento Web para programadores. São Paulo : Prentice Hall, 2008.\nGONÇALVES, E., Desenvolvendo aplicações Web com JSP, Servlets, JavaServer Faces, Hibernate, EJB 3 Persistence e AJAX. Rio de Janeiro : Ciência Moderna, 2007.",
+  "bibliografiaComplementar": "ALUR, D., CRUPI, J., MALKS, D. Core J2EE Patterns. Campus-Elsevier. 2004.\nARNOLD, K.; GOSLING, J. The java programming language. 4. ed. Addison-Wesley, 2006.\nBAUER , C.; KING, G. Hibernate em Ação. Ciência Moderna, 2005.\nBAUER , C.; KING, G. Java Persistance com Hibernate. Ciência Moderna, 2007.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, quadro de optativas sugeridas da Formação Tecnológica, pp. 23 e 24); a ficha não tem esse campo.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi075-topicos-especiais-de-programacao-para-internet.pdf",
+    "documento": "Ficha de disciplina GSI075 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC062",
+  "versao": "bcc-2023-1",
+  "nome": "Teoria da Computação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Linguagens Formais e Autômatos (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Recordação dos principais fundamentos de Autômatos e Linguagens.\nComputabilidade: A tese de Church-Turing, Decidibilidade, Redutibilidade.\nComplexidade: de tempo, de espaço. Intratabilidade.",
+  "objetivos": "Apresentar os fundamentos de Teoria da Computação relevantes para a Ciência da\nComputação.",
+  "programa": "1. Introdução\nVisão Geral da Disciplina\nMotivação\n2.Fundamentos\nRevisão dos principais fundamentos de Autômatos e Linguagens.\n3. Computabilidade\nA tese de Church-Turing\nMáquinas de Turing\nVariantes de Máquinas de Turing\nA definição de Algoritmo\nA tese de Church-Turing\n4. Decidibilidade\nLinguagens decidíveis\nO problema da parada\n5. Redutibilidade\nProblemas indecidiveis da Teoria de Linguagens\nUm problema indecidível simples\nRedutibilidade por mapeamento\nO teorema da recursão\nDecidibilidade de teorias lógicas\n6. Teoria da Complexidade\nComplexidade de tempo\nA classe P\nA classe NP\nNP-completude\nAlguns problemas NP-completos\nComplexidade de espaço\nA classe PSPACE\nIntratabilidade\nTeoremas de hierarquia",
+  "bibliografiaBasica": "1. SIPSER, Michael. Introdução à teoria da computação. São Paulo: Thomson\nLearning, 2007.\n2. DIVERIO, Tiarajú A. Teoria da computação: máquinas universais e\ncomputabilidade. 3. ed. Porto Alegre: Bookman, 2011.\n3. HOPCROFT, John E. Introdução à teoria de autômatos, linguagens e\ncomputação. Rio de Janeiro: Campus, c2003.",
+  "bibliografiaComplementar": "1. MENEZES, Paulo Blauth. Teoria das categorias para ciência da computação.\nPorto Alegre: Sagra: UFRGS, Instituto de Informática, 2001.\n2. ASPERTI, Andrea. Categories, types, and structures: an introduction to\ncategory theory for the working computer scientist. Cambridge: MIT Press, 1991.\n3. COHEN, Daniel I. A. Introduction to computer theory. New York: John Wiley &\nSons, 1991.\n4. SUDKAMP, Thomas A. Languages and machines: an introduction to the theory\nof computer science. 3rd ed. Reading: Addison-Wesley, c2006.\n5. SCHEID, Francis J. Introdução a ciência dos computadores: resumo da teoria:\n300 problemas resolvidos: 299 problemas propostos. São Paulo; Rio de Janeiro:\nMcGraw-Hill, 1971.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 29 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5116651_ficha_de_componente_curricular_gbc062.pdf",
+    "documento": "Ficha de componente curricular GBC062, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

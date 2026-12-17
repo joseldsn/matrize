@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39051",
+  "versao": "bsi-2022-2",
+  "nome": "Modelagem de Processos de Négocios",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Processos de Negócios; Tipos de processos; Elementos do processo; Visões do negócio; Modelo dos\nObjetivos; Modelo dos Processos; Modelo dos Objetos; Modelo da Interação; Modelo de Eventos;\nModelo Organizacional; Modelagem de Processos; Situação atual (AS-IS) e Situação futura (TO-BE);\nMetodologia para construção do modelo de processos de negócios; Aplicações de Modelos de Processos;\nEstudo de Caso: identificação de requisitos de sistemas de informação e automatização por meio de\nsistemas de workflow.",
+  "objetivos": "Dar ao estudante uma visão geral da representação e aplicação dos processos, possibilitando uma\ndiscussão em torno da ordem do fluxo, das etapas, da alocação de recursos e das interfaces entre\nprocessos.",
+  "programa": "1. Negócios e Processos:\nProcessos de Negócios\nTipos de processos\nElementos do processo\n2. Visões:\nVisões de modelos de negócio\nVisão de negócio\nVisão de processo de negócio\nVisão de estrutura de negócio\nVisão comportamental de negócio\n3. Modelagem da arquitetura de negócio:\nConceitos de negócio\nModelo dos objetivos\nModelo dos processos\nModelo dos objetos\nModelo da interação\nModelo de eventos\nModelo organizacional\n4. Modelagem de Processos:\nModelagem de processos\nModelagem de regras de negócio:\na. Categorias de regras de negócio\nb. Modelagem de regras de negócio - OCL e sua utilização na modelagem de processo de\nnegócio\nModelagem de Restrições\nSituação atual (AS-IS) e situação futura (TO-BE)\nMetodologia - passo a passo para construção do modelo de processos de negócios\nAplicações de modelos de processos\n5. Integração com o desenvolvimento de software:\nProcesso de desenvolvimento de software\nArquitetura de software\nArquitetura de negócio e arquitetura de software\n6. Gestão de processos de negócio:\nConceito BPM (Business Process Management)\nIntrodução a BPMN (Business Process Modeling Notation)\n7. Estudo de Caso:\nIdentificação de requisitos de sistemas de informação\nAutomatização por meio de sistemas de workflow",
+  "bibliografiaBasica": "ALBUQUERQUE, A.; ROCHA, P. Sincronismo Organizacional: Como alinhar a estratégia, os\nprocessos e as pessoas. São Paulo: Saraiva, 2007.\nBALDAM R. et al. Gerenciamento de Processos de Negócio: BPM - Business Process Managment.\nSão Paulo: Érica, 2008, 240 p.\nERIKSSON, H. Business Modeling with UML: business patterns at work. New York: John Wiley &\nSons, 2000.",
+  "bibliografiaComplementar": "BOOCH, G.; JACOBSON, I.; RUMBAUGH, J. UML: Guia do usuário. Rio de Janeiro: Campus, 2000, 215\np.\nBROCKE, J. Manual de BPM: gestão de processos de negócio. Porto Alegre: Bookman, 2013. 376 p.\nCRUZ, T. Sistemas, Métodos e Processos: administrando organizações por meio de processos de\nnegócios. 3a ed. São Paulo: Atlas, 2015. 355 p.\nPAIM, R., et al. Gestão de Processos: Pensar, Agir e Aprender, Porto Alegre: Bookman, 2009.\nSHARP, A.; MCDERMOTT, P. Workflow Modeling-Tools for Process Improvement and Application\nDevelopment. Artech House, 2001.\nVALLE, R.; OLIVEIRA, B. S. Análise e Modelagem de Processos de Negócio: foco na notação BPMN.\nSão Paulo: Atlas, 2009, 207 p.\nWESKE, M. Business Process Management: concepts, languages, architectures. 2nd ed. New York:\nSpringer, 2012.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39051-modelagem_de_processos_de_negocios.pdf",
+    "documento": "Ficha de componente curricular FACOM39051 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

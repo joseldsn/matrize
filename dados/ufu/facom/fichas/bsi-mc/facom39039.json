@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39039",
+  "versao": "bsi-mc",
+  "nome": "Tópicos Especiais em Programação Orientada a Objetos",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Abordagem de tópicos atuais genéricos e/ou específicos sobre Programação Orientada a Objetos, tais\ncomo programação orientada a aspectos, desenvolvimento baseado em componentes e linhas de\nproduto de software.",
+  "objetivos": "Ao final do curso o aluno terá conhecimento de um conjunto de técnicas avançadas e relacionadas à\nprogramação orientada a objetos.",
+  "programa": "Abordagem de tópicos genéricos e/ou específicos sobre Programação Orientada a Objetos, conforme\naprovação do Colegiado de Curso.\nO programa sugerido inclui, mas não se limita a:\n1. Programação orientada a aspectos\n2. Desenvolvimento baseado em componentes\n3. Linhas de produtos de software\nOutros temas que podem ser abordados no programa:\n4. Desenvolvimento dirigido por modelos\n5. Programação gerativa\n6. Desenvolvimento baseado em agentes de software\n7. Desenvolvimento para dispositivos móveis",
+  "bibliografiaBasica": "BARNES, David J.; KOLLING, Michael. Programação orientada a objetos com Java: uma introdução prática\nusando BlueJ. 4. ed. São Paulo: Prentice Hall, 2009.\nDEITEL, Paul J.; DEITEL, Harvey M. Java: como programar. 8. ed. São Paulo: Prentice Hall, 2010.\nSIERRA, Kathy; BATES, Bert. Use a cabeça!: Java. 2. ed. Rio de Janeiro: Alta Books, 2005.",
+  "bibliografiaComplementar": "BLOCH, Joshua. Java efetivo. 2. ed. Rio de Janeiro: Alta Books, 2010.\nBOOCH, Grady et al. Object-oriented analysis and design with applications. 3. ed. Upper Saddle River:\nAddison-Wesley, 2007.\nECKEL, Bruce. Thinking in Java. 4. ed. Upper Saddle River: Prentice Hall, 2006.\nFOWLER, Martin. UML essencial: um breve guia para a linguagem-padrão de modelagem de objetos. 3.\ned. Porto Alegre: Bookman, 2005. E-book. Disponível em: https://www.sistemas.ufu.br/biblioteca-\ngateway/minhabiblioteca/9788560031382. Acesso em: 10 ago. 2022.\nMCLAUGHLIN, Brett; POLLICE, Gary; WEST, David. Use a cabeça!: análise e projeto orientado ao objeto.\nRio de Janeiro: Alta Books, 2007.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39039-topicos-especiais-em-programacao-orientada-a-objetos.pdf",
+    "documento": "Ficha de componente curricular FACOM39039 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39506",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Programação Funcional",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "O paradigma funcional: Tipos de objeto, expressões funcionais, operadores e funções, polimorfismo\nfuncional, tuplas, listas, tipos algébricos de dados, classes de tipos, funções de alta ordem, formas\nde avaliação de programas, listas infinitas, entrada e saída, correção de programas e modularização.",
+  "objetivos": "Desenvolver programas em linguagens funcionais, dominando os recursos oferecidos pelas\nmesmas, como também utilizar o Cálculo-Lambda que é o modelo matemático deste paradigma de\nlinguagem.",
+  "programa": "1. Introdução\n1.1. História\n1.2. Funções\n1.3. Definições e expressões\n1.4. Tipos\n1.5. Coleta de lixo\n2. Cálculo-Lâmbda\n2.1. Fundamentos\n3. Tipos básicos de Dados\n4. Estruturas de Dados\n4.1. Lista\n4.2. Compreensões\n4.3. Listas parciais e infinitas\n4.4. Pares e triplas\n5. Recursão\n5.1. Teorias\n5.2. Modelos e indução matemática\n5.3. Funções definidas por indução\n5.4. Funções recursivas sobre tipos escalares\n5.5. Conjuntos definidos por indução.\n6. Tipos Abstratos de Dados\n6.1. Tipos algébricos\n6.2. Tipos abstratos\n7. Eficiência\n7.1. Memória e paralelismo\n8. Módulos e Processos\n8.1. Módulos e interfaces\n8.2. Entrada e saída\n8.3. Interações e “streams”\n8.4. Processos e linguagens funcionais",
+  "bibliografiaBasica": "HUTTON, G. Programming in haskell. New York: Cambridge University Press, 2007.\nSÁ, C. C.; SILVA, M. F. Haskell: uma abordagem prática. São Paulo: Novatec, 2006.\nTHOMPSON, S. Haskell: the craft of functional programming. 2. ed. [S.l.]: Addison-Wesley,1999.",
+  "bibliografiaComplementar": "BIRD, R. Introduction to functional programming using haskell. 2. ed. Glasgow: Prentice Hall,\n1988.\n______. Pearls of functional Algorithm Design. Cambridge: Cambridge University Press, 2010.\nHUDAK, P. The haskell school of expression: learning functional programming through\nmultimedia. Cambridge: Cambridge University Press, 2000.\nOKASAKI, C. Purely functional data structures. Cambridge: Cambridge University Press, 1999.\nO’SULLIVAN, B.; STEWART, D.; GOERZEN, J. Real world haskell. Sebastopol: O’Reilly, 2009.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Grafia conferida na imagem escaneada em 2026-10-20 e restaurada onde a coleta ou a camada de OCR a tinham mudado: forma de '[S. l.]' como na imagem, que a coleta tinha uniformizado: '[S.l.]' (1x); aspas retas por aspas curvas, como na imagem (1 par); 'O'SULLIVAN' por 'O’SULLIVAN'; 'O'Reilly' por 'O’Reilly'. Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'entrada e salda' por 'entrada e saída'; 'Lâ mbda' por 'Lâmbda'; 'leaming' por 'learning'; 'OICASAKI' por 'OKASAKI'; 'SÃ, C. C.' por 'SÁ, C. C.'; ' . Pearls of functional' por ' ______. Pearls of functional' (traço de autor repetido, que a camada de OCR não leu); 'programming. 2. ed [' por 'programming. 2. ed. [' (ponto apagado no escaneamento, visível na imagem ampliada).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39506_-_programacao-funcional.pdf",
+    "documento": "Ficha de componente curricular FACOM39506, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

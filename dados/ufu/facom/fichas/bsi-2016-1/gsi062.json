@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI062",
+  "versao": "bsi-2016-1",
+  "nome": "Projeto de Redes de Computadores",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Taxonomia e Classificação de Redes; Introdução aos Padrões em LAN, MAN e WAN; Aspectos Organizacionais; Projeto Físico; Projeto Lógico; Projeto de Gerenciamento; Prática em Planejamento de Projeto de Redes.",
+  "objetivos": "Ao final da disciplina o estudante será capaz de:\n- Reconhecer e compreender as principais tecnologias aplicadas em LAN, MAN e WAN\n- Compreender os fundamentos da interconexão de redes\n- Conhecer as etapas de elaboração de um plano de projeto de redes\n- Realizar o planejamento de um projeto de redes",
+  "programa": "Unidade I – Introdução\n- Taxonomia e Classificação de Redes (LAN, MAN, WAN)\nUnidades II – Padrões e Tecnologias\n- Principais Padrões e Tecnologias em LAN, MAN e WAN.\nUnidade III – Aspectos Organizacionais\n- Topologias\n- Organização & Hierarquia (acesso, backbone, CDNs)\n- Interconexão de Redes (conceitos e tecnologias).\nUnidade IV – Projeto Físico\n- Cabeamento Estruturado\n- Planejamento de configuração, capacidade/desempenho, segurança, confiabilidade, disponibilidade, outros.\n- Padrões de projeto.\nUnidade V – Projeto Lógico\n- Plano de endereçamento e roteamento IP\n- Planejamento de configuração, capacidade/desempenho, segurança, confiabilidade, disponibilidade, outros.\n- Padrões de projeto.\nUnidade VI – Projeto de Gerenciamento\n- Introdução ao Gerenciamento de Redes\n- Áreas Funcionais (FCAPS)\n- Padrões de projeto.\nUnidade VII – Prática em Planejamento de Projetos de Redes:\n- Estudos de Caso;\n- Visitas Técnicas;\n- Elaboração de um projeto de redes englobando todas as etapas estudadas.",
+  "bibliografiaBasica": "P. Oppenheimer. Top-Down Network Design, 2nd Edition (*), Cisco Press, 2004\nJ. Day. Patterns in Network Architecture: A Return to Fundamentals, Prentice-Hall, 2008",
+  "bibliografiaComplementar": "J. D. McCabe. Network Analysis, Architecture, and Design, 3rd Edition, The Morgan Kaufmann Series in Networking, 2007.\nD. Teare, C. Paquet. Campus Network Design Fundamentals, Cisco Press, 2005.\nJ. S. Marcus. Designing Wide Area Networks and Internetworks, Addison Wesley, 1999.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, quadro de optativas sugeridas da Formação Tecnológica, pp. 23 e 24); a ficha não tem esse campo. A ementa do Anexo 1 do PPC 2016-1 (p. 66) tem outra redação; adotada a da ficha.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi062-projeto-de-redes-de-computadores.pdf",
+    "documento": "Ficha de disciplina GSI062 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

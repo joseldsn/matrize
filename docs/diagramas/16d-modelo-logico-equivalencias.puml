@@ -1,0 +1,114 @@
+@startuml
+skinparam dpi 220
+skinparam defaultFontName Arial
+skinparam defaultFontSize 12
+skinparam monochrome true
+skinparam shadowing false
+skinparam linetype ortho
+skinparam ranksep 45
+hide circle
+hide stereotype
+
+entity "Equivalencia" as Equivalencia {
+  * id : String <<PK>>
+  --
+  * cursoId : String <<FK>>
+  * tipo : TipoEquivalencia
+  cargaHoraria : Int?
+  observacoes : String?
+  * ativa : Boolean
+  * status : StatusEquivalencia
+  parecer : String?
+  analisadoEm : DateTime?
+  * escopo : EscopoEquivalencia
+  chaveImportacao : String? <<UQ>>
+  importacaoLoteId : String? <<FK>>
+  {field} <i>colunas de proveniência</i>
+}
+entity "EquivalenciaItem" as EquivalenciaItem {
+  * id : String <<PK>>
+  --
+  * equivalenciaId : String <<FK>>
+  disciplinaId : String? <<FK>>
+  disciplinaExternaId : String? <<FK>>
+  * lado : LadoEquivalencia
+  ..
+  {field} UQ (equivalenciaId, disciplinaId)
+  {field} UQ (equivalenciaId,
+  {field}   disciplinaExternaId)
+}
+entity "EquivalenciaDoSie" as EquivalenciaDoSie {
+  * id : String <<PK>>
+  --
+  * origemId : String <<FK>>
+  * conjunto : String
+  * motivo : MotivoEquivalenciaDoSie
+  campus : String?
+  * bloco : String
+  * coletadoEm : DateTime
+  importacaoLoteId : String? <<FK>>
+  ..
+  {field} UQ (origemId, conjunto)
+}
+entity "EquivalenciaDoSieItem" as EquivalenciaDoSieItem {
+  * id : String <<PK>>
+  --
+  * equivalenciaId : String <<FK>>
+  * codigo : String
+  * nome : String
+}
+entity "InstituicaoExterna" as InstituicaoExterna {
+  * id : String <<PK>>
+  --
+  * nome : String <<UQ>>
+  sigla : String?
+  cidade : String?
+  estado : String?
+  observacoes : String?
+  * ativa : Boolean
+}
+entity "CursoExterno" as CursoExterno {
+  * id : String <<PK>>
+  --
+  * instituicaoExternaId : String <<FK>>
+  * nome : String
+  grau : String?
+  * ativo : Boolean
+  ..
+  {field} UQ (instituicaoExternaId, nome)
+}
+entity "DisciplinaExterna" as DisciplinaExterna {
+  * id : String <<PK>>
+  --
+  * cursoExternoId : String <<FK>>
+  codigo : String?
+  * nome : String
+  * cargaHoraria : Int
+  ementa : String?
+  periodoRecomendado : Int?
+  anoReferencia : Int?
+  * ativa : Boolean
+  ..
+  {field} UQ (cursoExternoId, codigo)
+}
+entity "Curso" as Curso <<outra área>> #line.dashed {
+  * id : String <<PK>>
+}
+entity "ImportacaoLote" as ImportacaoLote <<outra área>> #line.dashed {
+  * id : String <<PK>>
+}
+entity "Disciplina" as Disciplina <<outra área>> #line.dashed {
+  * id : String <<PK>>
+}
+
+Equivalencia }o--|| Curso
+Equivalencia }o--o| ImportacaoLote
+EquivalenciaItem }o--|| Equivalencia
+EquivalenciaItem }o-up-o| Disciplina
+EquivalenciaItem }o--o| DisciplinaExterna
+EquivalenciaDoSie }o-up-|| Disciplina
+EquivalenciaDoSie }o--o| ImportacaoLote
+EquivalenciaDoSieItem }o-up-|| EquivalenciaDoSie
+CursoExterno }o--|| InstituicaoExterna
+DisciplinaExterna }o--|| CursoExterno
+@enduml

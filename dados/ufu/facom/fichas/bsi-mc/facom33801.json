@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM33801",
+  "versao": "bsi-mc",
+  "nome": "Trabalho de Conclusão de Curso II",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 0,
+  "chPratica": 60,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Trabalho de Conclusão de Curso I (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Elaboração de trabalho monográfico, sob a orientação de um professor, sobre temática relevante à área\nde Sistemas de Informação, cuja aprovação se dará pelo aproveitamento na disciplina e por meio de\ndefesa pública.",
+  "objetivos": "Geral: Iniciar o aluno em trabalho de pesquisa, estimulando sua capacidade investigativa e produtiva,\ncontribuindo para sua formação básica, profissional e científica.\nEspecíficos:\nConcluir o desenvolvimento do segundo e último momento do Trabalho de Conclusão de Curso.\nFazer uma apresentação oral pública sobre o Trabalho de Conclusão de Curso.",
+  "programa": "Introdução\nAnálise do anteprojeto realizado na disciplina TCC I para guiar toda a execução da Monografia, bem como\npermitir que o orientador convidado pelo aluno verifique se a proposta pode ser cumprida.\nRegulamento para elaboração da monografia - TCC.\nExecução da pesquisa\nPrimeira avaliação do cronograma, para verificar eventuais necessidades de ajustes\nContato inicial com o orientador do projeto\nAcompanhamento semanal das tarefas realizadas\nPreparação da apresentação oral\nSeleção de dados para exposição perante a banca\nComplementos gráficos para dinamizar a defesa pública\nSuportes adicionais (equipamentos, recursos humanos, etc)\nConclusão do trabalho monográfico\nRevisão conceitual e gramatical de textos\nApresentação gráfica\nDetalhes finais\nEscolha dos membros da banca\nSugestão de professor/profissional a ser convidado\nVerificação do cronograma para cumprimento de datas na entrega da monografia - TCC\nFinalização da pesquisa e do relatório monográfico\nLinguagem acadêmica e regras da ABNT\nFormatação gráfica\nConclusão\nDefesa oral da monografia\nCorreção de eventuais erros apontados pela banca\nEntrega de cópia definitiva para arquivamento na biblioteca",
+  "bibliografiaBasica": "CRIVELARO, Lana P.; CRIVELARO, Lara A.; MIOTTO, Luciana B. Guia prático de monografias, dissertação e\nteses: elaboração e apresentação. 5. ed. São Paulo: Alínea, 2011.\nECO, Umberto. Como se faz uma tese. 26. ed. São Paulo: Perspectiva, 2016.\nWAZLAWICK, Raul S. Metodologia de pesquisa em ciência da computação. 2. ed. Rio de Janeiro: Elsevier,\n2014.",
+  "bibliografiaComplementar": "GIL, Antonio C. Como elaborar projetos de pesquisa. 6. ed. São Paulo: Atlas, 2017. E-book. Disponível\nem: https://www.sistemas.ufu.br/biblioteca-gateway/minhabiblioteca/9788597012934. Acesso em: 04\nago. 2022.\nLUNA, Sérgio V. Planejamento de pesquisa: uma introdução. 2. ed. São Paulo: EDUC, 2009.\nSEVERINO, Antônio J. Metodologia do trabalho científico. 23. ed. São Paulo: Cortez, 2007.\nSILVA, Angela M.; PINHEIRO, Maria S. de F.; FREITAS, Nara E. de. Guia para normalização de trabalhos\ntécnico-científicos: projetos de pesquisa, monografias, dissertações e teses. 4. ed. Uberlândia: UFU, 2004\nTHIOLLENT, Michel. Metodologia da pesquisa - ação. 18. ed. São Paulo: Cortez, 2011.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33801-trabalho-de-conclusao-de-curso-ii.pdf",
+    "documento": "Ficha de componente curricular FACOM33801 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

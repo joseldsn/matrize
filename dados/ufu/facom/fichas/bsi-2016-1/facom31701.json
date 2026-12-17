@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM31701",
+  "versao": "bsi-2016-1",
+  "nome": "Trabalho de Conclusão de Curso 1",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 15,
+  "chPratica": 105,
+  "chTotal": 120,
+  "nucleoFormacao": "Formação Básica",
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Normas e aspectos de uma pesquisa. Estrutura e planejamento da pesquisa: Tema, formulação do problema, objetivos e justificativas. Hipóteses, Referencial teórico, Citações, Artigo, Monografia. Elaboração de projeto de Trabalho de Conclusão de Curso (TCC). Desenvolvimento da primeira parte do TCC.",
+  "objetivos": "Objetivos Gerais: Iniciar o aluno em trabalho de pesquisa, estimulando sua capacidade investigativa e produtiva, contribuindo para sua formação básica, profissional e científica.\nObjetivos Específicos: Capacitar o aluno a utilizar métodos de pesquisa para melhor compreender e expor determinados aspectos do aprendizado. Elaborar e desenvolver o primeiro momento de um Trabalho de Conclusão de Curso.",
+  "programa": "O desenvolvimento do TCC observará os princípios e formatos de apresentação de um trabalho científico, com finalidade de habituar o aluno às normas técnicas, regras de pesquisa e apresentação de trabalhos científicos. O TCC deverá ser desenvolvido sob a orientação de um professor de carreira do magistério superior da UFU, e abordará, de modo sistemático, um tema específico, não necessariamente inédito, de interesse da futura atividade profissional do aluno e vinculado à área de Sistemas de Informação. É esperado que a conclusão definitiva deste trabalho seja realizada na disciplina Trabalho de Conclusão de Curso 2.",
+  "bibliografiaBasica": "BEZZON, L. C.. Guia Prático de Monografias, Dissertações e Teses: Elaboração e Apresentação. Campinas: Alinea, 2004.\nLUCKESI, C. C.. Fazer universidade e uma proposta metodológica. São Paulo:Cortez, 1997.\nECO, U.. Como se faz uma Tese. São Paulo: Perspectiva, 2002.",
+  "bibliografiaComplementar": "ECO, H. Como se faz uma tese. São Paulo: Editora Perspectiva, 1983.\nLUNA, S.V. Planejamento de Pesquisa: Uma introdução. São Paulo, EDUC, 1996.\nSILVA, A.M. et al., Guia para normalização de trabalhos técnico-científicos: projetos de pesquisa, monografias, dissertações e teses. Uberlândia: UFU, 2000.\nSEVERINO, A.J. Metodologia do trabalho científico. São Paulo: Cortez – Autores Associados, 1986.\nTHIOLLENT, M. Metodologia da Pesquisa – Ação. Ed. Autores Ass., 1992.\nGIL, A. C.. Como Elaborar Projetos de Pesquisa. São Paulo: Atlas, 1996.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha publicada como GSI039 (Trabalho de Conclusão de Curso 1) na página de fichas do Currículo 2016-1, com o código GSI039 impresso. Código adotado: FACOM31701, o usado pelo fluxograma oficial do currículo antigo (fluxograma_curricular_do_bacharelado_em_si_0.pdf, mesmo nome, CH 15-105-120 e 7º período), pelo quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026, linha 202), pelo PPC BSI 2022 (Quadro 12, p. 40) e pelo quadro de horários 2026-2 do currículo antigo (p. 4). CH 15/105/120 confere com a Res. CONGRAD 16/2015 (Art. 11) e com o PPC 2016-1 (Fluxo Curricular, p. 27). Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE COMPONENTE CURRICULAR, em 2026-10-20; aguardando conferência humana contra o PDF. O modelo não tem campos de período, natureza (obrigatória ou optativa) nem pré e correquisitos. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, p. 22); a ficha não tem esse campo. A ementa do Anexo 1 do PPC 2016-1 (p. 72) tem outra redação; adotada a da ficha.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi039_-_trabalho_de_conclusao_de_curso.pdf",
+    "documento": "Ficha de componente curricular GSI039 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1; código adotado FACOM31701",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

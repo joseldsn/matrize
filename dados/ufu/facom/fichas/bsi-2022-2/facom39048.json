@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39048",
+  "versao": "bsi-2022-2",
+  "nome": "Computação Móvel",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Bases tecnológicas da computação ubíqua; tipos e aplicações dos dispositivos móveis; sistemas de\ncomunicação sem fio; serviços de localização e posicionamento; aspectos sobre interfaces dos\ndispositivos móveis. Implementação de aplicações de computação móvel, integradas à Ciência da\nComputação.",
+  "objetivos": "Proporcionar ao aluno uma formação em computação móvel e tecnologias associadas, essenciais ao\ndesenvolvimento de aplicações através de dispositivos móveis. Para isto, serão estudados os problemas\nespecíficos de comunicação/roteamento, gerenciamento de mobilidade, gerenciamento de dados e\nprojeto de software, decorrentes da mobilidade de usuários, das limitações da interface sem fio e dos\ndispositivos.",
+  "programa": "1. Bases tecnológicas (computação ubíqua)\n1.1. Histórico\n1.2. Infraestrutura\n1.3. Aplicações atuais\n2. Dispositivos móveis\n2.1. Aplicações embarcadas\n2.2. Redes sem fio\n3. Visão geral de J2ME\n3.1. Arquitetura e ambientes de desenvolvimento para J2ME\n3.2. Programação para dispositivos portáteis\n3.2.1. MIDP\n3.2.2. MIDlets\n3.3. Melhores práticas e padrões para J2ME\n4. Interface com o usuário\n4.1. Comandos, itens e processamento de eventos\n4.2. Interface gráfica\n5. Armazenamento persistente de dados\n5.1. Sistema de gerenciamento de registros (RecordStore)\n5.2. Bancos de dados\n6. Rede e serviços web\n6.1. Arcabouço genérico de conexão\n6.2. Serviços de localização\n6.3. Serviços de posicionamento\n6.4. Serviços web\n6.5. Noções de criptografia e segurança de rede\n7. Implementação de aplicações de computação móvel\n7.1. Projeto\n7.2. Implementação",
+  "bibliografiaBasica": "ADELSTEIN, F. et al. Fundamentals of mobile and pervasive computing. [s.l.] McGraw-Hill, c2005.\nMOCHOW, J. W. Core J2ME: tecnologia & MIDP. São Paulo: Makron Books, c2004.",
+  "bibliografiaComplementar": "HETAL, A. A. et al. Any time, anywhere computing: mobile computing concepts and technology. [s.l.]\nSpringer, 2002.\nKEOGH, J. J2ME: The complete reference. Berkeley: McGraw-Hill/Osborne, 2003.\nKNUDSEN, J. Wireless Java: Developing with J2ME. 2. ed. Berkeley: Apress, 2003.\nPITOURA, E.; SAMARAS, G. Data management for mobile computing, Nowell: Kluwer Academic\nPublishers, c1998.\nSTALLINGS, W. Wireless communications and networks. 2. ed. Upper Saddle River: Prentice Hall, c2005.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39048-computacao_movel.pdf",
+    "documento": "Ficha de componente curricular FACOM39048 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

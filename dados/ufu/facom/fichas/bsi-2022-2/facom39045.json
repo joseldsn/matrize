@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39045",
+  "versao": "bsi-2022-2",
+  "nome": "Análise de Algoritmos",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Elementos de análise assintótica (notações assintóticas O, Ω e θ). Solução de somas e recorrências.\nAnálise do desempenho de algoritmos iterativos. Análise do desempenho de algoritmos recursivos.\nAnálise de pior caso e análise probabilística (caso médio). Algoritmos de busca e ordenação. Algoritmos\nde programação dinâmica. Algoritmos gulosos. Algoritmos para problemas em grafos. Algoritmos\naproximados.",
+  "objetivos": "Ao final do curso o estudante deverá ser capaz de analisar a eficiência computacional de algoritmos\nutilizando formalismo apropriado; aplicar técnicas de projeto de algoritmos; e projetar algoritmos\neficientes de acordo com a técnica mais adequada ao problema.",
+  "programa": "1. INTRODUÇÃO\n1.1. Conceitos de algoritmo, análise, modelo de computação\n1.2. Análise de algoritmos iterativos\n1.2.1. Exemplo de análise de um algoritmo para um problema simples\n1.3. Fundamentos matemáticos\n1.3.1. Recorrência, somas e notação assintótica\n1.3.2. Relação entre recorrências e notação assintótica\n1.3.3. Relação entre somas e notação assintótica\n1.3.4. Classes de comportamento\n1.3.5. Operações com notação assintótica\n2. ANÁLISE DE ALGORITMOS RECURSIVOS\n2.1. Algoritmos de ordenação: Mergesort, Quicksort e Heapsort\n2.2. Algoritmos para estatísticas ordenadas\n3. PROGRAMAÇÃO DINÂMICA\n3.1. Princípios básicos para programação dinâmica\n3.2. Exemplos de aplicação da técnica\n4. ALGORITMOS GULOSOS\n4.1. Princípios básicos da técnica\n4.2. Exemplos de aplicação da técnica\n5. ALGORITMOS EM GRAFOS\n5.1. Algoritmos para árvore geradora de custo mínimo\n5.2. Algoritmo do menor caminho\n6. ALGORITMOS APROXIMADOS\n6.1. Definição\n6.2. Exemplos utilizando as técnicas anteriores.",
+  "bibliografiaBasica": "CORMEN, T. H. et al. Algoritmos: teoria e prática. 3. ed. Rio de Janeiro: Campus, 2012.\nKLEINBERG, J.; TARDOS, E. Algorithm design. Boston: Addison-Wesley, c2006.\nZIVIANI, N. Projeto de algoritmos: com implementações em Java e C++. São Paulo: Cengage Learning,\n2007.",
+  "bibliografiaComplementar": "AHO, A. V.; ULLMAN, J. D. Foundations of computer science. W. H. Freeman, 1994.\nBRASSARD, G.; BRATLEY, P. Algorithmics: theory and practice. Englewood Cliffs: Prentice-Hall, c1988.\nCORMEN, T. H. et al. Introduction to algorithms. 2. ed. Cambridge: MIT Press, c2001.\nKNUTH, D. E. The art of computer programming. Reading: Addison-Wesley, c1973-. 7 v.\nKNUTH, D. E. The art of computer programming: sorting and searching, Reading: Addison-Wesley, 1973.\nv. 3.\nMANBER, U. Introduction to algorithms: a creative approach. Reading: Addison-Wesley, c1989.\nSEDGEWICK, R. Algorithms in C. 3. ed. Boston: Addison-Wesley, c1998-2002.\nSEDGEWICK, R.; FLAJOLET, P. An introduction to the analysis of algorithms. Reading: Addison-Wesley,\nc1996.\nSKIENA, S. S. The algorithm design manual. 2. ed. London: Springer, c2010.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39045-analise_de_algoritmos.pdf",
+    "documento": "Ficha de componente curricular FACOM39045 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

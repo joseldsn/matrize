@@ -1,0 +1,98 @@
+@startuml
+skinparam dpi 220
+skinparam defaultFontName Arial
+skinparam defaultFontSize 12
+skinparam monochrome true
+skinparam shadowing false
+skinparam linetype ortho
+skinparam ranksep 45
+hide circle
+hide stereotype
+
+entity "PeriodoLetivo" as PeriodoLetivo {
+  * id : String <<PK>>
+  --
+  * cursoId : String <<FK>>
+  * nome : String
+  * ano : Int
+  * semestre : Int
+  * status : StatusPeriodo
+  publicadoEm : DateTime?
+  vagasAtualizadasEm : DateTime?
+  importacaoLoteId : String? <<FK>>
+  {field} <i>colunas de proveniência</i>
+  ..
+  {field} UQ (cursoId, ano, semestre)
+}
+entity "OfertaDisciplina" as OfertaDisciplina {
+  * id : String <<PK>>
+  --
+  * periodoLetivoId : String <<FK>>
+  * disciplinaId : String <<FK>>
+  * turma : String
+  professor : String?
+  sala : String?
+  campus : String?
+  modalidade : Modalidade?
+  observacoes : String?
+  vagas : Int?
+  vagasOcupadas : Int?
+  escopoMatricula : String?
+  * ativa : Boolean
+  importacaoLoteId : String? <<FK>>
+  {field} <i>colunas de proveniência</i>
+  ..
+  {field} UQ (periodoLetivoId, disciplinaId,
+  {field}   turma)
+}
+entity "HorarioAula" as HorarioAula {
+  * id : String <<PK>>
+  --
+  * ofertaDisciplinaId : String <<FK>>
+  * diaSemana : DiaSemana
+  * horaInicio : String
+  * horaFim : String
+  sala : String?
+}
+entity "PlanejamentoAluno" as PlanejamentoAluno {
+  * id : String <<PK>>
+  --
+  * alunoId : String <<FK>>
+  * periodoLetivoId : String <<FK>>
+  nome : String?
+  ..
+  {field} UQ (alunoId, periodoLetivoId)
+}
+entity "PlanejamentoAlunoOferta" as PlanejamentoAlunoOferta {
+  * id : String <<PK>>
+  --
+  * planejamentoAlunoId : String <<FK>>
+  * ofertaDisciplinaId : String <<FK>>
+  ..
+  {field} UQ (planejamentoAlunoId,
+  {field}   ofertaDisciplinaId)
+}
+entity "Curso" as Curso <<outra área>> #line.dashed {
+  * id : String <<PK>>
+}
+entity "ImportacaoLote" as ImportacaoLote <<outra área>> #line.dashed {
+  * id : String <<PK>>
+}
+entity "Disciplina" as Disciplina <<outra área>> #line.dashed {
+  * id : String <<PK>>
+}
+entity "Usuario" as Usuario <<outra área>> #line.dashed {
+  * id : String <<PK>>
+}
+
+PeriodoLetivo }o--|| Curso
+PeriodoLetivo }o--o| ImportacaoLote
+OfertaDisciplina }o--|| PeriodoLetivo
+OfertaDisciplina }o--|| Disciplina
+OfertaDisciplina }o--o| ImportacaoLote
+HorarioAula }o--|| OfertaDisciplina
+PlanejamentoAluno }o--|| Usuario
+PlanejamentoAluno }o--|| PeriodoLetivo
+PlanejamentoAlunoOferta }o--|| PlanejamentoAluno
+PlanejamentoAlunoOferta }o--|| OfertaDisciplina
+@enduml

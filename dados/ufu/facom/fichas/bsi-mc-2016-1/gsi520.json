@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI520",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Banco de Dados I",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Lógica para Computação (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Arquitetura de um Sistema de Banco de Dados. Modelos Conceitual de Entidades e Relacionamentos.\nModelo Relacional. Linguagem de Definição de Dados. Linguagens de Manipulação de Dados. Projeto de\nBanco de Dados: dependência funcional, chaves, normalização, visões. Transações, controle de concorrência\ne recuperação de falhas. Implementação de Aplicações usando Sistemas de Gerenciamento de Banco de\nDados: definição e manipulação de dados;",
+  "objetivos": "Capacitar o aluno a utilizar princípios e ferramentas teóricas para modelar a semântica de uma aplicação com\nabordagem de banco de dados e a implementar sistemas de informação utilizando um gerenciador de banco\nde dados que inclua as principais tecnologias disponíveis na área, por exemplo, integridade referencial,\ncontrole concorrência, recuperação de falhas, funções, gatilhos e objetos complexos.",
+  "programa": "1. Introdução à sistemas de banco de dados\nInteração com um SGBD\n2. Modelo Entidade-Relacionamento\nFerramenta de modelagem de dados\n3. Modelo relacional\n4. Linguagens de bancos de dados relacionais: SQL; Álgebra e Cálculo Relacional;\nCriação de banco de dados usando a linguagem de descrição de dados de um SGBD\nImplementação de restrições de integridade e índices\nLinguagem de manipulação de dados: inserção e carga de um banco de dados\nLinguagem de manipulação de dados: consultas simples\nLinguagem de manipulação de dados: consultas aninhadas\nImplementação de visões\nLinguagem de manipulação de dados e interação com linguagens de desenvolvimento de aplicações\n5. Projeto de um banco de dados relacional: dependências funcionais e axiomatização de Armstrong;\nalgoritmo do fecho/algoritmo de redução; conjuntos equivalentes e algoritmo de teste; formas normais;\npreservação de dependências e algoritmo de decomposição\n6. Controle de concorrência e recuperação de falhas: transação e propriedade ACID; bloqueios de leitura-\nescrita, escalonamentos e seriabilidade; protocolos de bloqueio em duas fases; recuperação de falhas.\nSegurança e controle de acesso\nTransação e recuperação de falhas",
+  "bibliografiaBasica": "ELMASRI, R.; NAVATHE, S. B. Sistemas de Banco de Dados: fundamentos e aplicações. 4. ed. São\nPaulo: Addison Wesley, 2005\nRAMAKRISHNAN, R.; GEHRKE, J. Sistemas de Gerenciamento de Banco de Dados. 3. ed. São Paulo:\nMcGraw Hill, 2008.\nSILBERSCHATZ, A.; KORTH, H.; SUDARSCHAN, S. Sistema de Banco de Dados. 5. ed. Rio de\nJaneiro: Elsevier, 2006.",
+  "bibliografiaComplementar": "BEIGHLEY, L. Use a Cabeça - SQL. Rio de Janeiro: Alta Books, 2008.\nDATE, C.J. Introdução a Sistemas de Bancos de Dados. 8. ed. Rio de Janeiro: Campus, 2004.\nELMASRI, R.; NAVATHE, S. B. Fundamentals of database systems. 5. ed. New York: Addison Wesley,\n2006.\nGUIMARAES, C. C. Fundamentos de Banco de Dados. [S. l]: Unicamp, 2003.\nTEOREY, T. J.; LIGHTSTONE, S.; NADEAU, T. Projeto e modelagem de bancos de dados. 4. ed. Rio de\nJaneiro: Campus, 2010.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Grafia conferida na imagem escaneada em 2026-10-20 e restaurada onde a coleta ou a camada de OCR a tinham mudado: forma de '[S. l.]' como na imagem, que a coleta tinha uniformizado: '[S. l]' (1x). Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'dados e intenção com' por 'dados e interação com'; 'GEFIRKE' por 'GEHRKE'; 'Fundamentais of database' por 'Fundamentals of database'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi520-banco-de-dados-1.pdf",
+    "documento": "Ficha de componente curricular GSI520, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

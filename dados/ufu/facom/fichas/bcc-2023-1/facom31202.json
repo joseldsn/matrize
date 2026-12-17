@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM31202",
+  "versao": "bcc-2023-1",
+  "nome": "Sistemas Digitais",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 45,
+  "chPratica": 15,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Sistemas de Representação Numérica e Operações; Representação de Números\nBinários em ponto fixo e em ponto flutuante; Códigos para dados não numéricos;\nIntrodução à Detecção e Correção de Erros; Álgebra das Variáveis Lógicas; Portas\nLógicas; Circuitos Lógicos; Simplificação de Funções Lógicas; Circuitos\nCombinacionais; Latches, Flip-Flops e Registradores; Máquinas Seqüenciais e\nCircuitos Seqüenciais Síncronos; Simplificação de Máquinas Seqüenciais; Circuitos\nSeqüenciais Assíncronos.",
+  "objetivos": "Discutir os princípios e técnicas de sistemas digitais modernos e os princípios\nfundamentais dos sistemas digitais.\nDiscutir de modo abrangente os métodos tradicionais e modernos de aplicação dos\nsistemas digitais e técnicas digitais de desenvolvimento.\nDiscutir o funcionamento dos computadores modernos, incluindo aspectos de\nhardware.",
+  "programa": "1. Conceitos Introdutórios\n2. Sistemas de Numeração e Códigos\n3. Descrevendo Circuitos Lógicos\n4. Circuitos Lógicos Combinacionais\n5. Flip-Flops e Dispositivos Correlatos\n6. Aritmética Digital: Operações e Circuitos\n7. Contadores e Registradores\n8. Famílias Lógicas e Circuitos Integrados\n9. Circuitos Lógicos MSI\n10. Interface com o Mundo Analógico\n11. Dispositivos de Memória",
+  "bibliografiaBasica": "1. TOCCI, R. J., WIDMER, N. S., MOSS, G. L. Sistemas digitais: princípios e\naplicações. 10. ed.. São Paulo: Pearson, 2007.\n2. CAPUANO, F. G., IDOETA, I. V. Elementos de eletrônica digital. 40.ed. São\nPaulo: Érica, 2008.\n3. MALVINO, A. P., LEACH, D. P. Eletrônica Digital: princípios e aplicações. São\nPaulo: McGraw-Hill, 1987.",
+  "bibliografiaComplementar": "1. GARCIA, P. A.; MARTINI, S. C. Eletrônica Digital: teoria e laboratório. 2. ed. São\nPaulo: Érica, 2008.\n2. FRIEDMAN, A. D. Fundamentals of logic design and switching theory.\nRockville: Computer Science Press, 1986.\n3. HILL, F. J. , PETERSON, G. R. Introduction to switching theory and logical\ndesign. New York: John Wiley, 1981.\n4. TAUB, H. Circuitos digitais e microprocessadores. São Paulo: McGraw-Hill.\n1984.\n5. ERCEGOVAC, M. D.; LANG, T.; MORENO, J. H. Introdução aos sistemas digitais.\nPorto Alegre : Bookman, 2000.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 29 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5111553_ficha_de_componente_curricular_facom31202.pdf",
+    "documento": "Ficha de componente curricular FACOM31202, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

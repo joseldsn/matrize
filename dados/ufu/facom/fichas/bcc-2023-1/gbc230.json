@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC230",
+  "versao": "bcc-2023-1",
+  "nome": "Tópicos Especiais de Inteligência Artificial",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Integralização de todas as disciplinas até o terceiro (3º) período (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Abordagem de tópicos genéricos e/ou específicos sobre Inteligência Artificial,\nconforme aprovação do Colegiado de Curso.",
+  "objetivos": "Aplicação de técnicas de Inteligência Artificial para resolver problemas práticos\ncomplexos.",
+  "programa": "1. Inteligência Artificial Aplicada aos Jogos\n2. Inteligência Artificial Aplicada à Criptografia\n3. Inteligência Artificial Aplicada à Educação\n4. Inteligência Artificial Aplicada à automação de Sistemas\n5. Inteligência Artificial Aplicada ao Processamento de Linguagem Natural",
+  "bibliografiaBasica": "1. RUSSELL, Stuart J. Inteligência artificial. Rio de Janeiro: Campus, 2013.\n2. LUGER, George F. Artificial intelligence: structures and strategies for complex\nproblem solving. 6th ed. Boston: Addison-Wesley, 2009.\n3. KONAR, Amit. Computational intellingence [i.e. intelligence]: principles,\ntechniques, and applications. Berlin; New York: Springer, 2005.",
+  "bibliografiaComplementar": "1. FLOREANO, Dario. Bio-inspired artificial intelligence: theories, methods, and\ntechnologies. Cambridge: MIT Press, 2008\n2. GOLDBERG, David E. Genetic algorithms in search, optimization, and\nmachine learning. Reading: Addison-Wesley, 1989.\n3. HAYKIN, Simon S. Redes neurais: princípios e prática. Porto Alegre: Bookman,\n2001.\n4. MITCHELL, Tom M. Machine learning. New York: McGraw-Hill, 1997.\n5. WITTEN, I. H. Data mining: practical machine learning tools and techniques. 2nd\ned. Amsterdam; Boston: Morgan Kaufman, 2005.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 30 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134890_ficha_de_componente_curricular_gbc230.pdf",
+    "documento": "Ficha de componente curricular GBC230, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

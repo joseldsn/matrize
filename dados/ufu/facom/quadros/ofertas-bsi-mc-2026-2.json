@@ -1,0 +1,654 @@
+{
+  "curso": "bsi-mc",
+  "periodo": {
+    "ano": 2026,
+    "semestre": 2
+  },
+  "documento": "Horário 2026/2 do BSI de Monte Carmelo (FACOM/UFU, 02/09/2026)",
+  "campus": "Campus Monte Carmelo",
+  "modalidade": "PRESENCIAL",
+  "fontes": [
+    {
+      "id": "quadro",
+      "url": "https://facom.ufu.br/system/files/conteudo/publicar_essa_versao.pdf",
+      "documento": "Horário 2026/2 do BSI de Monte Carmelo (FACOM/UFU, 02/09/2026)",
+      "sha256": "1101715de2e995ef706ec66357091d0d0ea5db6052f252397a62b111e5dcf133",
+      "bytes": 164890,
+      "dataDocumento": "2026-09-02",
+      "coletadoEm": "2026-10-09"
+    }
+  ],
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "criterio": "Uma oferta por disciplina das grades por período do quadro (p. 2 a 8), lidas célula a célula e conferidas na página renderizada, aula por aula. Não há planilha do SIE para Monte Carmelo: o quadro só nomeia a turma S (FACOM33101 e FACOM33201) e as demais ficam S também. Professor como o quadro escreve, só o primeiro nome. A sala reúne as salas das aulas da semana, porque a oferta guarda uma sala só. A página 1 diz que todos os componentes são presenciais.",
+  "divergencias": [
+    "FACOM31703 (TCC I, 7º período): o quadro do PPC 2022 usa o código do currículo 2016-1, com 9 aulas por semana (a ficha tem 130 h); no PPC 2022, o TCC I é a FACOM33701 (60 h). A oferta fica na FACOM31703, como o quadro escreve.",
+    "FACOM39031 (Optativa II) aparece no 6º e no 7º período com os mesmos horários: uma oferta só.",
+    "FACOM33602: as células dizem Sara e a legenda diz Sarah. Vale a célula, porque a professora substituta aparece como Sarah Substituta em todas as outras.",
+    "Grafia normalizada: Maria Lucia (p. 2) como Maria Lúcia (p. 8); 'Substituto(a)' entre parênteses; Vânia/Jair como Vânia e Jair; sala 1A205 como 1A 205."
+  ],
+  "ofertas": [
+    {
+      "codigo": "FACOM31703",
+      "nome": "Trabalho de Conclusão de Curso I",
+      "turma": "S",
+      "professor": "Victor",
+      "sala": "LAB 1, 1A 205 e 1A 203",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "TERCA", "inicio": "08:50", "fim": "10:40" },
+        { "dia": "QUINTA", "inicio": "10:40", "fim": "12:20" },
+        { "dia": "SABADO", "inicio": "08:00", "fim": "12:20" }
+      ],
+      "fonte": "quadro",
+      "pagina": 8
+    },
+    {
+      "codigo": "FACOM33101",
+      "nome": "Algoritmos e Programação I",
+      "turma": "S",
+      "professor": "Adriano",
+      "sala": "1B 302 e LAB 8",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "TERCA", "inicio": "08:50", "fim": "10:40" },
+        { "dia": "SEXTA", "inicio": "08:50", "fim": "10:40" }
+      ],
+      "fonte": "quadro",
+      "pagina": 2
+    },
+    {
+      "codigo": "FACOM33102",
+      "nome": "Introdução aos Sistemas de Informação",
+      "turma": "S",
+      "professor": "Sara",
+      "sala": "1B 302",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "QUINTA", "inicio": "08:50", "fim": "10:40" }
+      ],
+      "fonte": "quadro",
+      "pagina": 2
+    },
+    {
+      "codigo": "FACOM33201",
+      "nome": "Algoritmos e Programação II",
+      "turma": "S",
+      "professor": "Claudiney",
+      "sala": "LAB 9 e 1B 302",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEGUNDA", "inicio": "13:10", "fim": "14:50" },
+        { "dia": "TERCA", "inicio": "13:10", "fim": "14:50" }
+      ],
+      "fonte": "quadro",
+      "pagina": 3
+    },
+    {
+      "codigo": "FACOM33202",
+      "nome": "Atividades Curriculares de Extensão: Informática e Sociedade",
+      "turma": "S",
+      "professor": "Sara",
+      "sala": "LAB 9",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEXTA", "inicio": "16:50", "fim": "18:30" }
+      ],
+      "fonte": "quadro",
+      "pagina": 3
+    },
+    {
+      "codigo": "FACOM33203",
+      "nome": "Sistemas Digitais",
+      "turma": "S",
+      "professor": "Daniel",
+      "sala": "1B 302 e LAB 9",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "TERCA", "inicio": "14:50", "fim": "16:50" },
+        { "dia": "QUARTA", "inicio": "14:50", "fim": "16:50" }
+      ],
+      "fonte": "quadro",
+      "pagina": 3
+    },
+    {
+      "codigo": "FACOM33303",
+      "nome": "Arquitetura e Organização de Computadores",
+      "turma": "S",
+      "professor": "Diego",
+      "sala": "LAB 9 e 1A 213",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEGUNDA", "inicio": "10:40", "fim": "12:20" },
+        { "dia": "QUARTA", "inicio": "10:40", "fim": "12:20" }
+      ],
+      "fonte": "quadro",
+      "pagina": 4
+    },
+    {
+      "codigo": "FACOM33304",
+      "nome": "Banco de Dados I",
+      "turma": "S",
+      "professor": "Rogério (substituto)",
+      "sala": "1A 213 e LAB 9",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "QUINTA", "inicio": "07:10", "fim": "08:50" },
+        { "dia": "SEXTA", "inicio": "08:50", "fim": "10:40" }
+      ],
+      "fonte": "quadro",
+      "pagina": 4
+    },
+    {
+      "codigo": "FACOM33305",
+      "nome": "Estrutura de Dados I",
+      "turma": "S",
+      "professor": "Claudiney",
+      "sala": "LAB 9 e 1A 213",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "TERCA", "inicio": "10:40", "fim": "12:20" },
+        { "dia": "QUARTA", "inicio": "08:50", "fim": "10:40" }
+      ],
+      "fonte": "quadro",
+      "pagina": 4
+    },
+    {
+      "codigo": "FACOM33306",
+      "nome": "Fundamentos de Engenharia de Software",
+      "turma": "S",
+      "professor": "Caio",
+      "sala": "1A 213 e LAB 9",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "QUARTA", "inicio": "07:10", "fim": "08:50" },
+        { "dia": "QUINTA", "inicio": "10:40", "fim": "12:20" }
+      ],
+      "fonte": "quadro",
+      "pagina": 4
+    },
+    {
+      "codigo": "FACOM33307",
+      "nome": "Programação Orientada a Objetos I",
+      "turma": "S",
+      "professor": "Daniel",
+      "sala": "LAB 9 e 1A 213",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEGUNDA", "inicio": "08:50", "fim": "10:40" },
+        { "dia": "TERCA", "inicio": "08:50", "fim": "10:40" }
+      ],
+      "fonte": "quadro",
+      "pagina": 4
+    },
+    {
+      "codigo": "FACOM33402",
+      "nome": "Programação para Dispositivos Móveis",
+      "turma": "S",
+      "professor": "Leonardo",
+      "sala": "1A 205 e LAB 9",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "QUINTA", "inicio": "13:10", "fim": "14:50" },
+        { "dia": "SEXTA", "inicio": "13:10", "fim": "14:50" }
+      ],
+      "fonte": "quadro",
+      "pagina": 7
+    },
+    {
+      "codigo": "FACOM33403",
+      "nome": "Programação para Web I",
+      "turma": "S",
+      "professor": "Adriano",
+      "sala": "LAB 8",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "TERCA", "inicio": "13:10", "fim": "14:50" },
+        { "dia": "QUARTA", "inicio": "14:50", "fim": "16:50" }
+      ],
+      "fonte": "quadro",
+      "pagina": 5
+    },
+    {
+      "codigo": "FACOM33404",
+      "nome": "Sistemas Operacionais",
+      "turma": "S",
+      "professor": "Igor",
+      "sala": "1A 203 e LAB 8",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEGUNDA", "inicio": "16:50", "fim": "18:30" },
+        { "dia": "QUINTA", "inicio": "14:50", "fim": "16:50" }
+      ],
+      "fonte": "quadro",
+      "pagina": 5
+    },
+    {
+      "codigo": "FACOM33405",
+      "nome": "Testes e Manutenção de Software",
+      "turma": "S",
+      "professor": "Victor",
+      "sala": "LAB 8",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEGUNDA", "inicio": "13:10", "fim": "14:50" },
+        { "dia": "QUARTA", "inicio": "13:10", "fim": "14:50" }
+      ],
+      "fonte": "quadro",
+      "pagina": 5
+    },
+    {
+      "codigo": "FACOM33406",
+      "nome": "Banco de Dados II",
+      "turma": "S",
+      "professor": "Igor",
+      "sala": "1A 203 e LAB 8",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEGUNDA", "inicio": "14:50", "fim": "16:50" },
+        { "dia": "QUINTA", "inicio": "16:50", "fim": "18:30" }
+      ],
+      "fonte": "quadro",
+      "pagina": 5
+    },
+    {
+      "codigo": "FACOM33407",
+      "nome": "Estrutura de Dados II",
+      "turma": "S",
+      "professor": "Carlos",
+      "sala": "1A 203 e LAB 8",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "QUARTA", "inicio": "16:50", "fim": "18:30" },
+        { "dia": "SEXTA", "inicio": "16:50", "fim": "18:30" }
+      ],
+      "fonte": "quadro",
+      "pagina": 5
+    },
+    {
+      "codigo": "FACOM33408",
+      "nome": "Programação Orientada a Objetos II",
+      "turma": "S",
+      "professor": "Sarah (substituta)",
+      "sala": "1A 203 e LAB 8",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "QUINTA", "inicio": "13:10", "fim": "14:50" },
+        { "dia": "SEXTA", "inicio": "13:10", "fim": "14:50" }
+      ],
+      "fonte": "quadro",
+      "pagina": 5
+    },
+    {
+      "codigo": "FACOM33501",
+      "nome": "Interação Humano-Computador",
+      "turma": "S",
+      "professor": "João Batista",
+      "sala": "1A 205 e LAB 1",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEGUNDA", "inicio": "13:10", "fim": "14:50" },
+        { "dia": "TERCA", "inicio": "13:10", "fim": "14:50" }
+      ],
+      "fonte": "quadro",
+      "pagina": 7
+    },
+    {
+      "codigo": "FACOM33503",
+      "nome": "Atividades Curriculares de Extensão: Popularização de Ciência e Tecnologia",
+      "turma": "S",
+      "professor": "Sara",
+      "sala": "LAB 9",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEXTA", "inicio": "07:10", "fim": "08:50" }
+      ],
+      "fonte": "quadro",
+      "pagina": 6
+    },
+    {
+      "codigo": "FACOM33504",
+      "nome": "Ciência de Dados",
+      "turma": "S",
+      "professor": "Sarah (substituta)",
+      "sala": "1A 203 e LAB 9",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "QUARTA", "inicio": "10:40", "fim": "12:20" },
+        { "dia": "SEXTA", "inicio": "10:40", "fim": "12:20" }
+      ],
+      "fonte": "quadro",
+      "pagina": 6
+    },
+    {
+      "codigo": "FACOM33505",
+      "nome": "Modelagem de Domínio",
+      "turma": "S",
+      "professor": "Victor",
+      "sala": "1A 203 e LAB 9",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "TERCA", "inicio": "10:40", "fim": "12:20" },
+        { "dia": "QUINTA", "inicio": "08:50", "fim": "10:40" }
+      ],
+      "fonte": "quadro",
+      "pagina": 6
+    },
+    {
+      "codigo": "FACOM33506",
+      "nome": "Programação para Web II",
+      "turma": "S",
+      "professor": "Leonardo",
+      "sala": "LAB 4",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "QUARTA", "inicio": "08:50", "fim": "10:40" },
+        { "dia": "QUINTA", "inicio": "10:40", "fim": "12:20" }
+      ],
+      "fonte": "quadro",
+      "pagina": 6
+    },
+    {
+      "codigo": "FACOM33507",
+      "nome": "Redes de Computadores",
+      "turma": "S",
+      "professor": "Igor",
+      "sala": "1A 203 e LAB 8",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEGUNDA", "inicio": "08:50", "fim": "10:40" },
+        { "dia": "QUINTA", "inicio": "07:10", "fim": "08:50" }
+      ],
+      "fonte": "quadro",
+      "pagina": 6
+    },
+    {
+      "codigo": "FACOM33601",
+      "nome": "Gerência de Projetos de Tecnologia da Informação",
+      "turma": "S",
+      "professor": "João Batista",
+      "sala": "LAB 4 e 1A 205",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEGUNDA", "inicio": "16:50", "fim": "18:30" },
+        { "dia": "QUARTA", "inicio": "13:10", "fim": "14:50" }
+      ],
+      "fonte": "quadro",
+      "pagina": 7
+    },
+    {
+      "codigo": "FACOM33602",
+      "nome": "Recuperação da Informação",
+      "turma": "S",
+      "professor": "Sara",
+      "sala": "1A 205 e LAB 4",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "QUINTA", "inicio": "14:50", "fim": "16:50" },
+        { "dia": "SEXTA", "inicio": "14:50", "fim": "16:50" }
+      ],
+      "fonte": "quadro",
+      "pagina": 7
+    },
+    {
+      "codigo": "FACOM33603",
+      "nome": "Atividades Curriculares de Extensão: Transformação Digital na Sociedade",
+      "turma": "S",
+      "professor": "Sara",
+      "sala": "LAB 8",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEXTA", "inicio": "10:40", "fim": "12:20" }
+      ],
+      "fonte": "quadro",
+      "pagina": 8
+    },
+    {
+      "codigo": "FACOM33604",
+      "nome": "Projeto Integrado de Software",
+      "turma": "S",
+      "professor": "Caio",
+      "sala": "1A 203 e LAB 1",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "QUINTA", "inicio": "08:00", "fim": "10:40" }
+      ],
+      "fonte": "quadro",
+      "pagina": 8
+    },
+    {
+      "codigo": "FACOM33606",
+      "nome": "Pesquisa Operacional",
+      "turma": "S",
+      "professor": "Carlos",
+      "sala": "1A 205",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "TERCA", "inicio": "16:50", "fim": "18:30" },
+        { "dia": "QUARTA", "inicio": "14:50", "fim": "16:50" }
+      ],
+      "fonte": "quadro",
+      "pagina": 7
+    },
+    {
+      "codigo": "FACOM39031",
+      "nome": "Tópicos Especiais em Ciência de Dados",
+      "turma": "S",
+      "professor": "Caio Augusto",
+      "sala": "LAB 8",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "TERCA", "inicio": "10:40", "fim": "12:20" },
+        { "dia": "QUARTA", "inicio": "16:50", "fim": "18:30" }
+      ],
+      "fonte": "quadro",
+      "pagina": 7
+    },
+    {
+      "codigo": "FAGEN33508",
+      "nome": "Matemática Financeira e Análise de Investimento",
+      "turma": "S",
+      "professor": "Mara",
+      "sala": "1A 203",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "TERCA", "inicio": "07:10", "fim": "08:50" },
+        { "dia": "SEXTA", "inicio": "08:50", "fim": "10:40" }
+      ],
+      "fonte": "quadro",
+      "pagina": 6
+    },
+    {
+      "codigo": "FAMAT33304",
+      "nome": "Álgebra Linear",
+      "turma": "S",
+      "professor": "Danilo",
+      "sala": "1A 203",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEGUNDA", "inicio": "10:40", "fim": "12:20" },
+        { "dia": "TERCA", "inicio": "08:50", "fim": "10:40" }
+      ],
+      "fonte": "quadro",
+      "pagina": 6
+    },
+    {
+      "codigo": "FAMAT39114",
+      "nome": "Matemática Discreta",
+      "turma": "S",
+      "professor": "Gustavo",
+      "sala": "1B 302",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEGUNDA", "inicio": "08:50", "fim": "10:40" },
+        { "dia": "TERCA", "inicio": "10:40", "fim": "12:20" }
+      ],
+      "fonte": "quadro",
+      "pagina": 2
+    },
+    {
+      "codigo": "FAMAT39210",
+      "nome": "Cálculo Diferencial e Integral",
+      "turma": "S",
+      "professor": "Denis",
+      "sala": "1B 302",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "QUARTA", "inicio": "13:10", "fim": "14:50" },
+        { "dia": "QUINTA", "inicio": "13:10", "fim": "14:50" }
+      ],
+      "fonte": "quadro",
+      "pagina": 3
+    },
+    {
+      "codigo": "GSI501",
+      "nome": "Empreendedorismo em Informática",
+      "turma": "S",
+      "professor": "Maria Lúcia",
+      "sala": "1A 205",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEGUNDA", "inicio": "08:00", "fim": "09:40" },
+        { "dia": "QUARTA", "inicio": "10:40", "fim": "12:20" }
+      ],
+      "fonte": "quadro",
+      "pagina": 8
+    },
+    {
+      "codigo": "GSI505",
+      "nome": "Lógica para Computação",
+      "turma": "S",
+      "professor": "Leonardo",
+      "sala": "1B 302",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "QUARTA", "inicio": "10:40", "fim": "12:20" },
+        { "dia": "SEXTA", "inicio": "10:40", "fim": "12:20" }
+      ],
+      "fonte": "quadro",
+      "pagina": 2
+    },
+    {
+      "codigo": "GSI509",
+      "nome": "Profissão em Sistemas de Informação",
+      "turma": "S",
+      "professor": "Sarah (substituta)",
+      "sala": "1B 302",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "QUINTA", "inicio": "10:40", "fim": "12:20" }
+      ],
+      "fonte": "quadro",
+      "pagina": 2
+    },
+    {
+      "codigo": "GSI517",
+      "nome": "Estatística",
+      "turma": "S",
+      "professor": "Vânia e Jair",
+      "sala": "1A 205 e 1A 213",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "QUINTA", "inicio": "08:50", "fim": "10:40" },
+        { "dia": "SEXTA", "inicio": "10:40", "fim": "12:20" }
+      ],
+      "fonte": "quadro",
+      "pagina": 4
+    },
+    {
+      "codigo": "GSI528",
+      "nome": "Gestão Empresarial",
+      "turma": "S",
+      "professor": "Mara",
+      "sala": "1B 302",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "QUINTA", "inicio": "14:50", "fim": "16:50" },
+        { "dia": "SEXTA", "inicio": "13:10", "fim": "14:50" }
+      ],
+      "fonte": "quadro",
+      "pagina": 3
+    },
+    {
+      "codigo": "GSI529",
+      "nome": "Sistemas Distribuídos",
+      "turma": "S",
+      "professor": "Diego",
+      "sala": "1A 205",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEGUNDA", "inicio": "14:50", "fim": "16:50" },
+        { "dia": "TERCA", "inicio": "14:50", "fim": "16:50" }
+      ],
+      "fonte": "quadro",
+      "pagina": 7
+    },
+    {
+      "codigo": "GSI532",
+      "nome": "Fundamentos de Marketing",
+      "turma": "S",
+      "professor": "Maria Lúcia",
+      "sala": "1B 302",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEGUNDA", "inicio": "10:40", "fim": "12:20" },
+        { "dia": "QUARTA", "inicio": "08:50", "fim": "10:40" }
+      ],
+      "fonte": "quadro",
+      "pagina": 2
+    },
+    {
+      "codigo": "GSI536",
+      "nome": "Auditoria e Segurança da Informação",
+      "turma": "S",
+      "professor": "Sara",
+      "sala": "1A 205",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "QUARTA", "inicio": "08:50", "fim": "10:40" },
+        { "dia": "SEXTA", "inicio": "08:50", "fim": "10:40" }
+      ],
+      "fonte": "quadro",
+      "pagina": 8
+    },
+    {
+      "codigo": "GSI551",
+      "nome": "Inteligência Artificial",
+      "turma": "S",
+      "professor": "Carlos",
+      "sala": "1A 203",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "TERCA", "inicio": "14:50", "fim": "16:50" },
+        { "dia": "SEXTA", "inicio": "14:50", "fim": "16:50" }
+      ],
+      "fonte": "quadro",
+      "pagina": 5
+    },
+    {
+      "codigo": "IERI39202",
+      "nome": "Fundamentos da Economia",
+      "turma": "S",
+      "professor": "Filipe",
+      "sala": "1B 302",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEGUNDA", "inicio": "16:00", "fim": "18:30" }
+      ],
+      "fonte": "quadro",
+      "pagina": 3
+    },
+    {
+      "codigo": "IERI39702",
+      "nome": "Economia da Inovação e Tecnologia",
+      "turma": "S",
+      "professor": "Filipe",
+      "sala": "1A 205",
+      "observacoes": null,
+      "horarios": [
+        { "dia": "SEGUNDA", "inicio": "09:50", "fim": "12:20" }
+      ],
+      "fonte": "quadro",
+      "pagina": 8
+    }
+  ]
+}

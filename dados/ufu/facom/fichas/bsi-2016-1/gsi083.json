@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI083",
+  "versao": "bsi-2016-1",
+  "nome": "Tópicos Especiais em Gestão de Projetos",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "A disciplina apresenta ementa variável, fazendo uma abordagem de tópicos genéricos e/ou específicos sobre Gestão de Projetos, conforme aprovação do Colegiado de Curso.",
+  "objetivos": "O caminho para a realização, tanto profissional quanto pessoal, é transformar uma idéia em um projeto que dê certo. Identificar a demanda por um projeto, selecionar o melhor projeto a ser executado, planejá-lo e executá-lo, estabelecer cronogramas, gerenciar recursos, controlar a execução de projetos, lidar com conflitos, documentar e concluir um projeto com êxito. Objetiva-se cobrir um desses temas no assunto Gestão de Projetos com mais profundidade ou mesmo para abordar um assunto novo na área.",
+  "programa": "Programa a ser definido a partir da definição da ementa, ambos conforme aprovação do Colegiado de Curso.",
+  "bibliografiaBasica": "Livros e artigos a serem definidos a partir da definição da ementa e programa, conforme aprovação do Colegiado de Curso.",
+  "bibliografiaComplementar": null,
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, quadro de optativas sugeridas da Formação Tecnológica, pp. 23 e 24); a ficha não tem esse campo. A ficha traz uma lista única de bibliografia, sem divisão em básica e complementar; registrada em bibliografiaBasica. A ementa do Anexo 1 do PPC 2016-1 (p. 72) tem outra redação; adotada a da ficha.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi083-topicos-especiais-em-gestao-de-projetos.pdf",
+    "documento": "Ficha de disciplina GSI083 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

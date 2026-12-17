@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC063",
+  "versao": "bcc-2023-1",
+  "nome": "Inteligência Artificial",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Introdução a Inteligência Artificial; Solução de Problemas: Busca, Busca Informada;\nRepresentação do Conhecimento; Sistemas de Raciocínio Lógico; Aprendizagem;\nTópicos Recentes em Inteligência Artificial.",
+  "objetivos": "Apresentar os fundamentos da Inteligência Artificial Simbólica e suas aplicações\npráticas.",
+  "programa": "1. Introdução à Inteligência Artificial (IA)\nVisões da IA.\nDefinições.\nHistórico.\nProblemas Abordados pela IA.\nIA versus Programação Convencional.\nSubdivisões da IA: simbólico, conexionista, evolutivo, swarm, etc.\nPrincipais paradigmas (visão geral).\nLinguagens de Programação mais utilizadas.\n2. Representação do Conhecimento.\n2.1 Estados\nEspaço de Estados.\nEstratégias de Busca.\nJogos e Planejamento.\n2.2. Lógica\nSistema de Raciocínio Lógico.\nSistema de programação em lógica.\n2.3 Regras\nRegras de Produção.\n2.4. Casos\nEstrutura do Caso.\nRaciocínio Baseado em casos.\nExemplos de Aplicação.\n2.5 Outros formalismos: redes semânticas, frames, etc.\n3. Sistemas Baseados em Conhecimento e Sistemas Especialistas (SE)\nEstrutura Básica.\nLinguagens e Ambientes para desenvolvimento de SE.\nMecanismo de Inferência: encadeamentos progressivo e regressivo.\nResolução de Conflitos.\n4. Conhecimento e Raciocínio com a Introdução de Incerteza\n5. Aprendizagem\nAprendizagem Supervisionada.\nAprendizagem por Reforço.\n6. Tópicos Recentes em Inteligência Artificial",
+  "bibliografiaBasica": "1. RUSSELL, Stuart J. Inteligência artificial. Rio de Janeiro: Campus, c2013.\n2. ARTERO, Almir Olivett. Inteligência artificial: teórica e prática. São Paulo:\nLivraria da Física, c2008.\n3. COPPIN, Ben. Inteligência artificial. Rio de Janeiro: LTC, 2010.",
+  "bibliografiaComplementar": "1. RICH, Elaine. Inteligência artificial. São Paulo: McGraw-Hill, c1988.\n2. FACELI, Kattii. Inteligência artificial: uma abordagem de aprendizado de\nmáquina. Rio de Janeiro: LTC, 2011.\n3. NASCIMENTO JÚNIOR, Cairo Lúcio. Inteligência artificial: em controle e\nautomação. São Paulo: Blucher: FAPESP, 2000.\n4. PINTO, Henrique Alves; GUEDES, Jefferson Carús; CÉSAR, Joaquim Portes de\nCerqueira (coord.). Inteligência artificial aplicada ao processo de tomada de\ndecisões. Belo Horizonte; São Paulo: D'Plácido, 2020.\n5. SILVA FILHO, João Inácio da. Inteligência artificial com as redes de análises\nparaconsistentes: teoria e aplicações. Rio de Janeiro: LTC, 2008.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 29 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5116618_ficha_de_componente_curricular_gbc063.pdf",
+    "documento": "Ficha de componente curricular GBC063, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

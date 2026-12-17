@@ -1,0 +1,26 @@
+{
+  "codigo": "FADIR39802",
+  "versao": "bsi-2022-2",
+  "nome": "Direito",
+  "unidadeOfertante": "FADIR",
+  "chTeorica": 45,
+  "chPratica": 0,
+  "chTotal": 45,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Estrutura do Estado. Poder do Estado. Direitos e garantias fundamentais. Contratos telemáticos. Código\nde Defesa do Consumidor. Noções gerais dos direitos autorais. Lei do Software. Direito à intimidade em\nambiente de internet. Crimes informáticos.",
+  "objetivos": "Adquirir uma visão da legislação aplicada à Computação através de noções gerais de Direito.\nPraticar a cidadania e a responsabilidade social.\nAvaliar a importância da segurança da informação e da aplicação de normas e leis nas atividades\nprofissionais.\nDesenvolver espírito crítico e de análise para o exercício da atividade profissional futura, em face da\nresponsabilidade civil e penal, contratual e extracontratual, conhecendo as consequências jurídicas\nrelacionadas ao descumprimento ou não da observação da legislação vigente.",
+  "programa": "1 O Estado\n1. 1 Organização do Estado\n1.2 Poderes do Estado\n1.3 Atribuições do Estado\n1.4 Limites do Estado\n2 Direitos e garantias fundamentais\n2.1 Direito à vida\n2.2 Princípio da igualdade\n2.3 Legalidade\n2.4 Liberdade de pensamento — indenização por dano moral e material\n2.5 Liberdade de consciência, crença religiosa, convicção política e filosófica e escusa de consciência.\n2.6 Inviolabilidade à intimidade, vida privada, honra e imagem\n2.7 Sigilo de correspondência e de comunicação\n2.8 Inviolabilidade de dados.\n3. Negócios Jurídicos – Noções\n3.1 Contratos telemáticos – Características\n3.2 Relação jurídica nos contratos telemáticos\n3.3 Conceito e aplicabilidade do CDC nos contratos telemáticos\n3.4 Conceito de consumidor\n3.5 Responsabilidade em face do vício ou defeito\n3.6 Prescrição e decadência\n3.7 Proteção contratual\n4. Proteção aos direitos do autor de programa de computador (Leis 9609/98 e 9610/98).\n4.1 Introdução - art.5º, XXVII da CF/88\n4.2 Contrafação\n4.3 Aspectos legais — programa por encomenda e proteção independente de registro\n4.4 Garantias dos usuários de software\n4.5 Sanções civis (Artigo 102 da Lei 9610/98) e sanções penais (Artigo 12 da Lei 9609/98)\n5. Direito à intimidade e Internet\n5.1 Informações pessoais do usuário\n5.2 Responsabilidade do provedor\n5.3 Relação de consumo na Internet\n6. Crimes da área de computação\n6.1 Enquadramento das condutas ilícitas.",
+  "bibliografiaBasica": "COSTA, M. da; MARCACINI, A. T. R. Direito em bits. São Paulo: Fiúza, 2004.\nBLUM, R. M. S. O.; BRUNO, M. G. da S.; ABRUSIO, J. C. B. Manual de direito eletrônico e Internet. São\nPaulo: Lex, 2006.\nKAMINSKI, O. Internet Legal: O Direito na Tecnologia da Informação - Doutrina e Jurisprudência.\nCuritiba: Juruá, 2003.",
+  "bibliografiaComplementar": "BRASIL, Código de Defesa do Consumidor.\nBRASIL. CONSTITUIÇÃO FEDERAL.\nBRASIL. CÓDIGO CIVIL.\nDINIZ, M. H. Compêndio de introdução à ciência do Direito. 8.ed. São Paulo: Saraiva, 2002.\nLUCCA, N. de. Aspectos jurídicos da contratação informática e telemática. São Paulo: Saraiva, 2003.\nLUCCA, N. de; SIMÃO FILHO, A. (coord.). Direito & internet: aspectos jurídicos relevantes. Bauru: Edipro,\n2000.\nMARCACINI, A. T. R. Direito e Informática - Uma Abordagem Jurídica sobre Criptografia. Rio de Janeiro:\nForense, 2002.\nMORAES, A. de. Curso de direito constitucional. São Paulo: Atlas, 2005.\nUNES, L. A. R. Manual de Introdução ao Estudo do Direito. 5. ed. São Paulo: Saraiva, 2003.\nREALE, M. Lições Preliminares de Direito. 22. ed. São Paulo: Saraiva, 1995.\nREINALDO FILHO, D. Direito da informática — temas polêmicos. Bauru - SP: EDIPRO, 2002.\nROVER, A. J. Direito. Sociedade e informática – limites e perspectivas da vida digital. Florianópolis:\nBoiteux, 2000.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/fadir39802-direito.pdf",
+    "documento": "Ficha de componente curricular FADIR39802 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

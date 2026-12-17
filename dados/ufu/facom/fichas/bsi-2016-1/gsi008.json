@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI008",
+  "versao": "bsi-2016-1",
+  "nome": "Sistemas Digitais",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Básica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Sistemas de Representação Numérica e Operações; Representação de Números Binários em ponto fixo e em ponto flutuante; Códigos para dados não numéricos; Introdução à Deteção e Correção de Erros; Álgebra das Variáveis Lógicas; Portas Lógicas; Circuitos Lógicos; Simplificação de Funções Lógicas; Circuitos Combinacionais; Latches, Flip-Flops e Registradores; Máquinas Seqüenciais e Circuitos Seqüenciais Síncronos; Simplificação de Máquinas Seqüenciais; Circuitos Seqüenciais Assíncronos.",
+  "objetivos": "(Ao final do curso o aluno será capaz de)\n1. Operar com bases numéricas binárias, octal e hexadecimal (magnitude e sinal-magnitude);\n2. Representar números binários em ponto fixo ou em ponto flutuante;\n3. Reconhecer e trabalhar com códigos ASCII, BCD e Gray;\n4. Realizar convenções entre as diversas representações numéricas;\n5. Descrever os princípios da deteção e correção de erros;\n6. Aplicar a Álgebra de Boole a problemas de circuitos digitais;\n7. Reconhecer e utilizar portas lógicas;\n8. Simplificar funções lógicas;\n9. Projetar circuitos combinacionais;\n10. Analisar circuitos combinacionais;\n11. Reconhecer e utilizar os diversos tipos de latches e de flip-flops;\n12. Utilizar o modelo de uma Máquina Seqüencial no projeto de circuitos seqüenciais síncronos;\n13. Analisar circuitos seqüenciais síncronos;\n14. Projetar e analisar circuitos seqüenciais assíncronos.",
+  "programa": "1 – Sistemas de Numeração e Códigos\n- Sistema binário, octal e hexagonal;\n- Representação de números com sinal através de complemento de 1 ou 2;\n- Representação de números binários em ponto flutuante;\n- Operações aritméticas nos vários sistemas de representação;\n- Códigos BCD, Gray e ASCII;\n- Introdução e correção de erros: paridade;\n- Código Hamming.\n2 – Álgebra das Variáveis Lógicas\n- Variáveis e funções lógicas;\n- Tabela verdade;\n- Funções lógicas de uma e de duas variáveis;\n- Portas lógicas: NOT, OR, AND, NOR, NAND, XOR;\n- Principais teoremas da Álgebra de Boole;\n- Suficiência das portas NOR e NAND.\n3 – Fundamentos de Circuitos Combinacionais\n- Formas canônicas de funções lógicas;\n- Mintermos, maxtermos e valores de uma função lógica;\n- Circuitos combinacionais de dois níveis;\n- Minimização de circuitos combinacionais;\n- Funções lógicas incompletamente especificadas;\n- Projeto de circuitos combinacionais.\n4 – Circuitos Combinacionais Básicos\n- Famílias de circuitos de lógicos (TTL, ECL, IIL CMOS);\n- Saídas de alta impedância: three state;\n- Simbologia de terminais de controle;\n- Codificadores e Decodificadores;\n- Multiplexadores e Demultiplexadores;\n- Arrays Lógicos Programáveis (PLA) e memória ROM.\n5 – Fundamentos de Circuitos Seqüencias Síncronos\n- Conceitos;\n- O modelo de estado finito: Máquina Seqüencial;\n- Modelo de Mealy e Modelo de Moore;\n- Projeto de circuito seqüencial: diagrama de estados, tabela de estados, minimização de estados em máquinas com especificação completa/incompleta, atribuição de estados, tabelas de transição e de saída, equações e desenho lógico.\n6 – Fundamentos de Circuitos Seqüencias Assíncronos\n- Conceitos;\n- Classificação dos circuitos seqüencias assíncronos;\n- Projeto de circuito seqüencial assíncrono: geração da tabela de fluxo, redução da tabela de fluxo, atribuição de estados, especificação transições adicionais. Equações e desenho lógico.",
+  "bibliografiaBasica": "TOCCI, R. J., WIDMER, N. S., MOSS, G. L. Sistemas Digitais – Princípios e Aplicações. 10ª Ed. Pearson Prentice Hall, São Paulo, S.P., 2007, Brasil.\nGARCIA, P. A., Martini, S. C. Eletrônica Digital - Teoria e Laboratório. 2ª Ed. Editora Érica. São Paulo. S.P. 2008. Brasil.\nCAPUANO, F. G., IDOETA, I. V. Elementos de Eletrônica Digital. 40ª Ed. Editora Érica. São Paulo. S.P. 2008. Brasil.",
+  "bibliografiaComplementar": "FRIEDMAN, A. D. Fundamentals of Logic Design and Switching Theory. Rockville; Maryland: Computer Science Press, 1986.\nHILL, F. J. , PETERSON, G. R. Introduction to Switching Theory and Logical Design John Wiley & Sons, 1981.\nTAUB, H. Circuitos Digitais e Microprocessadores. São Paulo: McGraw-Hill. 1984. Brasil.\nMALVINO, A. P., LEACH, D. P. Eletrônica Digital – Princípios e Aplicações. McGraw-Hill. São Paulo. S.P. 1987. Brasil.\nWILKINSON, B. Digital System Design, 2.ed. Hemel Hempstead: Prentice-Hall, 1992.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 3 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, p. 22); a ficha não tem esse campo.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi008-sistemas-digitais.pdf",
+    "documento": "Ficha de disciplina GSI008 do BSI, Currículo 2016-1 (PDF escaneado, 3 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

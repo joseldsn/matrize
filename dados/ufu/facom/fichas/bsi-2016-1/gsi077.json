@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI077",
+  "versao": "bsi-2016-1",
+  "nome": "Tópicos Especiais de Redes de Computadores",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Abordagem de tópicos avançados sobre Redes de Computadores:\n• Simulação de Redes\n• Redes Sem Fio\n• Redes Ópticas\n• Redes Ambientes\n• Serviços Web\n• Gerenciamento de Redes\n• Computação Autonômica\n• Arquiteturas de Redes P2P\n• Grades Computacionais\n• Segurança em Redes TCP/IP",
+  "objetivos": "Fornecer ao aluno conhecimento aprofundado sobre tópico(s) avançado(s) em redes de computadores.",
+  "programa": "• Simulação de Redes\n• Redes Sem Fio\n• Redes Ópticas\n• Redes Ambientes\n• Serviços Web\n• Gerenciamento de Redes\n• Computação Autonômica\n• Arquiteturas de Redes P2P\n• Grades Computacionais\n• Segurança em Redes TCP/IP",
+  "bibliografiaBasica": "Livros e artigos relativos ao(s) tema(s) escolhido(s).",
+  "bibliografiaComplementar": null,
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, quadro de optativas sugeridas da Formação Tecnológica, pp. 23 e 24); a ficha não tem esse campo. A ficha traz uma lista única de bibliografia, sem divisão em básica e complementar; registrada em bibliografiaBasica. A ementa do Anexo 1 do PPC 2016-1 (p. 71) tem outra redação; adotada a da ficha.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi077-topicos-especiais-de-redes-de-computadores.pdf",
+    "documento": "Ficha de disciplina GSI077 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

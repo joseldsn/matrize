@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM33201",
+  "versao": "bsi-mc",
+  "nome": "Algoritmos e Programação II",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Algoritmos e Programação I (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Modularização de Programas. Gerenciamento de Memória. Arquivos. Algoritmos Recursivos. Princípios\nde Análise de Algoritmos. Algoritmos de Busca Interna. Algoritmos de Ordenação.",
+  "objetivos": "Geral: Aprofundar os conceitos de linguagens de programação procedimental, incluindo noções de\nanálise de algoritmos, busca e ordenação.\nEspecíficos:\nElaborar programas modularizados;\nExercitar a passagem de parâmetros;\nCompreender conceitos fundamentais sobre gerenciamento de memória;\nIntroduzir conceitos de recursividade em programação;\nCompreender as características das principais formas de ordenação interna, sabendo qual o melhor\nalgoritmo para solucionar o problema apresentado;\nCompreender sobre algoritmos de busca;\nEntender os conceitos sobre análise de algoritmos;\nAo final, o aluno será capaz de desenvolver programas completos em linguagem procedimental.",
+  "programa": "1. Modularização de Programas\n1. Declaração e Manipulação de Módulos (sub-programas)\n2. Escopo de Variáveis\n3. Passagem de Parâmetros (por valor e por referência)\n4. Tipos de retorno\n2. Gerenciamento de Memória\n1. Alocação Estática e Alocação Dinâmica\n2. Gerenciamento Automático e Manual da Memória\n3. Arquivos\n1. Tipos de arquivos\n2. Funções para manipulação de arquivos\n3. Leitura e escrita em arquivos\n4. Algoritmos Recursivos\n1. Conceito de recursão\n2. Algoritmos recursivos versus iterativos\n3. Aplicação\n5. Princípios de Análise de Algoritmos\n1. Análise Empírica\n2. Análise Matemática\n3. Análise Assintótica\n4. Notação O\n6. Algoritmos de Busca Interna\n1. Busca linear\n2. Busca binária\n7. Algoritmos de Ordenação Interna\n1. Inserção\n2. Troca\n3. Seleção\n4. Fusão\n5. Distribuição",
+  "bibliografiaBasica": "ASCENCIO, Ana F. G.; ARAÚJO, Graziela S. de. Estruturas de dados: algoritmos, análise da complexidade e\nimplementações em Java e C/C++. São Paulo: Pearson, 2011.\nCORMEN, Thomas H. et al. Algoritmos: teoria e prática. Rio de Janeiro: Campus, 2002.\nGUIMARÃES, Ângelo M.; LAGES, Newton A. de C. Algoritmos e estruturas de dados. Rio de Janeiro: LTC,\n1985.",
+  "bibliografiaComplementar": "ASCENCIO, Ana F. G; CAMPOS, Edilene A. V. de. Fundamentos da programação de computadores:\nalgoritmos, Pascal, C/C++ (padrão ANSI) e Java. 3. ed. Rio de Janeiro: Pearson Education do Brasil, 2012.\nBARRY, Paul; GRIFFITHS, David. Use a cabeça!: programação. Rio de Janeiro: Alta Books, 2010.\nLOPES, Anita; GARCIA, Guto. Introdução à programação: 500 algoritmos resolvidos. Rio de Janeiro:\nCampus, 2002.\nSZWARCFITER, Jayme L.; MARKENZON, Lilian. Estruturas de dados e seus algoritmos. 3. ed. Rio de\nJaneiro:\nLTC,\n2010.\nE-book.\nDisponível\nem:\nhttps://www.sistemas.ufu.br/biblioteca-\ngateway/minhabiblioteca/978-85-216-2995-5. Acesso em: 28 jul. 2022.\nWIRTH, Niklaus. Algoritmos e estruturas de dados. Rio de Janeiro: LTC, 1989.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33201-algoritmos-e-programacao-ii.pdf",
+    "documento": "Ficha de componente curricular FACOM33201 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

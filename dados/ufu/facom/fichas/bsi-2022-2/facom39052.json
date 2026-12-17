@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39052",
+  "versao": "bsi-2022-2",
+  "nome": "Multimídia",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Introdução; Mídias Discretas e Contínuas; Técnicas de Compactação e Compressão; Imagem Estática\n(JPEG, GIF, BMP); Áudio (G.711, MPEG Audio); Vídeo (M-JPEG, H.26x, MPEG); Sistemas Multimídia e\nHipermídia; World Wide Web (URI, HTML, HTTP); Protocolos de Streaming (RTP, RTCP, RTSP); Aplicações\nMultimídia Distribuídas; Infra-estrutura de Telecomunicações para Aplicações Multimídia Distribuídas\n(Comunicação Multicast, Qualidade de Serviço).",
+  "objetivos": "Capacitar o aluno a propor soluções para problemas envolvendo mídias digitais como imagens, áudio e\nvídeo integradas em sistemas multimídia e hipermídia.",
+  "programa": "1. Comunicação multimídia\nIntrodução\nRedes e aplicações multimídias\n2. Representação da informação multimídia\nPrincípios de digitalização\nTexto, imagem, áudio e vídeo\n3. Princípios de compressão: texto, imagem, áudio e vídeo\n4. Padrões de comunicações multimídia\n5. Técnicas de comunicação digital: meios e tipos de transmissão, protocolos, etc.\n6. Sistemas multimídia e hipermídia\n7. World Wide Web (URI, HTML, HTTP)\n8. Aplicações e infraestrutura de multimídia distribuída\nVideoconferência\nTV interativa\nOutras aplicações",
+  "bibliografiaBasica": "RAO, K. R.; BOJKOVIC, Z. S.; BAKMAZ, B. M. Wireless multimedia communication systems: design,\nanalysis, and implementation. CRC press, 2017.\nHALSALL, F. Multimedia Communications: applications, networks, protocols and standards.\nAddison-Wesley, 2000.\nSTEINMETZ, R.; NAHRSTEDT, K. Multimedia Fundamentals. Volume 1: Media Coding and Content\nProcessing, 2nd ed. Prentice Hall, 2002.",
+  "bibliografiaComplementar": "BHASKARAN, V. Image and video compression standards: algorithms and architectures. Boston:\nKluwer Academic Publishers, 1995. 369 p.\nCHAPMAN, N. P.; CHAPMAN, J. Digital Multimedia. John Wiley & Sons, 2000.\nCOMER, D. Redes de computadores e internet: abrange transmissão de dados, ligações inter-\nredes, Web e aplicações. 4a ed. Porto Alegre: Bookman, 2007. 632 p.\nKUROSE, J. F. Redes de computadores e a Internet: uma abordagem top-down. São Paulo: Pearson,\n2013. 634 p.\nSOARES, L. F. G.; et al. Fundamentos de Sistemas Multimídia. In: VIII Escola de Computação da SBC,\nPorto Alegre: UFRGS, 1992.\nWILDE, E. Wilde's WWW: Technical Foundations of the World-Wide Web. Springer, 1999.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39052-multimidia.pdf",
+    "documento": "Ficha de componente curricular FACOM39052 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

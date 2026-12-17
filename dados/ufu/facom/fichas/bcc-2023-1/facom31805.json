@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM31805",
+  "versao": "bcc-2023-1",
+  "nome": "Estágio Supervisionado",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 0,
+  "chPratica": 160,
+  "chTotal": 160,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Integralização de todas as disciplinas até o quarto (4º) período (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Não há.",
+  "objetivos": "Esta disciplina tem por objetivo iniciar o aluno na atividade profissional, dando a ele\na oportunidade de se apresentar com maior segurança no mercado de trabalho e\naproximando, assim, o setor acadêmico do setor produtivo, permitindo ao aluno\nconhecer ambientes práticos de trabalho, podendo aprimorar assim seus\nconhecimentos.",
+  "programa": "Não há.",
+  "bibliografiaBasica": "Não há.",
+  "bibliografiaComplementar": "Não há.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 29 do PDF; as arestas estão no arquivo da grade).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5130167_ficha_de_componente_curricular_facom31805.pdf",
+    "documento": "Ficha de componente curricular FACOM31805, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM33605",
+  "versao": "bsi-mc",
+  "nome": "Estágio Curricular",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 0,
+  "chPratica": 320,
+  "chTotal": 320,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "1.200 h integralizadas (Resolução CONGRAD nº 79/2022, art. 2º, nota **** do quadro; no relatório 11.02.01.99.13 do SIE, versão 2022-2, gerado em 23/10/2026 (p. 28), Carga Horária Vencida 1200).",
+  "coRequisitosTexto": null,
+  "ementa": null,
+  "objetivos": null,
+  "programa": null,
+  "bibliografiaBasica": null,
+  "bibliografiaComplementar": null,
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "FICHA NÃO PUBLICADA: a Resolução CONGRAD nº 79/2022, o PPC, a página de fichas e o quadro de horários do BSI-MC dão o Estágio Curricular de 320 h sem código (a página de estágio do curso o chama de GSI541, o código do estágio de 440 h do currículo 2016-1). Código, nome, CH 0/320/320 (avaliação por conceito), unidade (Faculdade de Computação), 8º período e o requisito de 1.200 h vencidas vêm do relatório 11.02.01.99.13 do SIE, versão 2022-2, gerado em 23/10/2026 (p. 28). Ementa, objetivos, programa e bibliografias ficam nulos.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/resolucao_congrad_79-2022.pdf",
+    "documento": "Resolução CONGRAD/UFU nº 79/2022, art. 2º, que traz o Estágio Curricular sem código; código, CH, unidade e requisito do relatório 11.02.01.99.13 do SIE, versão 2022-2, gerado em 23/10/2026 (p. 28)",
+    "coletadoEm": "2026-10-28",
+    "metodo": "pdf-texto"
+  }
+}

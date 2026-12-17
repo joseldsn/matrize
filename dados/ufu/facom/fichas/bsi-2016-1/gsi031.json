@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI031",
+  "versao": "bsi-2016-1",
+  "nome": "Economia",
+  "unidadeOfertante": "IERI",
+  "chTeorica": 45,
+  "chPratica": 0,
+  "chTotal": 45,
+  "nucleoFormacao": "Formação Humanística e Complementar",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Natureza e método das Ciências Econômicas; Microeconomia; Macroeconomia.",
+  "objetivos": "Interpretar a natureza e o método das Ciências Econômicas bem como os conceitos de micro e macroeconomia com o intuito de tornar-se consciente da problemática econômica, dos resultados e repercussões econômicas de suas atividades na área de computação.",
+  "programa": "1. O CONSUMIDOR\n1.1. Conceito de racionalidade e utilidade\n1.2. Lei da procura\n1.3. Escala e curva da procura\n1.4. Deslocamento da curva de procura\n1.5. Elasticidade\n2. A FIRMA E SEUS OBJETIVOS\n2.1. Fatores de produção\n2.2. Função e processo de produção\n2.3. Produção e produtividade\n2.4. Conceitos básicos sobre custos\n2.5. Formas de representação e análise de custos\n2.6. Formação do preço\n2.7. Equilíbrio da firma\n3. FORMAS DE MERCADO\n3.1. Equilíbrio da indústria\n4. FLUXO ECONÔMICO\n4.1. Produto e renda\n4.2. Produto monetário e produto real\n4.3. Produção e circulação no sistema econômico\n5. CONCEITOS BÁSICOS\n5.1. Contabilidade em termos de fluxo\n5.2. Principais agregados da contabilidade nacional\n5.3. Contas nacionais\n6. FUNÇÕES DO GOVERNO\n6.1. Despesas governamentais\n6.2. Finanças públicas\n6.3. Tributação\n6.4. Empréstimo público\n6.5. Emissão de moeda\n7. RELAÇÕES COM O EXTERIOR\n7.1. Modalidades\n7.2. Taxa de câmbio\n7.3. Balanço de pagamentos\n8. MOEDA E BANCOS\n8.1. Conceito\n8.2. Evolução\n8.3. Funções, tipos de moedas\n8.4. Tipos e funções dos bancos",
+  "bibliografiaBasica": "MENDES, J. T. G. Economia: fundamentos e aplicações. São Paulo: Prentice Hall, 2004.\nROSSETTI, A. P. Introdução à economia. São Paulo: Atlas, 2003.\nVASCONCELLOS, M. A. S. Fundamentos de economia. São Paulo: Saraiva, 1999.",
+  "bibliografiaComplementar": "VASCONCELLOS, M. A. S. Economia micro e macro. São Paulo: Atlas, 2001.\nGIAMBIAGI, F; ALÉM, Ana Cláudia. Finanças públicas: teoria e prática no Brasil. Rio de Janeiro: Campus, 1999.\nKRUGMAN, P. R. Introdução a economia. Rio de Janeiro: Elsevier, 2007.\nVARIAN, H. R. Microeconomia: principios básicos. São Paulo: Campus, 2003.\nROSETTI, J. P. Introdução à Economia, São Paulo, Atlas, 2000.\nTROSTER, R. L. MOCHON. F. Introdução à Economia, São Paulo, Makron, 1999.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 3 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. A ficha traz a unidade \"INSTITUTO DE ECONOMIA\", sem sigla; esse nome não está no mapa de siglas do projeto; a unidade é IERI, que o relatório 11.02.01.99.13 do SIE, versão 2016-1C, gerado em 23/10/2026 dá como Instituto de Economia e Relações Internacionais (p. 17). Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, p. 24); a ficha não tem esse campo. A ementa do Anexo 1 do PPC 2016-1 (p. 54) tem outra redação; adotada a da ficha. Notas de leitura: bibliografiaComplementar (VARIAN): no título em negrito, o i de 'principios' parece ter pingo, não acento; registrado como impresso. Conferida em 2026-10-20 contra uma segunda leitura independente da imagem (OCR do Windows); a transcrição tinha corrigido erro de digitação do próprio PDF, e o trecho voltou a ficar como no original: 'Introdução à Economia. São Paulo, Atlas, 2000.' por 'Introdução à Economia, São Paulo, Atlas, 2000.'; 'Introdução à Economia. São Paulo, Makron, 1999.' por 'Introdução à Economia, São Paulo, Makron, 1999.'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi031-economia.pdf",
+    "documento": "Ficha de disciplina GSI031 do BSI, Currículo 2016-1 (PDF escaneado, 3 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

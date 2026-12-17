@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI530",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Otimização",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Álgebra Linear e Estatística (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Fundamentos da pesquisa operacional. Modelagem. Programação linear, método simplex, dualidade.\nIntrodução à Teoria das Filas. Princípios básicos de simulação. Introdução a Processos de Decisão\nMarkoviano. Análise de Decisões.",
+  "objetivos": "Ao término da disciplina o aluno deve estar apto a corretamente aplicar os métodos, técnicos e ferramentas\nda pesquisa operacional na modelagem e solução de problemas relacionados a sistemas de informação.",
+  "programa": "1. Introdução à Pesquisa Operacional\n1.1. Origem da Pesquisa Operacional e suas principais aplicações\n2. Programação Linear\n2.1. Características gerais de um problema de programação linear\n2.2. Estrutura algébrica de um problema de programação linear (PL)\n2.3. Problemas típicos de PL\n2.4. Solução gráfica de um PL\n2.5. Método simplex - caso de maximização\n2.6. Solução algébrica de um PL\n2.7. O algoritmo simplex: caso de maximização\n2.8. Interpretação econômica do método simplex\n3. Dualidade\n3.1. O modelo dual de um PL\n3.2. Analogia entre as soluções primal e dual\n3.3. Interpretação econômica do dual\n4. Teoria dos Jogos\n4.1. Critério Maxmin e minimax\n4.2. Ponto de sela\n4.3. Jogos 2 x 2\n4.4. Dominância\n4.5. Jogos 2 x n e n x 2\n4.6. Resolução gráfica\n5. Teoria das Filas\n5.1. Introdução a Teoria das Filas: principais características de uma fila, configuração básica e\nexemplos\n5.2. Objetivo do estudo das filas de espera\n5.3. Processos de chegada e atendimento, Processos de Poisson\n5.4. O papel da distribuição exponencial\n5.5. Processo de nascimento e morte\n5.6. Modelos de filas baseados no processo de vida e morte e seus variantes (fila infinita, fila finita,\nfonte ilimitada, fonte limitada)\n5.7. Aplicação da teoria das filas com estudo de casos práticos\n6. Análise de Decisões\n6.1. Os conceitos, níveis e tipos de decisão nas organizações\n6.2. Os estágios do processo decisório\n6.3. Os modelos individuais de tomada de decisão\n6.4. Os modelos organizacionais de tomada de decisão\n6.5. Teorias, metodologias, técnicas e ferramentas aplicáveis à análise de decisões\n6.6. Os conceitos de sistema de apoio à decisão\n6.7. Os tipos de sistema de apoio à decisão\n6.8. Componentes de sistemas de apoio à decisão",
+  "bibliografiaBasica": "ARENALES, M. et al. Pesquisa operacional: para cursos de engenharia. Rio de Janeiro: Campus, 2006.\nGOLDBARG, M. C., LUNA, H. P. L. Otimização combinatória e programação linear. 2. ed. Rio de\nJaneiro: Campus, 2005.\nTAHA, H. A. Pesquisa operacional: uma visão geral. 8. ed. São Paulo: Prentice Hall, 2008.",
+  "bibliografiaComplementar": "COLIN, E. C. Pesquisa operacional: 170 aplicações em estratégias, finanças, logística, produção,\nmarketing e vendas. Rio de Janeiro: LTC, 2007.\nMACULAN, N.; FAMPA, M. H. C. Otimização linear. Brasília: UnB, 2006.\nPAPADIMITRIOU, C. H.; STEIGLITZ, K. Combinatorial optimization: algorithms and complexity. New\nYork: Dover Publications, 1998.\nPIZZOLATO, N. D.; GANDOLPHO, A. A. Técnicas de otimização. Porto Alegre: LTC, 2009.\nTRIVEDI, K. S. Probability and Statistics with reliability queuing and computer Science applications.\nEnglewood Cliffs: Prentice Hall, 1982.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'primai' por 'primal'; 'Jogos 2xn en x2' por 'Jogos 2 x n e n x 2'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi530-otimizacao.pdf",
+    "documento": "Ficha de componente curricular GSI530, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI584",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Tópicos Especiais em Computação III",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Entende-se que o campo da computação é formado por áreas de conhecimento específicas, com seus\nrespectivos conteúdos, que podem ser distribuídas em diversas matérias. O corpo de conhecimento da\nComputação, segundo ACM/IEEE Computing Curricula (2001):\n1. Estruturas Discretas\n2. Fundamentos de Programação\n3. Algoritmos e Complexidade\n4. Linguagens de Programação\n5. Arquitetura e Organização\n6. Sistemas Operacionais\n7. Computação centrada-em-redes\n8. Interação Humano-Computador\n9. Computação Gráfica e Visual\n10. Sistemas Inteligentes\n11. Gerenciamento da Informação\n12. Engenharia de Software\n13. Aspectos Sociais e Profissionais\n14. Métodos Numéricos e Ciência Computacional\nA disciplina apresenta ementa variável, fazendo uma abordagem de tópicos genéricos e/ou\nespecíficos sobre Computação, conforme aprovação do Colegiado de Curso, considerando o corpo de\nconhecimento da Computação.",
+  "objetivos": "Cobrir um tema de computação com mais profundidade ou mesmo para abordar um assunto novo na\nárea.\nÀ medida que uma disciplina de tópicos especiais em computação se consagra em audiência e\ninteresse, ela é incorporada ao currículo como optativa com ementa definida, recebendo código\npróprio.",
+  "programa": "Programa a ser definido a partir da definição da ementa, ambos conforme aprovação do Colegiado\nde Curso.",
+  "bibliografiaBasica": "Livros e artigos a serem definidos a partir da definição da ementa e programa, conforme aprovação\ndo Colegiado de Curso.",
+  "bibliografiaComplementar": null,
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. A ficha tem um único bloco 'BIBLIOGRAFIA', sem divisão em básica e complementar: gravado em bibliografiaBasica.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi584-topicos-especiais-em-computacao-3.pdf",
+    "documento": "Ficha de componente curricular GSI584, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

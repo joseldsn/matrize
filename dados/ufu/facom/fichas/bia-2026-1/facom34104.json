@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM34104",
+  "versao": "bia-2026-1",
+  "nome": "Lógica para Computação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Núcleo de Formação em Computação",
+  "preRequisitosTexto": "Livre (PPC, Quadro 9, p. 23; Res. CONSUN 120/2025, Art. 2º, p. 1)",
+  "coRequisitosTexto": "Livre (PPC, Quadro 9, p. 23; Res. CONSUN 120/2025, Art. 2º, p. 1)",
+  "ementa": "Lógica Proposicional: linguagem, semântica, propriedades semânticas, métodos para determinação da validade de fórmulas, sistema axiomático, tableux semânticos e resolução.\nLógica de Predicados: linguagem, semântica, propriedades semânticas, métodos para determinação da validade de fórmulas e programação lógica.",
+  "objetivos": "Discutir os fundamentos da Lógica Proposicional e de Predicados, bem como os fundamentos de suas aplicações à Ciência da Computação.",
+  "programa": "1. Lógica Proposicional:\n1.1. A linguagem da Lógica Proposicional\n1.2. A semântica da Lógica Proposicional\n1.3. Propriedades semânticas da Lógica Proposicional\n1.4. Métodos para determinação de propriedades semânticas de fórmulas da Lógica Proposicional\n1.5. Relações semânticas entre os conectivos da Lógica Proposicional\n1.6. Um sistema axiomático formal na Lógica Proposicional\n1.7. Tableaux semânticos na Lógica Proposicional\n1.8. Resolução na Lógica Proposicional\n2. Lógica de Predicados:\n2.1. A linguagem da Lógica de Predicados\n2.2. A semântica da Lógica de Predicados\n2.3. Propriedades semânticas da Lógica de Predicados\n2.4. Programação Lógica",
+  "bibliografiaBasica": "1. BARBIERI FILHO, P. Lógica para computação. Rio de Janeiro: LTC; 2013.\n2. SILVA, Flávio Soares Corrêa da.; FINGER, Marcelo. MELO, Ana Cristina Vieira de. Lógica para computação. São Paulo: Thomson, 2006.\n3. SOUZA, J. N. Lógica para Ciência da Computação. Rio de Janeiro: Campus, 2002.",
+  "bibliografiaComplementar": "1. ABE, J. M.; SCALZITTI, A.; SILVA FILHO, J. I. Introdução à Lógica para a Ciência da Computação. 2. ed. São Paulo: Arte & Ciência, 2002.\n2. CASTANHEIRA, L. B.; BITENCOURT, C. R.; SOUZA FILHO, O. M. Introdução à Lógica Matemática. 1. ed. São Paulo: Cengage Learning, 2017. eBook Assinatura. (E-book), il. ISBN 9788522115952. Disponível em: https://mb.ufu.br/9788522115952. Acesso em: 10 nov. 2025.\n3. CHANG, C. L; LEE, R. C. T. Symbolic logic and lechanical theorem proving, New York: Academic Press, 1973.\n4. DALEN, D. van. Logic and Structure. 4. ed. London: Springer, 2014. Disponível em: hps://doi-org.ez34.periodicos.capes.gov.br/10.1007/978-3-540-85108-0. Acesso em: 10 nov. 2025.\n5. FITTING, M. First-order Logic and Automated Theorem Proving. 2. ed. New York: Springer, 1996. Disponível em: hps://doi-org.ez34.periodicos.capes.gov.br/10.1007/978-1-4612-2360-3. Acesso em: 10 nov. 2025.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Código FACOM34104 pelo relatório SIE 11.02.03.99.02 (Oferta de Disciplinas por Curso, curso 1723413BM) de 2026-1 (31/03/2026) e 2026-2 (24/08/2026), com Período Ideal 1, e pelos quadros de horários 2026-1 e 2026-2. O campo CÓDIGO da ficha SEI está vazio. CH, unidade e conteúdo (objetivos, ementa, programa e bibliografias) da Ficha de Componente Curricular SEI nº 6855901 (Processo 23117.081361/2025-01, assinada em 12/11/2025), transcritos do HTML da consulta pública do SEI. A numeração das listas em programa, bibliografia básica, bibliografia complementar foi reconstruída da estrutura de listas aninhadas do HTML (o SEI desenha os números, não os grava no texto); itens de lista sem número aparecem com \"•\". CH da ficha confere com o SIE e com o PPC (Quadro 9). Núcleo de formação pelo PPC (Quadro 1, p. 16, e Quadro 3, p. 17). Páginas do PPC são as do PDF.",
+  "fonte": {
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5SVv8hIWmfMFI4FjYVCsA7h-Sq6AdDOrEzWeiRofIiponOacDI5QasT3MldBFIXnExU9D9_NiYWN8es6gO06PAZ",
+    "documento": "Ficha de Componente Curricular SEI nº 6855901 (Processo 23117.081361/2025-01), Bacharelado em Inteligência Artificial, ligada na página de fichas do curso; código FACOM34104 pelo relatório SIE 11.02.03.99.02",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pagina-web"
+  }
+}

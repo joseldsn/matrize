@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC066",
+  "versao": "bcc-2023-1",
+  "nome": "Arquitetura de Redes TCP/IP",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Arquitetura de Redes de Computadores (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Introdução à Arquitetura TCP/IP: Organização em Camadas (Sub-rede, Rede,\nTransporte, Aplicação); Acesso à sub-rede: serviços e principais protocolos (ARP,\nRARP). Protocolo IP: formato da PDU, MEF/FSM do protocolo, endereçamentos\n(classful, subnetting,VLSM, CIDR), análise do protocolo em lab. Roteamento IP:\nestático e dinâmico, protocolos de roteamento (RIP, OSPF, BGP,...), protocolos da\ncamada (ICMP, IGMP, ...), análise do protocolo em lab. Protocolo UDP: formato da\nPDU, MEF/FSM do protocolo, endereçamento, interface com IP, análise do protocolo\nem lab. Protocolo TCP: formato da PDU, MEF/FSM do protocolo, endereçamento,\ninterface com UDP, análise do protocolo em lab. Protocolos de Aplicação (DNS, HTTP,\nDHCP, outros): formatos das PDUs, MEFs/FSMs, endereçamentos, interfaces com\nTCP, análise do protocolos em lab. Estudos de caso: problemas de conectividade,\ncaracterização de tráfego, roteamento, aplicações de diferenciação de serviços,\noutros.",
+  "objetivos": "Ao final da disciplina o estudante será capaz de:\nReconhecer e compreender os principais conceitos e aplicações em TCP/IP\nCompreender os fundamentos da interconexão de redes IP\nConhecer procedimentos para análise de protocolos das camadas TCP/IP\nDesenvolver um plano de endereçamento e roteamento IP",
+  "programa": "1. Introdução à Arquitetura TCP/IP\nOrganização em Camadas (Enlace, Rede, Transporte, Aplicação)\nPrincipais Protocolos das Camadas (ARP/RARP, IP, ICMP, UDP, TCP, DNS, DHCP,\nHTTP, ...)\n2. Protocolo IP\nEstrutura da PDU\nAnálise do Protocolo\nTipos de Endereçamento\nClassful\nSubnetting\nVariable Length Subnet Masks (VLSM)\nClassless Inter-Domain Routing (CIDR)\nResolução de Endereço\nPrática de Laboratório\n3. Roteamento\nEstático vs.Dinâmico\nProtocolos de Roteamento\nPrática de Laboratório\n4. Protocolo UDP\nEstrutura da PDU\nIntegração com IP\nAnálise do Protocolo\nPrática de Laboratório\n5. Protocolo TCP\nEstrutura da PDU\nIntegração com IP\nAnálise do Protocolo\nPrática de Laboratório\n6. Protocolos de Aplicação\nDNS\nSMTP\nDHCP\nHTTP\n7. Análise Sistêmica de Estudos de caso\nEstudos de casos a abordando cenários reais onde problemas de conectividade,\ndesempenho, configuração, outros relacionados, são investigados.",
+  "bibliografiaBasica": "1. COMER, Douglas. Interligação de redes com TCP/IP. Rio de Janeiro: Campus,\n2006.\n2. FOROUZAN, Behrouz A. Protocolo TCP/IP. São Paulo: McGraw-Hill, 2008.\n3. KUROSE, James F. Redes de computadores e a Internet: uma abordagem top-\ndown. São Paulo: Pearson Education do Brasil, 2013.",
+  "bibliografiaComplementar": "1. COMER, Douglas. Redes de computadores e internet: abrange transmissão de\ndados, ligações inter-redes, Web e aplicações. 4. ed. Porto Alegre: Bookman, 2007.\n2. WILDER, Floyd. A guide to the TCP/IP protocol suite. 2nd ed. Boston: Artech\nHouse, c1998.\n3. STEVENS, W. Richard. TCP/IP illustrated. Reading: Addison-Wesley, c1994-95.\n4. CALVERT, Kenneth L. TCP/IP sockets in Java: practical guide for programmers.\n2nd ed. Amsterdam; Boston: Morgan Kaufmann, c2008.\n5. DONAHOO, Michael J. TCP/IP sockets in C: practical guide for programmers. San\nFrancisco: Morgan Kaufman, c2001.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 29 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5116659_ficha_de_componente_curricular_gbc066.pdf",
+    "documento": "Ficha de componente curricular GBC066, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

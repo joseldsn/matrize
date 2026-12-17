@@ -1,0 +1,58 @@
+@startuml
+skinparam dpi 220
+skinparam defaultFontName Arial
+skinparam defaultFontSize 12
+skinparam monochrome true
+skinparam shadowing false
+
+state "Matriz curricular (StatusMatriz)" as M {
+  state "RASCUNHO" as MR
+  MR : alunos não veem
+  MR : tudo se edita
+  state "PUBLICADA" as MP
+  MP : alunos veem
+  MP : disciplinas podem ser ofertadas
+  MP : nas disciplinas, só mudam nome,
+  MP : período, cor, ementa e a divisão
+  MP : entre carga teórica e prática
+  state "ARQUIVADA" as MA
+  MA : somente leitura
+  MA : não volta a ser publicada
+  [*] --> MR
+  MR -right-> MP : publicar [ao menos uma\ndisciplina ativa] /\ncoluna do quadro vira o\nperíodo recomendado e as\nequivalências do Currículo\ndos Cursos são reaplicadas
+  MR --> MA : arquivar
+  MP --> MA : arquivar
+}
+M : criar nova versão / cópia em RASCUNHO
+
+state iniM <<start>>
+state fimM <<end>>
+iniM --> M : criar, importar ou\ncriar nova versão
+M -right-> fimM : excluir [sem oferta,\nhistórico nem\nequivalência]
+
+state "Período letivo (StatusPeriodo)" as P {
+  state "RASCUNHO" as PR
+  PR : alunos não veem
+  PR : ofertas se editam
+  state "PUBLICADO" as PP
+  PP : alunos consultam e planejam
+  PP : ofertas se editam
+  state "ARQUIVADO" as PA
+  PA : somente leitura
+  PA : alunos consultam
+  PA : como histórico
+  [*] --> PR
+  PR -right-> PP : publicar [ao menos\numa oferta ativa e\nnenhuma oferta ativa\nde matriz em\nRASCUNHO]
+  PR --> PA : arquivar
+  PP --> PA : arquivar
+}
+P : duplicar / cópia em RASCUNHO com
+P : as ofertas ativas e os horários
+
+state iniP <<start>>
+state fimP <<end>>
+iniP --> P : criar, duplicar ou\nimportar ofertas
+P -right-> fimP : excluir [nenhum\nplanejamento\nde aluno]
+
+M -[hidden]down-> iniP
+@enduml

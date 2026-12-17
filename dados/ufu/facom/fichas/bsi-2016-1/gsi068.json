@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI068",
+  "versao": "bsi-2016-1",
+  "nome": "Tópicos de Informática na Educação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Abordagem de tópicos genéricos e/ou específicos sobre Informática na Educação, conforme aprovação do Colegiado de Curso",
+  "objetivos": "Promover um estudo sobre os fundamentos da Informática na educação, discutir e analisar recursos tecnológicos e softwares educativos. Realizar pesquisa sobre metodologias e técnicas para avaliar e desenvolver sistemas aplicados à educação.",
+  "programa": "Os tópicos de interesse da disciplina incluem os itens a seguir (não restringindo-se aos mesmos):\n• Ambientes Interativos de Aprendizagem\n• Aprendizagem Colaborativa Apoiada por Computadores\n• Aspectos Sociais de Informática na Educação\n• Avaliação de Software Educativo\n• Computadores na Educação Especial: Fatores de Acessibilidade\n• Comunidades Virtuais de Aprendizagem\n• Escolas e Laboratórios Virtuais\n• Informática no Currículo Escolar\n• Jogos Educativos\n• Linguagens e Ferramentas de Autoria\n• Políticas para Informática na Educação\n• Software Livre e suas Aplicações na Escola\n• Qualidade de Interação em Software Educativo e Ambientes de Aprendizagem\n• Hipermídias Adaptativas Aplicadas à Educação\n• Suporte Computacional à Aprendizagem Organizacional\n• Realidade Virtual na Educação\n• Simuladores e Jogos Educativos",
+  "bibliografiaBasica": "MENEZES, E. C. P. Informática e educação inclusiva : discutindo limites e possibilidades. Editora UFSM: Santa Maria, 2006.\nMORAES, M. C. O paradigma educacional emergente. 9. ed. São Paulo: Campinas: Papirus, 2003.\nOLIVEIRA, C. C. Ambientes informatizados de aprendizagem: produção e avaliação de software educativo. São Paulo, Campinas: Papirus, 2001.",
+  "bibliografiaComplementar": "VALENTE, J. A. O computador na Sociedade do Conhecimento. Unicamp, 1999.\nRAIÇA, D. Tecnologias para a Educação Inclusiva. Ed. Avercamp, 2009\nMENDES A.J. PEREIRA, I. COSTA, R. Computers and Education: Towards Educational Change and Innovation. Springer, 2007.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, quadro de optativas sugeridas da Formação Tecnológica, pp. 23 e 24); a ficha não tem esse campo.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi068-topicos-informatica-na-educacao.pdf",
+    "documento": "Ficha de disciplina GSI068 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

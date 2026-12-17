@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI521",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Organização e Recuperação da Informação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Estrutura de Dados II e Álgebra Linear (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Conceitos de documento, palavra e termo. Indexação de documentos: extração de termos, stopwords,\nstemming, criação de índices. Thesauri. Modelos de processamento de consultas. Avaliação de Sistemas de\nRI. RI em Documentos semi-estruturados, multimídia e documentos na Web. Extração da informação.\nClassificação de documentos. Redução de dimensionalidade.",
+  "objetivos": "Ao final do curso o aluno estará apto a propor soluções para o problema de recuperar informações nos\ndocumentos da coleção que melhor atendam às necessidades do usuário, a partir de uma consulta formulada\npelo próprio usuário e de uma coleção documentos não estruturados ou semi-estruturados, como por\nexemplo uma base de dados em XML, de textos ou de imagens digitais. Além disso, o aluno será apto a\navaliar a qualidade de sistemas de recuperação de informação por meio de medidas propostas na literatura.",
+  "programa": "1. Introdução à Recuperação de Informação e modelo booleano\n2. Dicionário e lista de postings : conceitos de documento, palavra e termo\n3. Indexação de documentos: termos, stopwords, stemming, Thesauri\n4. Compressão de índices\n5. Peso de termos\n6. Modelo Vetorial\n7. Avaliação de sistemas de recuperação de informação\n8. Realimentação de relevantes e expansão de consultas\n9. Recuperação em documentos semi estruturados (XML)\n10. Modelo Probabilístico\nli. Tópicos especiais em RI: classificação e agrupamento de documentos, redução de dimensionalidade,\nweb (busca, crawling, indexação, análise de links), extração da informação, introdução à Recuperação\nde Imagens baseada em conteúdo.",
+  "bibliografiaBasica": "BAEZA-YATES, R.; RIBEIRO NETO, B. Modern information retrieval. 2. ed. São Paulo: Addison-\nWelsey, 2011.\nMANNING, C.; RAGHAVAN, P.; SCHÜTZE, H. An introduction to information retrieval. Cambridge:\nCambridge University Press, 2009.\nZIVIANI, N. Projeto de Algoritmos: com implementações em Pascal e C. 3. ed. São Paulo: Cengage\nLearning, 2011.",
+  "bibliografiaComplementar": "CRESTANI, F.; PASI, G. Soft computing in information retrieval: techniques and_applications. New\nYork: Springer Verlag, 2010.\nCROFT, B.; METZLER, D.; STROHMAN, T. Search engines: information retrieval in_practice. São Paulo:\nAddison Wesley, 2009.\nELMASRI, R.; NAVATHE, S. Sistemas de Banco de Dados. 6. ed. São Paulo: Addison-Wesley, 2011.\nFRAKES, W. B.; BAEZA-YATES, R. Information retrieval & data structures. New Jersey: Prentice\nHall, 1992.\nMOENS, M. F. Information extraction: algorithms and prospects in a retrieval context. New York:\nSpringer Verlag, 2006.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'stetnming' por 'stemming'; 'recuperar 'nformações' por 'recuperar informações'; 'ELMASM' por 'ELMASRI'; 'RAGHAVAN, R;' por 'RAGHAVAN, P.;'; 'MOENS, M. R Information' por 'MOENS, M. F. Information'; 'São Paulo Addison- Welsey' por 'São Paulo: Addison- Welsey'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi521-organizacao-e-recuperacao-da-informacao.pdf",
+    "documento": "Ficha de componente curricular GSI521, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

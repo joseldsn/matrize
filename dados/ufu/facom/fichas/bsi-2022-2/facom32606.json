@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM32606",
+  "versao": "bsi-2022-2",
+  "nome": "Sistemas Distribuídos",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Histórico e motivação da computação distribuída. Comunicação, concorrência e Sincronização em\nSistemas Distribuídos; Modelos e Arquitetura de Sistemas Distribuídos. Consistência entre processos.\nCoordenação e acordo. Tolerância a Falhas. Transações Distribuídas. Estudos de caso.",
+  "objetivos": "Geral\nCompreender os principais problemas inerentes ao desenvolvimento de sistemas distribuídos, em nível\nalgorítmico, arquitetural e de programação, bem como soluções clássicas e modernas para tais\nproblemas.\nEspecíficos\nComparar vantagens e desvantagens do uso de sistemas distribuídos na solução de problemas.\nIdentificar e caracterizar diferentes tipos de sistemas distribuídos.\nCompreender os princípios do desenvolvimento de sistemas tolerantes a falhas.\nCompreender impossibilidades básicas no desenvolvimento de soluções escaláveis, tolerantes a\nfalhas e consistentes.\nDesenvolver sistemas distribuídos simples com diversas finalidades.",
+  "programa": "1) Introdução\na) Motivação ao desenvolvimento de sistemas distribuídos: tolerância a falhas e escalabilidade.\nb) Sistemas multiprocessados e de rede.\nc) Arquiteturas comuns.\n2) Modelo cliente-servidor\na) redes de computadores e protocolos de comunicação ponto-a-ponto.\nb) representação e transferência de dados\n(1) JSON\n(2) XML\n(3) ASN.1\nc) Invocação remota\n(1) dRMI: Invocação remota de métodos\n(2) Thrift\n(3) Web services\ni) SOAP\nii) REST\n3) Concorrência em sistemas distribuídos\na) Operações assíncronas\nb) Modelos de concorrência de servidores\n(1) SEDA\n(2) Thread-per-request\n4)Modelo Par-a-Par\na) Chord\nb) DHT e o movimento NOSQL\n(1) Log Structured Merge Trees\n(2) Filtros de Bloom\n(3) Rabin Fingerprinting\n5) Comunicação em grupo\na) IP-Multicast\nb) Entrega confiável\nc) Ordenação de eventos\n(1) Tempo e relógios físicos\n(2) Relógios lógicos e vetoriais\nd) Exclusão Mútua\n6) Tolerância a falhas\na) Eleição de líderes\nb) Consenso distribuído, Replicação de Máquinas de Estados\n(1) Virtual Synchrony\n(2) Paxos\n(3) RAFT\n7) Bancos de Dados Distribuídos\na) Transações distribuídas\n(1) ACID x BASE\n(2) Controle de Concorrência\ni) Deadlocks\nComprometimento atômico\ni) 2PC\nii) 3PC\niii) Paxos Commit\nb) Checkpointing\nc) Recuperação\nd) Cache distribuído\n8) Estudos de caso\na) Chubby\nb) Bigtable\nc) Spanner\nd) Sistemas de arquivos distribuídos\n(1) Dropbox\n(2) Google FS (GFS),\n(3) Hadoop Distributed FS (HDFS)\n(4) MapReduce",
+  "bibliografiaBasica": "COULOURIS, DOLLIMORE, KINDEBERG. Sistemas distribuídos: conceitos e projeto. Porto Alegre:\nBookman, 2013.\nFOKKINK, W. Distributed algorithms: an intuitive approach. Cambridge: The Mit Press, 2013.\nTANENBAUM, A. S.; STEEN, M. V. Sistemas distribuídos: princípios e paradigmas. 2. ed, 2007.",
+  "bibliografiaComplementar": "COMER, D. E. Redes de computadores e internet: abrange transmissão de dados, ligações inter-redes,\nWeb e aplicações. Porto Alegre: Bookman, 2007.\nHERLIHY, M.; SHAVIT, N. The art of multiprocessor programming. Amsterdam: Morgan Kaufman, 2012.\nKIRNER, C. Sistemas operacionais distribuídos: aspectos gerais e análise de sua estrutura. Rio de Janeiro :\nCampus, 1988.\nKUROSE, R. Redes de computadores e a Internet: uma abordagem top-down. São Paulo: Addison-Wesley,\n2010.\nOZSU, M. T.; VALDURIEZ, P. Princípios de sistemas da bancos de dados distribuídos. Rio de Janeiro :\nCampus, 2001.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32606-sistemas_distribuidos.pdf",
+    "documento": "Ficha de componente curricular FACOM32606 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

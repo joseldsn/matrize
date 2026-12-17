@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39040",
+  "versao": "bsi-mc",
+  "nome": "Tópicos Especiais em Redes de Computadores",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Abordagem de tópicos genéricos e/ou específicos sobre Redes de Computadores, conforme aprovação do\nColegiado de Curso.",
+  "objetivos": "O objetivo geral é fornecer ao aluno conhecimento aprofundado sobre tópico(s) avançado(s) em redes de\ncomputadores.",
+  "programa": "Abordagem de tópicos genéricos e/ou específicos sobre Redes de Computadores, conforme aprovação do\nColegiado de Curso.",
+  "bibliografiaBasica": "COMER, Douglas. Internetworking with TCP/IP. 6th. ed. Upper Saddle River: Pearson Education, 2014. v.\n1.\nKUROSE, James F. Redes de computadores e a internet: uma abordagem top-down. 5. ed. São Paulo:\nAddison-Wesley, 2010.\nTANENBAUM, Andrew S. Redes de computadores. 5. ed. São Paulo: Pearson Education, 2011.",
+  "bibliografiaComplementar": "COMER, Douglas. Redes de computadores e internet: abrange transmissão de dados, ligações inter-\nredes, web e aplicações. 4. ed. Porto Alegre: Bookman, 2007.\nFALL, Kevin R.; STEVENS, W. Richard. TCP/IP Illustrated. 2nd. ed. Upper Saddle River: Addison-Wesley,\n2012. v. 1.\nFOROUZAN, Behrouz A. Comunicação de dados e redes de computadores. 4. ed. São Paulo: McGraw-Hill,\n2008.\nE-book.\nDisponível\nem:\nhttps://www.sistemas.ufu.br/biblioteca-\ngateway/minhabiblioteca/9788563308474. Acesso em: 10 ago. 2022.\nPETERSON, Larry L.; DAVIE, Bruce S. Redes de computadores: uma abordagem sistema. 5. ed. Rio de\nJaneiro: Campus, 2013.\nSTEVENS, W. Richard. UNIX network programming. 3rd. ed. Boston: Addison-Wesley, 2004. v. 1.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39040-topicos-especiais-em-redes-de-computadores.pdf",
+    "documento": "Ficha de componente curricular FACOM39040 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

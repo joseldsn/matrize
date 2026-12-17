@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM31804",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Trabalho de Conclusão de Curso II",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 15,
+  "chPratica": 115,
+  "chTotal": 130,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "TCC I (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Elaboração de trabalho monográfico, sob a orientação de um professor, sobre temática relevante à área de\nSistemas de Informação, cuja aprovação se dará pelo aproveitamento na disciplina e por meio de defesa\npública.",
+  "objetivos": "Trabalho de conclusão de curso a ser desenvolvido nos últimos semestres acadêmicos do curso com objetivo\nde aplicar e consolidar os conhecimentos adquiridos, preparando o aluno para a realidade profissional que se\naproxima. O trabalho constará do projeto, desenvolvimento e implementação de um sistema computacional de\ncomplexidade significativa para uma dada aplicação ou poderá constar de uma análise crítica de uma realidade\nestudada, considerando os campos teóricos da computação ou de sua aplicação.",
+  "programa": "A ser definido de acordo com o projeto do aluno",
+  "bibliografiaBasica": "A ser definida de acordo com o projeto do aluno.",
+  "bibliografiaComplementar": "A ser definida de acordo com o projeto do aluno",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'análise critica' por 'análise crítica'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom31804-trabalho-de-conclusao-de-curso-2.pdf",
+    "documento": "Ficha de componente curricular FACOM31804, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

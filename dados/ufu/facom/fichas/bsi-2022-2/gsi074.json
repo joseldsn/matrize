@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI074",
+  "versao": "bsi-2022-2",
+  "nome": "Tópicos Especiais de Programação Orientada a Objetos",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Abordagem de tópicos atuais genéricos e/ou específicos sobre programação orientada a objetos, tais\ncomo programação orientada a aspectos, desenvolvimento baseado em componentes e linhas de\nproduto de software.",
+  "objetivos": "Ao final do curso o aluno terá conhecimento de um conjunto de técnicas avançadas e relacionadas à\nprogramação orientada a objetos.",
+  "programa": "Abordagem de tópicos genéricos e/ou específicos sobre programação orientada a objetos, conforme\naprovação do Colegiado de Curso.\nO programa sugerido inclui, mas não se limita a:\n1. Programação orientada a aspectos\n2. Desenvolvimento baseado em componentes\n3. Linhas de produtos de software\nOutros temas que podem ser abordados no programa:\n4. Desenvolvimento dirigido por modelos\n5. Programação gerativa\n6. Desenvolvimento baseado em agentes de software\n7. Desenvolvimento para dispositivos móveis",
+  "bibliografiaBasica": "BASS, L.; CLEMENTS, P.; KAZMAN, R. Software architecture in practice. 2. ed. Boston: Addison-Wesley,\nc2003.\nCLEMENTS, P.; NORTHROP, L. Software product lines: practices and patterns. Boston: Addison-Wesley,\nc2002.\nCOLYER, A. et al. Eclipse AspectJ: aspect-oriented programming with AspectJ and the Eclipse AspectJ\ndevelopment tools. Upper Saddle River: Addison-Wesley, c2005.",
+  "bibliografiaComplementar": "CZARNECKI, K.; EISENECKER, U. Generative programming: methods, tools, and applications. Boston:\nAddison Wesley, c2000.\nFILMAN, R.E. et al. (eds.). Aspect-oriented software development. [s.l.] Addison Wesley, 2004.\nJACOBSON, I.; NG, P.-W. Aspect-oriented software development with use cases. Upper Saddle River:\nAddison-Wesley, c2005.\nLADDAD, R. AspectJ in action: enterprise AOP with Spring applications. 2. ed. Greenwich: Manning,\nc2010.\nLANZA, M.; MARINESCU, R. Object-oriented metrics in practice: using software metrics to characterize,\nevaluate, and improve the design of object-oriented systems. Berlin; New York: Springer, c2006.\nMELLOR, S. J. et. al. MDA distilled: principles of model-driven architecture. Boston: Addison-Wesley,\nc2004.\nPOHL, K.; BÖCKLE, G.; LINDEN, F. van der. Software product line engineering: foundations, principles and\ntechniques. New York: Springer, 2005.\nSZYPERSKI, C.; GRUNTZ, D.; MURER, S. Component software: beyond object-oriented programming. 2.\ned. London; Boston: Addison-Wesley, 2002.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi074-topicos_especiais_de_programacao_orientada_a_objetos.pdf",
+    "documento": "Ficha de componente curricular GSI074 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

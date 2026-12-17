@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC033",
+  "versao": "bcc-2023-1",
+  "nome": "Programação Funcional",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "O paradigma funcional: Tipos de objeto, expressões funcionais, operadores e\nfunções, polimorfismo funcional, tuplas, listas, tipos algébricos de dados, classes de\ntipos, funções de alta ordem, formas de avaliação de programas, listas infinitas,\nentrada e saída, correção de programas e modularização.",
+  "objetivos": "Discutir sobre os conceitos envolvidos no paradigma de programação funcional, bem\ncomo implementar com fluência programas funcionais de porte médio em uma\nlinguagem funcional pura.",
+  "programa": "1. Revisão sobre Linguagens em Geral em Computação (Linguagens de programação\ne modelagem)\n2. Valores, Tipos, Expressões,\n3. Definição e avaliação de funções\n4. Funções e Recursão\n5. Recursividade de Cauda\n6. Módulos\n7. Tipos Estruturados de Dados\n8. Recursão, Listas e Tuplas\n9. Compreensão de Listas\n10. Funções de ordem superior\n11. Entrada e Saída\n12. Tipos de Dados Algébricos\n13. Generalização - map/filter/fold\n14. Sistemas de Tipos (Classes de Tipos)\n15. Mecanismos de Avaliação (avaliação lazy)\n16. Raciocínio Equacional sobre Programas",
+  "bibliografiaBasica": "1. SÁ, Claudio Cesar de. Haskell: uma abordagem prática. São Paulo: Novatec,\n2006.\n2. THOMPSON, Simon. Haskell: the craft of functional programming. 3rd ed. New\nYork: Addison-Wesley, 2011.\n3. BIRD, Richard. Introduction to functional programming using Haskell. 2nd\ned. London: Prentice Hall, 1988.",
+  "bibliografiaComplementar": "1. HUTTON, Graham. Programming in Haskell. Cambridge: Cambridge University\nPress, 2007.\n2. O'SULLIVAN, Bryan. Real world Haskell. Sebastopol: O'Reilly, c2009.\n3. DOETS, Kees. The Haskell road to logic: maths and programming. London:\nKing's College Publication, 2004.\n4. HUDAK, Paul. The Haskell school of expression: learning functional\nprogramming through multimedia. New York: Cambridge University Press, 2000.\n5. ADDIS, T. R. Drawing programs: the theory and practice of schematic functional\nprogramming. New York: Springer-Verlag, c2010.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 29 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5111201_ficha_de_componente_curricular_gbc033.pdf",
+    "documento": "Ficha de componente curricular GBC033, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

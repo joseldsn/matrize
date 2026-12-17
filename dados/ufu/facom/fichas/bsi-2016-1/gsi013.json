@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI013",
+  "versao": "bsi-2016-1",
+  "nome": "Arquitetura e Organização de Computadores",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Básica",
+  "preRequisitosTexto": "Sistemas Digitais",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Visão geral da arquitetura de Von Neumann. linguagem de montagem.\nEstruturas de conexão entre processador, memória e E/S.\nHierarquia de memória. Interação com o sistema operacional.\nDesempenho na computação: métricas e seu relacionamento, benchmarks.\nArquitetura do conjunto de instruções: registradores; tipos de dados; tipos de instruções; representação de instruções; modos de endereçamento; procedimentos e manipulação da pilha; risc x cisc.\nUnidade central de processamento.\nUnidade de controle e caminho de dados.\nArquiteturas paralelas: taxonomia de arquiteturas paralelas; redes de conexão; multiprocessadores simétricos – SMP; máquinas Numa; coerência de cache com múltiplos processadores; clusters; processadores vetoriais; processadores matriciais.",
+  "objetivos": "Compreender o hardware de um sistema computacional.\nCompreender o funcionamento dos vários módulos que compõem um sistema computacional.\nDesenvolver uma visão crítica sobre os requisitos de desempenho associados a um sistema computacional.\nDesenvolver a habilidade de programação em linguagem de baixo nível (assemby).",
+  "programa": "Visão geral dos computadores modernos: máquinas multinível; componentes do computador; modelo de Von Neumann; conceituação, funcionamento e descrição dos componentes; modelo de barramento de sistemas: barramentos de dados, controle e éndereços; evolução da arquitetura dos computadores.\nLinguagem de máquina, conjunto de instruções e modos de endereçamento: operações e operandos no hardware do computador; representação de instruções de máquina; operações lógicas e aritméticas; instruções para tomada de decisões; modos de endereçamento; introdução ao funcionamento dos compiladores; programação em linguagem de montagem (assembly); exemplos nas arquiteturas MIPS e IA-32\nAvaliando e compreendendo o desempenho:desempenho da UCP e seus fatores; avaliando o desempenho; benchmarks para avaliação de desempenho.\nCaminho de dados e controle:convenções lógicas de projeto; implementação de caminho de dados de ciclo único e multiciclo; tratamento de exceções; projeto da unidade de controle; microprogramação na unidade de controle.\nMelhorando o desempenho com pipeline: conceitos de pipelining; Hazards de dados e encaminhamento; Hazards de dados e stalls; pipelining avançado.\nHierarquia de memória:princípios básicos de cachê; medindo e melhorando o desempenho da cachê; memória virtual; exemplos de hierarquias de memória virtual.\nSubsistema de entrada e saída, barramentos e dispositivos de E/S: armazenamento e confiabilidade; barramentos e outras conexões entre processadores, memória e dispositivos de E/S; Técnicas de Entrada e Saída (E/S), comunicação serial e paralela; medidas de desempenho de E/S.\nComputadores paralelos: taxonomia de computadores paralelos; computação em memória compartilhada e distribuída; desempenho em sistemas paralelos.",
+  "bibliografiaBasica": "HENNESSY, John L., PATTERSON, David A. Organização e Projeto de Computadores – A Interface Hardware/Software. 3ª Edição, Ed. Campus, 2005.\nHENNESSY, John L., PATTERSON, David A. Arquitetura de Computadores – Uma Abordagem Quantitativa. 4ª Edição, Ed. Campus, 2008.\nTANENBAUM, Andrew. S. Organização Estruturada de Computadores. 5ª Edição, Prentice- Hall Brasil, 2007.",
+  "bibliografiaComplementar": "WEBER, Raul Fernando. Fundamentos de Arquitetura de Computadores. 3ª Edição, Sagra-Luzzatto, 2004.\nSTALLINGS, William. Arquitetura e Organização de Computadores. 5ª Edição, Prentice- Hall Brasil, 2002.\nMONTEIRO, Mário A. Introdução à Organização de Computadores, 4ª Edição, LTC, 2001.\nMurdocca M.J., Introdução à arquitetura de computadores, Rio de Janeiro: Campus, 2001.\nTOCCI, R. J., WIDMER, N. S., MOSS, G. L. Sistemas Digitais – Princípios e Aplicações. 10ª Ed. Pearson Prentice Hall, São Paulo, S.P., 2007, Brasil.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, p. 22); a ficha não tem esse campo. A ementa do Anexo 1 do PPC 2016-1 (p. 50) tem outra redação; adotada a da ficha.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi013-arquitetura-organizacao-computadores.pdf",
+    "documento": "Ficha de disciplina GSI013 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

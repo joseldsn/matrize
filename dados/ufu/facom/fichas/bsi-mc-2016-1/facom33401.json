@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM33401",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Programação para Internet II",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 0,
+  "chPratica": 60,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Programação para Internet I (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Introdução à Servidores Web. Linguagem de Programação PHP. Desenvolvimento de serviços e sistemas de\ninformação para a Internet de modo dinâmico com Tecnologia Java. Desenvolvimento Web Avançado.\nRealização e apresentação de um projeto para Web",
+  "objetivos": "Qualificar profissionais para o desenvolvimento de aplicações voltadas para a Internet/Intranet e que sejam\ndisponibilizadas através de um browser; Apresentar padrões de projeto para melhor estruturação dos\nsistemas na web; Apresentar as tecnologias mais empregadas no desenvolvimento de sistemas para web,\ninclusive com o uso de frameworks; Introduzir conceitos de segurança associados ao uso de sistemas na\nweb.",
+  "programa": "1. Introdução à Servidores Web\n1.1. O ambiente web: o protocolo HTTP\n1.2. Servidores Web — Container Web\n1.3. Visão geral das principais tecnologias para desenvolvimento de sistemas dinâmicos na Web: CGI,\n.NET, Java, PHP, dentre outras\n2. PHP\n2.1. Instalação e configuração\n2.2. Declarações, Identificadores e Tipos Básicos\n2.3. Expressões, Variáveis e operadores\n2.4. Regras de Escopo\n2.5. Estruturas condicionais e de repetição\n2.6. Funções e arrays\n2.7. Classes e Objetos\n2.8. Manipulando Dados através de Formulários\n2.9. Autenticação de Cookies\n2.10. Manipulação de Sessões\n2.11. Leitura e gravação de dados\n2.12. Utilizando comando de conexão e requisição de consultas em um banco de dados\n3. Desenvolvimento de serviços e sistemas de informação para a Internet de modo dinâmico com\nTecnologia Java\n3.1. Padrões de Projeto\n3.2. Servlets\n3.3. Java Server Pages\n3.4. Java Server Faces\n3.5. Conexão com banco de dados\n3.6. Arquitetura MVC\n3.7. Padrões de Projeto\n4. Desenvolvimento Web Avançado\n4.1. EJB\n4.2. AJAX\n4.3. Objetos Distribuídos\n4.4. Serviços Web\n5. Realização e apresentação de um projeto para Web",
+  "bibliografiaBasica": "DEITEL, P. J.; DEITEL, H. M. Ajax, Rich Internet applications e desenvolvimento Web para\nprogramadores. São Paulo: Prentice Hall, 2008.\nLUCKOW, D. H.; MELO, A. A. Programação Java para a Web. São Paulo: Novatec, 2010.\nGONÇALVES, E. Desenvolvendo aplicações web com JSP, Servlets, JavaServer Faces,\nHibernate, EJB 3 Persistence e AJAX. Rio de Janeiro: Ciência Moderna, 2007.",
+  "bibliografiaComplementar": "DAVIS, M. E.; PHILIPS, J. A. Aprendendo PHP e MySQL. Rio de Janeiro: Alta Books, 2008.\nRIORDAN, R. M. Use a cabeça!: Ajax profissional. Rio de Janeiro: Alta Books, 2009.\nMCLAUGHLIN, B. Use a cabeça: iniciação rápida Ajax. 2. ed. Rio de Janeiro: Alta Books, 2006.\nMILANI, A. Construindo aplicações web com PHP e MySQL. São Paulo: Novatec, 2010.\nOLIVEIRA, C. A. J. Faça um site PHP 5.2 com MySQL 5.0: comércio eletrônico — orientado por\nprojeto. São Paulo: Érica, 2010.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'protocolo FITTP' por 'protocolo HTTP'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33401-programacao-para-internet-2.pdf",
+    "documento": "Ficha de componente curricular FACOM33401, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI019",
+  "versao": "bsi-2016-1",
+  "nome": "Programação para Internet",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 0,
+  "chPratica": 60,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Aspectos históricos da Internet. Sistemas Multimídia. Análise de tendências. O desenvolvimento de projetos em WEB. Linguagens e ambientes de Concepção de projeto de sistemas multimídia interativos na WEB. Projeto gráfico avançado para WEB. Inovações de projeto e utilização de ferramentas. Famílias de linguagens para produção em WEB. Animação gráfica para WEB. Principais conceitos de programação dinâmica para a Web. Desenvolvimento de aplicação dinâmica. Aplicações multi-camadas. Aplicações WEB server side e client side. JSP. Objetos distribuídos via WEB. Conectividade com o banco de dados.",
+  "objetivos": "Fornecer uma visão geral do funcionamento de sistemas na Web e os protocolos envolvidos; Introduzir o paradigma da programação para a Internet, que possui uma lógica de construção de programas substancialmente diferente das demais; Conceituar as arquiteturas de 2, 3 e n camadas, apresentando as diferenças e, principalmente, as vantagens que elas oferecem; Qualificar profissionais para o desenvolvimento de aplicações voltadas para a Internet/Intranet e que sejam disponibilizadas através de um browser; Apresentar padrões de projeto para melhor estruturação dos sistemas na web; Apresentar as tecnologias mais empregadas no desenvolvimento de sistemas para web, inclusive com o uso de frameworks; Introduzir conceitos de segurança associados ao uso de sistemas na web.",
+  "programa": "1. Introdução aos sistemas Web\n1.1. Internet: um resumo histórico\n1.2. O ambiente web: o protocolo HTTP\n1.3. Sistemas Estáticos x Dinâmicos\n1.4. Arquitetura de sistemas na Web\n1.5. Servidores Web – Container Web\n1.6. Visão geral das principais tecnologias para desenvolvimento de sistemas dinâmicos na Web: CGI,ASP, Servlets, JSP, PHP, outras\n2. Desenvolvimento de Aplicativos Estáticos\n2.1. Desenvolvimento de interfaces gráficas para a Internet com HTML, Javascript, e Applets\n2.2. Aplicações com uso de multimídia (som, imagem, vídeo, animações)\n3. Desenvolvimento de serviços e sistemas de informação para a Internet de modo dinâmico com Tecnologia Java\n3.1. Servlets\n3.2. Java Server Pages\n3.3. Conexão com banco de dados\n3.4. Arquitetura MVC\n3.5. Uso de filtros\n3.6. Padrões de Projeto\n4. Desenvolvimento Avançado\n4.1. EJB\n4.2. AJAX\n4.3. Objetos Distribuídos\n5. A modelagem de sistemas para Web\n5.1. Extensões da UML para sistemas Web\n6. Realização e apresentação de um projeto para Web",
+  "bibliografiaBasica": "DEITEL, H. M.; DEITEL P. Ajax, Rich Internet applications e desenvolvimento Web para programadores. São Paulo : Prentice Hall, 2008.\nGONÇALVES, E. Desenvolvendo aplicações Web com JSP, Servlets, JavaServer Faces, Hibernate, EJB 3 Persistence e AJAX. Rio de Janeiro : Ciência Moderna, 2007.\nHORSTMANN, C.; CONELL, G. Core Java 2: Advanced Features. 7. ed. Prentice Hall, 2006. v. 2.",
+  "bibliografiaComplementar": "ALUR, DEEPAK;CRUPI, JOHN;MALKS, DAN. Core J2EE Patterns. Campus-Elsevier. 2004.\nARNOLD, K.; GOSLING, J. The java programming language. 4. ed. Addison-Wesley, 2006.\nBAUER , CHRISTIAN; KING, GAVIN. Hibernate em Ação. Ciência Moderna, 2005. ISBN: 8573934042.\nBAUER , CHRISTIAN; KING, GAVIN. Java Persistance com Hibernate. Ciência Moderna, 2007. ISBN: 9788573936148.\nDEITEL, H. M.; DEITEL P. J. Java: como programar. 6. ed. Pearson, 2005.\nFALKNER, J.; JONES, K. W. Servlets and JavaServer Pages: The J2EE Technology Web Tier. Pearson Education, 2004.\nGALBRAITH, B.; HAAN, P.; LAVANDOWSKA, L.; PANDURANGA, S. N; PERRUMAL, K; SGARBI, E.K. Beginning Jsp 2.0: Build Web Applications Using Jsp, Java, and Struts. Wrox Press, 2003\nHUSTED, T.; DUMOULIN, C.; FRANCISCUS, G. Struts em Ação. Ciência Moderna, 2004.\nMETSKER , S. J. Padrões de Projeto em Java. Bookman.2004. ISBN: 8536304111\nWELLING, Luke & THOMSON, Laura. PHP e MySQL: desenvolvimento web. Rio de Janeiro: Campus, 2005.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, p. 23); a ficha não tem esse campo.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi019-programacao-para-internet.pdf",
+    "documento": "Ficha de disciplina GSI019 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

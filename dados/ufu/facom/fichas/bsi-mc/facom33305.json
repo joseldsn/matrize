@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM33305",
+  "versao": "bsi-mc",
+  "nome": "Estrutura de Dados I",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Algoritmos e Programação II (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Tipo abstrato de dados. Estruturas de dados elementares: listas, filas, pilhas, árvores.",
+  "objetivos": "Geral: O objetivo geral é ensinar ao aluno as características das várias estruturas de dados, tornando-os capazes escolher e implementar as estruturas mais\nadequadas no desenvolvimento de sistemas computacionais.\nEspecíficos:\nDistinguir as características específicas de cada estrutura de dados conforme alocação de memória e acesso;\nDesenvolver algoritmos empregando as estruturas dinâmicas na resolução dos problemas;\nEntender os conceitos e detalhes de implementação de estruturas de dados lineares e também de árvores;\nImplementar as estruturas dados em uma linguagem de programação.",
+  "programa": "1. Introdução\n1. Tipo Abstrato de Dados (TAD): conceitos e implementação\n2. Estruturas de dados lineares e não lineares\n2. Listas\n1. Conceitos\n2. Operações primitivas\n3. Tipos de acesso: sequencial e encadeado\n4. Alocação de memória: estática e dinâmica\n5. Listas simplesmente encadeadas\n6. Listas duplamente encadeadas\n7. Listas circulares\n3. Filas\n1. Conceitos\n2. Operações primitivas\n3. Representação estática e dinâmica de filas\n4. Formas de implementação\n4. Pilhas\n1. Conceitos\n2. Operações primitivas\n3. Representação estática e dinâmica de pilhas\n4. Formas de implementação\n5. Árvores\n1. Conceitos\n2. Operações primitivas\n3. Algoritmos de manipulação e percursos (Pós-Ordem, Pré-Ordem e Em-Ordem)\n4. Árvore Binária de Busca\n1. Inserção e Retirada em Árvore Binária de Busca\n2. Balanceamento de Árvore Binárias de Busca (A.V.L.)\n5. Outros tipos de árvores\n6. Fila de prioridades: heap",
+  "bibliografiaBasica": "ASCENCIO, Ana F. G.; ARAÚJO, Graziela S. de. Estruturas de dados: algoritmos, análise da complexidade e implementações em Java e C/C++. São Paulo: Pearson,\n2011.\nCELES, Waldemar; CERQUEIRA, Renato; RANGEL, José L. Introdução a estruturas de dados: com técnicas de programação em C. 2. ed. Rio de Janeiro: Elsevier,\n2016.\nSEDGEWICK, Robert. Algorithms in C. 3. ed. Boston: Addison-Wesley, 2007.",
+  "bibliografiaComplementar": "AHO, Alfred V.; HOPCROFT, John E.; ULLMAN, Jeffrey D. Data structures and algorithms. Menlo Park: Addison-Wesley, 1983.\nDROZDEK, Adam. Estrutura de dados e algoritmos em C++. São Paulo: Cengage Learning, 2002.\nMANBER, Udi. Introduction to algorithms: a creative approach. Reading: Addison-Wesley, 1989.\nSZWARCFITER, Jayme L.; MARKENZON, Lilian. Estruturas de dados e seus algoritmos. 3. ed. Rio de Janeiro: LTC, 2010. E-book. Disponível em:\nhttps://www.sistemas.ufu.br/biblioteca-gateway/minhabiblioteca/978-85-216-2995-5. Acesso em: 19 jul. 2022.\nTENENBAUM, Aaron M.; LANGSAM, Yedidyah.; AUGENSTEIN, Moshe J. Estruturas de dados usando C. São Paulo: Makron Books, 1995.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33305-estrutura-de-dados-i.pdf",
+    "documento": "Ficha de componente curricular FACOM33305 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

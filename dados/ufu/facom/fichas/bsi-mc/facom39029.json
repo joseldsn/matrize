@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39029",
+  "versao": "bsi-mc",
+  "nome": "Desenvolvimento de Projetos de Software",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 0,
+  "chPratica": 60,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Refinamento/Aprimoramento do protótipo construído na disciplina Projeto e Desenvolvimento de\nSistemas de Informação I; Testes; Distribuição; Documentação.",
+  "objetivos": "Geral: O objetivo geral é proporcionar que o aluno possa dar continuidade ao trabalho desenvolvido na\ndisciplina Projeto Integrado de Software, transformando o protótipo em um produto final testado e\npassível de ser implantado.\nEspecíficos:\nDesenvolver uma visão não fragmentada do processo de desenvolvimento de software;\nProporcionar a oportunidade de desenvolver habilidades de otimização e refinamento da interface\nde software;\nDesenvolver habilidades para construir soluções eficientes e eficazes de problemas identificados na\ncomunidade interna e externa à UFU;\nExercitar e aperfeiçoar práticas e técnicas para teste de software, tornando-as parte integrante do\nprocesso de desenvolvimento;\nPropiciar um espaço/momento onde o aluno tenha a oportunidade de aplicar as teorias estudadas\ndurante o curso;\nDesenvolver habilidade de trabalhar em equipe.",
+  "programa": "Refinamento/Aprimoramento do protótipo construído na disciplina Projeto Integrado de Software\n1. Utilização de uma metodologia ágil para a finalização do protótipo;\n2. Controle de versão.\nDocumentação\n1. Atualização da documentação feita na disciplina de Projeto Integrado de Software com a\ndocumentação produzida nas etapas realizadas na disciplina de Desenvolvimento Integrado de\nSoftware;\n2. Formatação final e distribuição da documentação.\nDistribuição\n1. Criação de instaladores/pacotes;\n2. Instalação do software no cliente.\nTestes\n1. Criação do plano de testes;\n2. Execução do plano de teste.",
+  "bibliografiaBasica": "EVERETT, Gerald D. Software testing: testing across the entire software development life cycle. Hoboken;\nPiscataway: John Wiley & Sons: IEEE Press, 2007. E-Book. Disponível em:\nhttp://ieeexplore.ieee.org/xpl/bkabstractplus.jsp?bkn=5201507. Acesso em: 25 jan. 2023.\nHUNT, Andrew. O programador pragmático: de aprendiz a mestre. Porto Alegre: Bookman, 2010.\nMARTIN, Robert C. Princípios, padrões e práticas ágeis em c#. Porto Alegre: Bookman, 2011.",
+  "bibliografiaComplementar": "DUVALL, Paul M. Continuous integration: improving software quality and reducing risk. Upper Saddle\nRiver: Addison-Wesley, 2007.\nEVANS, Eric. Domain-driven design: atacando as complexidades no coração do software. 2. ed. Rio de\nJaneiro: Alta Books, 2010.\nFOWLER, Martin. Refactoring: improving the design of existing code. Reading: Addison-Wesley, 1999.\nGABARRO, S. A. Web Application design and implementation: Apache 2, PHP5, MySQL, JavaScript, and\nLinux/UNIX. Piscataway: IEEE Press, 2007. E-book. Disponível em:\nhttp://ieeexplore.ieee.org/servlet/opac?bknumber=5989430. Acesso em: 14 jul. 2022.\nMARTIN, C. Robert et al. Código limpo: habilidades práticas do Agile software. Rio de Janeiro: Alta Books,\n2009.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. AVISO DE EXTRAÇÃO: Nome no PDF (\"Desenvolvimento de Projetos de So ware\") difere da página de fichas (\"Desenvolvimento de Projetos de Software\"). Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39029-desenvolvimento-de-projetos-de-software.pdf",
+    "documento": "Ficha de componente curricular FACOM39029 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

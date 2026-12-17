@@ -1,0 +1,652 @@
+{
+  "curso": "bsi-udi",
+  "anoInicio": 2016,
+  "nomeMatriz": "BSI 2016-1",
+  "qtdePeriodos": 8,
+  "cargaHoraria": {
+    "total": 3150,
+    "optativas": 120,
+    "complementares": 100
+  },
+  "limitesSemestre": {
+    "chMaxima": 612
+  },
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "ESTRUTURA: Fluxo Curricular do PPC BSI 2016-1 (pp. 25 a 27: período, CH e pré-requisito, em texto) e quadro de optativas sugeridas (Núcleos de Formação, pp. 23 e 24). O PPC não traz códigos: os códigos são os da página oficial de fichas do Currículo 2016-1, que tem a mesma composição e os mesmos períodos, e conferem com os 86 componentes do quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026, que grafa GSI078 como \"GSI0078\"). Este PPC é a revisão de 2015 do PPC 2008: a Res. CONGRAD 16/2015 (Art. 11) passou o TCC de 90 para 240 h (TCC I e II com 15 h teóricas e 105 h práticas) e o curso de 3.000 para 3.150 h; o arquivo ligado como 2009-1 na página do PPC é o mesmo texto com TCC de 45 h cada. A página do PPC diz que o Currículo 2016-1 vale para quem ingressou até o 1º semestre letivo de 2022. TCC: a página de fichas liga GSI039 e GSI040 (fichas de 14/09/2015 com esses códigos impressos), mas o fluxograma oficial do currículo antigo, o quadro de equivalências do currículo 2016-1, o PPC 2022 (Quadro 12, p. 40) e o quadro de horários 2026-2 do currículo antigo usam FACOM31701 (7º período) e FACOM31802 (8º); adotados os códigos FACOM, com o conteúdo das fichas GSI039 e GSI040. PRÉ-REQUISITOS: as 14 arestas são as do Fluxo Curricular e coincidem com as ligações entre caixas do fluxograma do currículo antigo e com o campo de pré-requisito das 13 fichas que o preenchem (as fichas de TCC não têm o campo). O Anexo 1 (Ementário, p. 68) não dá pré-requisito para Sistemas Distribuídos; o Fluxo Curricular (p. 26) dá Redes de Computadores e a ficha GSI028, \"Rede de Computadores\"; mantida a aresta. CH: a ficha GSI015 (Programação Orientada a Objetos 1) traz 60/0/60, como o fluxograma do próprio PPC (p. 29), e o Fluxo Curricular (p. 25), 30/30/60; adotada a ficha, que confere também com o fluxograma do currículo antigo, o quadro de equivalências e o PPC 2022. As fichas das optativas indicam 7º ou 8º período; pela convenção do dataset, optativa fica sem período. ESTÁGIO: o Estágio Curricular (GSI085, 440 h) entra como obrigatória do 8º período, com 0 h teóricas e 440 h práticas, como no fluxograma do SIE (abaixo). O PPC não dá período: diz que o estágio pode ser iniciado a partir do 3º período (p. 33), e os fluxogramas do PPC (p. 29) e do currículo antigo o põem a partir do 5º; a página de fichas o lista sem ficha. FORA DA GRADE: Atividades Complementares (100 h) e Optativa 1 e Optativa 2 (espaços do 7º e do 8º período) não são componentes. SIE, VERSÃO 2016-1C: em 2026-10-20 a grade foi conferida contra o fluxograma do currículo e o histórico escolar emitidos pelo portal do estudante da UFU (relatórios do SIE da versão 2016-1C; documentos de um aluno, fora do repositório). As 40 disciplinas obrigatórias conferem em código, período e CH, e nos nomes só o TCC difere (abaixo). Nas caixas do fluxograma, disciplina já cursada mostra a CH do registro do aluno (420 h ou 120 h); vale a CH do total de cada período e do histórico, igual à das fichas. A CH por núcleo confere com a carga exigida no histórico: Formação Básica 1.470 h, Tecnológica 600 h, Humanística e Complementar 120 h, Gerencial 300 h e Estágio Curricular 440 h (obrigatórias 2.930 h, optativas 120 h, atividades complementares 100 h, total 3.150 h). Mudou pela lista de optativas do SIE: Libras 1 e 2 com os códigos LIBRAS01 e LIBRAS02 (a página de fichas usa GSI086 e GSI087, que o SIE não tem) e cinco optativas que nenhuma fonte pública lista: GBC100 (Computação Móvel), GBC101 (Criptografia), GEE055 (Inteligência Artificial), GLE115 (Leitura Instrumental em Língua Inglesa à Distância I) e GSI082A (Tópicos Especiais em Computação 3: Agrupamento de Dados). Ficaram fora os registros da lista que não são disciplinas: aproveitamento de atividades complementares (ATCOM030, ATCOM060, ATCOM090, ATCOM120 e ATCO0204), trancamento (TRT001), mobilidade (MOB001 e MOB010) e complementação de estudos (GSI300 e FACOM8000). O fluxograma não mostra pré-requisitos. O SIE grafa \"Trabalho de Conclusão de Curso I\" e \"II\", \"Portais Coorporativos\" (GSI043) e \"Tópicos Especiais de Bancos de Dados\" (GSI070); vale o nome da ficha. VERSÕES 2016-1A, 2016-1B E 2016-1D: nenhuma fonte encontrada (páginas do BSI Santa Mônica, PPCs 2009-1, 2016-1 e 2022, Res. CONGRAD 16/2015); a grade segue a 2016-1C. CARGA EXIGIDA (cargaHoraria): 3.150 h (Estrutura Curricular, p. 22 do PDF), mínimo de 120 h em optativas (p. 24) e 100 h de atividades complementares (pp. 22 e 83). REQUISITOS E LIMITE POR SEMESTRE (limitesSemestre): relatório 11.02.01.99.13 do SIE (Currículo dos Cursos), versão 2016-1C, gerado em 23/10/2026 (sha256 cd31e9369f4bdb1526c5ecd1a4f6bdafbf654973e8add1a8f67c0877bf2ce9b3): máximo de 612 h por semestre (p. 1 do PDF); nesta versão, nenhuma disciplina exige horas ou períodos vencidos. O cabeçalho desse relatório dá 3.000 h de carga horária total, mas as naturezas de primeiro nível da estrutura curricular do próprio relatório somam 3.150 h (obrigatórias 2.930 h, optativas 120 h e atividades complementares 100 h), o total do PPC: a cargaHoraria segue com 3.150 h.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/final_projeto_pedagogico_si-2012_para_2015.pdf",
+    "documento": "PPC BSI Currículo 2016-1 (arquivo ligado como 2016-1 na página do PPC): Fluxo Curricular, pp. 25 a 27, e Núcleos de Formação, pp. 22 a 24; códigos da página oficial de fichas do Currículo 2016-1 e, para o TCC, do fluxograma oficial do currículo antigo; conferida contra o fluxograma e o histórico do SIE da versão 2016-1C (portal do estudante da UFU, 20/10/2026), de onde vêm o período do estágio, os códigos de Libras e cinco optativas",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  },
+  "itens": [
+    {
+      "codigoFicha": "GSI001@bsi-2016-1",
+      "periodo": 1,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI002@bsi-2016-1",
+      "periodo": 1,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI003@bsi-2016-1",
+      "periodo": 1,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI004@bsi-2016-1",
+      "periodo": 1,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI005@bsi-2016-1",
+      "periodo": 1,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI006@bsi-2016-1",
+      "periodo": 2,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "GSI002",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "GSI007@bsi-2016-1",
+      "periodo": 2,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI008@bsi-2016-1",
+      "periodo": 2,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI009@bsi-2016-1",
+      "periodo": 2,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI010@bsi-2016-1",
+      "periodo": 2,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "GSI005",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "GSI011@bsi-2016-1",
+      "periodo": 3,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "GSI006",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "GSI012@bsi-2016-1",
+      "periodo": 3,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "GSI007",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "GSI013@bsi-2016-1",
+      "periodo": 3,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "GSI008",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "GSI014@bsi-2016-1",
+      "periodo": 3,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI015@bsi-2016-1",
+      "periodo": 3,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI016@bsi-2016-1",
+      "periodo": 4,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI017@bsi-2016-1",
+      "periodo": 4,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI018@bsi-2016-1",
+      "periodo": 4,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "GSI013",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "GSI019@bsi-2016-1",
+      "periodo": 4,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI020@bsi-2016-1",
+      "periodo": 4,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "GSI015",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "GSI021@bsi-2016-1",
+      "periodo": 5,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "GSI016",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "GSI022@bsi-2016-1",
+      "periodo": 5,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI023@bsi-2016-1",
+      "periodo": 5,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "GSI018",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "GSI024@bsi-2016-1",
+      "periodo": 5,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI025@bsi-2016-1",
+      "periodo": 5,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI026@bsi-2016-1",
+      "periodo": 6,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI027@bsi-2016-1",
+      "periodo": 6,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI028@bsi-2016-1",
+      "periodo": 6,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "GSI023",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "GSI029@bsi-2016-1",
+      "periodo": 6,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI030@bsi-2016-1",
+      "periodo": 6,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "GSI025",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "GSI031@bsi-2016-1",
+      "periodo": 7,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI032@bsi-2016-1",
+      "periodo": 7,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI033@bsi-2016-1",
+      "periodo": 7,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI034@bsi-2016-1",
+      "periodo": 7,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "GSI030",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "FACOM31701@bsi-2016-1",
+      "periodo": 7,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI035@bsi-2016-1",
+      "periodo": 8,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI036@bsi-2016-1",
+      "periodo": 8,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI037@bsi-2016-1",
+      "periodo": 8,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI038@bsi-2016-1",
+      "periodo": 8,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "GSI034",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "FACOM31802@bsi-2016-1",
+      "periodo": 8,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": [
+        {
+          "codigo": "FACOM31701",
+          "tipo": "OBRIGATORIO"
+        }
+      ]
+    },
+    {
+      "codigoFicha": "GSI085@bsi-2016-1",
+      "periodo": 8,
+      "tipo": "OBRIGATORIA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI041@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI042@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI043@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI044@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI045@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI046@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI047@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI048@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI049@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI050@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI051@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI052@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI053@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI054@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI055@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI056@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI057@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI058@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI059@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI060@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI061@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI062@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI063@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI064@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI065@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI066@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI067@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI068@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI069@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI070@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI071@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI072@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI073@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI074@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI075@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI076@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI077@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI078@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI079@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI080@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI081@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI082@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI082A@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI083@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GSI084@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC100@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GBC101@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GEE055@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "GLE115@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": []
+    },
+    {
+      "codigoFicha": "LIBRAS01@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": [],
+      "codigosAnteriores": [
+        "GSI086"
+      ]
+    },
+    {
+      "codigoFicha": "LIBRAS02@bsi-2016-1",
+      "periodo": null,
+      "tipo": "OPTATIVA",
+      "preRequisitos": [],
+      "codigosAnteriores": [
+        "GSI087"
+      ]
+    }
+  ]
+}

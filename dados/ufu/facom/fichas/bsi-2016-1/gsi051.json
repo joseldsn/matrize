@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI051",
+  "versao": "bsi-2016-1",
+  "nome": "Inteligência Artificial Aplicada aos Negócios",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Informação e decisão. Data Warehouse. Modelo Dimensional. Ferramentas OLAP. Processo de Descoberta de Conhecimento em Bancos de Dados.",
+  "objetivos": "O objetivo desta disciplina é proporcionar o desenvolvimento de competências, para que o egresso desta disciplina, possa planejar, projetar e implementar estratégias para recuperação de dados adequados ao contexto organizacional para tomada de decisões e gerenciamento de performance corporativa.",
+  "programa": "1. Informação e Decisão.\n1.1 Decisões na Organização.\n1.2 Sistemas de Informação (SI).\n1.3 Dados, Informação e Conhecimento.\n1.4 Administração de Dados e Informações\n2. Data Warehouse (DW)\n2.1 Ciclo de vida de um projeto de DW.\n2.2 DW: a memória da organização.\n2.3 Arquiteturas de implementação.\n3. Modelo Dimensional\n3.1 Modelo dimensional: conceitos e características.\n3.2 Fatos, dimensões e medidas.\n3.3 Modelo Estrela.\n3.4 Construção de um modelo dimensional.\n4. Ferramentas OLAP\n4.1 Definição e objetivos.\n4.2 Operadores.\n5. Processo de Descoberta de Conhecimento em Bancos de dados\n5.1 Definição e objetivos.\n5.2 Fases do processo.\n5.3 Mineração de dados.",
+  "bibliografiaBasica": "SERRA, Laercio. A essência do Bussiness Intelligence. São Paulo: Berkeley, 2005.\nLAUDON, Kenneth C.; LAUDON, Jane P. – Gerenciamento de Ciência da Computação; Rio de Janeiro: LTC, 2004.\nSILVEIRA, Cláudio. Inteligência nos negócios. Rio de Janeiro: Qualitymark, 2006.\nTURBAN, Efraim; MCLEAN, Ephraim; WETHERBE, James. Tecnologia da informação para gestão: transformando os negócios na economia digital. 3. ed. Porto Alegre: Bookman, 2004\nDAVENPORT, Thomas H. ECOLOGIA DA INFORMAÇÃO – porque só a tecnologia não basta para o sucesso na era da informação. São Paulo, Futura, 2002.\nO´BRIEN, James A. Ciência da Computação e as decisões gerenciais na era da Internet. São Paulo: Saraiva, 2006.\nSORDI, José Osvaldo de. Tecnologia da Informação Aplicada aos Negócios. São Paulo: Atlas, 2003.\nTURBAN, Efraim; KING, David. Comércio eletrônico: estratégia e gestão. São Paulo: Prentice Hall, 2004.",
+  "bibliografiaComplementar": null,
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, quadro de optativas sugeridas da Formação Tecnológica, pp. 23 e 24); a ficha não tem esse campo. A ficha traz uma lista única de bibliografia, sem divisão em básica e complementar; registrada em bibliografiaBasica. A ementa do Anexo 1 do PPC 2016-1 (p. 57) tem outra redação; adotada a da ficha.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi051-inteligencia-artificial-aplicada-aos-negocios.pdf",
+    "documento": "Ficha de disciplina GSI051 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

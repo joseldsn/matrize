@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM31303",
+  "versao": "bcc-2023-1",
+  "nome": "Algoritmos e Estruturas de Dados II",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Algoritmos e Estruturas de Dados I (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Ordenação; Grafos; Árvores; Busca; Árvore de Busca Binária (ABB), Balanceamento\nde ABB, Hashing.",
+  "objetivos": "Desenvolver soluções computacionais eficientes para problemas que necessitam de\nalgoritmos e/ou estruturas de dados avançadas; aplicar apropriadamente solução\npara problemas de busca; aplicar apropriadamente solução para problemas de\nordenação; utilizar árvores e grafos.",
+  "programa": "1. Ordenação\nIntrodução\nO que é ordenação\nEstabilidade na ordenação\nPorque há diferentes algoritmos de ordenação\nNatureza dos dados\nAlgoritmos Básicos\nInserção, Seleção, Bolha, Shellsort\nCusto dos algoritmos\nContexto no qual os algoritmos são mais apropriados\n2. Grafos\nO que é um grafo\nDefinição formal\nAplicações\nTipo Abstrato de Dados\nOperações básicas: criação/destruição de um grafo, inserção/remoção de\nvértices e arestas, apresentação de vértices e arestas, apresentação do\nnúmero de vértices, cópia de um grafo\nRepresentações\nMatriz de Adjacência\nO que é uma Matriz de Adjacência\nAlgoritmos para as operações básicas\nLista de Adjacência\nO que é uma Lista de Adjacência\nAlgoritmos para as operações básicas\nComparação: Matriz X Lista\nEspaço\nTempo: algoritmos para as operações básicas\nCaminhamentos em grafos: largura e profundidade\n3. Árvores\nO que é uma árvore\nTipos de árvore\nFloresta\nÁrvore com raiz\nÁrvore ordenada\nÁrvore m-ária\nÁrvore binária\nAtributos: Nível, Altura, Comprimento de Caminho\nAlgoritmos: cálculo da altura e comprimento de caminho\n4. Pesquisa (Busca)\nDicionário\nO que é um dicionário\nTADs para um Dicionário\nOperações básicas: criação e destruição de um dicionário,\ninserção/remoção de um item, apresentação dos itens em ordem de\nchave, apresentação do k-ésimo item, busca de um item\nBusca em um Dicionário Indexado\nAlgoritmos para as operações básicas\nCusto dos algoritmos\nBusca em um Dicionário Linear\nDados Ordenados e Não Ordenados pelo valor da chave\nDisposição dos dados: contígua e encadeada\nAlgoritmos para as operações básicas\nCusto dos algoritmos\nPesquisa Binária: algoritmos recursivo e iterativo; interpolação\nCusto do algoritmo de Pequisa Binária\nBusca em um Dicionário Baseado em Árvore Binária de Busca (ABB)\nO que é uma ABB\nAlgoritmos para as operações básicas\nBalanceamento de ABB\nExplícito\nAutomático\nAleatório\nAmortizado (Splay)\nOtimizado (AVL, Red Black)\nAlgoritmos para as operações básicas\nCusto dos algoritmos\nHash\nO que é Hash\nFunções de Hashing\nChaves: número real, número inteiro, string\nTratamento de Colisão\nLista de Colisões\nSondagem Linear\nDuplo Hash",
+  "bibliografiaBasica": "1. CELES, W. Introdução a estruturas de dados: com técnicas de programação\nem C. Rio de Janeiro: Campus; 2004.\n2. TENENBAUM, A.M.; LANGSAM, Y.; AUGENSTEIN, M. J. Estrutura de dados\nusando C. São Paulo: Makron Books, 1995.\n3. GUIMARÃES, Angelo de Moura; LAGES, Newton Alberto de Castilho. Algoritmos e\nestruturas de dados. Rio de Janeiro: Livros Técnicos e Científicos, 1985.",
+  "bibliografiaComplementar": "1. FORBELLONE A. L. Lógica de programação: a construção de algoritmos e\nestruturas de dados. 2. ed. São Paulo: Makron Books; 2000.\n2. SEDGEWICK, R.; WAYNE, K. Algorithms. 4th ed. Upper Saddle River: Addison-\nWesley 2011.\n3. CORMEN, Thomas H. et al. Algoritmos: teoria e prática. 3. ed. Rio de Janeiro:\nElsevier, 2012.\n4. AHO, A. V; ULLMAN, J. D.; HOPCROFT, J. E. Data structures and algorithms.\nMenlo Park: Addison-Wesley, 1983.\n5. MORAES, C. R. Estruturas de dados e algoritmos: uma abordagem didática. 2.\ned. São Paulo: Futura; 2003.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 29 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5111580_ficha_de_componente_curricular_facom31303.pdf",
+    "documento": "Ficha de componente curricular FACOM31303, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

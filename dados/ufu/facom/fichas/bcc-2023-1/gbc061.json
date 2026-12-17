@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC061",
+  "versao": "bcc-2023-1",
+  "nome": "Gestão Empresarial",
+  "unidadeOfertante": "FAGEN",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Evoluções Administrativas no ambiente organizacional. A Administração e o\nPlanejamento. A Administração e a Organização. O Controle no Ambiente\nAdministrativo e a Tecnologia da Informação.",
+  "objetivos": "Discursar sobre: a evolução da administração; o ambiente das organizações.\nRealizar o planejamento de uma instituição, bem como o controle de ambientes de\nnegócios e administrativos.",
+  "programa": "1. Introdução à administração – teorias, conceitos e princípios\n- A Evolução das teorias da administração\n- Aspectos atuais da Administração\n- As áreas da administração\n2. As funções da Administração\n- Planejamento e estratégia – elementos básicos, análise do ambiente, processo de\nadministração estratégica, tipos de estratégias\n- Organização – elementos da função organização, tipos de estruturas\norganizacionais, grau de centralização e formalização\n- Direção – comportamento individual e de grupo, motivação, liderança: perspectivas\nteóricas e contemporâneas\n- Controle e tecnologia da informação – evolução da tecnologia da informação,\ninformação para tomada de decisão e controle, fortalecimento da coordenação\ninterna e dos relacionamentos externos, impacto da tecnologia da informação sobre\no projeto da organização.",
+  "bibliografiaBasica": "1. CARAVANTES, G. R.; PANNO, C. C.; KLOECKNER, M. C. Administração: teorias e\nprocesso. São Paulo: Pearson Prentice Hall, 2005.\n2. DAFT, R.L. Organizações: teoria e projetos. São Paulo: Cengage Learning, 2008.\n3. SOBRAL, F.; PECI, A. Administração: teoria e prática no contexto brasileiro. São\nPaulo: Pearson Prentice Hall, 2008.",
+  "bibliografiaComplementar": "1. BATEMAN, T. S.; SNELL, S. A. Administração: novo cenário competitivo. 2 ed. São\nPaulo: Atlas, 2006.\n2. CERTO, Samuel C. Administração moderna. 9. ed. São Paulo: Prentice Hall,\n2005.\n3. LACOMBE, F. Administração: princípios e tendências. São Paulo: Saraiva, 2003.\n4. LUSSIER, R. N.; REIS, A. C.; FERREIRA, A. A. Fundamentos de administração.\nSão Paulo: Cengage Learning, 2010.\n5. MAXIMIANO, A. C. A. Introdução à administração. 6. ed. rev . e ampl. São\nPaulo: Atlas, 2004.\n6. ROBBINS, S. P. Administração: mudanças e perspectivas. São Paulo: Saraiva,\n2000.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 29 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5129138_ficha_de_componente_curricular_gbc061.pdf",
+    "documento": "Ficha de componente curricular GBC061, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

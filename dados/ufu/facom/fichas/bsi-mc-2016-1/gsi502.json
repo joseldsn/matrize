@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI502",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Introdução à Programação de Computadores",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Noções de Lógica. Introdução a Algoritmos. Conceitos Básicos. Resolução de problemas utilizando\nalgoritmos e raciocínio lógico. Tipos de Dados. Variáveis e Constantes. Expressões e Operadores. Estruturas\nde Controle: Estruturas Básicas, Estruturas Condicionais e Estruturas de Repetição. Estruturas Básicas de\nDados: Vetores e Matrizes. Algoritmos de Ordenação. Algoritmos de Pesquisa. Algoritmos Recursivos.",
+  "objetivos": "Ao final do curso o aluno será capaz de desenvolver programas em linguagens procedimentais, empregando\nadequadamente os recursos oferecidos por estas linguagens.",
+  "programa": "1. Linguagens Procedimentais\no Itens Fundamentais:\n• Tipos de dados\n• Variáveis\nEntrada e Saída de Dados\no Operadores\no Estruturas de Controle\no Estruturas de Dados:\n• Variáveis Compostas Homogêneas\n• Variáveis Compostas Heterogêneas\nModulação de Programas:\n• Declaração e Manipulação de Módulos (sub-programas)\n• Escopo de Variáveis\n• Passagem de Parâmetros\no Alocação Dinâmica de Memória e Ponteiros\nAmbientes de Programação\no Compiladores e Interpretadores\no Estrutura Básica dos Programas\no Edição e Execução dos Programas\n2. Resolução de Problemas\nDesenvolvimento de Programas através da implementação de:\no Algoritmos Numéricos e Não Numéricos\no Algoritmos Iterativos e Recursivos\no Algoritmos que Manipulam Dados representados sob a forma de Tabelas:\no Armazenamento das Tabelas\n• Busca nas Tabelas\n• Atualização das Tabelas\no Algoritmos de ordenação",
+  "bibliografiaBasica": "ANCENCIO, A. F.; CAMPOS, E. A. V. Fundamentos da Programação de Computadores.\n[S. l.] Prentice Hall, 2008.\nCORMEN, T. H. et al. Algoritmos: Teoria e Prática. [S. l.]: Campus, 2002.\nLOPES, A.; GARCIA, G. Introdução a Programação. [S. l.] :Campus, 2002.",
+  "bibliografiaComplementar": "CELES, W.; CERQUEIRA, R.; RANGEL, J. L. Introdução a Estruturas de Dados: com\ntécnicas de programação em C. [S. l.]: Campus, 2004.\nHERBERT, Schildt. C Completo e Total. [S. l]: Makron Books, 1997.\nMOKARZEL, F.; SOMA N. Introdução à Ciência da Computação. [S. l.]: Campus Elsevier,\n2008.\nSEBESTA, R. W. Conceitos de Linguagens de Programação. [S. l.]: Bookman, 2001.\nWIRTH, N. Algoritmos e Estruturas de Dados. [S. l.] :LTC, 1989.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Grafia conferida na imagem escaneada em 2026-10-20 e restaurada onde a coleta ou a camada de OCR a tinham mudado: forma de '[S. l.]' como na imagem, que a coleta tinha uniformizado: '[S. l]' (1x). Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'Malcron' por 'Makron'; 'Boolanan' por 'Bookman'; '[S. 11 Prentice Hall' por '[S. l.] Prentice Hall'; 'Dados. [S. l.]:LTC' por 'Dados. [S. l.] :LTC'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/introducao_a_programacao_de_computadores.pdf",
+    "documento": "Ficha de componente curricular GSI502, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

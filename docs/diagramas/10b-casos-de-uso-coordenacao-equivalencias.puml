@@ -1,0 +1,27 @@
+@startuml
+skinparam dpi 220
+skinparam defaultFontName Arial
+skinparam defaultFontSize 12
+skinparam monochrome true
+skinparam shadowing false
+skinparam actorStyle awesome
+left to right direction
+
+actor "Coordenação\nde curso" as C
+
+rectangle "MATRIZE" {
+  usecase "RF015 Definir a própria senha" as RF015
+  package "Equivalências" {
+    usecase "RF025 Cadastrar e decidir equivalências" as RF025
+    usecase "RF026 Registrar análises externas" as RF026
+    usecase "RF027 Manter o catálogo de instituições" as RF027
+  }
+  usecase "RF028 Consultar a auditoria do curso" as RF028
+}
+
+C -- RF015
+C -- RF025
+C -- RF026
+C -- RF027
+C -- RF028
+@enduml

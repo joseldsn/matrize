@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI022",
+  "versao": "bsi-2016-1",
+  "nome": "Matemática Financeira e Análise de Investimentos",
+  "unidadeOfertante": "FAGEN",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Gerencial",
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "- Juros Simples e Compostos\n- Formas de descontos dos vários títulos\n- Sistemas de Amortização de Financiamento\n- Critérios de Avaliação Econômica\n- Inflação e Taxas de Juros\n- Tributos e Custos de Financiamentos\n- Técnicas de Análise de Investimentos\n- Relação entre as Técnicas de Análise de Investimentos\n- Críticas às Técnicas de Análise de Investimentos",
+  "objetivos": "A disciplina de Matemática Financeira e Análise de Investimentos visa dar ao aluno o conhecimento de métodos e conceitos a serem aplicados na área administrativa com o objetivo de desenvolver suas aplicações no reconhecimento, análise e solução de problemas organizacionais. O aluno deverá ser capaz de aplicar a matemática financeira como instrumento que auxiliam o processo decisório da escolha da melhor alternativa numa economia de escassez e orienta para uma análise mais clara nas áreas específicas e para tomada de decisões.",
+  "programa": "Juros Simples\nConceitos\nUso e Definições\nSimbologia\nCálculo de Juro e do Montante\nTaxas\nDescontos\nEquivalência de Capitais\nJuros Compostos\nConceitos\nCálculo de Juro e Montante\nTaxas\nDescontos\nEquivalência de Capitais\nSéries de Pagamentos\nTaxa Interna de Juros de um Fluxo de Caixa\nSistemas de Amortização\nSistema Francês\nMetodologia para determinação saldo devedor\nSistema Americano\nSistema de Amortização Constante\nTabela Prince\nIndexadores\nInvestimentos\nConceito\nDefinições\nComposição\nClassificação\nAnálise de Investimentos\nPeríodo Pay-Back\nVal\nSérie Pagamentos\nTIR\nInvestimentos\nClassificação\nAspectos Fiscais\nCapital Terceiros\nRisco e Incerteza",
+  "bibliografiaBasica": "PUCCINI, A.Matemática Financeira: objetiva e aplicada. São Paulo: Ed. Saraiva, 2004.\nVIEIRA SOBRINHO, José Dutra. Matemática Financeira: Juros, Capital, Desconto. Ed. Atlas – São Paulo – 2000\nCASAROTO FILHO, Nelson. Análise de Investimentos: Matemática Financeira, Engenharia Econômica, Tomada de decisão, Estratégia Empresarial. Ed. Atlas – São Paulo – 2007\nSAMANEZ, Carlos P. Matemática Financeira: Aplicações à Análise de Investimentos. 2ª ed. São Paulo: Ed. Prentice Hall, 2002.",
+  "bibliografiaComplementar": "POMPEU, José Nicolau; HAZAN, Samuel. Matemática Financeira. Ed. Saraiva – São Paulo – 2001\nMENDONÇA,Luís Geraldo e outros. Matemática Financeira. Ed.FGV – 9.ed.rev.atual. – R.J – 2007\nAssaf Neto, Alexandre. Matemática Financeira e suas aplicações - 4ª ed. – São Paulo: Atlas – 1998.\nHazzan, Samuel. Matemática Financeira. Samuel Hazzan e José Nicolau Pompeo - 5a ed – São Paulo: Saraiva – 2001.\nPUCCINI, Aberlardo de Lima. Matemática Financeira. Ed. Saraiva – São Paulo – 2002.\nASSAF NETO, Alexandre. Matemática Financeira e suas aplicações. 5ª ed. Ed. Atlas, 2000.\nFARIA, Rogério Gomes de. Matemática Comercial e Financeira. 5ªed. São Paulo. Ed. Makron Books, 2000.\nHUMMEL, P. e TASCHNNER, M. Análise e Decisão sobre financiamento e Investimento.São Paulo: Ed. Atlas, 2000.\nMATHIAS, W.F. e GOMES, J.M. Matemática Financeira. São Paulo: Ed. Atlas, 2000.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 3 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Unidade impressa na ficha: \"FACULDADE DE GESTÃO DE NEGÓCIOS\" (sigla FAGEN). Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, p. 24); a ficha não tem esse campo. O campo de pré-requisitos está em branco na ficha (sem \"NÃO HÁ\"); o Fluxo Curricular do PPC 2016-1 não dá pré-requisito para a disciplina. A ementa do Anexo 1 do PPC 2016-1 (p. 60) tem outra redação; adotada a da ficha. Notas de leitura: programa: itens sem numeração, com hierarquia só por recuo (até 3 níveis); transcrito um item por linha, sem o recuo.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi022-matematica-financeira-analise-investimentos.pdf",
+    "documento": "Ficha de disciplina GSI022 do BSI, Currículo 2016-1 (PDF escaneado, 3 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

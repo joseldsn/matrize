@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI547",
+  "versao": "bsi-mc",
+  "nome": "Computação Gráfica",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Introdução à Computação Gráfica; Geração de Primitivas Gráficas; Algoritmos de Recorte; Transformações\ngeométricas; Pipeline de exibição – malhas de polígonos; Processamento de sólidos; Cores; Rendering:\nRemoção de linhas e superfícies ocultas, Modelos de Iluminação, Modelos de Tonalização, Modelos\nglobais de iluminação.",
+  "objetivos": "Geral: Apresentar aos alunos os tópicos essenciais para a compreensão dos conceitos de Computação\nGráfica. Apresentação dos principais algoritmos da área, das estruturas de dados e de modelos de\nrepresentação de objetos, iluminação e tonalização, a fim de demonstrar o uso dessas técnicas para a\ngeração de imagens com realismo (rendering).\nEspecíficos:\nConceitos de Computação Gráfica;\nTécnicas para uso da Computação Gráfica.",
+  "programa": "1. Introdução à Computação Gráfica\n1. Conceito de Computação Gráfica\n2. Histórico e Aplicações\n3. Equipamentos para Computação Gráfica\n4. Equipamentos de entrada e saída\n2. Geração de Primitivas Gráficas\n1. Geração de linhas\n2. Geração de circunferências\n3. Preenchimento de polígonos\n3. Algoritmos de Recorte e Seleção\n1. Algoritmo de Cohen-Sutherland e Cyrus-Beck: recorte de linhas\n2. Suterland-Hodman e Liang-Barsky: recorte de polígonos\n3. Seleção e Recorte de linhas e polígonos\n4. Algoritmo de ponto médio\n4. Transformações geométricas\n1. Transformações em 2D\n2. Coordenadas homogêneas\n3. Escala, translação e rotação\n4. Matriz de transformação geométrica\n5. Transformação em 3D\n5. Pipeline de exibição\n1. Câmera sintética e passos na visualização 3D\n2. Projeções perspectivas e paralelas\n3. Modelos poliedrais e malhas de polígonos.\n6. Processamento de sólidos\n1. Modelagem de sólidos\n2. Sólidos R-set\n3. Esquemas de representação de sólidos\n7. Cores\n1. Diagrama cromático CIE\n2. Modelos de cor: RGB, CMY, HSV\n8. Rendering: Remoção de linhas e superfícies ocultas\n1. Algoritmo de Depth-Buffer\n2. Algoritmo Z-Buffer\n3. Algoritmo Scan-Line\n9. Rendering: Modelos de Iluminação\n1. Reflexão difusa e luz ambiente\n2. Reflexão especular\n3. Modelo de Phong\n4. Múltiplas fontes de luz\n10. Rendering: Modelos de Tonalização\n1. Constante (Flat Shading)\n2. Interpolado\n3. Gouraud\n4. Phong\n5. Aplicação de Texturas e sombras\n11. Modelos globais de iluminação\n1. Ray tracing, radiosity e modelos híbridos.",
+  "bibliografiaBasica": "AZEVEDO, Eduardo; CONCI, Aura; LETA, Fabiana R. Computação gráfica: teoria e prática. Rio de Janeiro:\nElsevier, 2008.\nFOLEY, James D. et al. Computer graphics: principles and practice. 2nd. ed. Reading: Addison-Wesley,\n1996.\nHEARN, Donald; BAKER, M. Pauline. Computer graphics. 2nd. ed, Englewood Cliffs: Prentice Hall, 1994.",
+  "bibliografiaComplementar": "ANGEL, Edward; SHREINER, David. Interactive computer graphics: a top-down approach with shader-\nbased OpenGL. 6th. ed. Boston: Addison-Wesley. 2012.\nEBERLY, David H. 3D game engine architecture: engineering real-time applications with Wild\nMagic. Boston: Morgan Kaufman, 2005.\nGOMES, Jonas; VELHO, Luiz. Fundamentos da computação gráfica. Rio de Janeiro: IMPA, 2008.\nHETEM JUNIOR, Annibal. Computação gráfica. Rio de Janeiro: LTC, 2006.\nSCHROEDER, Will; MARTIN, Ken; LORENSEN, Bill. The visualization toolkit: an object-oriented approach\nto 3D graphics. 4th. ed. New York: Kitware, 2006.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. AVISO DE EXTRAÇÃO: Nome no PDF (\"Computação Grá fi ca\") difere da página de fichas (\"Computação Gráfica\"). Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi547-computacao-grafica_0.pdf",
+    "documento": "Ficha de componente curricular GSI547 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

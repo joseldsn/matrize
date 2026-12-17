@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI069",
+  "versao": "bsi-2016-1",
+  "nome": "Tópicos em Tecnologias da Internet",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "XML,Web services, Computação em Nuvem, Media Streamming, Redes Sociais, Web Semântica. Outras tecnologias para Internet.",
+  "objetivos": "Esta disciplina tem por objetivo apresentar e discutir tópicos avançados relacionados com a Internet através do estudo dos conceitos, características e tecnologias envolvidas, bem como tendências e desafios",
+  "programa": "Os tópicos de interesse da disciplina incluem os itens a seguir (não restringindo-se aos mesmos):\n1. XML (eXtensible Markup Language)\n1.1. Definição\n1.2. Padrões\n1.3. Processamento\n2. Web Services\n2.1. Conceitos e Tecnologias\n2.2. Tendências e Desafios\n3. Computação em Nuvem\n3.1. Conceitos e Tecnologias\n3.2. Infra-estrutura\n3.3. Serviços\n3.4. Tendências e Desafios\n4. Media Streamming\n4.1. Conceitos e Tecnologias\n4.2. Protocolos\n4.3. Voz sobre IP\n4.4. Video sobre IP\n4.5. Tendências e Desafios\n5. Redes Sociais\n5.1. Conceitos e Tecnologias\n5.2. Tendências e Desafios\n6. Web Semântica\n6.1. Conceitos e Tecnologias\n6.2. Tendências e Desafios",
+  "bibliografiaBasica": "Abiteboul, S.; Buneman, Peter; Suciu, Dan. Data on the Web : from relations to semistructured data and XML. San Francisco : Morgan Kaufmann, 2000.\nGeorge Reese. Cloud Application Architectures: Building Applications and Infrastructure in the Cloud. O'Reilly, 2009\nAlonso, Gustavo et al. Web services : concepts, architectures, and applications . Berlin ; New York : Springer, 2004.\nHersent, Olivier et al. Beyond VoIP protocols : understanding voice technology and networking techniques for IP telephony. Hoboken, NJ : John Wiley, 2005.\nAntoniou, G.; Van Harmelen, Frank. A semantic web primer. Cambridge : MIT Press, 2004.\nPerkins, Colin. RTP : audio and video for the Internet. Boston : Addison-Wesley, 2003.",
+  "bibliografiaComplementar": "Minoli, Daniel. Voice over IPv6 : architectures for next generation VoIP networks. Burlington, MA : Elsevier : Newnes, 2006.\nDeitel et al. XML : como programar . Porto Alegre : Bookman, 2003.\nKatz, Howard; Chamberlin, D. D. XQuery from the experts : a guide to the W3C XML query language. Boston : Addison-Wesley, 2004.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, quadro de optativas sugeridas da Formação Tecnológica, pp. 23 e 24); a ficha não tem esse campo. A ementa do Anexo 1 do PPC 2016-1 (p. 69) tem outra redação; adotada a da ficha.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi069-topicos-tecnologia-da-internet.pdf",
+    "documento": "Ficha de disciplina GSI069 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

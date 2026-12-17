@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI024",
+  "versao": "bsi-2016-1",
+  "nome": "Organização e Recuperação da Informação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Conceitos de documento, palavra e termo. Indexação de documentos: extração de termos, stopwords, stemming, criação de índices. Thesauri. Modelos de processamento de consultas. Avaliação de Sistemas de RI. RI em Documentos semi-estruturados, multimídia e documentos na Web. Extração da informação. Classificação de documentos. Redução de dimensionalidade.",
+  "objetivos": "Ao final do curso o aluno estará apto a propor soluções para o problema de recuperar informações nos documentos da coleção que melhor atendam às necessidades do usuário, a partir de uma consulta formulada pelo próprio usuário e de uma coleção documentos não estruturados ou semi-estruturados, como por exemplo uma base de dados em XML, de textos ou de imagens digitais. Além disso, o aluno será apto a avaliar a qualidade de sistemas de recuperação de informação por meio de medidas propostas na literatura.",
+  "programa": "1. Introdução à Recuperação de Informação e modelo booleano\n2. Dicionário e lista de postings : conceitos de documento, palavra e termo.\n3. Indexação de documentos: termos, stopwords, stemming, Thesauri\n4. Compressão de índices\n5. Peso de termos\n6. Modelo Vetorial\n7. Avaliação de sistemas de recuperação de informação\n8. Realimentação de relevantes e expansão de consultas\n9. Recuperação em documentos semi estruturados (XML)\n10. Modelo Probabilístico\n11. Classificação de documentos\n12. Agrupamento de documentos\n13. Redução de dimensionalidade\n14. Web: busca, crawling, indexação, análise de links\n15. Extração da informação\n16. Introdução à Recuperação de Imagens baseada em conteúdo",
+  "bibliografiaBasica": "MANNING, C.; RAGHAVAN, P.; SCHÜTZE, H. An Introduction to Information Retrieval, Cambridge, England: Cambridge University Press , 2009.\nMANNING, C.; RAGHAVAN, P.; SCHÜTZE, H. An Introduction to Information Retrieval, Disponível em: <http://nlp.stanford.edu/IR-book/information-retrieval-book.html>,. Acesso em Dezembro de 2009.\nBAEZA-YATES, R.; RIBEIRO-NETO, B. Modern Information Retrieval, Addison-Welsey, 1999.",
+  "bibliografiaComplementar": "FRAKES, W. B.; BAEZA-YATES, R. (Ed.). Information Retrieval & Data Structures, Nova Jersey: Prentice Hall, 1992.\nCRESTANI, F.; PASI, G. (Ed.). Soft Computing in Information Retrieval: Techniques and Applications, Springer Verlag, 2000\nMOENS, M.-F. Information Extraction: Algorithms and Prospects in a Retrieval Context; Springer Verlag, 2006.\nZIVIANI, N. Projeto de Algoritmos com Implementações em Pascal e C. 2. ed., Thomson Editora, 004.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, p. 23); a ficha não tem esse campo. A ementa do Anexo 1 do PPC 2016-1 (p. 62) tem outra redação; adotada a da ficha. Notas de leitura: bibliografiaComplementar (ZIVIANI): o ano está impresso como '004.' no início da linha, sem o '2'; transcrito como está.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi024-organizacao-recuperacao-informacao.pdf",
+    "documento": "Ficha de disciplina GSI024 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

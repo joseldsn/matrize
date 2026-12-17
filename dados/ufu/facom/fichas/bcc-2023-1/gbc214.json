@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC214",
+  "versao": "bcc-2023-1",
+  "nome": "Recuperação da Informação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Integralização de todas as disciplinas até o terceiro (3º) período (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Conceitos de documento, palavra e termo. Indexação de documentos: extração de\ntermos, stopwords, stemming, criação de índices. Thesauri. Modelos de\nprocessamento de consultas. Avaliação de Sistemas de RI. RI em Documentos\nsemiestruturados, multimídia e documentos na Web. Extração da informação.\nClassificação de documentos.",
+  "objetivos": "Capacitar o aluno a propor soluções para o problema de, a partir de uma consulta\nformulada por um usuário e de uma coleção documentos não estruturados ou\nsemiestruturados, por exemplo base de dados em XML, textuais ou de imagens\ndigitais, recuperar informações nos documentos da coleção que melhor atendam às\nnecessidades do usuário. Além disso, capacitar o aluno a avaliar a qualidade de\nsistemas de recuperação de informação por meio de medidas propostas na\nliteratura.",
+  "programa": "1. Introdução à Recuperação de Informação e modelo booleano\n2. Dicionário e lista de postings : conceitos de documento, palavra e termo.\n3. Indexação de documentos: termos, stopwords, stemming, Thesauri.\n4. Compressão de índices 5. Peso de termos.\n6. Modelo Vetorial\n7. Avaliação de sistemas de recuperação de informação\n8. Realimentação de relevantes e expansão de consultas\n9. Recuperação em documentos semiestruturados (XML)\n10. Modelo Probabilístico\n11. Classificação de documentos\n12. Agrupamento de documentos\n13. Redução de dimensionalidade\n14. Web: busca, crawling, indexação, análise de links\n15. Extração da informação\n16. Introdução à Recuperação de Imagens baseada em conteúdo",
+  "bibliografiaBasica": "1. MANNING, C.; RAGHAVAN, P.; SCHÜTZE, H. An introduction to information\nretrieval. Cambridge: Cambridge University Press, 2009.\n2. BAEZA-YATES, R.; RIBEIRO NETO, B. Modern information retrieval. New York:\nACM Press, c1999.\n3. BUTTCHER, S.; CLARKE, C. L. A.; CORMACK, G. V. Information retrieval:\nimplementing and evaluating search engines. Cambridge: MIT Press, 2010.",
+  "bibliografiaComplementar": "1. FRAKES, W. B.; BAEZA-YATES, R. (ed.). Information retrieval & data\nstructures. Nova Jersey: Prentice Hall, 1992.\n2. CRESTANI, F.; PASI, G. (ed.). Soft computing in information retrieval:\ntechniques and applications. Heidelberg: Physica, 2000.\n3. MOENS, M. F. Information extraction: algorithms and prospects in a retrieval\ncontext. Dordrecht: Springer, c2006.\n4. ZIVIANI, N. Projeto de algoritmos com implementações em Pascal e C. 2.\ned. São Paulo: Cengage Learning, c2011.\n5. BAEZA-YATES, R.; RIBEIRO NETO, B. Recuperação de informação: conceitos e\ntecnologias das máquinas de busca. Porto Alegre: Bookman, 2013. E-book.\nDisponível em: https://www.sistemas.ufu.br/biblioteca-\ngateway/minhabiblioteca/9788582600498. Acesso em: 10 jul. 2023.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 30 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134794_ficha_de_componente_curricular_gbc214.pdf",
+    "documento": "Ficha de componente curricular GBC214, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

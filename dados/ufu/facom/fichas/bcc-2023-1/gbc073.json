@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC073",
+  "versao": "bcc-2023-1",
+  "nome": "Inteligência Computacional",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Redes Neurais Artificiais (Perceptron, Múltiplas camadas, Hopfield, Kohonen);\nComputação Evolutiva (Algoritmos genéticos, Programação Genética, Sistemas\nClassificadores); Sistemas Nebulosos; Aplicações dos paradigmas em interpolação,\notimização, classificação e controle; Outros paradigmas bio-inspirados.",
+  "objetivos": "Introduzir conceitos básicos sobre os três principais paradigmas da inteligência\ncomputacional: Redes Neurais, Computação Evolutiva e Sistemas Nebulosos (Fuzzy).\nExemplificar a modelagem e aplicação desses paradigmas em problemas reais.",
+  "programa": "1. Introdução\nMotivação\nHistórico\nPrincipais paradigmas da inteligência computacional\nInteligência computacional versus Inteligência Artificial Simbólica\n2. Redes Neurais Artificiais\nNeurônios e redes neurais naturais.\nModelo de Neurônio de McCullock e Pitts.\nHistórico.\nArquiteturas: Perceptron, Múltiplas camadas, Hopfield, Kohonen.\nAprendizagem Supervisionada: regra delta e backpropagation\nAprendizagem Não-Supervisionada\nProjeto de redes: topologia, parâmetros, modos de treinamento.\nAplicações de redes neurais artificiais: interpolação e outras (classificação,\nclusterização, etc)\nAprendizagem profunda (Deep learning): introdução\n3. Computação evolutiva\nInspiração biológica: teoria da evolução\nComputação evolutiva: principais paradigmas\nAlgoritmo Genético: Fluxo Geral, Representação do indivíduo, Função de\nAptidão, Métodos de Seleção, Operadores Genéticos: cruzamento e mutação\nProgramação Genética: Fluxo Geral, Representação baseada em árvore,\nAlfabeto (funções e terminais), Cruzamento e Mutação\nFundamentos matemáticos\nVariações de algoritmos evolutivos (coevolução, multi-objetivos, meméticos,\nhíbridos, etc)\nAplicações de algoritmos evolutivos em otimização e outras (classificação,\nescalonamento, mineração de dados, etc)\n4. Sistemas Nebulosos (Fuzzy)\nTeoria dos conjuntos nebulosos\nRepresentação nebulosa do Conhecimento\nModelos de Inferência nebulosa\nSistemas nebulosos\nAplicações de sistemas nebulosos em controle e outras (classificação, previsão,\netc)\n5. Outros paradigmas bio-inspirados: Colônia de Formigas e Swarm Intelligence, Vida\nArtificial, Autômatos Celulares, Sistemas Imunológicos Artificiais, etc.",
+  "bibliografiaBasica": "1. COPPIN, Ben. Inteligência artificial. Rio de Janeiro: LTC, 2010.\n2. FACELI, Kattii et al. Inteligência artificial: uma abordagem de aprendizado de\nmáquina. 2. ed. Rio de Janeiro: LTC, 2021.\n3. LINDEN, Ricardo. Algoritmos genéticos: uma importante ferramenta da\ninteligência computacional. 2. ed. São Paulo: Brasport, 2008.",
+  "bibliografiaComplementar": "1. PEDRYCZ, Witold. Computational intelligence: an introduction. Boca Raton:\nCRC Press, c1998.\n2. CHEN, Zhangxin. Computational intelligence for decision support. Boca\nRaton: CRC Press, c2000.\n3. KONAR, Amit. Computational intelligence: principles, techniques, and\napplications. New York: Springer, 2005.\n4. JANG, Jyh-Shing Roger. Neuro-fuzzy and soft computing: a computational\napproach to learning and machine intelligence. Upper Saddle River: Prentice Hall,\nc1997.\n5. ARTERO, Almir Olivett. Inteligência artificial: teórica e prática. São Paulo:\nLivraria da Física, c2008.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 29 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5116656_ficha_de_componente_curricular_gbc073.pdf",
+    "documento": "Ficha de componente curricular GBC073, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

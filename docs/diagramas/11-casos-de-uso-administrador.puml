@@ -1,0 +1,29 @@
+@startuml
+skinparam dpi 220
+skinparam defaultFontName Arial
+skinparam defaultFontSize 12
+skinparam monochrome true
+skinparam shadowing false
+skinparam actorStyle awesome
+left to right direction
+
+actor "Administrador\ngeral" as AD
+
+rectangle "MATRIZE" {
+  usecase "RF029 Manter as universidades" as RF029
+  usecase "RF030 Manter os cursos" as RF030
+  usecase "RF031 Vincular a coordenação a um curso" as RF031
+  usecase "RF032 Ativar, desativar ou excluir o vínculo" as RF032
+  usecase "RF033 Importar os relatórios acadêmicos da UFU" as RF033
+  usecase "RF034 Consultar matrizes e períodos" as RF034
+  usecase "RF035 Consultar a auditoria geral" as RF035
+}
+
+AD -- RF029
+AD -- RF030
+AD -- RF031
+AD -- RF032
+AD -- RF033
+AD -- RF034
+AD -- RF035
+@enduml

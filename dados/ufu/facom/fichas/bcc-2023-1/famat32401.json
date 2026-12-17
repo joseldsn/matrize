@@ -1,0 +1,26 @@
+{
+  "codigo": "FAMAT32401",
+  "versao": "bcc-2023-1",
+  "nome": "Matemática para Ciência da Computação",
+  "unidadeOfertante": "FAMAT",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Indução e Recursão; Teoria de Conjuntos: conjuntos, cardinalidade, função, relação,\nordem e reticulados; Teoria dos Números: MDC, teste de primos, modularidade;\nCombinatória: permutação, combinação, recorrência; Comportamento Assintótico.",
+  "objetivos": "Discutir e aplicar técnicas e fórmulas de matemática discreta, facilitando a resolução\nde problemas e consolidando os argumentos matemáticos utilizados em outras\ndisciplinas de computação.",
+  "programa": "Conjuntos e funções\nConjuntos, subconjuntos, relações de pertinência e continência\nOperações com conjuntos: união, interseção, diferença e produto cartesiano\nFunções e seus elementos\nOperações e composições de funções\nFunções injetoras, sobrejetoras e bijetoras; inversão de funções\nNoções de cardinalidade: conjuntos finitos e infinitos, enumeráveis e não-\nenumeráveis\nComportamento assintótico: as notações Ο, Ω e Θ.\nNúmeros Inteiros\nDivisibilidade e o Algoritmo da Divisão Congruência e aritmética modular\nNúmeros primos e o Teorema Fundamental da Aritmética\nMáximo Divisor Comum e Mínimo Múltiplo Comum\nIndução e Recursão\nIndução Matemática\nIndução Completa e Boa Ordenação\nFunções definidas recursivamente\nRelações\nRelações e suas propriedades\nRepresentações de relações\nFechos de relações\nRelação de equivalência e classes de equivalência\nRelação de ordem\nContagem\nPrincípios básicos da contagem\nPrincípio da casa dos pombos\nPermutações e Combinações\nCoeficientes binomiais\nPermutações e combinações generalizadas",
+  "bibliografiaBasica": "1. ROSEN, K. H. Matemática discreta e suas aplicações. 6. ed. São Paulo:\nMcGraw Hill, 2008.\n2. GERSTING, J. L. Fundamentos matemáticos para a ciência da computação.\nSão Paulo: LTC, 2004.\n3. SCHEINERMAN, E. R., Matemática discreta: uma introdução. São Paulo:\nThomson Learning, 2003.",
+  "bibliografiaComplementar": "1. GRAHAM, J.; KNUTH, D. E.; PATASHNIK, O. Matemática Concreta:\nFundamentos para Ciência da Computação. 2. ed. São Paulo: LTC, 1995.\n2. MENEZES, P. B. Matemática discreta para computação e informática. 3. ed.\nPorto Alegre: Bookman, 2010.\n3. MENEZES, P. B.; TOSCANI, L. V.; GARCÍA LÓPES, J. . Aprendendo matemática\ndiscreta com exercícios. Porto Alegre: Bookman.. 2009\n4. HUNTER, D. J. Fundamentos da matemática discreta. Rio de Janeiro: LTC;\n2011.\n5. LIPSCHUTZ, S.; LIPSON, M. Matemática discreta. Porto Alegre: Bookman, 2013.\nE-book. Disponível em: https://www.sistemas.ufu.br/biblioteca-\ngateway/minhabiblioteca/9788565837781. Acesso em: 30 out. 2023.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 29 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5111488_ficha_de_componente_curricular_famat32401.pdf",
+    "documento": "Ficha de componente curricular FAMAT32401, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

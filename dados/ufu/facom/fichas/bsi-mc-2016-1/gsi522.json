@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI522",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Modelagem de Software",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Programação Orientada a Objetos I (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Problemas e desafios de modelagem e desenvolvimento de software: diversidade de artefatos, dificuldade\nna formalização de modelos, lacuna semântica entre requisitos e implementação.\nIntrodução a processos de desenvolvimento.\nLevantamento de requisitos.\nIntrodução a linguagens de modelagem: UML, diagramas estruturados, notações formais (algébricas,\nlógicas, operacionais).\nProjeto de software com auxílio da modelagem.\nModelagem com UML. Diagramas de Casos de Usos, Atividades, Classes, Objetos, Seqüência e\nColaboração, Concorrência, Máquina de Estados, Componentes e Implantação.",
+  "objetivos": "O aluno ao final da disciplina estará apto a projetar sistemas complexos baseados em software Orientado a\nObjeto, além de documentar e organizar as principais atividades no contexto de desenvolvimento de\nsoftware; compreender as necessidades e desafios do desenvolvimento de projetos de software de grande\nporte; compreender as fases do ciclo de vida do software; compreender o processo de elicitação de requisitos\npara software; projetar e analisar projeto de software buscando soluções eficientes e eficazes; ler e\ncompreender linguagens de modelagem de software; modelar software utilizando linguagens de modelagem;\ncompreender os princípios do processo de tradução do modelo para código manualmente ou com auxílio de\nferramentas.",
+  "programa": "• Introdução à construção de modelos\n• Problemas de modelagem\n• Formalização de modelos\n• Processo iterativo e incremental para o desenvolvimento de software\n• Processos de Desenvolvimento de software\n2.1 Fases do desenvolvimento de software\n2.2 Desafios e soluções relativos ao desenvolvimento de software\n• Introdução à modelagem de software\n• Modelagem Funcional usando Diagrama de Fluxo de Dados\n• Modelagem de Dados usando Diagrama de Entidade-Relacionamento\n• Outras linguagens de modelagem\n• Modelagem de software orientado a objetos com UML\n• Fundamentos da orientação a objetos e UML\n• Meta-modelo da UML\n• Modelagem estrutural x comportamental\n• Projeto de software de forma incremental e iterativa\n• Diagramas Estruturais\n• Diagramas de classes\n• Diagramas de objetos\n• Diagrama de Pacotes\n• Diagrama de componentes\n• Diagrama de implantação\n• Diagrama de estrutura composta\n4.2. Diagramas Comportamentais\n• Diagramas de casos de uso\nDiagramas de atividades\nDiagramas de interação\n• Diagrama de sequência\n• Diagrama de comunicação\n• Diagrama de transição de estados\n• Modelagem de processos de negócio\n• Modelagem funcional com Diagramas de Caso de Uso\n• Modelagem de dados com Diagramas de Classe\n• Tópicos especiais em modelagem de sistemas de software.\n• Aplicações de modelagem de software e estudos de caso.\n• Extensões da UML para desenvolvimento Web, sistemas de controle.",
+  "bibliografiaBasica": "BLAHA, M.; RUMBAUGH, J. Modelagem e projetos baseados em objetos com UML 2. Rio\nde Janeiro: Campus, 2006.\nBOOCH, G.; JACOBSON, I.; RUMBAUGH, J. UML: guia do usuário. Rio de Janeiro: Campus,\n2006.\nGUEDES, G. T. A. UML 2: uma abordagem prática. São Paulo: Novatec, 2009.",
+  "bibliografiaComplementar": "FURLAN, J. D. Modelagem de Objetos através UML. São Paulo: Makron Books, 1998.\nLAIRMAN, C. Utilizando UML e Padrões. Porto Alegre: Bookman.\nLOWE, D.; PRESSMAN, R. S. Engenharia Web. São Paulo: Editora LTC, 2009.\nPENDER, T. UML: Bible. Rio de Janeiro: Campus, 2004.\nPRESSMAN, R. S. Engenharia de Software. Rio de Janeiro: MCGRAW HILL BRASIL, 2006.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'com auxilio da modelagem' por 'com auxílio da modelagem'; 'de lEntidade-Relacionamento' por 'de Entidade-Relacionamento'; 'MCGRAW BILL BRASIL' por 'MCGRAW HILL BRASIL'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi522-modelagem-de-software.pdf",
+    "documento": "Ficha de componente curricular GSI522, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

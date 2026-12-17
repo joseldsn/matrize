@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI036",
+  "versao": "bsi-2016-1",
+  "nome": "Direito e Legislação",
+  "unidadeOfertante": "FADIR",
+  "chTeorica": 45,
+  "chPratica": 0,
+  "chTotal": 45,
+  "nucleoFormacao": "Formação Humanística e Complementar",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Estrutura do Estado. Poder do Estado.Direitos e garantias fundamentais. Contratos telemáticos – Código de Defesa do Consumidor. Noções gerais dos direitos autorais. Lei do Software. Direito à intimidade em ambiente de internet. Crimes informáticos.",
+  "objetivos": "Adquirir uma visão da legislação aplicada à Computação através de noções gerais de Direito.\nPraticar a cidadania e a responsabilidade social.\nAvaliar a importância da segurança da informação e da aplicação de normas e leis nas atividades profissionais.\nDesenvolver espírito crítico e de análise para o exercício da atividade profissional futura, em face da responsabilidade civil e penal, contratual e extracontratual, conhecendo as conseqüências jurídicas relacionadas ao descumprimento ou não da observação da legislação vigente.",
+  "programa": "1. O Estado\n1.1 Organização do Estado\n1.2 Poderes do Estado\n1.3 Atribuições do Estado\n1.4 Limites do Estado\n2. Direitos e garantias fundamentais\n2.1 Direito à vida\n2.2 Princípio da igualdade\n2.3 Legalidade\n2.4 Liberdade de pensamento – indenização por dano moral e material\n2.5 Liberdade de consciência, crença religiosa, convicção política e filosófica e escusa de consciência.\n2.6 Inviolabilidade à intimidade, vida privada, honra e imagem\n2.7 Sigilo de correspondência e de comunicação\n2.8 Inviolabilidade de dados.\n3. Contratos telemáticos - CDC\n3.1 Conceito e aplicabilidade do CDC nas contratações telemáticas\n3.2 Estado liberal e Estado social\n3.3 Conceito de consumidor e consumidor\n3.4 Política nacional das relações de consumo\n3.5 Responsabilidade em face do vício ou defeito\n3.6 Prescrição e decadência\n3.7 Proteção contratual\n4. Direitos Autorais ( Lei nº 9609/98)\n4.1 Introdução – art.5º, XXVII da CF/88\n4.2 Divisão\n4.3 Aspectos legais – programa por encomenda e proteção independente de registro\n4.4 Proteção Penal – art.12\n5. Direito à intimidade e internet\n5.1 Informações pessoais do usuário\n5.2 Responsabilidade do provedor\n5.3 Relação de consumo na internet\n6. Crimes da área de computação\n6.1 Enquadramento das condutas ilícitas.",
+  "bibliografiaBasica": "BLUM, Renato M. S. Opice, BRUNO, Marcos Gomes da Silva, ABRUSIO. Manual de direito eletrônico e Internet. São Paulo: Lex; 2006.\nCOSTA, Marcos da e MARCACINI, Augusto Tavares Rosa. Direito em bits. São Paulo: Fiúza; 2004\nKAMINSKI, Omar. Internet Legal O Direito na Tecnologia da Informação - Doutrina e Jurisprudência. Curitiba: Juruá, 2003.",
+  "bibliografiaComplementar": "DINIZ, M. H. Compêndio de introdução à ciência do Direito. 8.ed. São Paulo: Saraiva, 2002.\nREALE, Miguel. Lições Preliminares de Direito. 22. ed. São Paulo: Saraiva, 1995\nMARCACINI, Augusto Tavares Rosa. Direito e Informática - Uma Abordagem Jurídica sobre Criptografia. Rio de Janeiro: Forense; 2002.\nREINALDO FILHO, Demócrito. Direito da informática – temas polêmicos. Bauru - SP: EDIPRO, 2002.\nROVER, Aires José. Direito, sociedade e informática - limites e perspectivas da vida digital. Florianópolis: Boiteux, 2000.\nMORAES, Alexandre de. Curso de direito constitucional. São Paulo: Atlas, 2005.\nLUCCA, Newton de. Aspectos jurídicos da contratação informática e telemática. Saraiva, 2003.\nNUNES, Luiz Antônio Rizzato. Manual de Introdução ao Estudo do Direito. 5. ed. Saraiva, 2003.\nBRASIL, Código de Defesa do Consumidor\nBRASIL. CONSTITUIÇÃO FEDERAL\nBRASIL. CÓDIGO CIVIL.\nLUCCA, Newton de; SIMÃO FILHO, Adalberto (coord.). Direito & internet: aspectos jurídicos relevantes. Bauru: Edipro, 2000.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 3 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, p. 24); a ficha não tem esse campo. A ementa do Anexo 1 do PPC 2016-1 (p. 54) tem outra redação; adotada a da ficha. Notas de leitura: bibliografia: o subtítulo 'Complementar' aparece duas vezes na p. 3 (antes e depois da referência DINIZ); DINIZ foi posto na complementar e o subtítulo repetido não foi transcrito.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi036-direito-e-legislacao.pdf",
+    "documento": "Ficha de disciplina GSI036 do BSI, Currículo 2016-1 (PDF escaneado, 3 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

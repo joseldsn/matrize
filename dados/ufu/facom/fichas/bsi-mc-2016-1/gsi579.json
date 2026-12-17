@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI579",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Tópicos Especiais em Redes de Computadores",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Abordagem de tópicos genéricos e/ou específicos sobre Redes de Computadores, conforme\naprovação do Colegiado de Curso.",
+  "objetivos": "Fornecer ao aluno conhecimento aprofundado sobre tópico(s) avançado(s) em redes de\ncomputadores.",
+  "programa": "Abordagem de tópicos avançados sobre Redes de Computadores:\n1. Simulação de Redes\n2. Redes Sem Fio\n3. Redes Ópticas\n4. Redes Ambientes\n5. Serviços Web\n6. Gerenciamento de Redes\n7. Computação Autonômica\n8. Arquiteturas de Redes P2P\n9. Grades Computacionais\n10. Segurança em Redes TCP/IP\n11. Redes Sem Fio\n12. Simulação de Redes\n13. Redes ópticas\n14. Redes Ambientes\n15. Serviços Web\n16. Gerenciamento de Redes\n17. Computação Autonômica\n18. Arquiteturas de Redes P2P\n19. Grades Computacionais\n20. Segurança em Redes TCP/IP.",
+  "bibliografiaBasica": "Livros e artigos a serem definidos a partir da definição da ementa e programa, conforme aprovação\ndo Colegiado de Curso.",
+  "bibliografiaComplementar": "Livros e artigos a serem definidos a partir da definição da ementa e programa, conforme aprovação\ndo Colegiado de Curso.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Rótulo da bibliografia complementar grafado 'COMPLEMNTAR' na ficha e ausente da camada OCR: limite definido pela leitura visual da página 2. A ficha lista os itens 1 a 10 do programa e depois os repete como 11 a 20, com o 10 em dobro. Correções pontuais de OCR conferidas na imagem: 'it. Redes Sem Fio' por '11. Redes Sem Fio'; 'is. Arquiteturas' por '18. Arquiteturas'; 'TCP/FP.' por 'TCP/IP.'. A página de fichas diz 'Tópicos Especiais de Redes de Computadores'; nome como na ficha e na resolução ('em').",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi579-topicos-especiais-em-redes-de-computadores.pdf",
+    "documento": "Ficha de componente curricular GSI579, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39032",
+  "versao": "bsi-mc",
+  "nome": "Tópicos Especiais em Matemática",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Abordagem de tópicos genéricos e/ou específicos em Matemática que apoiarão o desenvolvimento de\nsistemas computacionais.",
+  "objetivos": "Geral: Complementar a formação do discente na área de matemática com tópicos a serem aplicados no\ndesenvolvimento de sistemas computacionais.\nEspecíficos:\nCapacitar o aluno a resolver problemas relacionados aos sistemas computacionais que necessitam\nde tópicos de Matemática para a sua solução.\nApoiar o aluno na compreensão de tópicos de Matemática relevantes para áreas específicas de\ninteresse do discente.",
+  "programa": "O programa será definido pelo professor responsável por ministrar a disciplina no momento em que esta\nfor ofertada.",
+  "bibliografiaBasica": "GONÇALVES, Mirian B.; FLEMMING, Diva M. Cálculo A: funções, limite, derivação, integração. 6. ed. São\nPaulo: Prentice Hall, 2006.\nLEITHOLD, Louis. Cálculo com geometria analítica. 3. ed. São Paulo: Harbra, 1994. v.1.\nSTEWART, James. Cálculo. 7. ed. São Paulo: Cengage Learning, 2014. v. 1.",
+  "bibliografiaComplementar": "BOULOS, Paulo. Cálculo diferencial e integral. São Paulo: Makron Books, 1999. v. 1.\nGUIDORIZZI, Hamilton L. Um curso de cálculo. 5. ed. Rio de Janeiro: LTC, 2002. v.1.\nKREYSZIG, Erwin. Matemática superior. Rio de Janeiro: LTC, 1969. v. 1.\nMUNEM, Mustafa A.; FOULIS, David J. Cálculo. Rio de Janeiro: Guanabara Koogan, 1982. v. 1.\nTHOMAS, George B. Cálculo. 12. ed. São Paulo: Addison-Wesley, 2012. v. 1.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. AVISO DE EXTRAÇÃO: Nome no PDF (\"Tópicos Especiais em Matemá ca\") difere da página de fichas (\"Tópicos Especiais em Matemática\"). Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39032-topicos-especiais-em-matematica.pdf",
+    "documento": "Ficha de componente curricular FACOM39032 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

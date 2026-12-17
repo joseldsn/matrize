@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI057",
+  "versao": "bsi-2016-1",
+  "nome": "Multimídia",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Introdução; Mídias Discretas e Contínuas; Técnicas de Compactação e Compressão; Imagem Estática (JPEG, GIF, BMP); Áudio (G.711, MPEG Áudio); Vídeo (M-JPEG, H.26x, MPEG); Sistemas Multimídia e Hipermídia; World Wide Web (URI, HTML, HTTP); Protocolos de Streaming (RTP, RTCP, RTSP); Aplicações Multimídia Distribuídas (Videoconferência, TV Interativa, ...); Infra-estrutura de Telecomunicações para Aplicações Multimídia Distribuídas (Comunicação Multicast, Qualidade de Serviço).",
+  "objetivos": "Capacitar o aluno a propor soluções para problemas envolvendo mídias digitais como Imagens, Áudio e Vídeo integradas em sistemas multimídia e hipermídia.",
+  "programa": "1. Comunicação Multimidia\n1.1 Introdução\n1.2 Redes e aplicações Multimídias\n2. Representação da Informação Multimídia\n2.1 Princípios de Digitalização\n2.2 Texto, imagem, audio e video\n3. Princípios de Compressão\n3.1 Texto imagem, audio e video\n4. Padrões de comunicações multimídia\n5. Técnicas de comunicação digital\n5.1 Meios e tipos de transmissão, protocolos, etc.\n6. Sistemas Multimídia e Hipermídia\n7. World Wide Web (URI, HTML, HTTP)\n8. Aplicações e infraestrutura de Multimídia Distribuída (Videoconferência, TV Interativa, etc.)",
+  "bibliografiaBasica": "F. Halsall, Multimedia Communications: Applications, Networks, Protocols, and Standards. Addison-Wesley Publishing, 2000.\nRalf Steinmetz, Klara Nahrstedt, Multimedia Fundamentals, Volume I: Media Coding and Content Processing (2nd Edition). Prentice Hall, 2002.",
+  "bibliografiaComplementar": "Wilde's WWW; Technical Foundations of the World-Wide Web. E. Wilde, Springer, 1999.\nJ. Kurose, K. Ross, Redes de Computadores e a Internet: Uma Nova Abordagem. Pearson Education/Addison-Wesley, 2003.\nSoares, L.F.G.; Tucherman, L.; Casanova, M.A.; Nunes, A. Fundamentos de Sistemas Multimídia. VIII Escola de Computação, julho 1992.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, quadro de optativas sugeridas da Formação Tecnológica, pp. 23 e 24); a ficha não tem esse campo. Notas de leitura: objetivos: o quadro entre o cabeçalho e a EMENTA não tem o título OBJETIVOS impresso; o texto foi posto em objetivos pela posição no modelo.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi057-multimidia.pdf",
+    "documento": "Ficha de disciplina GSI057 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

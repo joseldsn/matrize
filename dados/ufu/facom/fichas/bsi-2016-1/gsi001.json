@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI001",
+  "versao": "bsi-2016-1",
+  "nome": "Empreendedorismo em Informática",
+  "unidadeOfertante": "FAGEN",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Gerencial",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Levantamento de expectativas; criação de uma empresa: plano de negócios simplificado. A visão do futuro. Estudo de viabilidade. Técnicas de negociação. Criatividade. A questão dos paradigmas. Noções de Plano de Negócios. O conceito de criatividade. Abordagens teóricas sobre criatividade. Ferramentas de geração de idéias e desenvolvimento da criatividade. Fundamentos e processo da inovação em organizações. Anatomia do processo criativo, individual e no ambiente das organizações.",
+  "objetivos": "Determinar oportunidades empreendedoras em computação, utilizando técnicas de criatividade, negociação e organização. Estudar a viabilidade inicial de um novo negócio.",
+  "programa": "1. Apresentação da disciplina.\n1.1 - Levantamento de expectativas\n1.3 - Auto-avaliação\n1.4 - Avaliação do curso pelos alunos\n2. O perfil do empreendedor\n3. Plano de Negócios Simplificado\n3.1- Apresentação das idéias de negócio dos grupos.\n3.2 - Entregar o PNP\n3.3 - Exercício 1 - Brainstorming “Idéias de empresas”\n3.4 - Discussão: Idéia e oportunidade - Debate\n3.5 – Definição de Empresa Emergente”\n3.6 - Discussão em grupo; apresentação dos grupos.\n4 - Criação e lançamento de uma empresa no mercado\n4.1 - Exercício 3 -“Empresa emergente” Criação e lançamento de uma empresa no mercado\n4.2 - Apresentação dos resultados da pesquisa junto aos clientes\n4.3 - Apresentação dos resultados da análise da concorrência\n4.4 - Apresentação do Plano de Negócios Simplificado\n4.5 - Conclusões sobre o exercício: Discussão com toda a sala\n5 - Planejamento financeiro para empresas emergentes\n5.1 - Exercício de Planejamento Financeiro; Custos fixos, variáveis\n5.2 - Administração financeira aplicada à empresa emergente;\n6 - Depoimentos de empreendedores\n7- O conceito de criatividade. Abordagens teóricas e ferramentas de geração de idéias e desenvolvimento da criatividade. Exercícios práticos de criatividade.",
+  "bibliografiaBasica": "DEGEN, Ronald Jean – O empreendedor – Empreender como opção de carreira. São Paulo: Pearson Prentice Hall 2009\nDOLABELA, Fernando; JUDICE, Valeria; COZZI, Afonso. Empreendedorismo de Base Tecnológica. São Paulo: Elsevier, 2007.\nDORNELAS, Jose Carlos Assis. Empreendedorismo: transformando Idéias em Negócios. Rio de Janeiro: Campus, 2003.",
+  "bibliografiaComplementar": "DOLABELA, F. Empreendimentos em Informática- Manual do aluno e Manual do Professor – Softstart, Softex, 1997.\nDOLABELA, F. Empreendimentos em Informática- Manual do professor – Softstart, Softex, 1997.\nDOLABELA, F. O Segredo de Luísa. Editora Empório – 1998\nFILION I. J. Visão e Relações: Elementos para um Metamodelo da Atividade Empreendedora. Ed. Interna, 1991.\nFILION, I. J. O Planejamento do seu sistema de aprendizagem. Ed. Revista.1991.\nBODEN, M. A. Dimensões da criatividade. Porto Alegre: ARTMED, 1999.\nBRANDÃO, C. R. et al. Criatividade e novas metodologias. São Paulo: Editora Fundação Petrópolis, 1998.\nDE BONO, E. Criatividade levada a sério. São Paulo: Pioneira, 1994.\nDRUCKER, P. F. Inovação e espírito empreendedor. São Paulo: Pioneira, 1987.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Unidade impressa na ficha: \"FACULDADE DE GESTÃO DE NEGÓCIOS\" (sigla FAGEN). Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, p. 24); a ficha não tem esse campo.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi001.pdf",
+    "documento": "Ficha de disciplina GSI001 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

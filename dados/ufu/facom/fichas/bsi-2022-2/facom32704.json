@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM32704",
+  "versao": "bsi-2022-2",
+  "nome": "Interação Humano-Computador",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Introdução aos conceitos fundamentais da interação entre o usuário humano e o computador. Aspectos\nhumanos e tecnológicos. Principais tipos de interfaces e dispositivos de interação. Usabilidade e design\nuniversal. Design centrado no humano. Regras e padrões de design. Técnicas de prototipação. Avaliação\nda usabilidade. Sistemas hipermídia e Web. Computação móvel e ubíqua. Desenvolvimento prático no\nprojeto e avaliação de interfaces.",
+  "objetivos": "Geral:\nAprender os conceitos fundamentais da interação entre o usuário humano e o computador.\nEspecíficos:\nAprender conceitos de usabilidade;\nAdquirir experiência no projeto e na avaliação de interfaces.",
+  "programa": "1. O Humano\n1.1. Os sentidos\n1.2. O Modelo do Processamento de Informação Humano\n1.3. Modelos mentais e cognitivos\n2. O Computador\n2.1. Dispositivos de entrada e saída\n2.2. Processamento\n3. Interação\n3.1. Paradigmas de interação\n3.2. Ergonomia\n4. Framework PACT (Pessoas, Atividades, Contextos e Tecnologias)\n5. Usabilidade\n5.1. Design centrado no humano\n5.2. Design universal e acessibilidade\n6. Regras de design\n6.1. Padrões\n6.2. Guidelines\n6.3. Heurísticas\n7. Entendimento\n7.1. Cenários\n7.2. Personas\n8. Antecipação e prototipação\n9. Avaliação de usabilidade\n9.1. Técnicas de avaliação com participação de especialistas\n9.2. Técnicas de avaliação com participação de usuários\n10. Análise de tarefas\n11. Contextos de IHC\n11.1. Hipermídia e sistemas Web\n11.2. Computação ubíqua\n11.3. Computação móvel.",
+  "bibliografiaBasica": "BARBOSA, S. D. J. Interação humano-computador. Rio de Janeiro: Campus, 2010.\nBENYON, D. Interação humano-computador. São Paulo: Pearson Education, 2011.\nROGERS, Y. Design de interação: além da interação humano-computador. 3. ed. Porto Alegre: Bookman,\n2013.",
+  "bibliografiaComplementar": "DIX, A. et al. HUMAN-COMPUTER interaction. 3rd ed. Harlow; New York: Prentice Hall, 2004.\nKRUG, S. Rocket surgery made easy: the do-it-yourself guide to finding and fixing usability problems.\nBerkeley: New Riders, 2010.\nLAZAR, J.; FENG, J. H.; HOCHHEISER, H. Research methods in human-computer interaction. Chichester:\nJohn Wiley & Sons, 2010.\nLIDWELL, W.; HOLDEN, K.; BUTLER, J. Princípios universais do design: 125 maneiras de aprimorar a\nusabilidade, influenciar a percepção, aumentar o apelo e ensinar por meio do design. Porto Alegre:\nBookman, 2010.\nSHNEIDERMAN, B. Designing the user interface: strategies for effective human-computer interaction. 5th\ned. Boston: Addison-Wesley, 2009.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32704-interacao_humano-computador.pdf",
+    "documento": "Ficha de componente curricular FACOM32704 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

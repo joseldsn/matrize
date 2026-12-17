@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI513",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Matemática II",
+  "unidadeOfertante": "FAMAT",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Aproximação de funções por polinômios. Seqüências e séries numéricas e de potências. Equações\ndiferenciadas ordinárias, transformadas de Laplace. Sistemas de equações de primeira ordem e séries\nde Fourier.",
+  "objetivos": "O principal objetivo desta disciplina é introduzir os conceitos de aproximação de funções por\npolinômios, o uso de séries numéricas, as equações diferenciais ordinários e análise de Fourier e\nexplorar suas aplicações.",
+  "programa": "1. Seqüências e séries de números reais\n1.1. Seqüências\n1.2. Séries numéricas\n1.3. Critérios de convergência e divergência de séries numéricas\n1.4. Séries de potências: definição. Intervalo de convergência\n1.5. Série de MacLaurin, série de Taylor\n2. Equações Diferenciais\n2.1 - Equações diferenciais ordinárias de 1ª ordem. Conceito e noções fundamentais. Equações homogêneas. Equações\ndiferenciais exatas. Equações lineares.\n2.2- Casos clássicos de equações diferenciais ordinárias de 1ª ordem\n3. Transformada de Laplace\n3.1. Definição e propriedades. Cálculo de Integrais\n3.2. Definição de transformada inversa de Laplace. Teorema de Lerch. Propriedades\n3.3. Cálculo da transformada inversa de Laplace: por inspeção e por frações parciais\n3.4. Solução de equações diferenciais e sistemas de equações diferenciais\n4. Séries de Fourier\n4.1. Funções Periódicas.\n4.2. Expansão de Funções periódicas em Séries de Fourier, Funções Pares e Ímpares.\n4.3. Condições de Dirichlet para a convergência da Série de Fourier.\n4.4. Identidade de Parseval.\n4.5. Diferenciação e Integração de Séries de Fourier.",
+  "bibliografiaBasica": "BOULOS, P.; BUD, Z. I. Cálculo Diferencial e Integral. São Paulo: Pearson Education do Brasil, 2002. v. 2.\nBOYCE W. E.; Di PRIMA, R. C. Equações Diferenciais Elementares e Problemas de Valores de Contorno. 9. ed.\nRio de Janeiro: LTC, 2011.\nZILL, D.; CULLEN, M.. Equações Diferenciais. 3. ed. São Paulo: Makron Books, 2001. 2 v.",
+  "bibliografiaComplementar": "BASSANEZI R. C.; FERREIRA JUNIOR, W. C. Equações Diferenciais com Aplicações. São Paulo: Harbra, 1988.\nEDWARDS, C. H.; PENNEY, D. Equações Diferenciais Elementares. 3. ed. Rio de Janeiro: PHB, 1995.\nGUIDORIZI, H. Um curso de Cálculo. 5 ed. Rio de Janeiro: LTC, 2011. v. 4\nLEITHOLD, L. O Cálculo com Geometria Analítica. São Paulo: Harper & Row, 1994. v. 2\nSPIEGEL, M. R., Análise de Fourier. São Paulo: McGraw-Hill, 1976.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Rótulo EMENTA ausente da camada OCR: o limite entre objetivos e ementa foi definido pela leitura visual da página 1. Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'homogê neas' por 'homogêneas'; '40YCE' por 'BOYCE'; 'O Calculo com' por 'O Cálculo com'; 'Pares e Impares' por 'Pares e Ímpares'; 'Seqüências e series numéricas' por 'Seqüências e séries numéricas'; 'BUD, Z. L Cálculo' por 'BUD, Z. I. Cálculo'; '1.Seqüências e séries' por '1. Seqüências e séries'; '1.1i Seqüências' por '1.1. Seqüências'; 'de 111 ordem' por 'de 1ª ordem'; 'de P ordem' por 'de 1ª ordem'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi513-matematica-2.pdf",
+    "documento": "Ficha de componente curricular GSI513, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

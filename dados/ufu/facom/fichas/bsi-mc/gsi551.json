@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI551",
+  "versao": "bsi-mc",
+  "nome": "Inteligência Artificial",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Estrutura de Dados I; Estatística (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Introdução à Inteligência Artificial e agentes inteligentes; Resolução de problemas usando diferentes\nestratégias de busca: cega, informada, heurística, de melhoramento iterativo e através de meta-\nheurísticas; Agentes baseados em conhecimento; Modelos para tratamento de incerteza; Aprendizado de\nmáquina em conjuntos de dados; e Tópicos especiais em Inteligência Artificial.",
+  "objetivos": "Geral: Introduzir conceitos, fundamentos e estratégias de Inteligência Artificial de modo que ao final do\ncurso o aluno estará apto a desenvolver e aplicar esses conhecimentos em problemas práticos.\nEspecíficos:\nApresentar a história, o estado-da-arte e também conceitos chaves de Inteligência Artificial;\nDiscutir aspectos de representação e otimização para resolução de problemas via busca;\nCompreender aspectos chaves relacionados ao tratamento de incertezas e ao aprendizado de\nmáquina.",
+  "programa": "1. Introdução à Inteligência Artificial\n1. Definições\n2. Fundamentos da IA\n3. História da IA\n4. Estado-da-arte da IA\n2. Agentes Inteligentes\n1. Agente racional\n2. Natureza do ambiente\n3. Estrutura de agentes inteligentes\n3. Resolução de problemas via busca\n1. Formulação do problema\n2. Exemplos de problemas\n3. Busca\n4. Estratégias de busca sem informação\n1. Busca em largura\n2. Busca em profundidade\n3. Direções da busca\n4. Comparação entre as buscas\n5. Estratégias de busca com informação e heurı́sticas\n1. Busca do melhor primeiro\n2. Função heurística\n3. Busca gulosa vs Busca A*\n4. Escolha da função heurística\n6. Algoritmos de melhoramento iterativo e meta-heurísticas\n1. Hill climbing\n2. Simulated annealing\n3. Algoritmos Genéticos\n7. Agentes lógicos\n1. Agentes baseados em conhecimento\n2. Mecanismos de inferência\n8. Modelos para tratamento de incerteza\n1. Modelos probabilísticos\n2. Modelos fuzzy\n9. Aprendizado de máquina\n1. Árvore de decisão\n2. Redes neurais\n10. Tópicos especiais em IA\n1. Computação bio-inspirada;\n2. Sistemas especialistas",
+  "bibliografiaBasica": "GOLDBERG, David E. Genetic algorithms in search, optimization and machine learning. Reading:\nAddison-Wesley, 1989.\nMITCHELL, Tom M. Machine learning. New York: McGraw-Hill, 1997.\nRUSSEL, Stuart; NORVIG, Peter. Inteligência artificial. 3. ed. Rio de Janeiro: Campus, 2013.",
+  "bibliografiaComplementar": "BISHOP, Christopher M. Pattern recognition and machine learning. New York: Springer, 2006.\nBRACHMAN, Ronald; LEVESQUE, Hector J. Knowledge representation and reasoning. Amsterdam:\nMorgan Kaufmann, 2004.\nFLOREANO, Dario; MATTIUSSI, Claudio. Bio-inspired artificial intelligence: theories, methods, and\ntechnologies. Cambridge: MIT Press, 2008.\nHASTIE, Trevor; FRIEDMAN, Jerome; TIBSHIRANI, Robert. The Elements of Statistical Learning: data\nmining, inference and prediction. 2nd. ed. New York: Springer, 2009.\nHAYKIN, Simon. Neural networks and learning machines. 3rd. ed. New York: Prentice Hall, 2009.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. AVISO DE EXTRAÇÃO: Nome no PDF (\"Inteligência Ar fi cial\") difere da página de fichas (\"Inteligência Artificial\"). Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi551-inteligencia-artificial_0.pdf",
+    "documento": "Ficha de componente curricular GSI551 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

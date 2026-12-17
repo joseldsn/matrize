@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI085",
+  "versao": "bsi-2016-1",
+  "nome": "Estágio Curricular",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 0,
+  "chPratica": 440,
+  "chTotal": 440,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": null,
+  "objetivos": null,
+  "programa": null,
+  "bibliografiaBasica": null,
+  "bibliografiaComplementar": null,
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Sem ficha publicada: a página oficial de fichas do Currículo 2016-1 lista o componente como \"ESTÁGIO CURRICULAR GSI-085\", sem PDF. Período (8º) e CH (0 h teóricas e 440 h práticas) pelo fluxograma do currículo emitido pelo portal do estudante da UFU (relatório do SIE, versão 2016-1C, 20/10/2026), que põe o estágio na coluna do 8º período sem somá-lo ao total do período. O histórico escolar da mesma versão confirma as 440 h e conta o estágio nas obrigatórias (2.930 h, das quais 2.490 h de disciplinas e 440 h de estágio). O PPC 2016-1 diz que o estágio pode ser iniciado a partir do 3º período (p. 33); o SIE não registra pré-requisito. O fluxograma e o histórico são documentos de um aluno e ficam fora do repositório. Unidade (FACOM) pelo relatório 11.02.01.99.13 do SIE, versão 2016-1C, gerado em 23/10/2026 (p. 20).",
+  "fonte": {
+    "url": "https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2016-1",
+    "documento": "Página oficial de fichas do Currículo 2016-1 (BSI Santa Mônica), que lista o Estágio Curricular (GSI-085) sem ficha; período e CH do fluxograma do currículo BSI, versão 2016-1C, emitido pelo portal do estudante da UFU (relatório do SIE) em 20/10/2026; documento de um aluno, guardado fora do repositório",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pagina-web"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM33102",
+  "versao": "bsi-mc",
+  "nome": "Introdução aos Sistemas de Informação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 0,
+  "chTotal": 30,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Conceitos introdutórios sobre Sistemas de Informação; emprego de TI (Tecnologia da Informação) nas\norganizações; noções sobre software e hardware; tipologia de Sistemas de Informação.",
+  "objetivos": "Geral: O objetivo geral é apresentar ao aluno os conceitos básicos de Sistemas de Informação, bem como\ntendências de tecnologias no desenvolvimento de sistemas no contexto das organizações empresariais e\neducacionais.\nEspecíficos:\nContextualizar definições e termos básicos em Sistemas de Informação;\nDefinir estruturas elementares de hardware e software;\nApresentar e exemplificar os tipos de Sistemas de Informação presentes na atualidade.",
+  "programa": "1. Introdução aos Sistemas de Informação\n1. Abordagem Sistêmica: Conceitos e Características\n2. Tipos de Sistemas\n3. Propriedades dos Sistemas\n4. Engenharia de Sistemas x Análise de Sistemas\n2. Aplicação da Tecnologia da Informação (TI) nas Organizações\n1. Dado, informação e conhecimento\n2. Organizações: conceito, características, funções clássicas\n3. O papel da TI nas organizações\n4. O processo de tomada de decisão\n3. Noções sobre Hardware\n1. Principais partes do computador e suas características\n2. Classificação dos computadores segundo a capacidade de processamento\n3. Redes de Computadores\n4. Noções sobre Software\n1. Evolução do Software\n2. Tipos de Software\n3. Linguagens de Programação\n5. Tipologia de Sistemas de Informação\n1. Conceitos de Sistemas de Informação\n2. Sistemas de Informação Transacionais\n3. Sistemas de Informação Gerencial\n4. Sistemas de Apoio à Decisão\n5. Sistemas de Informação para Executivos\n6. Sistemas Especialistas\n7. Sistemas Integrados: ERP\n8. Portais Corporativos",
+  "bibliografiaBasica": "AUDY, Jorge L. N.; ANDRADE, Gilberto K.; CIDRAL, Alexandre. Fundamentos de sistemas de informação.\nPorto Alegre: Bookman, 2005.\nMENEZES, Luís C. M. Gestão de projetos. 3. ed. São Paulo: Atlas, 2009.\nTURBAN, Efraim; RAINER JUNIOR, R. Kelly; POTTER, Richard E. Introdução a sistemas de informação: uma\nabordagem gerencial. Rio de Janeiro: Campus, 2007.",
+  "bibliografiaComplementar": "LYRA, Maurício R. Segurança e auditoria em sistemas de informação. Rio de Janeiro: Ciência Moderna,\n2008.\nPFLEEGER, Shari L. Engenharia de software: teoria e prática. 2. ed. São Paulo: Pearson Education do\nBrasil, 2004.\nRAINER JUNIOR, R. Kelly; CEGIELSKI, Casey G. Introdução a sistemas de informação: apoiando e\ntransformando negócios na era da mobilidade. 3. ed. Rio de Janeiro: Elsevier, 2012.\nREZENDE, Denis A. Sistemas de informações organizacionais: guia prático para projetos em cursos de\nadministração, contabilidade e informática. 5. ed. São Paulo: Atlas, 2013.\nSTAIR, Ralph M.; REYNOLDS, George W. Princípios de sistemas de informação. 9. ed. Rio de Janeiro:\nCengage Learning, 2011.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. DIVERGÊNCIA NA FONTE: a ficha SEI grafa CH TOTAL como 00 horas (erro evidente — CH teórica 30 + prática 0); adotado chTotal=30, coerente com a soma e com o fluxo curricular oficial 2022 (30/0/30). Pendente de conferência. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33102-introducao-aos-sistemas-de-informacao.pdf",
+    "documento": "Ficha de componente curricular FACOM33102 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

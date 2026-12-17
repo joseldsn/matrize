@@ -1,0 +1,116 @@
+@startuml
+skinparam dpi 220
+skinparam defaultFontName Arial
+skinparam defaultFontSize 12
+skinparam monochrome true
+skinparam shadowing false
+skinparam linetype ortho
+skinparam ranksep 45
+hide circle
+hide stereotype
+
+entity "Universidade" as Universidade {
+  * id : String <<PK>>
+  --
+  * nome : String
+  * sigla : String <<UQ>>
+  cidade : String?
+  estado : String?
+  * ativa : Boolean
+}
+entity "Curso" as Curso {
+  * id : String <<PK>>
+  --
+  * universidadeId : String <<FK>>
+  * nome : String
+  codigo : String?
+  grau : String?
+  turno : String?
+  campus : String?
+  * ativo : Boolean
+  ..
+  {field} UQ (universidadeId, nome)
+}
+entity "MatrizCurricular" as MatrizCurricular {
+  * id : String <<PK>>
+  --
+  * cursoId : String <<FK>>
+  * nome : String
+  * anoInicio : Int
+  * qtdePeriodos : Int
+  * status : StatusMatriz
+  * ativa : Boolean
+  publicadoEm : DateTime?
+  chExigida : Int?
+  chOptativas : Int?
+  chComplementares : Int?
+  chMaximaSemestre : Int?
+  importacaoLoteId : String? <<FK>>
+  {field} <i>colunas de proveniência</i>
+  ..
+  {field} UQ (cursoId, anoInicio)
+}
+entity "Disciplina" as Disciplina {
+  * id : String <<PK>>
+  --
+  * matrizCurricularId : String <<FK>>
+  * codigo : String
+  * nome : String
+  * periodoRecomendado : Int
+  * periodoVisual : Int
+  * ordemVisual : Int
+  * cargaHoraria : Int
+  * tipo : TipoDisciplina
+  cor : CorDisciplina?
+  * ativa : Boolean
+  chTeorica : Int?
+  chPratica : Int?
+  unidadeOfertante : String?
+  chVencidaMinima : Int?
+  periodosVencidosMinimo : Int?
+  importacaoLoteId : String? <<FK>>
+  {field} <i>colunas de proveniência</i>
+  ..
+  {field} UQ (matrizCurricularId, codigo)
+  {field} UQ (id, matrizCurricularId)
+}
+entity "DisciplinaDetalhe" as DisciplinaDetalhe {
+  * id : String <<PK>>
+  --
+  * disciplinaId : String <<FK>> <<UQ>>
+  ementa : String?
+  objetivos : String?
+  programa : String?
+  bibliografiaBasica : String?
+  bibliografiaComplementar : String?
+  nucleoFormacao : String?
+  preRequisitosTexto : String?
+  coRequisitosTexto : String?
+  statusValidacao : StatusValidacaoDado?
+}
+entity "PreRequisitoDisciplina" as PreRequisitoDisciplina {
+  * id : String <<PK>>
+  --
+  * matrizCurricularId : String <<FK>>
+  * disciplinaOrigemId : String <<FK>>
+  * disciplinaDestinoId : String <<FK>>
+  * tipo : TipoPreRequisito
+  ..
+  {field} UQ (matrizCurricularId,
+  {field}   disciplinaOrigemId,
+  {field}   disciplinaDestinoId)
+}
+entity "ImportacaoLote" as ImportacaoLote <<outra área>> #line.dashed {
+  * id : String <<PK>>
+}
+
+Curso }o-right-|| Universidade
+MatrizCurricular }o--|| Curso
+MatrizCurricular }o--o| ImportacaoLote
+Disciplina }o--|| MatrizCurricular
+Disciplina }o--o| ImportacaoLote
+DisciplinaDetalhe |o-up-|| Disciplina
+PreRequisitoDisciplina }o--|| MatrizCurricular
+PreRequisitoDisciplina }o-right-|| Disciplina : origem
+PreRequisitoDisciplina }o-right-|| Disciplina : destino
+@enduml

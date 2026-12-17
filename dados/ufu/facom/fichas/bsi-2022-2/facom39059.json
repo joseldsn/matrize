@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39059",
+  "versao": "bsi-2022-2",
+  "nome": "Tópicos Especiais em Computação I",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": null,
+  "objetivos": null,
+  "programa": null,
+  "bibliografiaBasica": null,
+  "bibliografiaComplementar": null,
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "FICHA NÃO ENCONTRADA: o link desta disciplina na página de fichas do currículo 2022-2 (facom39058-topicos_especiais_em_computacao_i.pdf) entrega o PDF da ficha FACOM39058, não o da FACOM39059. Nada desse PDF foi atribuído a esta disciplina; ementa, objetivos, programa e bibliografias ficam nulos até a ficha ser publicada. Em 2026-10-20, CH e unidade preenchidas pelo PPC BSI 2022 (Quadro 10, p. 29: optativa, 60 h teóricas, sem CH prática, 60 h no total, pré-requisito e có-requisito livres, FACOM), que conferem com o relatório SIE 11.02.01.99.13 da versão 2022-2 (optativa, 60/0/60, Faculdade de Computação, sem pré-requisito) e com o quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026, linha 237: 60/0/60, equivalente a GSI080 do currículo 2016-1). Com chTotal preenchido, a disciplina passa a ser importada.",
+  "fonte": {
+    "url": "https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2022-2",
+    "documento": "Página oficial de fichas do currículo 2022-2 (BSI Santa Mônica), que lista a disciplina; o link dela entrega a ficha FACOM39058. CH e unidade do PPC BSI 2022, Quadro 10, p. 29 (https://facom.ufu.br/system/files/conteudo/ppc_bsi2022_2022_10_.pdf)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pagina-web"
+  }
+}

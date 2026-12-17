@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM31501",
+  "versao": "bcc-2023-1",
+  "nome": "Engenharia de Software",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 90,
+  "chPratica": 0,
+  "chTotal": 90,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Programação Orientada a Objetos (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Conceitos fundamentais. Processos de Software. Gestão de Projetos. Requisitos de\nSoftware. Modelagem de Software. Arquitetura de Software. Teste de Software.\nDevOps. Qualidade de Software.",
+  "objetivos": "Fornecer uma visão geral das atividades, técnicas, métodos e ferramentas que\nauxiliam o processo de desenvolvimento de software;\nIdentificar, descrever e comparar os modelos de processo de desenvolvimento\nde software, o seu ciclo de vida e metodologias de análise/projeto e\ngerenciamento da qualidade de software, qualificando a mais adequada a cada\nsituação;\nAdquirir habilidades para gerenciar projetos de software, além de analisar,\nprojetar, verificar, validar e manter sistemas de software;\nHabilitar para escolher, utilizar e definir modelos, técnicas e ferramentas para\nauxiliar o processo como produto;\nOportunizar situações para o aluno reconhecer as principais metodologias,\nmétodos e ferramentas de engenharia de software;\nAplicar os conceitos adquiridos na resolução de estudos de caso;\nConhecer aspectos envolvidos na ética profissional;\nCapacitar o aluno a definir os princípios necessários e as qualidades desejadas\nno desenvolvimento de software.",
+  "programa": "1. Conceitos fundamentais\n- Produto e processo de software\n- Visão geral da Engenharia de Software\n- Princípios: formalidade, abstração, decomposição, generalização e flexibilização\n2. Processos de Software\n- Modelos de processo e processos clássicos\n- Processos baseados no manifesto ágil\n3. Gestão de Projetos de Software\n- Espectro da gestão\n- Planejamento e acompanhamento do projeto\n- Métricas de processo e projeto de software\n4. Requisitos de Software\n- Processo de engenharia de requisitos\n- Técnicas de elicitação de requisitos\n- Gerenciamento de requisitos\n5. Modelagem de Software\n- A Linguagem UML\n- Modelagem estrutural\n- Modelagem comportamental\n6. Arquitetura de Software\n- Conceitos de arquitetura\n- Padrões de Arquitetura\n7. Teste de Software\n- Planejamento de verificação e validação\n- Estratégias de teste de software\n- Técnicas de teste de software\n8. DevOps\n- Evolução e manutenção de software\n- Gerenciamento de configuração de software\n- Integração Contínua\n9. Qualidade de Software\n- Conceito de qualidade de software\n- Normas de qualidade do produto de software\n- Normas de qualidade do processo de software\n- Melhoria de processo de software",
+  "bibliografiaBasica": "1. PRESSMAN, Roger S. Engenharia de software: uma abordagem profissional.\nPorto Alegre: McGraw-Hill, 2011.\n2. SOMMERVILLE, Ian. Engenharia de software. São Paulo: Prentice Hall, 2011.\n3. LARMAN, Craig. Utilizando UML e padrões: uma introdução à análise e ao\nprojeto orientados a objetos e ao desenvolvimento iterativo. Porto Alegre: Bookman,\n2007.",
+  "bibliografiaComplementar": "1. PAULA FILHO, Wilson de Pádua. Engenharia de software: fundamentos,\nmétodos e padrões. 3. ed. Rio de Janeiro: LTC, 2009.\n2. MEDEIROS, Ernani. Desenvolvendo software com UML 2.0: definitivo. São\nPaulo: Pearson Makron Books, 2004.\n3. BLAHA, Michael. Modelagem e projetos baseados em objetos com UML 2. 2.\ned. rev. e atual. Rio de Janeiro: Campus, 2006.\n4. BEZERRA, Eduardo. Princípios de análise e projeto de sistemas com UML. 3.\ned. rev. e atual. Rio de Janeiro: Elsevier, 2015.\n5. BOOCH, Grady. UML: guia do usuário. Rio de Janeiro: Campus, 2012.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 29 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5116592_ficha_de_componente_curricular_facom31501.pdf",
+    "documento": "Ficha de componente curricular FACOM31501, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

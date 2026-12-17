@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC025",
+  "versao": "bcc-2023-1",
+  "nome": "Programação Lógica",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Resolução em Lógica Proposicional e Lógica de Predicados de Primeira Ordem, o\nParadigma Declarativo, Fatos e Regras, Recursão, Controle, Estrutura e Operadores.",
+  "objetivos": "Assimilar os principais conceitos do paradigma de Programação em Lógica; aprender\na linguagem Prolog; desenvolver programas usando o paradigma de Programação\nem Lógica.",
+  "programa": "1 – O que é Prolog\nCronologia\nLinguagens Declarativas e Linguagens Imperativas\nO que é programar em Prolog\nPor quê Prolog?\n2 – Revisão da Resolução em Lógica Proposicional\nLinguagem\nResolução em Cláusulas de Horn\n3 – Lógica de Predicados\nSintaxe e Semântica da Lógica de Primeira Ordem: revisão\nConversão de fórmulas da Lógica de Primeira Ordem para a forma normal\nconjuntiva ou clausal: Obtenção da Forma Prenex e skolemização.\n4 – Descrição de Fatos e Relações\nFatos\nInterrogação de Bases de Fatos\nRegras\nUnificação e árvores de busca\n5 – Sintaxe do Prolog\nTermos\nAvaliação de Expressões Aritméticas\nEstilo de Programação\n6 – A Recursividade\nDefinições recursivas de predicados.\nO exemplo de Grafo\n7 – Estrutura e Gestão de Controle\nEstrutura de Controle\nPredicados para Controle da Resolução\nA negação em Programação Lógica\n8 – Listas\nDefinição, Representação e Unificação de Listas\nOperações Básicas Recursivas com Listas\nUnificação de Listas\nOperações em Conjuntos\nOrdenamento\n9 – Criação e Reconstrução de Termos\nConstrução e Acesso a Componentes de Estruturas\nClassificação de Termos\n10 – Prolog e Banco de Dados",
+  "bibliografiaBasica": "1. SILVA, Flávio Soares Corrêa da. Lógica para computação. 2. ed. São Paulo:\nCengage Learning, 2018.\n2. SOUZA, João Nunes de. Lógica para ciência da computação: uma introdução\nconcisa. 2. ed. rev. atual. Rio de Janeiro: Elsevier, 2008.\n3. BARBIERI FILHO, Plinio. Lógica para computação. Rio de Janeiro: LTC, 2013.",
+  "bibliografiaComplementar": "1. CASANOVA, Marco Antônio. Programação em lógica e a linguagem PROLOG.\nSão Paulo: Blucher, c1987.\n2. O'KEEFE, Richard A. The Craft of Prolog. Cambridge: MIT Press, 1990.\n3. LLOYD, J. W. Foundations of logic programming. Berlin: Springer, 1984.\n4. STERLING, Leon. The art of prolog: advanced programming techniques.\nCambridge: MIT Press, c1986.\n5. CLOCKSIN, W. F. Programming in Prolog. 5. ed. Berlin: Springer, 2003.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 29 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5115392_ficha_de_componente_curricular_gbc025.pdf",
+    "documento": "Ficha de componente curricular GBC025, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

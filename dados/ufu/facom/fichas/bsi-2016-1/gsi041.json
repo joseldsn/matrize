@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI041",
+  "versao": "bsi-2016-1",
+  "nome": "Análise de Algoritmos",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Elementos de análise assintótica (notações assintóticas O, Ω e θ). Solução de somas e recorrências. Análise do desempenho de algoritmos iterativos. Análise do desempenho de algoritmos recursivos. Análise de pior caso e análise probabilística (caso médio). Algoritmos de busca e ordenação. Algoritmos de programação dinâmica. Algoritmos gulosos. Algoritmos para problemas em grafos. Algoritmos Aproximados.",
+  "objetivos": "Analisar a eficiência computacional de algoritmos utilizando formalismo apropriado; Aplicar técnicas de projeto de algoritmos; e Projetar algoritmos eficientes de acordo com a técnica mais adequada ao problema.",
+  "programa": "1 – INTRODUÇÃO\n1.1 – Conceitos de Algoritmo, Análise, Modelo de Computação\n1.2 – Análise de Algoritmos Iterativos\n1.2.1 – Exemplo de análise de um algoritmo para um problema simples\n1.3 – Fundamentos Matemáticos\n1.3.1 – Recorrência, Somas e Notação Assintótica\n1.3.2 – Relação entre Recorrências e Notação Assintótica\n1.3.3 – Relação entre Somas e Notação Assintótica\n1.3.4 – Classes de Comportamento\n1.3.5 – Operações com Notação Assintótica\n2 – ANÁLISE DE ALGORITMOS RECURSIVOS\n2.1 – Algoritmos de Ordenação: Mergesort, Quicksort e Heapsort\n2.2 – Algoritmos para Estatísticas Ordenadas\n3 – PROGRAMAÇÃO DINÂMICA\n3.1 – Princípios Básicos para Programação Dinâmica\n3.2 – Exemplos de Aplicação da técnica\n4 – ALGORITMOS GULOSOS\n4.1 – Princípios Básicos da Técnica\n4.2 – Exemplos de Aplicação da técnica\n5 – ALGORITMOS EM GRAFOS\n5.1 – Algoritmos para Árvore Geradora de Custo Mínimo\n5.2 – Algoritmo do Menor Caminho\n6 – ALGORITMOS APROXIMADOS\n6.1 – Definição\n6.2 – Exemplos utilizando as técnicas anteriores.",
+  "bibliografiaBasica": "CORMEN, T. H., LEISERSON, C. E., RIVEST, R. L. & STEIN, C., Algoritmos - Teoria e Prática, Ed. Campus, 2002.\nTARDOS, E., KLEINBERG, J., Algorithm Design, Addison-Wesley, 2005.\nZIVIANI, N., Projeto de Algoritmos com Implementações em Java e C++, Thomson, 2006.",
+  "bibliografiaComplementar": "CORMEN, T. H., LEISERSON, C. E., RIVEST, R. L. & STEIN, C., Introduction to Algorithms, 2nd. edition, MIT Press e McGraw-Hill, 2001.\nKNUTH, D. E., The Art of Computer Programming, Addison-Wesley, 1974.\nKNUTH, D. E., The Art of Computer Programming: Sorting and Searching, Addison-Wesley, 1973.\nAHO, A.V., ULLMAN, J. D., Foundations of Computer Science, Computer Science Press, 1995.\nUDI MANBER, Introduction to Algorithms: A Creative Approach, Addison-Wesley, 1989.\nSKIENA, S., The Algorithm Design Manual, Telos/Springer-Verlag, 1998.\nSEDGEWICK, R., Algorithms in C, 3rd. edition, vol.1, Addison Wesley Longman, 1998.\nSEDGEWICK, R., FLAJOLET, P. An Introduction to the Analysis of Algorithms, Addison-Wesley, 1996.\nBRASSARD, G., BRATLEY, P., Algorithmics: theory and practice, Prentice-Hall, 1995.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 3 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, quadro de optativas sugeridas da Formação Tecnológica, pp. 23 e 24); a ficha não tem esse campo. A ementa do Anexo 1 do PPC 2016-1 (p. 50) tem outra redação; adotada a da ficha.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi041-analise-de-algoritmos.pdf",
+    "documento": "Ficha de disciplina GSI041 do BSI, Currículo 2016-1 (PDF escaneado, 3 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

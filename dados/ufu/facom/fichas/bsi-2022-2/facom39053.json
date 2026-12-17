@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39053",
+  "versao": "bsi-2022-2",
+  "nome": "Processamento Digital de Imagens",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Fundamentos de processamento digital de imagens. Noções de percepção visual. Ajuste nos valores dos\npixels. Operações sobre uma vizinhança. Segmentação de imagens. Representação e descrição de\nimagem.",
+  "objetivos": "Ao final do curso o aluno conhecerá os conceitos básicos sobre o processamento digital de imagens e\nserá capaz de implementar vários recursos para processamento e análise de imagens monocromáticas e\ncoloridas.",
+  "programa": "1. Introdução:\nO que é processamento digital de imagens e suas origens\nAlgumas áreas de aplicação\nEtapas fundamentais no processamento digital de imagens\nComponentes de um sistema de processamento de imagens\n2. Fundamentos da imagem digital:\nElementos da percepção visual\nA luz e o espectro eletromagnético\nSensores e aquisição da imagem digital\nUm modelo simples para a formação da imagem\nAmostragem e quantização da imagem\nRelacionamento básico entre pixels\n3. Ajuste nos valores dos pixels\nOtimização de contraste\nA. Histograma da imagem\nB. Introdução a modelos de cor (RGB, HSI/HSV/HLS, YIQ e L*a*b*)\nC. Maximização de contraste em imagens monocromáticas e coloridas\nCorreção de cor\nCorreção de iluminação não uniforme\nRemoção do fundo da imagem\nTransformações geométricas\nA. Mudança de escala e interpolação\nB. Rotação\nC. Translação\nD. Alinhamento\nOperações lógicas e aritméticas\n4. Operações sobre uma vizinhança\nOperações lineares e o conceito de convolução\nA. Vizinhanças e máscaras\nB. Máscaras para realçar imagens\nC. Máscaras para suavizar imagens\nD. Máscaras para detectar arestas\nOperações não lineares\nIntrodução à morfologia matemática\n5. Segmentação de imagens\nLimiarização\nSegmentação baseada em contorno\nSegmentação baseada na região\n6. Representação e descrição de imagens\nRepresentação\nA. Código de cadeia\nB. Aproximação poligonal\nC. Assinaturas\nD. Esqueletos\nDescritores de contorno\nDescritores de região",
+  "bibliografiaBasica": "GONZALEZ, R.C.; WOODS, R.E. Digital image processing. 3rd ed. Upper Saddle River: Prentice Hall,\n2008. 954 p.\nPEDRINI, H; SCHWARTZ, W. R. Análise de Imagens Digitais: Princípios, Algoritmos e Aplicações. São\nPaulo: Thomson Learning, 2008. 508 p.\nRUSS, J. C. The image processing handbook. 6th ed. Boca Raton: CRC Press, 2011. 867 p.",
+  "bibliografiaComplementar": "BURGER, W. Digital image processing: an algorithmic introduction using Java. New York: Springer,\n2008. 564 p.\nPARKER, J. R. Algorithms for image processing and computer vision. New York: John Wiley & Sons,\n1997. 417 p.\nROSENFELD, A.; KARK, A. C. Digital image processing. San Diego: Academic Press, 1982.\nUMBAUGH, S. E. Computer imaging: digital image analysis and processing. Boca Raton: Taylor &\nFrancis, 2005. 659 p.\nWITTEN, I. H.; MOFFAT, A. Managing gigabytes: compressing and indexing documents and images.\nNew York: Van Nostrand Reihold, 1994.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39053-processamento_digital_de_imagens.pdf",
+    "documento": "Ficha de componente curricular FACOM39053 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

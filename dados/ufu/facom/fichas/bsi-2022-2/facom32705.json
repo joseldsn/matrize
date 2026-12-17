@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM32705",
+  "versao": "bsi-2022-2",
+  "nome": "Pesquisa Operacional",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Fundamentos da Pesquisa Operacional, Modelagem. Programação linear, método simplex, dualidade.\nOtimização em Redes, problemas de transporte.",
+  "objetivos": "Ao término da disciplina, o aluno deve estar apto a corretamente aplicar os métodos, técnicas e\nferramentas da Pesquisa Operacional na modelagem e solução de problemas relacionados a sistemas de\ninformação.",
+  "programa": "1. Introdução a Pesquisa Operacional\n1.1. Origem da Pesquisa Operacional e suas principais aplicações.\n2. Programação Linear\n2.1. Características Gerais de um problema de Programação Linear (PL);\n2.2. Estrutura algébrica de um problema de PL;\n2.3. Problemas típicos de PL;\n2.4. Solução gráfica de um PL;\n2.5 Método Simplex – caso de maximização;\n2.6. Solução algébrica de um PL.\n3. Dualidade\n3.1. O modelo dual de um PL;\n3.2. Analogia entre as soluções primal e dual.\n4. Otimização em Redes\n4.1. Caracterização de problemas em Rede;\n4.2. Problemas de transporte;\n4.3. Algoritmos para o problema de transporte;\n4.4. O problema de designação;\n4.5. O problema de transbordo;\n4.6. O problema de caminho mínimo;\n4.7. Problema de fluxo máximo.",
+  "bibliografiaBasica": "HILLIER, F. S.; LIEBERMAN, G. J. Introdução à pesquisa operacional. 8. ed. Porto Alegre: McGraw Hill,\n2010.\nLACHTERMACHER, G. Pesquisa operacional na tomada de decisões. 4. ed. São Paulo: Prentice Hall. 2009.\nTAHA, H. A. Pesquisa operacional. 8. ed. São Paulo: Prentice Hall, 2008.",
+  "bibliografiaComplementar": "ARENALES, M.; ARMENTANO, V.; MORABITO, R.; YANASSE, H. Pesquisa operacional: para cursos de\nengenharia. Rio de Janeiro: Elsevier, 2007.\nBRONSON, R. Pesquisa operacional. São Paulo: McGraw-Hill, 1985.\nCOLIN, E. C. Pesquisa operacional: 170 aplicações em estratégia, finanças, logística, produção, marketing\ne vendas. Rio de Janeiro: LTC, 2007.\nGOLDBARG, M. C.; LUNA, H. P. L. Otimização combinatória e programação linear: modelos e algoritmos.\n2. ed. rev. e atual. Rio de Janeiro: Campus, 2005.\nMARINS, F. A. S. Introdução à pesquisa operacional. São Paulo: Cultura Acadêmica, 2011.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32705-pesquisa_operacional.pdf",
+    "documento": "Ficha de componente curricular FACOM32705 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

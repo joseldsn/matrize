@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI561",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Programação Paralela e Distribuída",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "• Conceitos básicos de concorrência e paralelismo.\n• Conceitos básicos de avaliação de desempenho.\n• Modelos de programação paralela.\no Modelos de programação por troca de mensagens.\no Modelos de programação com memória compartilhada.\n• Conceitos de Thread e Processos.\n• Algoritmos paralelos com memória compartilhada.\n• Programação utilizando bibliotecas OpenMP e Pthreads.\n• Ferramentas de avaliação e depuração de programas paralelos.",
+  "objetivos": "O objetivo da disciplina é introduzir conceitos de programação paralela, através do aprendizado de\nconceitos de paralelismo e de paradigmas de programação paralela. Bibliotecas de programação\nparalela auxiliam no contato com atividades práticas, possibilitando a utilização dos conceitos\nabordados em situações reais.",
+  "programa": "1. Conceitos Básicos\n1. Conceitos de Thread e Processos.\n2. Concorrência e paralelismo.\n2. Avaliação de desempenho.\n1. Medidas de Desempenho (Speedup, eficiência, Lei de Amdahl)\n2. Escalabilidade\n3. Granularidade\n3. Modelos de programação paralela.\n1. Modelos de programação por troca de mensagens.\ni.Programação utilizando PVM.\nii. Programação utilizando MPI.\niii. Exemplos.\n2. Modelos de programação com Memória Compartilhada.\ni.Primitivas de Sincronização em memória compartilhada.\nii. Algoritmos paralelos com memória compartilhada.\niii. Programação utilizando bibliotecas OpenMP e Pthreads.\n4. Ferramentas de avaliação e depuração de programas paralelos.",
+  "bibliografiaBasica": "GEIST, A. et al. PVM Parallel Virtual Machine: a user´s guide and tutorial for network parallel\ncomputing; Cambridge: The MIT Press, 1994.\nGROPP, W.; LUSK, E.; THAKUR, R. Using MPI-2: advanced features of the message-passing\ninterface. Cambridge: The MIT Press, 1999.\nPACHECO, P. S. Parallel programming with MPI. San Francisco: Morgan Kaufmann Publishers,\n1997.",
+  "bibliografiaComplementar": "ANDREWS, G. R. Foundations of Multithreaded, Parallel and Distributed Programming.\nMass.: Addison-Wesley, 2000.\nCHANDRA, R. et al. Parallel Programming in OpenMP. San Francisco: Morgan Kaufman\nPublishers, 2001.\nKLEIMAN, S.; SHAH, D.; SMAALDERS, B. Programming with Threads. Mountain View:\nPrentice-Hall, 1996.\nNICHOLAS, D.; BUTLAR, J.; FARELL, P. Pthreads Programming. Sebastopol-CA: O`Reilly and\nAssociates Inc., 1999.\nQUINN, M. J. Parallel computing: theory and practice. New York: McGraw-Hill, 1994.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Grafia conferida na imagem escaneada em 2026-10-20 e restaurada onde a coleta ou a camada de OCR a tinham mudado: 'user's' por 'user´s'; 'O'Reilly' por 'O`Reilly'. Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'Programming vs ith Threads' por 'Programming with Threads'; '2. Escalanilidade' por '2. Escalabilidade'; 'PVM. Programação utilizando MPI. Exemplos.' por 'PVM. ii. Programação utilizando MPI. iii. Exemplos.'; 'compartilhada. Algoritmos paralelos com memória compartilhada. Programação utilizando bibliotecas' por 'compartilhada. ii. Algoritmos paralelos com memória compartilhada. iii. Programação utilizando bibliotecas'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi561-programacao-pararela-e-distribuida.pdf",
+    "documento": "Ficha de componente curricular GSI561, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI541",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Estágio Curricular",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 0,
+  "chPratica": 440,
+  "chTotal": 440,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015). O PPC 2016 (p. 37) permite iniciar o estágio a partir do 3º período; a Resolução COLCOBSIMC nº 2/2022, art. 15, exige aprovação em todas as disciplinas do 1º e do 2º períodos.",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Experiência pré-profissional no Curso de Sistema de Informação. Incorporação no processo de\naprendizagem/formação da vivência e experiência de situações-problema.",
+  "objetivos": "O aluno ao final do estágio terá tido contato com situações, contextos e instituições, que permitirão a\nconcretização em ações profissionais de seus conhecimentos, habilidades e atitudes.",
+  "programa": "Efetiva vivência junto às condições de trabalho, condições estas que constituem os futuros campos\nprofissionais como empresas, órgãos de ensino, pesquisa e extensão, laboratórios e empresas públicas e\nprivadas.",
+  "bibliografiaBasica": "As referências bibliográficas serão conforme a área do estágio de cada aluno.",
+  "bibliografiaComplementar": "As referências bibliográficas serão conforme a área do estágio de cada aluno.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. O PPC 2016 (p. 37) diz que o estágio pode ser iniciado a partir do 3º período; a Resolução COLCOBSIMC nº 2/2022 (normas de estágio do curso, art. 15) exige aprovação em todas as disciplinas do 1º e do 2º períodos e as horas de disciplinas obrigatórias previstas no PPC. Nenhuma das duas regras vira aresta. Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'cada aluno..' por 'cada aluno.'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi541-estagio-curricular.pdf",
+    "documento": "Ficha de componente curricular GSI541, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

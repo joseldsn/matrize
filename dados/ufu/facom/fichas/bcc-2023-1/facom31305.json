@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM31305",
+  "versao": "bcc-2023-1",
+  "nome": "Arquitetura e Organização de Computadores",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Histórico da Evolução dos Computadores Digitais; Níveis de Máquinas Virtuais;\nOrganização Estruturada de Computadores; Arquitetura Von Neumman: Unidade\nCentral de Processamento, Memória Principal e Unidade de E/S; Nível de\nMicroarquitetura; Arquitetura do Conjunto de Instruções; Programação em\nLinguagem de Máquina (assembly).",
+  "objetivos": "Apresentar os conceitos básicos de arquitetura de computadores; Compreender a\narquitetura do conjunto de instruções; Compreender como os elementos\nprocessador, memória principal e dispositivos de entrada e saída se interrelacionam;\nExercitar estes conceitos utilizando a linguagem assembly; Compreender como se\ndá a execução de um programa.",
+  "programa": "1 – Evolução da Arquitetura dos Computadores\n1.1 – Geração dos Computadores Mecânicos (1642-1945)\n1.2 - 1a Geração – Válvulas (1945-1955)\n1.3 - 2a Geração - Transistores (1955-1965)\n1.4 - 3a Geração – Circuitos Integrados (1965-1980)\n1.5 - 4a Geração – Circuitos VLSI (1980-?)\n2 – Organização Estruturada de Computadores\n2.1 – Processadores\n2.2 - Memória Primária\n2.3 - Memória Secundária\n2.4 - Entrada e Saída\n3 – Nível de Microarquitetura\n3.1 – Exemplo de uma Microarquitetura\n3.2 - Projeto do Nível de Microarquitetura\n3.3 - Aspectos de Performance\n3.4 - Exemplos de Microarquitetura\n4 – Conjunto de Instruções do Nível de Arquitetura\n4.1 – Aspectos Gerais do Nível ISA\n4.2 - Tipos de Dados\n4.3 - Formatos de Instruções\n4.4 - Endereçamento\n4.5 - Tipos de Instruções\n4.6 - Controle do Fluxo de Instruções\n5 – Nível de Linguagem Assembly\n5.1 – Introdução a Linguagem Assembly\n5.2 - Macros\n5.3 - Processo Assembly (Montagem)\n5.4 - Linking e Carga do Programa",
+  "bibliografiaBasica": "1. PATTERSON, D.; HENNESSY, J. L. Organização e Projeto de Computadores:\nInterface Hardware/Software, Morgan Kaufmann Series; 4th Edition; 2009;\n2. STALLINGS, W. Arquitetura e organização de computadores. São Paulo:\nPrentice Hall; c2010.\n3. MURDOCCA, M. J. Introdução à arquitetura de computadores. Rio de Janeiro:\nCampus; c2001.",
+  "bibliografiaComplementar": "1. HENESSY, J. L., PATTERSON, D. E. Computer architecture: a quantitative\napproach. Morgan Kaufmann, 4th Edition. 2006.\n2. TANENBAUM, A. S. Organização estruturada de computadores. 5. ed. São\nPaulo: Prentice Hall; c2007.\n3. MONTEIRO, M. A. Introdução à organização de computadores. 4. ed. Rio de\nJaneiro: LTC; 2002.\n4. WEBER, R. F. Fundamentos de arquitetura de computadores. 3. ed. Porto\nAlegre: Sagra; 2004.\n5.HAYES, J. P. Computer architecture and organization. 2nd ed New York:\nMcGraw-Hill; c1988.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 29 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5114823_ficha_de_componente_curricular_facom31305.pdf",
+    "documento": "Ficha de componente curricular FACOM31305, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

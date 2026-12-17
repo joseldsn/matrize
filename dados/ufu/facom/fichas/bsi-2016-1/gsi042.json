@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI042",
+  "versao": "bsi-2016-1",
+  "nome": "Bioinformática",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Introdução geral à genômica e à bioinformática modernas, cobrindo os vários projetos de sequenciamento, genômica comparativa e evolutiva, incluindo analise de dados de sequenciamento. Módulos teóricos e computacionais: os módulos básicos compreendem o estudo de genomas e biologia computacional genômica e pós-genômica, e mineração de bases de dados; módulos suplementares são adicionados em concordância com os avanços da área, e cobertos com a apresentação de uma pequena monografia em um dos seguintes tópicos: evolução microbiana molecular; genes e doenças; biologia estrutural; mineração de bases de dados avançados; programação e algoritmos para bioinformática.",
+  "objetivos": "Possibilitar aos alunos conhecer as estratégias e algoritmos computacionais usados como suporte na teoria da evolução e biologia molecular.",
+  "programa": "1. Introdução à Biologia Molecular e a Teoria da Evolução\n- Histórico\n- Organização da vida e evolução\n- Dogma central da biologia molecular\n- Ferramentas da biologia molecular\n- Definição de bioinformática\n2. Alinhamento de Pares de Sequência\n- Introdução, tipos e significância de alinhamento de sequências\n- Matriz DOT\n- Algortimos de programação dinâmica para alinhamento de pares de sequências\n– Análise dos gaps\n– Matrizes substituição\n– Análise da significância de um alinhamento de sequências\n– Aplicações\n3. Alinhamento Múltiplo de Sequências\n– Introdução\n– Métodos progressivos para o alinhamento múltiplo de sequências\n– Métodos iterativos para o alinhamento múltiplo de sequências\n4. Predição da Estrutura Secundária de RNA\n– Introdução\n– Métodos baseados na energia-livre mínima\n5. Algoritmos Heurísticos para alinhamento rápido de sequências\n– BLAST\n– FASTA\n6. Predição de Genes\n– Genomas de Micróbios vs. Genoma de eucariotos\n– Predição de ORFs\n– Predição de Promotores\n– Uso de métodos de Aprendizado de Máquina\n7. Predição de estrutura de proteína\n– Introdução à estrutura de proteínas\n– Classificação de proteínas baseada na estruturais\n– Algoritmos para alinhamento de estruturas de proteínas\n8. Assembly e análise de genomas\n– Algoritmos para assembly de sequências de DNA\n– Introdução à genômica comparativa",
+  "bibliografiaBasica": "MOUNT, D. W. Bioinformatics: Sequence and Genome Analysis, Cold Spring Harbor Laboratory Press; 2nd ed., 2004.\nDEONIER, R. C., Tavare, S., Waterman. M. S. Computational Genome Analysis: An Introduction, Springer, Kindle edition, 2007.",
+  "bibliografiaComplementar": "BROWN, T. A. Genomes, John Wiley & Sons, 1999.\nHARTL, D. L., JONES, E. W. Genetics: Analysis of Genes And Genomes, 5th ed., Jones and Bartlett, 2000.\nATWOOD, T.; PARRY-SMITH, D. Introduction to Bioinformatics, Prentice-Hall, 1999.\nKANEHISA, M. Post-genome Informatics. Oxford University Press, 2000.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 3 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, quadro de optativas sugeridas da Formação Tecnológica, pp. 23 e 24); a ficha não tem esse campo. A ementa do Anexo 1 do PPC 2016-1 (p. 51) tem outra redação; adotada a da ficha.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi042-bioinformatica.pdf",
+    "documento": "Ficha de disciplina GSI042 do BSI, Currículo 2016-1 (PDF escaneado, 3 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

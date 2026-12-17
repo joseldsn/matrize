@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI056",
+  "versao": "bsi-2016-1",
+  "nome": "Modelagem de Processos de Negócios",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Processos de Negócios; Tipos de processos; Elementos do processo; Visões do negócio; Modelo dos Objetivos; Modelo dos Processos; Modelo dos Objetos; Modelo da Interação; Modelo de Eventos; Modelo Organizacional; Modelagem de Processos; Situação atual (AS-IS) e Situação futura (TO-BE); Metodologia - Passo a passo para construção do modelo de processos de negócios; Aplicações de Modelos de Processos; Estudo de Caso Identificação de requisitos de sistemas de informação; Automatização através de Sistemas de Workflow.",
+  "objetivos": "Dar ao estudante uma visão geral da representação e aplicação dos processos, possibilitando uma discussão em torno da ordem do fluxo, das etapas, da alocação de recursos e das interfaces entre processos.",
+  "programa": "1) Negócios e Processos\n• Processos de Negócios;\n• Tipos de processos;\n• Elementos do processo;\n2) Visões:\n• Visões de modelos de negócio;\n• Visão de negócio;\n• Visão de processo de negócio;\n• Visão de estrutura de negócio;\n• Visão comportamental de negócio\n3) Modelagem da arquitetura de negócio\n• Conceitos de negócio;\n• Modelo dos Objetivos;\n• Modelo dos Processos;\n• Modelo dos Objetos;\n• Modelo da Interação;\n• Modelo de Eventos; Modelo Organizacional;\n2) Modelagem de Processos\n• Modelagem de Processos;\n• Modelagem de regras de negócio - OCL e sua utilização na modelagem de processo de negócio,8.2. Categorias de regras de negócio, Modelagem de Restrições;\n• Situação atual (AS-IS) e Situação futura (TO-BE);\n• Metodologia - Passo a passo para construção do modelo de processos de negócios;\n• Aplicações de Modelos de Processos;\n4) Integração com o desenvolvimento de software\n• Processo de desenvolvimento de software;\n• Arquitetura de software;\n• Arquitetura de negócio e arquitetura de software;\n5) Gestão de processos de negócio\n• Conceito BPM (Business Process Management);\n• Introdução a BPMN (Business Process Modeling Notation);\n6) Estudo de Caso\n• Estudo de Caso Identificação de requisitos de sistemas de informação;\n• Automatização através de Sistemas de Workflow.",
+  "bibliografiaBasica": "- ALBUQUERQUE, A.; ROCHA, P. Sincronismo Organizacional: Como alinhar a estratégia, os processos e as pessoas. São Paulo: Saraiva, 2007.\n- BALDAM R. et al. Gerenciamento de Processos de Negócio. São Paulo: Érica, 2008, 240 p.\n- Perk, Magnus; Eriksson, Hans-Erik, 2000. Business Modeling with UML, John Wiley & Sons, Inc.",
+  "bibliografiaComplementar": "- Sharp, Alec; McDermott, Patrick, 2001. Workflow Modeling-Tools for Process Improvement and Application Development. Artech House.\n- Marshall, Chris, 2000. Enterprise Modeling with UML: designing successful software through business analysis. Addison-Wesley.\n- Cruz, Tadeu, 2003. Sistemas, Métodos e Processos-Administrando Organizações por Meio de Processos de Negócios. Editora Atlas.\n- BOOCH, G.; JACOBSON, I.; RUMBAUGH, J. UML: Guia do usuário. Rio de Janeiro: Campus, 2000, 215 p.\n- BRACHE, A. P.; RUMMLER, G. A. Melhores desempenhos das empresas: Uma abordagem prática para transformar as organizações através da reeengenharia. São Paulo: Makron Books, 1994.\n- GARIMELLA, K.; LEES, M.; WILLIAMS, B. Introducción a BPM para dummies. Indiana: Wiley Publishing, 2008, 78 p.\n- PAIM, R.,et aL. Gestão de Processos: Pensar, Agir e Aprender, Porto Alegre: Bookman, 2009.\n- VALLE, R.; OLIVEIRA, B. S. Análise e Modelagem de Processos de Negócio – Foco na notação BPMN. São Paulo: Atlas, 2009, 207 p.\n- VILLARROEL DÁVALOS, R. Modelagem de Processos. Palhoça: Unisul Virtual, 2010, 186 p.\n- WESKE, M. Business Process Management: Concepts, Languages, Architetures. Berlin: Springer, 2007.\n- WHITE, Stephen A. Introduction to BPMN - IBM Corporation 2004. Disponível em: <http://www.bpmn.org/Documents/Introduction%20to%20BPMN.pdf>. Acesso em: 24/04/2009",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 3 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, quadro de optativas sugeridas da Formação Tecnológica, pp. 23 e 24); a ficha não tem esse campo. Notas de leitura: programa: a numeração impressa repete '2)' (sequência 1), 2), 3), 2), 4), 5), 6)); transcrita como está. Conferida em 2026-10-20 contra uma segunda leitura independente da imagem (OCR do Windows); a transcrição tinha corrigido erro de digitação do próprio PDF, e o trecho voltou a ficar como no original: 'Concepts, Languages, Architectures. Berlin' por 'Concepts, Languages, Architetures. Berlin'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi056-modelagem-de-processos-de-negocios.pdf",
+    "documento": "Ficha de disciplina GSI056 do BSI, Currículo 2016-1 (PDF escaneado, 3 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

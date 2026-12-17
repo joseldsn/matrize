@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM31703",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Trabalho de Conclusão de Curso I",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 15,
+  "chPratica": 115,
+  "chTotal": 130,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Normas e aspectos de uma pesquisa. Estrutura e planejamento da pesquisa: Tema, formulação do problema,\nobjetivos e justificativas. Hipóteses, Referencial teórico, Citações, Artigo, Monografia. Elaboração de projeto\nde Trabalho de Conclusão de Curso (TCC). Desenvolvimento da primeira parte do TCC.",
+  "objetivos": "Objetivos Gerais: Iniciar o aluno em trabalho de pesquisa, estimulando sua capacidade investigativa e\nprodutiva, contribuindo para sua formação básica, profissional e científica.\nObjetivos Específicos: Capacitar o aluno a utilizar métodos de pesquisa para melhor compreender e expor\ndeterminados aspectos do aprendizado. Elaborar e desenvolver o primeiro momento de um Trabalho de\nConclusão de Curso.",
+  "programa": "O desenvolvimento do TCC observará os princípios e formatos de apresentação de um trabalho científico,\ncom finalidade de habituar o aluno às normas técnicas, regras de pesquisa e apresentação de trabalhos\ncientíficos. O TCC deverá ser desenvolvido sob a orientação de um professor de carreira do magistério\nsuperior da UFU, e abordará, de modo sistemático, um tema específico, não necessariamente inédito, de\ninteresse da futura atividade profissional do aluno e vinculado à área de Sistemas de Informação. É esperado\nque a conclusão definitiva deste trabalho seja realizada na disciplina Trabalho de Conclusão de Curso 2.",
+  "bibliografiaBasica": "BEZZON, L. C.. Guia Prático de Monografias, Dissertações e Teses: elaboração e apresentação.\nCampinas: Alinea, 2004.\nECO, U. Como se faz uma Tese. São Paulo: Perspectiva, 2002.\nSILVA, A. M. et al. Guia para normalização de trabalhos técnico-científicos: projetos de\npesquisa, monografias, dissertações e teses. Uberlândia: UFU, 2005.",
+  "bibliografiaComplementar": "GIL, A. C. Como Elaborar Projetos de Pesquisa. São Paulo: Atlas, 2010.\nLUCKESI, C. C. Fazer universidade e uma proposta metodológica. São Paulo: Cortez, 1997.\nLUNA, S. V. Planejamento de Pesquisa: uma introdução. São Paulo: EDUC, 1996.\nSEVERINO, A. J. Metodologia do trabalho científico. São Paulo: Cortez —Autores Associados, 2007.\nTHIOLLENT, M. Metodologia da Pesquisa —Ação. [S. l.]: Autores Ass., 1992.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'monogr afias' por 'monografias'; 'trabalho cientifico' por 'trabalho científico'; 'contribu ndo' por 'contribuindo'; 'Corte; 1997.' por 'Cortez, 1997.'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom31703-trabalho-de-conclusao-de-curso-1.pdf",
+    "documento": "Ficha de componente curricular FACOM31703, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

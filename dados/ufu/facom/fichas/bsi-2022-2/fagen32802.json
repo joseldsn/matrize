@@ -1,0 +1,26 @@
+{
+  "codigo": "FAGEN32802",
+  "versao": "bsi-2022-2",
+  "nome": "Inovação e Gestão do Conhecimento",
+  "unidadeOfertante": "FAGEN",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "1. Inovação.\n2. Gestão do conhecimento.\n3. Os processos de gestão do conhecimento e da inovação.",
+  "objetivos": "Compreender a inovação como um processo de aprendizagem sistêmica e de construção do\nconhecimento que cria e destrói competências, altera modos de vida e de trabalho; inventa novos\nmodelos de criação de valor para regiões, setores e empresas.",
+  "programa": "1. Inovação\n1.1 Conceitos e tipologia\n1.2 Modelos de análise do processo de inovação\n1.3 Indicadores de inovação\n1 .4 Políticas públicas de inovação\n1.5 Estratégias de inovação\n1 .6 0 processo de difusão de inovações\n1.7 Organização do processo de inovação\n1.8 Incubadoras, spin-offs, redes de empresas e desenvolvimento local\n2. Gestão do Conhecimento\n2.1 Evolução e implicações teórico-metodológicas\n2.2 Formas de conhecimento\n2.3 A criação do conhecimento nas Organizações\n2.3. Framework para implementação de Gestão do Conhecimento\n2.4 Mensuração da Gestão do Conhecimento\n2.5 A internet, os sistemas colaborativos e as redes sociais na criação e compartilhamento de\nconhecimento\n3. Os processos de gestão do conhecimento e da inovação\n3.1 A convergência entre inovação e gestão do conhecimento\n3.2. Gestão do conhecimento como parte do processo de inovação",
+  "bibliografiaBasica": "FLEURY, M. T.L., OLIVEIRA JR, M. de M. (Organizadores). Gestão Estratégica do Conhecimento. São Paulo:\nAtlas, 2001.\nNONAKA, I.; TAKEUCHI H. Criação de conhecimento na empresa. Rio de Janeiro: Campus, 1997.\nTIDD, J.; BESSANT, J.; PAVITT, K. Gestão da Inovação. Porto Alegre: Bookman, 2008.",
+  "bibliografiaComplementar": "BERNARDES, R.; ANDREASSI, T. (org.). Inovação em serviços intensivos em conhecimento. São Paulo:\nEditora Saraiva, 2007.\nBESSANT, J.; TIDD, J. Inovação e Empreendedorismo. Porto Alegre: Bookman, 2009.\nCAVALCANTI, M.; NEPOMUCENO, C. O conhecimento em rede: como implantar projetos de inteligência\ncoletiva. Rio de Janeiro: Elsevier, 2007.\nCHESBROUGH, H. W. Open innovation: the new imperative for creating and profiting from technology.\nBoston: Harvard Business School Press, 2003.\nCHRISTENSEN, C. M. O futuro da inovação: usando as teorias da inovação para prever mudanças no\nmercado. Rio de Janeiro: Elsevier, 2007.\nCORAL, E.; OGLIARI, A.; ABREU, A. F. (org.). Gestão integrada da inovação: estratégia, organização e\ndesenvolvimento de produtos. São Paulo: Atlas, 2008.\nDA VILA, T.; EPSTEIN, M. J.; SHELTON, R. As regras da inovação. Porto Alegre: Bookman, 2007.\nDAY, G.; SCHOEMAKER, P. J. H.; GUNTHER, R. E. Gestão de tecnologias emergentes. Porto Alegre:\nBookman, 2003.\nDRUCKER, P. F. Inovação e Espírito Empreendedor: práticas e princípios. São Paulo: Pioneira, 1998.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/fagen32802-inovacao_e_gestao_do_conhecimento.pdf",
+    "documento": "Ficha de componente curricular FAGEN32802 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC056",
+  "versao": "bcc-2023-1",
+  "nome": "Arquitetura de Redes de Computadores",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Sistemas Operacionais (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Conceitos de projetos em camadas. Definição dos elementos de um protocolo.\nAspectos filosóficos das comunicações distribuídas. Análise detalhada dos aspectos\nfilosóficos e arquiteturais do Modelo de Referência OSI (Open Systems\nInterconnection) da ISO e de suas camadas: física; enlace lógico; rede; transporte;\nsessão; apresentação; e aplicação.",
+  "objetivos": "Compreender os aspectos de projeto em camadas, os princípios de projeto de\nprotocolos (serviços, camadas, entidades) e detalhes o modelo de referência OSI.",
+  "programa": "Unidade I – Introdução a Projeto de Protocolos\nProjeto em Camadas\nDefinição do Conceito de Serviços\nInterface\nPontos de Acessos\nFases\nOrientação\nDefinição dos Elementos de um Protocolo:\nServiços\nRegras Procedimentais\nVocabulário\nAmbiente\nFormatação\nUnidade II – Modelo de Referência OSI\nVisão Geral do Modelo\nAspectos Filosóficos e Arquiteturais\nIntrodução ao Controle de Erro\nIntrodução ao Controle de Fluxo\nCamada Física\nCamada de Enlace\nCamada de Rede\nCamada de Transporte\nCamada de Sessão\nCamada de Apresentação\nCamada de Aplicação",
+  "bibliografiaBasica": "1. TANENBAUM, Andrew S. Redes de computadores. São Paulo: Pearson\nEducation, 2011.\n2. KUROSE, James F. Redes de computadores e a Internet: uma abordagem top-\ndown. São Paulo: Pearson Education do Brasil, 2013.\n3. TORRES, Gabriel. Redes de computadores. Rio de Janeiro: Novaterra, c2009.",
+  "bibliografiaComplementar": "1. COMER, Douglas. Redes de computadores e internet: abrange transmissão de\ndados, ligações inter-redes, Web e aplicações. 4. ed. Porto Alegre: Bookman, 2007.\n2. DANTAS, Mario. Tecnologias de redes de comunicação e computadores. Rio\nde Janeiro: Axcel Books do Brasil, c2002.\n3. FOROUZAN, Behrouz A. Comunicação de dados e redes de computadores. 3.\ned. [Porto Alegre]: Bookman, 2006.\n4. WHITE, Preston. Informatica total: tudo o que você precisa saber sobre\ncomputadores, redes e Internet. São Paulo: Market Books, 1999.\n5. PETERSON, Larry L. Redes de computadores: uma abordagem de sistemas. Rio\nde Janeiro: Campus, 2013.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 29 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5116638_ficha_de_componente_curricular_gbc056.pdf",
+    "documento": "Ficha de componente curricular GBC056, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

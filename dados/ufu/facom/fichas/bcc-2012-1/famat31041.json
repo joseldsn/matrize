@@ -1,0 +1,26 @@
+{
+  "codigo": "FAMAT31041",
+  "versao": "bcc-2012-1",
+  "nome": "Estatística Computacional",
+  "unidadeOfertante": "FAMAT",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": null,
+  "objetivos": null,
+  "programa": null,
+  "bibliografiaBasica": null,
+  "bibliografiaComplementar": null,
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": null,
+  "observacoesColeta": "Ficha FAMAT (modelo 'Ficha de Componente Curricular'): nome, unidade e CH 60/00/60; o campo de código está em branco e o modelo não tem pré-requisito, correquisito nem núcleo. Disciplina criada pela Resolução CONGRAD 41/2011 (4º período, FAMAT, obrigatória); o código vem da página de fichas. A aresta GBC041 -> FAMAT31041 da grade vem só da seta do quadro da grade (grade_2010-1.jpg); nenhuma fonte em texto a confirma.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/famat31041-estatistica-computacional.pdf",
+    "documento": "Ficha de disciplina FAMAT31041, BCC Currículo 2012-1 (página oficial de fichas)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI023",
+  "versao": "bsi-2016-1",
+  "nome": "Redes de Computadores",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "Sistemas Operacionais",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Conceitos de sistemas distribuídos, redes de computadores, protocolos e serviços de comunicação. Arquitetura de redes de computadores. Camadas inferiores do modelo de referência de ISO: física, enlace, redes e transporte. Redes locais: interligação de redes; especificação de protocolos, roteamento na Internet, redes sem fio, aplicações multimídia, medições em redes.",
+  "objetivos": "Abordar os princípios básicos da área de redes de computadores com uma ênfase nos conceitos de sistemas de computação, usando uma visão voltada para a Internet. Ao final do curso, o aluno deve ser capaz de identificar os principais elementos de um sistema distribuído operando em rede, analisar compromissos no desenvolvimento de soluções para problemas como contenção de recursos, controle de fluxo, roteamento e endereçamento, bem como descrever os princípios de operação da Internet com relação a esses fatores.",
+  "programa": "1 Redes de Computadores e Internet\n1.1 O que é Internet?\n1.2 O que é um protocolo?\n1.3 A periferia da rede\n1.4 O núcleo da rede\n1.5 Redes de acesso e meios físicos\n1.6 Atraso e perda em redes de comutação de pacotes\n1.7 Camadas de protocolos e seus modelos de serviço\n1.8 Backbones da Internet, NAPs, e ISPs\n1.9 Breve história das redes de computadores e da Internet\n2 Camada de Aplicação\n2.1 Princípios dos protocolos de camada de aplicação\n2.2 A World Wide Web: HTTP\n2.3 Transferência de arquivo: FTP\n2.4 Correio eletrônico na Internet\n2.5 DNS — O serviço de diretório da Internet\n2.6 Desenvolvimento de aplicativos com TCP\n2.7 Programação de portas com UDP\n2.8 Construindo um servidor Web simples\n3 Camada de Transporte\n3.1 Serviços e princípios da camada de transporte\n3.2 Multiplexação e demultiplexação de aplicações\n3.3 Transporte não orientado à conexão: UDP\n3.4 Princípios da transferência confiável de dados\n3.5 Transporte orientado à conexão: TCP\n3.6 Princípios do controle de congestionamento\n3.7 Controle de congestionamento TCP\n4 Camada de Rede e Roteamento\n4.1 Introdução e modelos de serviço de rede\n4.2 Princípios de Roteamento\n4.3 Roteamento hierárquico\n4.4 Protocolo de Internet\n4.5 Roteamento na Internet\n4.6 O que há dentro de um roteador?\n4.7 O IPv6\n4.8 Roteamento multicast\n5 Camada de Enlace e Redes Locais\n5.1 A camada de enlace: introdução, serviços\n5.2 Técnicas de detecção e correção de erros\n5.3 Protocolos de múltiplo acesso e LANs\n5.4 Endereços LAN e ARP\n5.5 Ethernet\n5.6 Hubs, pontes e comutadores\n5.7 LANs IEEE 802.11\n5.8 PPP: O protocolo fim-a-fim\n5.9 Modo de transferência assíncrono (asynchronous transfer mode — ATM)\n5.10 X.25 e Frame Relay\n6 Rede Multimídia\n6.1 Aplicações de rede multimídia\n6.2 Fluxo contínuo de áudio e vídeo armazenados\n6.3 Fazendo o melhor possível com o serviço de melhor esforço: um telefone por Internet como exemplo\n6.4 RTP\n6.5 Além do Melhor Esforço\n6.6 Mecanismos de programação e policiamento\n6.7 Serviços integrados\n6.8 RSVP\n6.9 Serviços diferenciados",
+  "bibliografiaBasica": "James F. Kurose & Keith W. Ross, Redes de Computadores e a Internet. Addison-Wesley, 2007.\nTANENBAUM, A.S. Redes de Computadores. Quarta edição. Editora Campus, 2003\nDANTAS, M. Tecnologias de Redes de Comunicação e Computadores. Axcel Books ISBN :85-7323-169-6. 2002.\nCOMER, Douglas. Interligação em rede com TCP/IP. Volume 1: princípios, protocolos e arquitetura. Rio de Janeiro: Campus, Elsevier, 2006. 435 p. ISBN 139788535220179.",
+  "bibliografiaComplementar": "PETERSON, L. L.; DAVIE, B. S. Redes de Computadores (Uma Abordagem Sistêmica). Segunda Edição. Morgan Kaufmann Publishers. 2004.\nCOMER, D. E. Redes de Computadores e Internet, 4ª ed, Ed. Artmed/Bookman, 2007.\nSTALLINGS, William. High-speed networks and internets: performance and quality of service. Upper Saddle Rive: Prentice-Hall, 2. ed., 2002. 715 p. ISBN: 9780130322210\nSTALLINGS, William. Computer networking with Internet protocols. Upper Saddle River: Prentice Hall, 2004. 656 p. ISBN: 9780131410985\nFOROUZAN, Behrouz A. Comunicação de Dados e Redes de Computadores. 3. ed., Porto Alegre: Editora Bookman, 2006.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 3 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, p. 23); a ficha não tem esse campo.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi023-redes-computadores.pdf",
+    "documento": "Ficha de disciplina GSI023 do BSI, Currículo 2016-1 (PDF escaneado, 3 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

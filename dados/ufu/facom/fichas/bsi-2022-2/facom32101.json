@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM32101",
+  "versao": "bsi-2022-2",
+  "nome": "Informática e Sociedade",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 0,
+  "chTotal": 30,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Aspectos sociais econômicos, morais, legais e profissionais acerca da Informática. Ética pessoal,\ninstitucional, profissional e pública na área da informática. Privacidade e Propriedade de Dados Pessoais.\nRelações étnico-raciais e indígenas, direitos humanos, e educação ambiental.",
+  "objetivos": "Ao final da disciplina o estudante deverá ser capaz de entender as questões sociais, éticas e econômicas\nassociadas ao uso do computador, bem como o papel do profissional de informática na sociedade.\nFavorecer-se-á o desenvolvimento da consciência crítica e da consciência profissional ampliando as\npossibilidades de atuação na sociedade. O estudante também deverá ser capaz de refletir sobre\nelementos que não sejam puramente tecnológicos, tais como privacidade, as relações étnico-raciais e\nindígenas, direitos humanos e educação ambiental.",
+  "programa": "1. Profissional de Informática e a Sociedade\n1.1. As organizações e o trabalho\n1.2. As Atribuições do profissional\n1.3. Impacto da computação na vida e sociedade\n1.4. Impacto na saúde do profissional no exercício da profissão\n1.5. Regulamentação e exercício da profissão\n2. Ética e Computação\n2.1. Definição de ética\n2.2. Ética em Computação e Ética Profissional\n2.3. Códigos de Ética\n2.4. Propriedade Intelectual\n2.5. Ética na Internet\n3. Privacidade e Propriedade de Dados\n3.1. Privacidade na era da informação\n3.2. Aspectos legais acerca da privacidade\n3.3. Propriedade de dados pessoais\n4. Relações Étnico-Raciais e Indígenas, e Direitos Humanos\n4.1. Papel da Informática no fomento de ações acerca de relações étnico-raciais e indígenas, direitos\nhumanos, e educação ambiental",
+  "bibliografiaBasica": "BARGER, R. N. Ética na computação: uma abordagem baseada em casos. Rio de Janeiro: LTC, 2011.\nMASIERO, P. C. Ética em computação. São Paulo: EDUSP, 2000.\nOLIVEIRA, I. (org.). Relações raciais e educação: novos desafios. Rio de Janeiro: DP&A, 2003.",
+  "bibliografiaComplementar": "CASTELLS, M. A Sociedade em rede. 2. ed. São Paulo: Paz e Terra, 1999.\nFERREIRA, A. de J. (org.). Relações étnico-raciais, de gênero e sexualidade: perspectivas\ncontemporâneas. Ponta Grossa: UEPG, 2014.\nFREITAS, L. M. S.; WHITAKER, M. do C.; SACCHI, M. G. Ética e Internet: uma contribuição para as\nempresas. São Paulo: DVS, 2006.\nLAMOTTE, S. B. O profissional da informática: aspectos administrativos e legais. [S. l.]: Sagra DC Luzzatto,\n1993.\nRODRIGUES FILHO G.; BERNARDES, V. A. M.; NASCIMENTO, J. G. do (org.). Educação para as relações\nétnico-raciais: outras perspectivas para o Brasil. Uberlândia: Editora Gráfica Lops, 2012.\nIBRAHIN, Francini Imene Dias. Educação ambiental: estudo dos problemas, ações e instrumentos para o\ndesenvolvimento da sociedade. São Paulo: Erica, 2014. Livros. (1 recurso online). ISBN 9788536521534.\nDisponível\nem:\nhttps://www.sistemas.ufu.br/biblioteca-gateway/minhabiblioteca/9788536521534.\nAcesso em: 18 ago. 2022.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32101-informatica_e_sociedade.pdf",
+    "documento": "Ficha de componente curricular FACOM32101 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "FAGEN31102",
+  "versao": "bsi-2022-2",
+  "nome": "Fundamentos de Marketing",
+  "unidadeOfertante": "FAGEN",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Definição e conceituação de marketing. Definição e conceituação de administração de marketing.\nComposto de marketing. O ambiente de marketing. Segmentação de mercado.",
+  "objetivos": "Ao final do curso o estudante deverá ser capaz de compreender as questões da gestão de marketing: suas\ntarefas, principais conceitos e ferramentas para satisfazer aos clientes e atender aos objetivos\norganizacionais.",
+  "programa": "1. Definição e conceituação de marketing\n1.1. Escopo de marketing\n1.2. Orientações da empresa para o mercado\n2. Definição e conceituação de administração de marketing\n2.1. Evolução, tendências e tarefas de marketing\n2.2. Estrutura organizacional da área de marketing\n3. O ambiente de marketing\n3.1. Macroambiente de marketing\n3.2. Microambiente de marketing\n4. Segmentação de mercado\n4.1. Níveis de segmentação\n4.2. Bases para segmentação de mercado\n4.3. Seleção do mercado-alvo\n5. Composto de marketing\n5.1. Produto\n5.2. Praça\n5.3. Promoção\n5.4. Preço",
+  "bibliografiaBasica": "KOTLER, P. Marketing para o século XXI: como criar, conquistar e dominar mercados. São Paulo: Ediouro,\n2009.\nKOTLER, P.; ARMSTRONG, G. Princípios de marketing. 15. ed. São Paulo: Pearson, 2014.\nKOTLER, P .; KELLER, K. L. Administração de marketing. 14. ed. São Paulo: Pearson, 2012.",
+  "bibliografiaComplementar": "BOONE, L. E. & KURTZ, D. L. Marketing contemporâneo. 12. ed. São Paulo: Cengage Learning, 2009.\nCOBRA, M. Marketing básico: uma abordagem brasileira. 4. ed. São Paulo: Atlas, 1997.\nKERIN, R. A. et al. Marketing. 8. ed. São Paulo: McGraw-Hill, 2008.\nMcCARTHY, E. J.; PERREAULT JUNIOR, W. D. Marketing essencial: uma abordagem gerencial e global. São\nPaulo: Atlas, 1997.\nNICKELS, W. G.; WOOD, M. B. Marketing: relacionamentos, qualidade, valor. Rio de Janeiro: LTC, 1999.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/fagen31102-fundamentos_de_marketing.pdf",
+    "documento": "Ficha de componente curricular FAGEN31102 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

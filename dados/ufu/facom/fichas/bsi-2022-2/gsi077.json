@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI077",
+  "versao": "bsi-2022-2",
+  "nome": "Tópicos Especiais de Redes de Computadores",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Abordagem de tópicos avançados sobre redes de computadores:\n• Simulação de redes\n• Redes sem fio\n• Redes ópticas\n• Redes ambientes\n• Serviços web\n• Gerenciamento de redes\n• Computação autonômica\n• Arquiteturas de redes P2P\n• Grades computacionais\n• Segurança em redes TCP/IP",
+  "objetivos": "Fornecer ao aluno conhecimento aprofundado sobre tópico(s) avançado(s) em computadores.",
+  "programa": "• Simulação de redes\n• Redes sem fio\n• Redes Ópticas\n• Redes ambientes\n• Serviços web\n• Gerenciamento de redes\n• Computação autonômica\n• Arquiteturas de redes P2P\n• Grades computacionais\n• Segurança em redes TCP/IP",
+  "bibliografiaBasica": "Livros e artigos relativos ao(s) tema(s) escolhido(s).",
+  "bibliografiaComplementar": "Livros e artigos relativos ao(s) tema(s) escolhido(s).",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi077-topicos_especiais_de_redes_de_computadores.pdf",
+    "documento": "Ficha de componente curricular GSI077 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

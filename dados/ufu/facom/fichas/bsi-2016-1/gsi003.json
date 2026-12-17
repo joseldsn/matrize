@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI003",
+  "versao": "bsi-2016-1",
+  "nome": "Introdução aos Sistemas de Informação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Básica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Sistemas. Enfoque Sistêmico. Tipologia de Sistemas. Análise de Sistemas. Dado, informação, conhecimento. TI nas organizações. Tipologia de Sistemas de Informação. Modelagem. Modelagem de Sistemas Estruturados. Ferramentas de Modelagem. Gestão de projetos.",
+  "objetivos": "Aprender os conceitos de sistema do ponto de vista das organizações, percebendo como fornecer recursos de controle do ambiente através dos sistemas de informações; Compreender a importância, identificar e especificar as informações operacionais e gerenciais; Compreender o processo de criação de um sistema de informação baseado em computadores; Estudar fundamentos de modelagem de processos e dados. Compreender os conceitos fundamentais de gestão de projetos.",
+  "programa": "1. Introdução aos Sistemas de Informação\n1.1. Abordagem Sistêmica: Conceitos e Características\n1.2. Tipos de Sistemas\n1.3. Propriedades dos Sistemas\n1.4. Engenharia de Sistemas x Análise de Sistemas\n2. Aplicação da Tecnologia da Informação nas Organizações\n2.1. Dado, informação e conhecimento\n2.2. Organizações: conceito, características, funções clássicas\n2.3. O papel da TI nas organizações\n2.4. O processo de tomada de decisão\n3. Tipologia de Sistemas de Informação\n3.1. Conceitos de Sistemas de Informação\n3.2. Sistemas de Informação Transacionais\n3.3. Sistemas de Informação Gerencial\n3.4. Sistemas de Apoio a Decisão\n3.5. Sistemas de Informação para Executivos\n3.6. Sistemas Especialistas\n3.7. Sistemas Integrados: ERP\n3.8. Portais Corporativos\n4. Desenvolvimento de Sistemas de Informação\n4.1. Componentes do Ambiente de Desenvolvimento de Sistemas\n4.2. Ciclos de Vida para o Desenvolvimento de Sistemas de Informação\n4.3. Modelagem de Sistemas de Informação\nVisão geral dos aspectos de modelagem de sistemas de informação\nVisão geral dos modelos de especificação de software: UML e análise estruturada;\nFundamentos de Análise estruturada: Modelo ambiental; Modelo comportamental preliminar\nFundamentos de modelagem de dados: Conceitos básicos (entidade, relacionamento, atributo, chave-primária), DER – notação da engenharia da informação e IDEF1X, Identificando os relacionamentos apropriados.",
+  "bibliografiaBasica": "Turban, E., Rainer Jr., R. K., Potter, R. E.; Introdução a Sistemas de Informação: Uma abordagem Gerencial; Rio de Janeiro: Elsevier; 2007.\nAUDY, J. L. N.; ANDRADE, G. K. de; CIDRAL, A. Fundamentos de Sistemas de Informação. Porto Alegre. Bookman, 2005.\nMENEZES, Luís César de Moura; Gestão de Projetos. São Paulo: Atlas, 2009.",
+  "bibliografiaComplementar": "Boghi, C., Shitsuka, R.; Sistemas de Informação – Um enfoque dinâmico; 2002.\nLaudon, Laudon; Gerenciamento de Sistemas de Informação, editora LTC; 1999.\nPFLEEGER, S. L. Engenharia de Software: Teoria e Prática. São Paulo. Prentice Hall. 2005\nPIDD, M. Modelagem Empresarial. São Paulo: Artes Médicas, 1998.\nCARAVANTES, G. R. , PANNO, C.C. & KLOECKNER, M.C. Administração, Teorias e Processos. São Paulo: Prentice Hall, 2005.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 3 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, p. 22); a ficha não tem esse campo. A ementa do Anexo 1 do PPC 2016-1 (p. 58) tem outra redação; adotada a da ficha.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi003.pdf",
+    "documento": "Ficha de disciplina GSI003 do BSI, Currículo 2016-1 (PDF escaneado, 3 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

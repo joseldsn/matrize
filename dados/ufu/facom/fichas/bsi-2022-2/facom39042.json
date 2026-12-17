@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39042",
+  "versao": "bsi-2022-2",
+  "nome": "Bioinformática",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Introdução geral à genômica e à bioinformática modernas, cobrindo os vários projetos de\nsequenciamento, genômica comparativa e evolutiva, incluindo análise de dados de sequenciamento.\nMódulos teóricos e computacionais: os módulos básicos compreendem o estudo de genomas e biologia\ncomputacional genômica e pós-genômica, e mineração de bases de dados; módulos suplementares são\nadicionados em concordância com os avanços da área, e cobertos com a apresentação de uma pequena\nmonografia em um dos seguintes tópicos: evolução microbiana molecular; genes e doenças; biologia\nestrutural; mineração de bases de dados avançados;\nprogramação e algoritmos para bioinformática.",
+  "objetivos": "Possibilitar aos alunos conhecer as estratégias e algoritmos computacionais usados como suporte na\nteoria da evolução e biologia molecular.",
+  "programa": "1. Introdução à Biologia Molecular e a Teoria da Evolução\n1.1. Histórico\n1.2. Organização da vida e evolução\n1.3. Dogma central da biologia molecular\n1.4. Ferramentas da biologia molecular\n1.5. Definição de bioinformática\n2. Alinhamento de Pares de Sequência\n2.1. Introdução, tipos e significância de alinhamento de sequências\n2.2. Matriz DOT\n2.3. Algoritmos de programação dinâmica para alinhamento de pares de sequências\n2.4. Análise dos gaps\n2.5. Matrizes de substituição\n2.6. Análise da significância de um alinhamento de sequências\n2.7. Aplicações\n3. Alinhamento Múltiplo de Sequências\n3.1. Introdução\n3.2. Métodos progressivos para o alinhamento múltiplo de sequências\n3.3. Métodos iterativos para o alinhamento múltiplo de sequências\n4. Predição da Estrutura Secundária de RNA\n4.1. Introdução\n4.2. Métodos baseados na energia-livre mínima\n5. Algoritmos Heurísticos para alinhamento rápido de sequências\n5.1. BLAST\n5.2. FASTA\n6. Predição de Genes\n6.1. Genomas de Micróbios vs. Genoma de eucariotos\n6.2. Predição de ORFs\n6.3. Predição de Promotores\n6.4. Uso de métodos de Aprendizado de Máquina\n7. Predição de estrutura de proteína\n7.1. Introdução à estrutura de proteínas\n7.2. Classificação de proteínas baseada na estruturais\n7.3. Algoritmos para alinhamento de estruturas de proteínas\n8. Assembly e análise de genomas\n8.1. Algoritmos para assembly de sequências de DNA\n8.2. Introdução à genômica comparativa",
+  "bibliografiaBasica": "DEONIER, R. C.; TAVARÉ, S.; WATERMAN, M. S. Computational genome analysis: an introduction. New\nYork: Springer, 2005.\nMOUNT, D. W. Bioinformatics: sequence and genome analysis. 2. ed. Cold Spring Harbor: Cold Spring\nHarbor Laboratory Press, c2004.",
+  "bibliografiaComplementar": "ATWOOD, T. K.; PARRY-SMITH, D. J. Introduction to bioinformatics. [s.l.]: Prentice-Hall, 1999.\nBROWN, T. A. Genomes. Hoboken: John Wiley & Sons, 1999.\nHARTL, D. L.; JONES, E. W. Genetics: analysis of genes and genomes. 8. ed. Burlington: Jones and Bartlett\nLearning, c2012.\nKANEHISA, M. Post-genome informatics. New York: Oxford University Press, 2000.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39042-bioinformatica.pdf",
+    "documento": "Ficha de componente curricular FACOM39042 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

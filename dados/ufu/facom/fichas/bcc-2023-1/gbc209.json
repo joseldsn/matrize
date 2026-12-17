@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC209",
+  "versao": "bcc-2023-1",
+  "nome": "Inteligência Artificial Aplicada aos Negócios",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Integralização de todas as disciplinas até o terceiro (3º) período (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Informação e decisão. Data Warehouse. Modelo Dimensional. Ferramentas OLAP.\nProcesso de Descoberta de Conhecimento em Bancos de Dados.",
+  "objetivos": "O objetivo desta disciplina é proporcionar o desenvolvimento de competências, para\nque o egresso desta disciplina, possa planejar, projetar e implementar estratégias\npara recuperação de dados adequados ao contexto organizacional para tomada de\ndecisões e gerenciamento de performance corporativa.",
+  "programa": "1. Informação e Decisão\n1.1 Decisões na Organização\n1.2 Sistemas de Informação (SI)\n1.3 Dados, Informação e Conhecimento\n1.4 Administração de Dados e Informações\n2. Data Warehouse (DW)\n2.1 Ciclo de vida de um projeto de DW\n2.2 DW: a memória da organização\n2.3 Arquiteturas de implementação\n3. Modelo Dimensional\n3.1 Modelo dimensional: conceitos e características\n3.2 Fatos, dimensões e medidas\n3.3 Modelo Estrela\n3.4 Construção de um modelo dimensional\n4. Ferramentas OLAP\n4.1 Definição e objetivos\n4.2 Operadores\n5. Processo de Descoberta de Conhecimento em Bancos de dados\n5.1 Definição e objetivos\n5.2 Fases do processo\n5.3 Mineração de dados",
+  "bibliografiaBasica": "1. GOLFARELLI, Matteo. Data warehouse design: modern principles and\nmethodologies. NewYork: McGraw-Hill, 2009.\n2. BALTZAN, Paige. Tecnologia orientada para gestão. 6. ed. Porto Alegre:\nAMGH, 2016.\n3. HASTIE, Trevor. The elements of statistical learning: data mining, inference,\nand prediction. 2nd ed. New York: Springer, 2009.",
+  "bibliografiaComplementar": "1. SILVERS, Fon. Building and maintaining a data warehouse. Boca Raton: CRC\nPress, 2008.\n2. MACHADO, Felipe Nery Rodrigues. Big Data: o futuro dos dados e aplicações. São\nPaulo: Érica: Saraiva, 2018.\n3. HARMON, Paul. Expert systems: artificial intelligence in business. New York: John\nWiley & Sons, 1985.\n4. RUNKLER, Thomas A. Data analytics: models and algorithms for intelligent data\nanalysis. New York: Springer Vieweg, 2012.\n5. TAN, Pang-Ning. Introdução ao datamining: mineração de dados. Rio de\nJaneiro: Ciência Moderna, 2009.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 30 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134127_ficha_de_componente_curricular_gbc209.pdf",
+    "documento": "Ficha de componente curricular GBC209, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

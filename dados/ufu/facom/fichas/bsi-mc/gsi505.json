@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI505",
+  "versao": "bsi-mc",
+  "nome": "Lógica para Computação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Introdução à Lógica Proposicional; Sintaxe da Lógica Proposicional; Semântica da Lógica Proposicional;\nSemântica da Lógica Proposicional; Métodos para determinação de propriedades semânticas; Formas de\nargumentos; Sistema de Dedução Natural; Sistema de Tableaux; Sistema de Resolução; Introdução à\nLógica de Predicados.",
+  "objetivos": "Geral: O objetivo geral é dominar os conceitos lógicos fundamentais de dedução e validade, correção e\ncompletude do Cálculo Proposicional e de Predicados de Primeira Ordem.\nEspecíficos:\nDominar os fundamentos da Lógica Proposicional, sintaxe e semântica;\nDominar os conceitos de formas de argumentos, validade e corretude;\nCompreender os métodos de dedução e suas aplicações;\nCompreender os fundamentos da Lógica de Predicados.",
+  "programa": "1. Introdução à Lógica Proposicional\n1. Conceitos básicos: argumentos, proposição, premissas, conclusão, validade, dedução e\nindução;\n2. Comparativo entre Cálculo Proposicional e Cálculo de Predicados;\n3. Princípios da Lógica;\n4. Tipos de Proposições;\n5. Notação simbólica.\n2. Sintaxe da Lógica Proposicional\n1. Conectivos, ordem de precedência e valor lógico;\n2. Fórmulas bem formadas;\n3. Sub fórmulas e Árvore sintática.\n3. Semântica da Lógica Proposicional\n1. Interpretação de fórmulas;\n2. Propriedades semânticas: Implicação Semântica, Equivalência Semântica, Equivalências\nClássicas, Tautologia, Satisfatibilidade, Contradição, Falsificação, Contingência.\n4. Métodos para determinação de propriedades semânticas\n1. Tabela Verdade;\n2. Árvore Semântica;\n3. Negação.\n5. Formas de argumentos\n1. Argumentos válidos: Silogismos Disjuntivo e Hipotético, Modus Ponens, Modus Tollens,\nDilemas Construtivo e Destrutivo;\n2. Argumentos inválidos: Afirmação do Consequente e Negação do Antecedente.\n6. Sistema de Dedução Natural\n1. Regras de Inferência: Modus Ponens, Modus Tollens, Silogismo Disjuntivo, Silogismo\nHipotético, Dilema Construtivo, Simplificação, Adição, Conjunção;\n2. Regras de Substituição: Leis de De Morgan, Comutação, Associação, Distribuição, Dupla\nNegação, Contraposição, Implicação Material, Equivalência Material e Princípio da\nExportação;\n3. Aplicação das regras para provar fórmulas.\n7. Sistema de Tableaux\n1. Regras e Construção de Tableaux;\n2. Ramo aberto/fechado, ramo saturado/não saturado;\n3. Determinação de propriedades semânticas com Tableaux.\n8. Sistema de Resolução\n1. Formas Normais e Forma Clausal;\n2. Resolvente e Aplicação do Método da Resolução;\n3. Determinação de propriedades semânticas com Resolução.\n9. Introdução à Lógica de Predicados\n1. Quantificadores, variáveis, predicado, função proposicional;\n2. Tipos de Quantificadores e Proposições;\n3. Sistemas dedutivos na Lógica de Predicados.",
+  "bibliografiaBasica": "MORTARI, Cezar A. Introdução à lógica. São Paulo: Ed. da UNESP, 2001.\nSILVA, Flávio S. C.; FINGER, Marcelo; MELO, Ana C. V. de M. Lógica para computação. São Paulo: Cengage\nLearning, 2006.\nSOUZA, João N. Lógica para ciência da computação: uma introdução concisa. 2. ed. Rio de Janeiro:\nElsevier, 2008.",
+  "bibliografiaComplementar": "CLOCKSIN, W. F.; MELLISH, C. S. Programming in prolog. 5th. ed. Berlin: Springer, 2003.\nCOPI, Irving M.; COHEN, Carl; MCMAHON, Kenneth. Introduction to logic. 14th. ed. Upper Saddle River:\nPrentice Education, 2011.\nKLENK, Virginia. Understanding symbolic logic. 5th. ed. Upper Saddle River: Prentice Hall, 2008.\nMENDELSON, Elliott. Introduction to mathematical logic. 5th. ed. Boca Raton: CRC Press, 2010.\nSIMPSON, R. L. Essentials of symbolic logic. 3rd. ed. Buffalo: Broadview, 2008.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi505-logica-para-computacao.pdf",
+    "documento": "Ficha de componente curricular GSI505 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM32503",
+  "versao": "bsi-2022-2",
+  "nome": "Programação para Dispositivos Móveis",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Introdução aos dispositivos móveis. Arquiteturas e plataformas de dispositivos móveis. Market share das\nplataformas populares. Ambientes e ferramentas de desenvolvimento para dispositivos móveis.\nDesenvolvimento de softwares aplicativos para o sistema Android. Introdução ao desenvolvimento de\nsoftwares aplicativos para plataforma alternativa. Tecnologias e ferramentas para desenvolvimento\nmultiplataforma.",
+  "objetivos": "Geral\nDesenvolver softwares aplicativos voltados para dispositivos móveis tais como smartphones e\ntablets.\nEspecíficos\nUtilizar as plataformas móveis mais populares e respectivas arquiteturas.\nUtilizar ferramentas e ambientes de desenvolvimento voltados para dispositivos móveis.\nDesenvolver softwares aplicativos para dispositivos móveis envolvendo interfaces gráficas,\nconectividade, aspectos de segurança, armazenamento persistente de dados e programação\nconcorrente.\nUtilizar ferramentas e frameworks para desenvolvimento de softwares aplicativos multiplataformas",
+  "programa": "1) Introdução ao desenvolvimento para dispositivos móveis (5%)\na) Breve histórico\nb) Fundamentos\nc) Arquiteturas e plataformas\nd) Market share das principais plataformas\n2) Desenvolvimento para o sistema Android (65%)\na) Introdução ao desenvolvimento para Android\ni) Ambiente de desenvolvimento\nii) Criação de um aplicativo simples\niii) Execução em emulador e em dispositivo real\niv) Estrutura de um projeto Android\nv) Suporte a diferentes dispositivos e versões de plataforma\nb) Criação de interfaces gráficas\ni) Activities e Fragments\nii) Android e Arquitetura MVC\niii) Layouts e Widgets\niv) Outros elementos de interface (listas, diálogos, menus, botões)\nv) Melhores práticas\nc) Aspectos de segurança\ni) Procedimento de autenticação (sign-in)\nii) Permissões do sistema\niii) Privacidade do usuário\nd) Android e programação concorrente\ni) Processos, threads e tarefas assíncronas\nii) Execução de serviços em segundo plano\niii) Melhores práticas sobre desempenho\ne) Outros recursos e funcionalidades\ni) Conectividade e serviços de localização\nii) Utilização da câmera e outros sensores\niii) Armazenamento persistente de dados\niv) Publicação dos aplicativos\n3) Desenvolvimento para plataforma móvel alternativa (20%)\na) Introdução à plataforma\nb) Linguagem de programação associada\nc) Desenvolvimento de aplicativos simples para a plataforma\n4) Ferramentas para desenvolvimento multiplataforma (10%)",
+  "bibliografiaBasica": "COHEN, R.; WANG, T. GUI Design for Android Apps. Berkeley: Apress, 2014. Disponível (Cafe CAPES) em\nhttps://doi.org/10.1007/978-1-4842-0382-8.\nGRIFFITHS, D.; GRIFFITHS. D. Head First Android Development: A Brain-Friendly Guide. 2. ed. Sebastopol:\nO'Reilly Media, 2017.\nLECHETA, R. R. Google Android: aprenda a criar aplicações para dispositivos móveis com o Android SDK.\n4. ed. São Paulo: Novatec, 2015.",
+  "bibliografiaComplementar": "BENNETT, J. Xamarin in Action: Creating native cross-platform mobile apps. 1. ed., Shelter Island:\nManning, 2018.\nCOHEN, R.; WANG, T. Android Application Development for the Intel Platform. Berkeley: Apress, 2014.\nDisponível (Cafe CAPES) em https://doi.org/10.1007/978-1-4842-0100-8.\nDEITEL, P.; DEITEL, H.; DEITEL, A. Android para programadores: uma abordagem baseada em aplicativos.\n2. ed. Porto Alegre: Bookman, 2015.\nNEUBURG, M. iOS 13 Programming Fundamentals with Swift: Swift, Xcode, and Cocoa Basics. 6.ed.\nSebastopol: O'Reilly Media, 2019.\nOEHLMAN, D. Aplicativos Web pro Android: desenvolvimento Pro Android usando HTML5, CSS3 &\nJavaScript. Rio de Janeiro: Ciência Moderna, 2012. 455 p.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. AVISO DE EXTRAÇÃO: Nome no PDF (\"Programação para Disposi vos Móveis\") difere da página de fichas (\"Programação para Dispositivos Móveis\"). Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32503-programacao_para_dispositivos_moveis.pdf",
+    "documento": "Ficha de componente curricular FACOM32503 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

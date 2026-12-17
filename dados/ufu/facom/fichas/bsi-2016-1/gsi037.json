@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI037",
+  "versao": "bsi-2016-1",
+  "nome": "Interação Humano-Computador",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Introdução aos conceitos fundamentais da interação entre o usuário humano e o computador. Definição de usabilidade. Gerações de interfaces e dos dispositivos de interação - a evolução dos tipos de interfaces para interação usuário-computador. Aspectos humanos. Aspectos tecnológicos. Métodos e técnicas de design. Ciclo de vida da engenharia de usabilidade. Heurísticas para usabilidade. Ferramentas de suporte. Métodos para avaliação da usabilidade. Padrões para interfaces. Interação do usuário com sistemas hipermídia. Acessibilidade. Desenvolvimento prático em avaliação e construção de interfaces.",
+  "objetivos": "Apresentar ao aluno conceitos fundamentais da interação entre o usuário humano e o computador. Apresentar conceitos de usabilidade, dando ao aluno experiência no projeto e na avaliação de interfaces.",
+  "programa": "1. O Humano\n1.1. Percepção motora e sentidos\n1.2. Processamento da informação e modelos mentais do usuário\n1.3. Modelos cognitivos\n2. O Computador\n2.1. Dispositivos de entrada\n2.2. Dispositivos de saída\n2.3. Controle físico, sensores e dispositivos especiais\n2.4. Memória e redes\n3. Interação\n3.1. Modelos de interação\n3.2. Ergonomia\n4. Paradigmas de interação\n5. Projeto de interação\n5.1. Cenários\n5.2. Projeto navegacional\n5.3. Iteração e prototipação\n6. Processo de software para interação humano-computador\n6.1. Ciclo de vida\n6.2. Engenharia de usabilidade\n6.3. Design rationale\n7. Regras de projeto\n7.1. Padrões\n7.2. Guidelines\n7.3. Heurísticas\n8. Técnicas de avaliação\n8.1. Avaliação por análise de especialistas\n8.2. Avaliação com participação de usuários\n9. Design universal\n9.1. Interação multi-modal\n9.2. Acessibilidade\n10. Comunicação e modelos colaborativos\n11. Computação ubíqua\n12. Hipermídia",
+  "bibliografiaBasica": "ROCHA, Heloisa, BARANAUSKAS, Maria. Design e Avaliação de Interfaces Humano-Computador, Campinas, NIED/UNICAMP, 2003\nSEARS, A.; JACKO, J.; The Human-Computer Interaction Handbook: Fundamentals, Evolving Technologies and Emerging Applications, Second Edition (Human Factors and Ergonomics). 2a edição, CRC, 2007.\nSHARP, H.; ROGERS, Y.; PREECE, J.; Interaction Design: Beyond Human-Computer Interaction. 2a. edição, Wiley, 2007.",
+  "bibliografiaComplementar": "DIX,A.; FINLAY,J.; ABOWD,G.; BEALE,R.; Human-Computer Interaction. 3ª edição, Prentice-Hall, 2003.\nSHNEIDERMAN, Ben. Designing the User Interface: Strategies for effective Humam-Computer Interaction, 3º Ed, 1998.\nCAIRNS, P; COX,; A. Research Methods for Human-Computer Interaction. 1a. edição. Cambridge, 2008.\nSHNEIDERMAN, Ben. Designing the User Interface: Strategies for effective Humam-Computer Interaction, 3a. Ed, 1998.\nOLIVEIRA NETTO e ALVIM ANTONIO; IHC - Modelagem E Gerencia De Interfaces Com o Usuário; Editora Visual Books, 2008;",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 3 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, p. 23); a ficha não tem esse campo. A ementa do Anexo 1 do PPC 2016-1 (p. 58) tem outra redação; adotada a da ficha.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi037-interacao-humano-computador.pdf",
+    "documento": "Ficha de disciplina GSI037 do BSI, Currículo 2016-1 (PDF escaneado, 3 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

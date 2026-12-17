@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI084",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Tópicos Especiais em Lógica",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "A disciplina apresenta ementa variável, fazendo uma abordagem de tópicos genéricos e/ou específicos sobre\nLógica, conforme aprovação do Colegiado de Curso.",
+  "objetivos": "A lógica é a ciência que estuda o raciocínio, usualmente através de um sistema lógico que é um conjunto de\naxiomas e regras de inferência visando representar formalmente o raciocínio válido. Existem diversas\nlógicas classificadas em clássica e não -clássica. Objetiva-se cobrir um desses sistemas da lógica e sua\naplicação na computação com mais profundidade ou mesmo para abordar um assunto novo na área.",
+  "programa": "Programa a ser definido a partir da definição da ementa, ambos conforme aprovação do Colegiado de Curso.",
+  "bibliografiaBasica": "Livros e artigos a serem definidos a partir da definição da ementa e programa, conforme aprovação do\nColegiado de Curso.",
+  "bibliografiaComplementar": "Livros e artigos a serem definidos a partir da definição da ementa e programa, conforme aprovação do\nColegiado de Curso.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "CÓDIGO: GSI084 pelo relatório 11.02.01.99.13 do SIE, versão 2016-1B, gerado em 23/10/2026 (p. 21), que não lista GSI586. Esta ficha é a GSI586 da seção Currículo 2016-1 da página do BSI-MC, com o mesmo nome, CH, unidade e ementa da GSI084 do BSI Santa Mônica. Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi586-topicos-especiais-em-logica.pdf",
+    "documento": "Ficha de componente curricular GSI586, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

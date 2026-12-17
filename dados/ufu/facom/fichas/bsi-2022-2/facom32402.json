@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM32402",
+  "versao": "bsi-2022-2",
+  "nome": "Estrutura de Dados II",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Grafos, árvores, espalhamento (hashing), compressão de dados e estruturas de armazenamento\nsecundário.",
+  "objetivos": "Capacitar ao aluno a aplicar algoritmos e estrutura de dados adequados à solução eficiente de\nproblemas.",
+  "programa": "1. Grafos:\n1. Definições básicas, tipos de grafos e aplicações\n2. Representação:\n1. Matriz de adjacências\n2. Lista de adjacências\n3. Comparação entre representações\n3. Criação de um Tipo Abstrato de Dados (TAD) para grafo\n4. Percurso: busca em profundidade e em largura\n5. Caminho de custo mínimo (algoritmo de Dijkstra)\n6. Árvores geradoras mínimas\n2. Árvores:\n1. Definições básicas e tipos de árvores\n2. Árvore de Busca Binária (ABB)\n3. Criação de um Tipo Abstrato de Dados para ABB\n4. Percurso: pré-ordem, em-ordem e pós-ordem\n5. Balanceamento de ABB:\n1. Árvore AVL: rotações, inserção e remoção de nós\n2. Árvore rubro-negra: rotações, inserção e remoção de nós\n3. Espalhamento (hashing):\n1. Definições e aplicações\n2. Funções de hashing\n1. Chave numérica real\n2. Chave numérica inteira\n3. Chave alfanumérica (string)\n3. Hashing universal, perfeito e imperfeito\n4. Tratamento de colisões\n1. Endereçamento aberto\n2. Encadeamento separado\n4. Compressão de dados (algoritmo de Huffman)\n5. Estruturas de Armazenamento Secundário:\n1. Indexação de arquivos\n2. Estruturas de dados e algoritmos para indexação primária, secundária e com múltiplas\nchaves\n3. Manutenção de arquivos indexados dinâmicos\n4. Processamento cossequencial\n5. Ordenação de arquivos grandes\n6. Árvores B e suas variações",
+  "bibliografiaBasica": "AHO, A. V. Data structures and algorithms. 3rd. ed. Menlo Park: Addison-Wesley, 1983.\nCORMEN, T. H.; et al. Algoritmos: Teoria e Prática. Rio de Janeiro: Campus, 2012.\nSEDGEWICK, R.; WAYNE, K. Algorithms. 4th. ed. Upper Saddle River: Addison-Wesley 2011.",
+  "bibliografiaComplementar": "BACKES, A. Estrutura de Dados Descomplicada - em Linguagem C. 1a ed. São Paulo: LTC, 2016.\nCELES, W.; CERQUEIRA, R.; RANGEL, J. L. Introdução a estruturas de dados. 2a ed. Rio de Janeiro :\nCampus, 2004.\nKNUTH, D. E. The art of computer programming v. 1: fundamental algorithm. 3rd. ed. Reading : Addison-\nWesley, 1997\nSZWARCFITER, J. L.; MARKENZON, L. Estrutura de dados e seus algoritmos. 3a ed. Rio de Janeiro: LTC,\n2010.\nTENENBAUM, A.M.; LANGSAM, Y.; AUGENSTEIN, M. J. Estrutura de Dados Usando C. São Paulo: Makron\nBooks, 1995.\nZIVIANI, N. Projeto de Algoritmos: com implementações em Pascal e C. 3a ed. São Paulo: Cengage\nLearning, 2011.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32402-estrutura_de_dados_ii.pdf",
+    "documento": "Ficha de componente curricular FACOM32402 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

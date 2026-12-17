@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39002",
+  "versao": "bsi-mc",
+  "nome": "Introdução à Robótica",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Tipos de robôs. Sensores e atuadores. Controle reativo e deliberativo. Introdução a projeto de robôs\nmóveis. Dinâmica de braços mecânicos. Dinâmica Ackerman para robôs móveis. Holonomicidade.\nIntrodução a robôs móveis autônomos. Tipos de mapas e seu uso na robótica móvel. Algoritmos de\nestimação para localização e navegação robótica. Procesamento de dados de sensoreamento complexos.\nMétodos probabilisticos aplicados à robótica. Visão Computacional aplicada à robótica. Algoritmos de\naprendizado de máquina e adaptação aplicados na robótica. Ferramentas para simulação e controle de\nrobôs móveis (ROS e Player:Stage).",
+  "objetivos": "Geral: O objetivo da disciplina é capacitar o aluno a compreender e aplicar conceitos de Robótica.\nEspecíficos:\nCompreender as diversas definições de robótica e automação e conhecer e reconhecer diferentes\ntipos de robô;\nConhecer estado-da-arte da robótica e aplicações de robôs;\nCompreender conceitos da interação robô-ambiente;\nConhecer os tipos de sensores e atuadores e suas aplicações;\nCompreender modelos de dinâmica para robôs móveis autônomos;\nCompreender e aplicar algoritmos de localização e navegação de robôs móveis autônomos;\nConhecer e utilizar ferramentas para controle, simulação e programação de robôs autônomos;\nCompreender conceitos de Inteligência Artificial.",
+  "programa": "1. Introdução à Robótica\n1. Aplicações da robótica\n2. Tipos de robôs\n3. Interação entre robô e ambiente\n4. Sensores: lasers, câmeras de vídeo, GPS, odometria\n5. Atuadores\n2. Controle e dinâmica de robôs\n1. Braços mecânicos\n2. Dinâmica de robôs móveis: cinemática de Ackerman e holonomicidade\n3. Controle reativo, deliberativo e híbrido\n4. Percepção robótica e erro de sensores\n3. Robôs Móveis Autônomos\n1. Algoritmos probabilísticos para localização e navegação robótica\n2. Tipos de mapas e aplicações\n3. Mapeamento e técnicas de SLAM (Localização e Mapeamento Simultâneos)\n4. Processamento de dados complexos de sensores\n4. Projeto e programação de robôs móveis\n1. Programação de robôs com o ROS: Robotic Operating System\n2. Simulação e controle de robôs com a plataforma Player:Stage\n5. Tópicos especiais em robótica\n1. Visão Computacional aplicada à robótica\n2. Aprendizado de Máquinas aplicado à robótica\n3. Reconhecimento de padrões aplicado à robótica\n4. Algoritmos genéticos aplicados à robótica\n5. Sistemas multirrobóticos e swarming",
+  "bibliografiaBasica": "DUDEK, Gregory; JENKIN, Michael. Computational principles of mobile robotics. New York: Cambridge\nUniversity Press, 2000.\nSIEGWART, Roland; NOURBAKHSH, Illah R. Introduction to autonomous mobile robots. Cambridge: MIT\nPress, 2004.\nTHRUN, Sebastian; BURGARD, Wolfram; FOX, Dieter. Probabilistic robotics. Cambridge: MIT Press, 2006.",
+  "bibliografiaComplementar": "CAPUANO, Francisco G.; IDOETA, Ivan V. Elementos de eletrônica digital. 41. ed. São Paulo: Érica. 2012.\nCOOK, Gerald. Mobile robots: navigation, control and remote sensing. Piscataway: IEEE Press, 2011. E-\nbook. Disponível em: http://ieeexplore.ieee.org/servlet/opac?bknumber=6047594. Acesso em: 17 ago.\n2022.\nMATARIC, M. Introdução à robótica. Editora da UNESP: Blucher, 2014.\nMCROBERTS, Michael. Arduino básico. São Paulo: Novatec, 2011.\nMEDEIROS, Adelardo A. D. et al. Robótica móvel. Rio de Janeiro: LTC, 2014. E-book. Disponível em:\nhttps://www.sistemas.ufu.br/biblioteca-gateway/minhabiblioteca/978-85-216-2642-8. Acesso em: 17\nago. 2022.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. AVISO DE EXTRAÇÃO: Nome no PDF (\"Introdução à Robó ca\") difere da página de fichas (\"Introdução à Robótica\"). Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39002-introducao-a-robotica_0.pdf",
+    "documento": "Ficha de componente curricular FACOM39002 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

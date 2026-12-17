@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI071",
+  "versao": "bsi-2016-1",
+  "nome": "Tópicos Especiais de Comércio Eletrônico",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Abordagem de tópicos genéricos e/ou específicos sobre Comércio Eletrônico, conforme aprovação do Colegiado de Curso.",
+  "objetivos": "Esta disciplina tem por objetivo apresentar e discutir tópicos avançados em Comércio Eletrônico através do estudo dos conceitos e características de negócios eletrônicos, tecnologias envolvidas, tendências e desafios.",
+  "programa": "Os tópicos de interesse da disciplina incluem as duas unidades seguintes e seus itens, mas não se restringem aos mesmos.\nUNIDADE 1 – O Comércio eletrônico e a tecnologia de informação.\n1. Organização e tecnologia da informação.\n2. Modelos de negócios na era digital.\n3. Estrutura e aplicações de comércio eletrônico.\n4. Organização Virtual.\n5. Marketing e Mercado Eletrônico.\n6. Implementação.\nUNIDADE 2 – Tópicos do Comércio eletrônico: tecnologias, tendências e desafios.\n1. Segurança, privacidade e ética.\n2. Sistemas eletrônicos de pagamento.\n3. Logística.\n4. Questões legais e tributárias.\n5. Redes.\n6. Internet.\n7. Projeto Eficiente de Web Sites.\n8. Bancos de dados e padrões para intercâmbio de dados.\n9. Usabilidade de dispositivos móveis (m-commerce)\n10. Desafios e novas tecnologias.",
+  "bibliografiaBasica": "TURBAN, Efraim, KING, David. Comércio eletrônico: estratégia e gestão. Prentice-Hall, 2004.\nBAYLES Deborah L. E-Commerce Logistics & Fulfillment: Delivering the Goods. Pearson Education, 2000.",
+  "bibliografiaComplementar": "KHOSROWPOUR, Mehdi. Advanced Topics in Electronic Commerce. Idea Group Publishing, USA, 2005.\nALBERTIN, Alberto Luiz. Comércio eletrônico: modelo, aspectos e contribuições de sua aplicação. 5a. ed. Atlas, 2004.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, quadro de optativas sugeridas da Formação Tecnológica, pp. 23 e 24); a ficha não tem esse campo.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi071-topicos-especiais-de-comercio-eletronico.pdf",
+    "documento": "Ficha de disciplina GSI071 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

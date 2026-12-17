@@ -1,0 +1,465 @@
+{
+  "cursoOrigem": "bsi-mc",
+  "itens": [
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI502"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33101"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Tabela 20 do PPC BSI-MC 2022: Introdução à Programação de Computadores (30/0/30) equivale a Algoritmos I (30/30/30), saldo 0. A tabela não traz os códigos do currículo novo: casados pelo nome com a Tabela 16 do PPC. Divergências: a tabela dá 30/0/30 a GSI502 e a resolução e a ficha dão 30/30/60; a tabela dá 30/30/30 a Algoritmos I e a Tabela 16 dá 30/30/60 ao FACOM33101; 'Algoritmos I' na tabela e 'Algoritmos e Programação I' na Tabela 16 (FACOM33101).",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/projeto_pedagogico_bsi_mc_2022.pdf",
+        "documento": "PPC BSI-MC 2022, Tabela 20: Equivalência do Curso de Sistemas de Informação campus Monte Carmelo, pp. 59 e 60 (a tabela nomeia os componentes do currículo novo sem código; códigos pela Tabela 16 do PPC e pelas fichas do Currículo 2022-2)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI506"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FAMAT39210"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Tabela 20 do PPC BSI-MC 2022: Matemática 1 (60/0/60) equivale a Cálculo Diferencial e Integral (60/0/60), saldo 0. A tabela não traz os códigos do currículo novo: casados pelo nome com a Tabela 16 do PPC.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/projeto_pedagogico_bsi_mc_2022.pdf",
+        "documento": "PPC BSI-MC 2022, Tabela 20: Equivalência do Curso de Sistemas de Informação campus Monte Carmelo, pp. 59 e 60 (a tabela nomeia os componentes do currículo novo sem código; códigos pela Tabela 16 do PPC e pelas fichas do Currículo 2022-2)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "FAMAT33205"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FAMAT39114"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Tabela 20 do PPC BSI-MC 2022: Matemática para Ciência da Computação (60/0/60) equivale a Matemática Discreta (60/0/60), saldo 0. A tabela não traz os códigos do currículo novo: casados pelo nome com a Tabela 16 do PPC. Divergências: a tabela põe FAMAT33205 no 1º período e a Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015), no 2º.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/projeto_pedagogico_bsi_mc_2022.pdf",
+        "documento": "PPC BSI-MC 2022, Tabela 20: Equivalência do Curso de Sistemas de Informação campus Monte Carmelo, pp. 59 e 60 (a tabela nomeia os componentes do currículo novo sem código; códigos pela Tabela 16 do PPC e pelas fichas do Currículo 2022-2)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI508"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33201"
+        },
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33305"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Tabela 20 do PPC BSI-MC 2022: Estrutura de Dados 1 (60/30/90) equivale a Algoritmos II (30/30/60) mais Estruturas de Dados I (30/30/60), saldo +30. A tabela não traz os códigos do currículo novo: casados pelo nome com a Tabela 16 do PPC. Divergências: 'Algoritmos II' na tabela e 'Algoritmos e Programação II' na Tabela 16 (FACOM33201); 'Estruturas de Dados I' na tabela e 'Estrutura de Dados I' na Tabela 16 (FACOM33305).",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/projeto_pedagogico_bsi_mc_2022.pdf",
+        "documento": "PPC BSI-MC 2022, Tabela 20: Equivalência do Curso de Sistemas de Informação campus Monte Carmelo, pp. 59 e 60 (a tabela nomeia os componentes do currículo novo sem código; códigos pela Tabela 16 do PPC e pelas fichas do Currículo 2022-2)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI511"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33307"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Tabela 20 do PPC BSI-MC 2022: Programação Orientada a Objetos 1 (30/30/60) equivale a Programação Orientada a Objetos I (30/30/60), saldo 0. A tabela não traz os códigos do currículo novo: casados pelo nome com a Tabela 16 do PPC.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/projeto_pedagogico_bsi_mc_2022.pdf",
+        "documento": "PPC BSI-MC 2022, Tabela 20: Equivalência do Curso de Sistemas de Informação campus Monte Carmelo, pp. 59 e 60 (a tabela nomeia os componentes do currículo novo sem código; códigos pela Tabela 16 do PPC e pelas fichas do Currículo 2022-2)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI512"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33407"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Tabela 20 do PPC BSI-MC 2022: Estrutura de Dados 2 (30/30/60) equivale a Estruturas de Dados II (30/30/60), saldo 0. A tabela não traz os códigos do currículo novo: casados pelo nome com a Tabela 16 do PPC. Divergências: 'Estruturas de Dados II' na tabela e 'Estrutura de Dados II' na Tabela 16 (FACOM33407).",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/projeto_pedagogico_bsi_mc_2022.pdf",
+        "documento": "PPC BSI-MC 2022, Tabela 20: Equivalência do Curso de Sistemas de Informação campus Monte Carmelo, pp. 59 e 60 (a tabela nomeia os componentes do currículo novo sem código; códigos pela Tabela 16 do PPC e pelas fichas do Currículo 2022-2)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI516"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33408"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Tabela 20 do PPC BSI-MC 2022: Programação Orientada a Objetos 2 (30/30/60) equivale a Programação Orientada a Objetos II (30/30/60), saldo 0. A tabela não traz os códigos do currículo novo: casados pelo nome com a Tabela 16 do PPC.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/projeto_pedagogico_bsi_mc_2022.pdf",
+        "documento": "PPC BSI-MC 2022, Tabela 20: Equivalência do Curso de Sistemas de Informação campus Monte Carmelo, pp. 59 e 60 (a tabela nomeia os componentes do currículo novo sem código; códigos pela Tabela 16 do PPC e pelas fichas do Currículo 2022-2)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI520"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33304"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Tabela 20 do PPC BSI-MC 2022: Banco de Dados 1 (60/0/60) equivale a Banco de Dados I (60/0/60), saldo 0. A tabela não traz os códigos do currículo novo: casados pelo nome com a Tabela 16 do PPC. Divergências: a tabela dá 60/0/60 a Banco de Dados I e a Tabela 16 dá 45/15/60 ao FACOM33304.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/projeto_pedagogico_bsi_mc_2022.pdf",
+        "documento": "PPC BSI-MC 2022, Tabela 20: Equivalência do Curso de Sistemas de Informação campus Monte Carmelo, pp. 59 e 60 (a tabela nomeia os componentes do currículo novo sem código; códigos pela Tabela 16 do PPC e pelas fichas do Currículo 2022-2)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "FACOM33302"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33403"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Tabela 20 do PPC BSI-MC 2022: Programação para Internet 1 (0/60/60) equivale a Programação para Web I (15/45/60), saldo 0. A tabela não traz os códigos do currículo novo: casados pelo nome com a Tabela 16 do PPC.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/projeto_pedagogico_bsi_mc_2022.pdf",
+        "documento": "PPC BSI-MC 2022, Tabela 20: Equivalência do Curso de Sistemas de Informação campus Monte Carmelo, pp. 59 e 60 (a tabela nomeia os componentes do currículo novo sem código; códigos pela Tabela 16 do PPC e pelas fichas do Currículo 2022-2)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI522"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33505"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Tabela 20 do PPC BSI-MC 2022: Modelagem de Software (60/0/60) equivale a Modelagem de Domínio (45/15/60), saldo 0. A tabela não traz os códigos do currículo novo: casados pelo nome com a Tabela 16 do PPC. Divergências: a tabela põe GSI522 no 3º período e a Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015), no 4º.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/projeto_pedagogico_bsi_mc_2022.pdf",
+        "documento": "PPC BSI-MC 2022, Tabela 20: Equivalência do Curso de Sistemas de Informação campus Monte Carmelo, pp. 59 e 60 (a tabela nomeia os componentes do currículo novo sem código; códigos pela Tabela 16 do PPC e pelas fichas do Currículo 2022-2)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI523"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33406"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Tabela 20 do PPC BSI-MC 2022: Banco de Dados 2 (60/0/60) equivale a Banco de Dados II (30/30/60), saldo 0. A tabela não traz os códigos do currículo novo: casados pelo nome com a Tabela 16 do PPC. Divergências: a tabela põe GSI523 no 3º período e a Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015), no 4º; a tabela dá 60/0/60 a GSI523 e a resolução e a ficha dão 30/30/60.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/projeto_pedagogico_bsi_mc_2022.pdf",
+        "documento": "PPC BSI-MC 2022, Tabela 20: Equivalência do Curso de Sistemas de Informação campus Monte Carmelo, pp. 59 e 60 (a tabela nomeia os componentes do currículo novo sem código; códigos pela Tabela 16 do PPC e pelas fichas do Currículo 2022-2)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "FACOM33401"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33506"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Tabela 20 do PPC BSI-MC 2022: Programação para Internet 2 (0/60/60) equivale a Programação para Web II (15/45/60), saldo 0. A tabela não traz os códigos do currículo novo: casados pelo nome com a Tabela 16 do PPC.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/projeto_pedagogico_bsi_mc_2022.pdf",
+        "documento": "PPC BSI-MC 2022, Tabela 20: Equivalência do Curso de Sistemas de Informação campus Monte Carmelo, pp. 59 e 60 (a tabela nomeia os componentes do currículo novo sem código; códigos pela Tabela 16 do PPC e pelas fichas do Currículo 2022-2)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI526"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33306"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Tabela 20 do PPC BSI-MC 2022: Engenharia de Software (60/0/60) equivale a Fundamentos de Engenharia de Software (45/15/60), saldo 0. A tabela não traz os códigos do currículo novo: casados pelo nome com a Tabela 16 do PPC. Divergências: a tabela põe GSI526 no 4º período e a Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015), no 5º.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/projeto_pedagogico_bsi_mc_2022.pdf",
+        "documento": "PPC BSI-MC 2022, Tabela 20: Equivalência do Curso de Sistemas de Informação campus Monte Carmelo, pp. 59 e 60 (a tabela nomeia os componentes do currículo novo sem código; códigos pela Tabela 16 do PPC e pelas fichas do Currículo 2022-2)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI556"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33504"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Tabela 20 do PPC BSI-MC 2022: Mineração de Dados (60/0/60) equivale a Ciência de Dados (45/15/60), saldo 0. A tabela não traz os códigos do currículo novo: casados pelo nome com a Tabela 16 do PPC. Divergências: a tabela põe GSI556 no 4º período e a Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015), no 5º.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/projeto_pedagogico_bsi_mc_2022.pdf",
+        "documento": "PPC BSI-MC 2022, Tabela 20: Equivalência do Curso de Sistemas de Informação campus Monte Carmelo, pp. 59 e 60 (a tabela nomeia os componentes do currículo novo sem código; códigos pela Tabela 16 do PPC e pelas fichas do Currículo 2022-2)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "IEUFU39601"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "IERI39202"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Tabela 20 do PPC BSI-MC 2022: Economia Aplicada 1 (45/0/45) equivale a Fundamentos de Economia (45/0/45), saldo 0. A tabela não traz os códigos do currículo novo: casados pelo nome com a Tabela 16 do PPC. Divergências: a tabela põe IEUFU39601 no 5º período e a Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015), no 6º; 'Fundamentos de Economia' na tabela e 'Fundamentos da Economia' na Tabela 16 (IERI39202).",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/projeto_pedagogico_bsi_mc_2022.pdf",
+        "documento": "PPC BSI-MC 2022, Tabela 20: Equivalência do Curso de Sistemas de Informação campus Monte Carmelo, pp. 59 e 60 (a tabela nomeia os componentes do currículo novo sem código; códigos pela Tabela 16 do PPC e pelas fichas do Currículo 2022-2)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "IEUFU39602"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "IERI39702"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Tabela 20 do PPC BSI-MC 2022: Economia Aplicada 2 (45/0/45) equivale a Economia da Inovação e Tecnologia (45/0/45), saldo 0. A tabela não traz os códigos do currículo novo: casados pelo nome com a Tabela 16 do PPC. Divergências: a tabela põe IEUFU39602 no 5º período e a Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015), no 7º.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/projeto_pedagogico_bsi_mc_2022.pdf",
+        "documento": "PPC BSI-MC 2022, Tabela 20: Equivalência do Curso de Sistemas de Informação campus Monte Carmelo, pp. 59 e 60 (a tabela nomeia os componentes do currículo novo sem código; códigos pela Tabela 16 do PPC e pelas fichas do Currículo 2022-2)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI534"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33601"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Tabela 20 do PPC BSI-MC 2022: Gerência de Projetos de Tecnologia da Informação (60/0/60) equivale a Gerência de Projetos de Tecnologia da Informação (45/15/60), saldo 0. A tabela não traz os códigos do currículo novo: casados pelo nome com a Tabela 16 do PPC.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/projeto_pedagogico_bsi_mc_2022.pdf",
+        "documento": "PPC BSI-MC 2022, Tabela 20: Equivalência do Curso de Sistemas de Informação campus Monte Carmelo, pp. 59 e 60 (a tabela nomeia os componentes do currículo novo sem código; códigos pela Tabela 16 do PPC e pelas fichas do Currículo 2022-2)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "GSI521"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "FACOM33602"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Tabela 20 do PPC BSI-MC 2022: Organização e Recuperação da Informação (30/30/60) equivale a Recuperação da Informação (30/30/60), saldo 0. A tabela não traz os códigos do currículo novo: casados pelo nome com a Tabela 16 do PPC. Divergências: a tabela põe GSI521 no 6º período e a Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015), no 5º.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/projeto_pedagogico_bsi_mc_2022.pdf",
+        "documento": "PPC BSI-MC 2022, Tabela 20: Equivalência do Curso de Sistemas de Informação campus Monte Carmelo, pp. 59 e 60 (a tabela nomeia os componentes do currículo novo sem código; códigos pela Tabela 16 do PPC e pelas fichas do Currículo 2022-2)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-mc-2016-1",
+          "codigo": "LIBRAS01"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-mc-2022-2",
+          "codigo": "LIBRAS01"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Tabela 20 do PPC BSI-MC 2022: Língua Brasileira de Sinais - Libras 1 (30/30/60) equivale a Língua Brasileira de Sinais - Libras I (30/30/60), saldo 0. A tabela não traz os códigos do currículo novo: casados pelo nome com a Tabela 16 do PPC.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/projeto_pedagogico_bsi_mc_2022.pdf",
+        "documento": "PPC BSI-MC 2022, Tabela 20: Equivalência do Curso de Sistemas de Informação campus Monte Carmelo, pp. 59 e 60 (a tabela nomeia os componentes do currículo novo sem código; códigos pela Tabela 16 do PPC e pelas fichas do Currículo 2022-2)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    }
+  ]
+}

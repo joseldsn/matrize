@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI006",
+  "versao": "bsi-2016-1",
+  "nome": "Estrutura de Dados 1",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 30,
+  "chTotal": 90,
+  "nucleoFormacao": "Formação Básica",
+  "preRequisitosTexto": "Introdução à Programação de Computadores.",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Dados estruturados: vetores, matrizes, registros; Estruturas dinâmicas: pilhas, filas, listas encadeadas. Compressão de dados. Recursos de programação para alocação dinâmica de memória. Desenvolvimento de programas utilizando linguagem de programação de alto nível.",
+  "objetivos": "Conhecer, implementar e aplicar as Estruturas de Dados: Listas, Pilhas e Filas.",
+  "programa": "1 – Listas lineares\n1.1 Conceitos;\n1.2 Operações primitivas;\n1.3 Operações lineares em alocação seqüencial;\n1.4 Listas lineares em alocação encadeada;\n1.4.1 Implementação através de vetores;\n1.4.2 Implementação através de variáveis dinâmicas;\n1.4.3 Listas simplesmente encadeadas;\n1.4.4 Listas duplamente encadeadas;\n1.4.5 Listas circulares;\n1.4.6 Armazenamento de listas lineares em memórias secundárias;\n1.4.7 Aplicação: adição e subtração de números reais de comprimento longo;\n1.4.8 Aplicação: adição de polinômios nas variáveis X,Y, Z, com coeficientes inteiros\n2 – Filas\n2.1 Conceitos;\n2.2 Operações primitivas;\n2.3 Representação de filas através de listas lineares;\n2.4 Fila de prioridades;\n2.5 Armazenamento de filas em memória principal;\n2.6 Armazenamento de filas em memória secundária;\n3 – Pilhas\n3.1 Conceitos;\n3.2 Operações primitivas;\n3.3 Representação de pilhas através de vetores;\n3.4 Representação de pilhas através de listas lineares;\n3.5 Aplicação: converter uma expressão da forma infixa para a forma posfixa;\n3.6 Aplicação: avaliar uma expressão na forma posfixa.\n4 – Compressão de Dados\n4.1 Huffman\n4.2 Desenvolvimento de aplicação.",
+  "bibliografiaBasica": "AHO, A.V & ULLMAN, J.D. & HOPCROFT, J.E. Data Structures and Algorithms. 3a edição, Editora Addison Wesley\nSEDGEWICK, R. Algorithms in C. 3a edição, Editora Addison-Wesley, 2008.\nCORMEN, Thomas H.; LEISERSON, Charles E.; RIVEST, Ronald L. et al. Algoritmos: teoria e prática. 2.ed. Editora Campus, 2002.",
+  "bibliografiaComplementar": "ZIVIANI, N. Projeto de Algoritmos. 2a edição, Editora Thomson\nTENENBAUM, A.M. & LANGSAM, Y. & AUGENSTEIN, M.J. Estrutura de Dados Usando C. Editora Pearson (Makron Books)\nSZWARCFITER, Jayme Luiz; MARKENZON, Lilian. Estrutura de dados e seus algoritmos. Editora LTC, 2004.\nKNUTH, Donald E. The art of computer programming v. 1: fundamental algorithm. 2. ed. Addison-Wesley, 1973.\nCELES, Waldemar; CERQUEIRA, Renato; RANGEL, José Lucas. Introdução a estruturas de dados. Editora Campus, 2004.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, p. 22); a ficha não tem esse campo.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi006-estrutura-de-dados-1.pdf",
+    "documento": "Ficha de disciplina GSI006 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

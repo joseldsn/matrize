@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39016",
+  "versao": "bsi-mc",
+  "nome": "Tópicos Especiais em Segurança da Informação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "A ementa será definida pelo professor responsável pela disciplina, no momento em que esta for ofertada,\ne perante a aprovação do Colegiado.",
+  "objetivos": "O objetivo geral é apresentar e discutir tópicos relativos à Segurança da Informação.",
+  "programa": "O programa será definido pelo professor responsável pela disciplina, no momento em que esta for\nofertada, e perante a aprovação do Colegiado.",
+  "bibliografiaBasica": "IMONIANA, Joshua O. Auditoria de sistemas de informação. 2. ed. São Paulo: Atlas, 2008.\nLYRA, Maurício R. Segurança e auditoria em sistemas de informação. Rio de Janeiro: Ciência Moderna,\n2008.\nWHEELER, Evan. Security risk management: building an information security risk management program\nfrom the ground up. Waltham: Syngress, 2011.",
+  "bibliografiaComplementar": "ANDRESS, Jason. The basics of information security: understanding the fundamentals of infosec in theory\nand practice. Boston: Syngress, 2011.\nGARFINKEL, Simson; SPAFFORD, Gene; SCHWARTZ, Alan. Practical Unix & internet security. 3rd. ed.\nBeijing: O'Reilly, 2003.\nHOOG, Hoog. Android forensics: investigation, analysis, and mobile security for google android.\nWaltham: Syngress, 2011.\nKNAPP, Eric. Industrial network security: Securing critical infrastructure networks for smart grid, SCADA,\nand other industrial control systems. Waltham: Syngress, 2011.\nSTALLINGS, William. Criptografia e segurança de redes: princípios e práticas. 6. ed. São Paulo: Pearson,\n2015.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39016-topicos-especiais-em-seguranca-da-informacao.pdf",
+    "documento": "Ficha de componente curricular FACOM39016 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

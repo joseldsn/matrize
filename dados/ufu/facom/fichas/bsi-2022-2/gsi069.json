@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI069",
+  "versao": "bsi-2022-2",
+  "nome": "Tópicos em Tecnologias da Internet",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "XML, web services, computação em nuvem, media streaming, redes sociais, web semântica. Outras\ntecnologias para Internet.",
+  "objetivos": "Esta disciplina tem por objetivo apresentar e discutir tópicos avançados relacionados com a Internet\natravés do estudo dos conceitos, características e tecnologias envolvidas, bem como tendências e\ndesafios.",
+  "programa": "Os tópicos de interesse da disciplina incluem os itens a seguir (não restringindo-se aos mesmos):\n1. XML (eXtensible Markup Language)\n1.1. Definição\n1.2. Padrões\n1.3. Processamento\n2. Web services\n2.1. Conceitos e tecnologias\n2.2. Tendências e desafios\n3. Computação em nuvem\n3.1. Conceitos e tecnologias\n3.2. Infra-estrutura\n3.3. Serviços\n3.4. Tendências e desafios\n4. Media streaming\n4.1. Conceitos e tecnologias\n4.2. Protocolos\n4.3. Voz sobre IP\n4.4. Vídeo sobre IP\n4.5. Tendências e desafios\n5. Redes sociais\n5.1. Conceitos e tecnologias\n5.2. Tendências e desafios\n6. Web semântica\n6.1. Conceitos e tecnologias\n6.2. Tendências e desafios",
+  "bibliografiaBasica": "ABITEBOUL, S.; BUNEMAN, P.; SUCIU, D. Data on the web: from relations to semistructured data and\nXML. San Francisco: Morgan Kaufmann, 2000.\nALONSO, G. et al. Web services: concepts, architectures, and applications. Berlin; New York: Springer,\n2004.\nANTONIOU, G.; VAN HARMELEN, F. A semantic web primer. Cambridge: MIT Press, 2004.\nHERSENT, O. et al. Beyond Volp protocols: understanding voice technology and networking techniques\nfor IP telephony. Hoboken: John Wiley, 2005.\nPERKINS, C. RTP: audio and video for the Internet. Boston: Addison-Wesley, 2003.\nREESE, G. Cloud application architectures: building applications and infrastructure in the cloud.\nSebastopool: O'Reilly, 2009.",
+  "bibliografiaComplementar": "DEITEL, H. M. et al. XML: como programar. Porto Alegre: Bookman, 2003.\nKATZ, H.; CHAMBERLIN, D. D. XQuery from the experts: a guide to the W3C XML query language. Boston:\nAddison-Wesley, 2004.\nMINOLI, D. Voice over IPv6: architectures for next generation VolP networks. Burlington: Elsevier, 2006.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi069-topicos_em_tecnologias_da_internet.pdf",
+    "documento": "Ficha de componente curricular GSI069 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

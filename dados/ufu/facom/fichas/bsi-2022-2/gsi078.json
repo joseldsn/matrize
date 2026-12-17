@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI078",
+  "versao": "bsi-2022-2",
+  "nome": "Tópicos Especiais de Segurança da Informação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Segurança e criptografia – conceitos básicos. JCE (Java Cryptographic Extension) aplicação e uso.\nAlgoritmos simétricos. Algoritmos assimétricos. Message authentication codes. Funções hash.\nCertificados X509.",
+  "objetivos": "• Conhecer os principais serviços relacionados com a segurança da informação e sua implementação\natravés de técnicas de criptografia\n• Utilizar na prática algoritmos simétricos e assimétricos\n• Conhecer e implementar serviços de segurança utilizando a JCE (Java CryptographicExtension)",
+  "programa": "1. Introdução\n2. Serviços de segurança\n3. Algoritmos simétricos\n4. Algoritmos assimétricos\n5. Message authentication codes (MAC)\n6. Funções hash\n7. Java cryptographic extension\n7.1. Conceitos e provedores\n7.2. Engines\n7.3 Cifradores\n7.4. Representação de chaves\n7.5. Geração de chaves\n7.6. Certificados X509 – armazenamento e representação\n8. Implementação de serviços de segurança utilizando JCA",
+  "bibliografiaBasica": "STALLINGS, W. Criptografia e segurança de redes: princípios e práticas. 4. ed. São Paulo: Prentice-Hall,\nc2008.\nWEISS, J. Java cryptography extensions: practical guide for programmers. San Francisco: Morgan\nKaufmann, 2004.",
+  "bibliografiaComplementar": "FERGUSON, N.; SCHNEIER, B. Practical cryptography. Indianapolis: Wiley Publishing, 2003.\nKNUDSEN, J. Java cryptography. Sebastopool: O'Reilly, 1998.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi078-topicos_especiais_de_seguranca_da_informacao.pdf",
+    "documento": "Ficha de componente curricular GSI078 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

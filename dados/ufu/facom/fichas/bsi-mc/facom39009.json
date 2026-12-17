@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39009",
+  "versao": "bsi-mc",
+  "nome": "Tópicos Especiais em Programação para Internet",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Abordagem de tópicos genéricos e/ou específicos sobre Programação para Internet, conforme aprovação\ndo Colegiado de Curso.",
+  "objetivos": "Capacitar o aluno a desenvolver sistemas complexos para a Internet.",
+  "programa": "O programa sugerido inclui, mas não se limita a:\n1. Desenvolvimento de portais\n2. Programação de banco de dados baseada em web\n3. Componentes interativos para web\n4. Ferramentas para Colaboração",
+  "bibliografiaBasica": "DEITEL, Paul J.; DEITEL, Harvey M. Ajax, Rich Internet applications e desenvolvimento web para\nprogramadores. São Paulo: Prentice Hall, 2008.\nFREEMAN, Eric; ROBSON, Elisabeth. Head First HTML5 Programming: building web apps with javascript.\nSebastopol: O’Reilly, 2011.\nMILANI, André. Construindo aplicações web com PHP e MySQL. São Paulo: Novatec, 2010.",
+  "bibliografiaComplementar": "BUDD, Andy; MOLL, Cameron; COLLISON, Simon. Criando páginas web com CSS: soluções avançadas para\npadrões web. São Paulo: Prentice Hall, 2007.\nDUCKETT, Jon. HTML & CSS: design and build websites. Indianápolis: John Wiley & Sons, 2011.\nFREEMAN, Elisabeth; FREEMAN, Eric. Use a cabeça!: HTML com CSS e XHTML. 2. ed. Rio de Janeiro: Alta\nBooks, 2008.\nOEHLMAN, Damon; BLANC, Sébastien. Aplicativos Web Pro Android: desenvolvimento Pro Android\nusando HTML5, CSS3 & Javascript. Rio de Janeiro: Ciência Moderna, 2012.\nPRESSMAN, Roger S.; LOWE, David. Engenharia Web. Rio de Janeiro: LTC, 2009.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39009-topicos-especiais-em-programacao-para-internet.pdf",
+    "documento": "Ficha de componente curricular FACOM39009 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

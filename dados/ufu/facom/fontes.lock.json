@@ -1,0 +1,3350 @@
+[
+  {
+    "arquivo": "bcc-2012-1/gbc043-sistemas-de-banco-de-dados.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gbc043-sistemas-de-banco-de-dados.pdf",
+    "sha256": "d3dc2bb266650866cf6458d3b05964843631989c69f553fdcacd8fbe6f8a9aab",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/facom31103.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_4693137_ficha_de_componente_curricular_facom31103.pdf",
+    "sha256": "992e312ef1266768d6f2e85e0eaf4ed340e0645046c1aeeba3c4bc2fd81d8cc3",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc013.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5110575_ficha_de_componente_curricular_gbc013_.pdf",
+    "sha256": "1ea128267acb64f28e896d72624800652d36e2d87ffa1b847c877b15ca158a2f",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/famat39121.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5110754_ficha_de_componente_curricular_famat39121.pdf",
+    "sha256": "5c0543c3ed1f20d14c1ac4b885cb1ccee961435c86f64be8e110478eb363b3d7",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/facom31102.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5110846_ficha_de_componente_curricular_facom31102.pdf",
+    "sha256": "9cc70e8deade18463653c890c1c4c003544b3bf7d6d509de486360be8bbeb1c7",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc016.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5110927_ficha_de_componente_curricular_gbc016.pdf",
+    "sha256": "38e23760ca287134bd627f1994b5608386fb2c4353063b9e0d6f1379eda85109",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/facom31201.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5111140_ficha_de_componente_curricular_facom31201.pdf",
+    "sha256": "df15b77c035bf17638f37743b21617ab781c20b1ab260d3afe0f0d31fb087773",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc033.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5111201_ficha_de_componente_curricular_gbc033.pdf",
+    "sha256": "eaf774c890b8e4506afc4d29a2fece9fa6b58fc23fc281e1082eb71c36f1186f",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/famat39215.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5111240_ficha_de_componente_curricular_famat39215.pdf",
+    "sha256": "6fa887b46f61423e86d972b06f6e5463abc774316506cca49a50f8af05a8aa09",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/famat32401.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5111488_ficha_de_componente_curricular_famat32401.pdf",
+    "sha256": "0612a67cee52bd5333de9de27724963bea0b26faa77c4460723514b17f7de03d",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/facom31202.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5111553_ficha_de_componente_curricular_facom31202.pdf",
+    "sha256": "8c837fc3bffb6bdb0d5b74fe0c68c643518adb9fc2ef064faab2c8ea69882328",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc011.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5111570_ficha_de_componente_curricular_gbc011.pdf",
+    "sha256": "ef353a89ef855aa8d003565e70d47c13b6f4604ec33b2cddbe8a282c8f0738bc",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/facom31303.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5111580_ficha_de_componente_curricular_facom31303.pdf",
+    "sha256": "daf850a2d0a449e4a642395f0b3e377a696487c8c4cc58b134600f9c63253d00",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/facom31306.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5114778_ficha_de_componente_curricular_facom31306.pdf",
+    "sha256": "c87c8ee45f0237e0d73ff25a1c8791e208ff33f5e91a92e05eedd085d7b3d931",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/famat39311.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5114797_ficha_de_componente_curricular_famat39311.pdf",
+    "sha256": "2939cfdbd33736178982e8ecd7df66ce60c38107f1ac921f6d965bd07950b0e9",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/famat31032.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5114806_ficha_de_componente_curricular_famat31032.pdf",
+    "sha256": "9bc9a1d85fddb56f53c9cbfa44ed78cb47d32d2fc192dff3b13fa835dd211106",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/facom31305.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5114823_ficha_de_componente_curricular_facom31305.pdf",
+    "sha256": "67c8bd4949c5a6e8cf307f675603175289068e43c1dbb4350f741e7006ec7880",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/facom31304.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5114831_ficha_de_componente_curricular_facom31304.pdf",
+    "sha256": "83dcc3abbfe813057fe0bdbfc71a4345cbf1b6fcdd0aa61a45a38c57bd6a383b",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc025.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5115392_ficha_de_componente_curricular_gbc025.pdf",
+    "sha256": "72c167bb5a0f1b82a9cbbcf8dc67acd35327890592a292272301bd104c145a54",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/facom31401.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5115996_ficha_de_componente_curricular_facom31401.pdf",
+    "sha256": "75f3fc20d4b8e395fde5beca4cb5ed552b813d8d9f7ff633dece7cecb76ecd7a",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc041.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5116063_ficha_de_componente_curricular_gbc041.pdf",
+    "sha256": "0aa7dad468063475af6d70ef0ebf9256af535dea0ca6fcb60abe186fa1942e7a",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc042.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5116247_ficha_de_componente_curricular_gbc042.pdf",
+    "sha256": "29cfae5bd8c630f559b395af40066eb30386d818b0c942be88f88515b0f491a6",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc043.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5116584_ficha_de_componente_curricular_gbc043.pdf",
+    "sha256": "06805c653dfaafa2f2e73bc3c9595e1ef255e18e5af736e7ed2d64b37d7c7295",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc045.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5116590_ficha_de_componente_curricular_gbc045.pdf",
+    "sha256": "91108882fee8700e4e26413a74af4728f7143e5459fbffe2c2b2949a8bcc19af",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/facom31501.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5116592_ficha_de_componente_curricular_facom31501.pdf",
+    "sha256": "dee5db78008de97e1c2abf6e3b4676240ebd1142cf1514a64e2ed270ccb4159b",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc044.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5116598_ficha_de_componente_curricular_gbc044.pdf",
+    "sha256": "ab6129bd3aa3991d9af95fb88d4315650c35447ad7727b7d391f9c6eef7417f7",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc052.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5116603_ficha_de_componente_curricular_gbc052.pdf",
+    "sha256": "e712b313861250d3a69dc7816a5157721074534bf232c6c039cf790843e03a8c",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc063.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5116618_ficha_de_componente_curricular_gbc063.pdf",
+    "sha256": "ef4210e7b55f650149c34cc0ef4d84e0638e29ce496c2c412fb41a12dc558156",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc053.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5116632_ficha_de_componente_curricular_gbc053.pdf",
+    "sha256": "d81c2f32fede0f4ecdf0acac1f9337d9845835494bd1de8458342d9498400b8e",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc056.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5116638_ficha_de_componente_curricular_gbc056.pdf",
+    "sha256": "00b1c34afd369a76d333d4667fd4e4552c352d5e9d7e198ecfe9dffc78567ff1",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/facom31502.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5116643_ficha_de_componente_curricular_facom31502.pdf",
+    "sha256": "18fd15193593f191bf9f97b61c5820c8820b508c9d419c8581a6af7a55e97d03",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/facom31601.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5116644_ficha_de_componente_curricular_facom31601.pdf",
+    "sha256": "780a851a60066fe054fc9fb0a6e648a1e779f27ec71cd7141f91af02e3ff2750",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc062.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5116651_ficha_de_componente_curricular_gbc062.pdf",
+    "sha256": "12d40b3e03f2a071f5e74f2225d6ab2fc941b5f028d2a503949d6012b0d99c79",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc065.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5116654_ficha_de_componente_curricular_gbc065.pdf",
+    "sha256": "c289a0544335284b8c990e6f63fe4bbf9839321b34bc6b45f6e0eaf3fdcb1d55",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc073.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5116656_ficha_de_componente_curricular_gbc073.pdf",
+    "sha256": "46858065c4f7c89be653e89aca87503c65bc9120b3841eecbb2dead458f02bd4",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc216.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5116658_ficha_de_componente_curricular_gbc216.pdf",
+    "sha256": "f7fa2932b75878a2bf1887f5e9d1c29bcfd3e3508cd6499592da4e0ed41e4cac",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc066.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5116659_ficha_de_componente_curricular_gbc066.pdf",
+    "sha256": "bd2663515403241cda2ea64842d4709e60af0fed12fb8c8188238d803876b014",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/facom31706.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5128236_ficha_de_componente_curricular_facom31706.pdf",
+    "sha256": "8a352d0a10ecc7b3536c13cce43d95cccdee12cc6fef415af53645568edd045e",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc071.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5128918_ficha_de_componente_curricular_gbc071.pdf",
+    "sha256": "5b2b0811278babe8f481af30400cf0ac532d80ea2ad4555f4786a7e5bf1bd3fa",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc074.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5128965_ficha_de_componente_curricular_gbc074.pdf",
+    "sha256": "790c3caffeecac3b555169fe8f67c20edf4f2c85150cb227b3225ced55f7a198",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc204.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5129012_ficha_de_componente_curricular_gbc204.pdf",
+    "sha256": "e352bb53673151aa7eb4ac911d92558a2318fceb2e92f13ecbc081aad7f96491",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/facom31704.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5129051_ficha_de_componente_curricular_facom31704.pdf",
+    "sha256": "049765450b283f930099b3e1342169d08e7badbb7fa66eb6c3b096a781ddc592",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/facom31705.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5129085_ficha_de_componente_curricular_facom31705.pdf",
+    "sha256": "2d422ecab480aa0d3a14f43d9cdf7dd51f6bd1f236970c3a9e5ba7ad1291de67",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc061.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5129138_ficha_de_componente_curricular_gbc061.pdf",
+    "sha256": "d21e1f48fffd844598527473afa720033253f598a48fb9d1cd24dcc239147b4b",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc081.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5129176_ficha_de_componente_curricular_gbc081.pdf",
+    "sha256": "35f17e61f57361e6d141a89367b687ee58086a9f0acd2b87ac39ddfa34a70e45",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc083.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5129220_ficha_de_componente_curricular_gbc083.pdf",
+    "sha256": "88175e80d271a71ed4d824bac3c0c2ffab727d6f1e4b2ece493f057b459f037d",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc212.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5129248_ficha_de_componente_curricular_gbc212.pdf",
+    "sha256": "dd1553f9292c770d4f28475c5ef556cb1429780682890bc6ade7f7d238fe2551",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/facom31806.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5129324_ficha_de_componente_curricular_facom31806.pdf",
+    "sha256": "a3c90e8b3ea6dfa3c18c1760cd66bddf34a5084097be5b17b41a100085b1efee",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/facom31805.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5130167_ficha_de_componente_curricular_facom31805.pdf",
+    "sha256": "5b0d38ef18eac7f9f924fcddd1b5a331d38553ffcdcf09311629b788fd847da2",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc202.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5133707_ficha_de_componente_curricular_gbc202.pdf",
+    "sha256": "56052b3c9001337006f97b44bd06f63d23692279892fa8442ae7209ce8643910",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc210.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5133768_ficha_de_componente_curricular_gbc210.pdf",
+    "sha256": "5219b07bd9059e1b43a1305bc2207847a27f9c1d30073e1edf878e6cfadc72d8",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc205.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5133818_ficha_de_componente_curricular_gbc205.pdf",
+    "sha256": "ea1fd14d21355bcb2ce8628dbf59f887fcc90c965d70879b8cf9b83575664a0c",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc208.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134028_ficha_de_componente_curricular_gbc208.pdf",
+    "sha256": "a623cc636f91535a41cae87719a322f39158f75e4ef39e76553f82ef3edd4df9",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc209.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134127_ficha_de_componente_curricular_gbc209.pdf",
+    "sha256": "243dc27d54fd1860c53c2b0fd6118203eda1a693af33d4e25c1a9a5237ef2bbd",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/libras01.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134314_ficha_de_componente_curricular_libras01.pdf",
+    "sha256": "91ee80efc0813bba537f7ac443af649e7d375f49ff7b9e1b2b56118c94ba8ad6",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/libras02.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134407_ficha_de_componente_curricular_libras02.pdf",
+    "sha256": "bf3fbfa0f1210acaad45f71f557ce9097066477ce436351151f9b62a228b9a99",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc213.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134542_ficha_de_componente_curricular_gbc213.pdf",
+    "sha256": "ea595df51a7e366e28b7255e6785140011084f0e4bca5b6a3a7830cd69d8f43f",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc218.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134622_ficha_de_componente_curricular_gbc218.pdf",
+    "sha256": "e1cf6a679626a92fb311356304d0a0968af322b805c50480e4cd72b61004da7c",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc219.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134661_ficha_de_componente_curricular_gbc219.pdf",
+    "sha256": "f69c5f89ff0205eea8bb678f032e699e6cc36ccc0c8ed13b704aeaefe9238ae0",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc214.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134794_ficha_de_componente_curricular_gbc214.pdf",
+    "sha256": "3763d8cd155cf94e50eeb9369f4b335cfc4ec8929a66d4b70fc458f53c2fcc66",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc223.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134804_ficha_de_componente_curricular_gbc223.pdf",
+    "sha256": "8e926980a6a17c4e13bdb61f1e157ab56875f561d81b14110be6fdee4261516a",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc224.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134813_ficha_de_componente_curricular_gbc224.pdf",
+    "sha256": "e2e202e6da14c40daff0cfbd4294ab985d06ce6db74daf28fdeeb6f0ad03a63b",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc225.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134829_ficha_de_componente_curricular_gbc225.pdf",
+    "sha256": "e5eb40ad70d5c90b41f8403ca91c71466b5a85cf1e6c9a9c2f1c5f72e8b47208",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc226.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134832_ficha_de_componente_curricular_gbc226.pdf",
+    "sha256": "51b0b54d8c61680822788ee27a36887d038deec7894f80950d6c9b410317fdab",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc227.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134836_ficha_de_componente_curricular_gbc227.pdf",
+    "sha256": "c5c6c35b07a7f198440c8499d7dbc792d34034853e42a733d305e705f5773554",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc228.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134839_ficha_de_componente_curricular_gbc228.pdf",
+    "sha256": "a5a07f5c78793f45cef98501532a6d425bc0ea7efd641a830c8b9ab15ce494aa",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc229.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134846_ficha_de_componente_curricular_gbc229.pdf",
+    "sha256": "c3b9f8c2a5f4644ef4280d21f2339e18f299ee17a40a25cd43d5479a4dda446e",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc230.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134890_ficha_de_componente_curricular_gbc230.pdf",
+    "sha256": "254e74458065182b2527f1df4a8bd8c4312edb181f13db614fc558f7bf75b0d6",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc231.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134893_ficha_de_componente_curricular_gbc231.pdf",
+    "sha256": "0eeb8af2a9242fe1363de1015d79ce36f4cef1f25d57965bfde6e8568b6b0e6c",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc232.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134896_ficha_de_componente_curricular_gbc232.pdf",
+    "sha256": "9c719db4cfc9de41ca5d85a03aa3d25a6d2612311696a5531476305aefa96c51",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc233.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134899_ficha_de_componente_curricular_gbc233.pdf",
+    "sha256": "b0fe978d3467dbe69894d53198017673dd17a0ff23126292e8c49276c8d73585",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc234.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134900_ficha_de_componente_curricular_gbc234.pdf",
+    "sha256": "a80bfe8a0ebdf2d910796546e3d237ed5112c3d4a41e1ca593bfc5dfecd91940",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/gbc235.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134901_ficha_de_componente_curricular_gbc235.pdf",
+    "sha256": "dca784b5c38717fbe4127a71231d544cc90025ceed9d457148c24dedfa74cc47",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facic39102.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facic39102-contabilidade_e_analise_de_demonstrativos_financeiros.pdf",
+    "sha256": "e5306583193b40e094366c6de4435073c809be0fc767a4f1f41cd991b4c9e741",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom32101.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32101-informatica_e_sociedade.pdf",
+    "sha256": "1a27fd45b1979d90915e7a01cc9a40fb57d5a00a14b56ddb57a58e2a7270866a",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom32104.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32104-introducao_aos_sistemas_de_informacao.pdf",
+    "sha256": "2b0c0d92e8a1033b3aac3a728d9330bbdc7500114be753cd98c4c34c7a6aab40",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom32105.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32105-logica_para_computacao.pdf",
+    "sha256": "03ca0708f60f09f8928a167399384ccd96d9e84529217c8fbf958b53c40557d7",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom32102.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32102-algoritmos_e_programacao_i.pdf",
+    "sha256": "8438e5b1156d0cfde0e2ece6a529bce766794f00f44d504390e6747b1b09130d",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom32201.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32201-algoritmos_e_programacao_ii.pdf",
+    "sha256": "fcc195bba66b12ff2af816bc541e362f528b6424d1eb567639e350d16d31c023",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/fagen31102.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/fagen31102-fundamentos_de_marketing.pdf",
+    "sha256": "05ca28966d4427e16139f9fac4976a0ec9233136b24d6cd878c97a259377b4c4",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/fagen39531.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/fagen39531-gestao_empresarial.pdf",
+    "sha256": "3b398f598191beaabddf10e8c8e18ee246620c0fa5d5cc6f6e8649ee238fd34e",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/famat39214.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/famat39214-calculo_i.pdf",
+    "sha256": "4573a6d6571371f4f46cbbe4569e8c9f0294df989358cc8b616b8f394ff232bd",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom32302.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32302-estrutura_de_dados_i.pdf",
+    "sha256": "8dea3f31f28f48b1d23a89d5afd72f0270ee2db36a032928b41a3d43da258fec",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom32303.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32303-arquitetura_e_organizacao_de_computadores.pdf",
+    "sha256": "56d16e0ae43ebb89106d3166ebc44cfe8d48c810895eda8b671e66a6f758b740",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom32305.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32305-programacao_orientada_a_objetos.pdf",
+    "sha256": "45267cb3b1603ab18efae5e5af3de89d90211ceb2a86c48621ba448fd9bd2d9b",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/fagen39050.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/fagen39050-empreendedorismo.pdf",
+    "sha256": "707699cbc205074f673b1b27bd434e27c90705b9e3ee32e682eb5905ad1bb0ff",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/famat31022.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/famat31022-algebra_linear.pdf",
+    "sha256": "37abbca5dc45b3279437e2ff92ab7d6e9aadcb2267e96b8eaebd19d2dfc79f64",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom32401.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32401-banco_de_dados_i.pdf",
+    "sha256": "17f950396f271ac115ab357d9710e5b0592774ec4fa693b57cccf90b9823fc51",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom32402.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32402-estrutura_de_dados_ii.pdf",
+    "sha256": "0257a6f49743b1d8877c3da21f1248dc578b1d0255768e2ac2b1e7e562159c79",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom32403.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32403-processo_de_desenvolvimento_de_software.pdf",
+    "sha256": "d79dcaaadc6c78455d771d2d9787a425807fd384157ff6af601f8378750dff95",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom32404.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32404-sistemas_operacionais.pdf",
+    "sha256": "a8645590e881dcc7ec0b5aac1493fbdfdf3a1896aa0729f1ec14b60882cb7f66",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/famat32401.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/famat32401-matematica_para_ciencia_da_computacao.pdf",
+    "sha256": "1b700af16b7697e9dcd10f4e44c810bfe67c362b2fb60685ba0fc7cad1762981",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom32304.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32304-banco_de_dados_ii.pdf",
+    "sha256": "bced551a808e2bd9bfa58b0007cbeb33ba33a2983b57cceca76653a5b9cf3d05",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom32502.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32502-gestao_da_qualidade_de_software.pdf",
+    "sha256": "49f6a314514abbcaf04bb8f7a0f4f721f8b6cee61313277c5a055432e341a730",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom32503.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32503-programacao_para_dispositivos_moveis.pdf",
+    "sha256": "14201123da105150e2b2c740d981523187eadeb58fada82aebe87b11692006ae",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom32504.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32504-redes_de_computadores.pdf",
+    "sha256": "a3ae6ecd24242d59d2056ff7bc2fdf3523c939a3ab086a132b998ca2adb3c248",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/famat39505.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/famat39505-_estatistica.pdf",
+    "sha256": "f4081f12b4536863485efcc3b3549e6d44007dfef8c57edd42debdd2b9a4b180",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom32602.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32602-ciencia_de_dados_i.pdf",
+    "sha256": "075ae18a85db0a4aff2a573a9bfab320e12ea763998b4352a6d1f22eed4e69b1",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom32603.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32603-desenvolvimento_web_i.pdf",
+    "sha256": "0fefeaf5e1e47f00f5a85bf357e67a232b4c6bfe0fb4479b8a8e5cc645e55a5a",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom32604.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32604-gerencia_de_projetos_em_ti.pdf",
+    "sha256": "d2a4809458e38f429925123606c1d8d7e0003d9b269c7929bebdc5716349da67",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom32605.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32605-_organizacao_e_recuperacao_da_informacao.pdf",
+    "sha256": "00bdb97fb64bc863e508eb4a01f194015e1b73cda0408207296f315a3db045e6",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom32606.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32606-sistemas_distribuidos.pdf",
+    "sha256": "36807be4680bccbbc48b866685ebf0ce98bfd51443dcf093ec8c5c7740df55b5",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom32701.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32701-ciencia_de_dados_ii.pdf",
+    "sha256": "b819b10912860d43d06f9aaa8761b6acd00a132524417ac5b63f401c56f4b142",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom32702.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32702-desenvolvimento_web_ii.pdf",
+    "sha256": "31dc3eaa7c07fab759fbea1d05cf29cb4fd1ca8c7c080e3a682e396d4687f7d6",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom32704.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32704-interacao_humano-computador.pdf",
+    "sha256": "0c21bf4a4bc74189203c57f5beb2da4d8de21eaef21ec724639599c1199b11cd",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom32705.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32705-pesquisa_operacional.pdf",
+    "sha256": "bb6ab64f58daba2b277e1c7ded35809d9c266aebe9282296c161d56e22041701",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/gsi031.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi031-economia_0.pdf",
+    "sha256": "24f8a4ecb9eecbdb7e6fa8c3a9707806879be8d46ac798f015e75c0710e7f725",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom32703.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32703-projeto_de_graduacao_i.pdf",
+    "sha256": "7d80b493e1ce0c8d328f72f9ce9a83ea577019050f7a7edff245f7d8ba1ba3de",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom32804.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32804-seguranca_da_informacao.pdf",
+    "sha256": "77d99a6180d6074dadb4cff4bc724bb478b65bfb2e8a95108ca3fbb831c56391",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/fadir39802.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/fadir39802-direito.pdf",
+    "sha256": "12381452c943b0b33a5aefcde613bd44dc36abe3b780e9c0b1782f8d2b0f160a",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/fagen32802.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/fagen32802-inovacao_e_gestao_do_conhecimento.pdf",
+    "sha256": "1fe37360beda53ab3762d1401359e7fd769865397b5073cd8884f53ba12573ff",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom32803.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32803-projeto_de_graduacao_ii.pdf",
+    "sha256": "cce44cc8226bd4c2f28e54d2a1f7571fe171ac73412b2bb0d6d2680004c26ef2",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom32801.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32801-estagio_curricular.pdf",
+    "sha256": "259437280b3d5c6b9af6f8fca82a3331de3320dce5483a8a29a44cd3d616d753",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom32301.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32301-atividades_curriculares_de_extensao_informatica_e_sociedade.pdf",
+    "sha256": "b41a3549a76c6e5049f8826b86355a715470a9e99e383435a3a886599727d901",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom32501.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32501-atividades_curriculares_de_extensao_popularizacao_de_ciencia_e_tecnologia.pdf",
+    "sha256": "9511876b05b6a57459ba66d44c4eafd36b02c4eb5d032aec7f0f267c0faee1a6",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom32601.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32601-atividades_curriculares_de_extensao_transformacao_digital_na_sociedade.pdf",
+    "sha256": "28e72dd06a794644af20888ca2a7b09a261675f110abb6d0095a16091b207b47",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/faced39020.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/faced39020-lingua_brasileira_de_sinais_-_libras_ii.pdf",
+    "sha256": "aa238a5c7f5d8ef045206340c29d40f9026cbe749d0016bb7f3dffe2372098f0",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom39042.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39042-bioinformatica.pdf",
+    "sha256": "98ccfaed538a5d75a21a164799b9737d64cd6b31e9abd3439e72916f7b9dbcec",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom39043.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39043-compiladores.pdf",
+    "sha256": "3079aa53e9ddaeed08fca3b9ffd167dfe8a11f8fcfd1105477320e2dbd6969a8",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom39044.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39044-criptografia.pdf",
+    "sha256": "2b3bad90c71a6b32756fce3b781a7730a5f40c1a39a0e90e52d36df406f4416c",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom39045.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39045-analise_de_algoritmos.pdf",
+    "sha256": "d219b330cece2ab1520f60b0d4ffbb4c263c8f92e59d81d59b57d66b0b66e1fe",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom39046.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39046-comercio_eletronico_e_portais_corporativos.pdf",
+    "sha256": "7a162ab4ac66db933d1fd7677afb5b7241bdc4c318d14013b719274e5eef8a7a",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom39047.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39047-computacao_grafica.pdf",
+    "sha256": "1e106295f1b9afff216805db35c41e7382e32eadfc69e4eeffb713442214184d",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom39048.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39048-computacao_movel.pdf",
+    "sha256": "6058ecaacd7d2fed633d8e95596262b3b7bc1f5ddcb073f4a4956b76c4ef3de1",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom39049.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39049-data_warehouse.pdf",
+    "sha256": "143b8657e6b5cd7117d7d0d889b88cab59edeca9af318f437f0f5a0b513744f8",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom39050.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39050-inteligencia_artificial.pdf",
+    "sha256": "664861904005ce127be9361817c255a8f0e1eafb395c95b8a99e371294faa1f2",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom39051.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39051-modelagem_de_processos_de_negocios.pdf",
+    "sha256": "745dc4a41890a9a671f240c6802cfaa33ea1baf7121b3aa47507d8c2363f3b9a",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom39052.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39052-multimidia.pdf",
+    "sha256": "25ecaa4dc8b818809df038e39a07562d08947a5e839fbc8c858f16f191b6b0f9",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom39053.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39053-processamento_digital_de_imagens.pdf",
+    "sha256": "50bf0d762201db3556b2396f4a96f5c70b4d86ee42129e9ec4f7acba7c46f47d",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom39054.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39054-linguagens_formais_e_automatos.pdf",
+    "sha256": "0b82cb86dcc7e24189144c56b02edffb8a78c5242a2716ecc992ea60b9aff278",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom39055.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39055-teoria_da_computacao.pdf",
+    "sha256": "badb577d07e9ebd5986295a0e34b7fb988fc3eaba5a1c6e3f782abc238ab4607",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom39056.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39056-teoria_dos_grafos.pdf",
+    "sha256": "6abea9f3b6dc822b09527248795fef147de0a6ab7c20db625b9ec32e632811ae",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom39057.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39057-topicos_especiais_de_banco_de_dados.pdf",
+    "sha256": "8e036bb8f4a26154cde9c145a297414d301ce03be030711b3ed931479203397d",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom39058.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39058-topicos_especiais_de_projeto_de_software.pdf",
+    "sha256": "3854ebc0edda233d92b79e8f84932419dffac283d9e9e7e9cc17172f142614ab",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom39059.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39058-topicos_especiais_em_computacao_i.pdf",
+    "sha256": "6084172bc186c40b7513221bf334ec32b5178565d66d172baf2d719d11275d8c",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom39060.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39060-topicos_especiais_em_computacao_ii.pdf",
+    "sha256": "4e795608e5d00a051a4878afd061faa204fe0486cba5370fe3b1c1c6ac972f2e",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/facom39061.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39061-topicos_especiais_em_computacao_iii.pdf",
+    "sha256": "e57c1f1f2c23e618c7a2a5c3bb06da1c6196c2381cb70e6b101a3b3ef18c5af8",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/gsi049.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi049-estruturas_algebricas_e_teoria_das_categorias.pdf",
+    "sha256": "9a769c350b708529da9d8668e70e48be545254d78270e25cc77a62941666aebd",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/gsi051.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi051-inteligencia_artificial_aplicada_aos_negocios.pdf",
+    "sha256": "139817b20640eef992815767ef79a6a5d9b9a9df06b984e0363aa84e14664ec6",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/gsi052.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi052-_linguagens_comerciais.pdf",
+    "sha256": "1b105ff26285dd11bf2b64760184af5e92279a2d7fcc13832cfddf0227f60db8",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/gsi054.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi054-metodos_computacionais.pdf",
+    "sha256": "d521f47883c23cdc0a962ecdd44ff5fb62b05a0270aa0a1be8042710547f6365",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/gsi055.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi055-mineracao_de_dados.pdf",
+    "sha256": "bef3bd539dfc0129e5ca3fa29962d290247e0a99c63dc22c897f3ee3902df867",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/gsi059.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi059-programacao_paralela_e_distribuida.pdf",
+    "sha256": "32e833bf638e98e28e4093948dfb369e6b6b751633c45448c27813250d0da59e",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/gsi060.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi060-projeto_de_interface_de_software.pdf",
+    "sha256": "db7ea12a550d584e919d96fb43858b0df2b304c0fbd2db63e81096fea4ab600d",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/gsi061.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi061-projeto_de_protocolos_de_comunicacao.pdf",
+    "sha256": "289235ffbabc5aed44eb0481789a2fa04404da238b22073ffcc9703328a77a2f",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/gsi062.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi062-projeto_de_redes_de_computadores.pdf",
+    "sha256": "27eb56631f9a3354858bcdbaec39731ba2a78baf9da254a36a721e3deca9b4a6",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/gsi063.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi063-redes_locais_industriais.pdf",
+    "sha256": "c75c0f28269903ca4183408a567a6a0439d16cb60c60bc8a4d2de425b5afc678",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/gsi064.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi064-resolucao_de_problemas.pdf",
+    "sha256": "2041bfa956be6848d29ca06aaf072c6585d57b282358038f3e9b9d2cd576af30",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/gsi065.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi065-simulacao_0.pdf",
+    "sha256": "432e13e5d596153b99a6569fedf6d46a5a434552a25e6a3c30d6e29c754990f6",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/gsi068.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi068-topicos_de_informatica_na_educacao.pdf",
+    "sha256": "bbe32d5393f8bc36486014d310d779e2c95520ba4b37600b42f39e2583c0703e",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/gsi069.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi069-topicos_em_tecnologias_da_internet.pdf",
+    "sha256": "a0b794c9a04a138e3935acca9a0794e69ca188f6bdcad8b6570cc3e4468e7dcb",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/gsi071.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi071-_topicos_especiais_de_comercio_eletronico.pdf",
+    "sha256": "b21a335208839eb505919ad41027fe7ffea5f8ee1738f017d1686d9e72fb8e18",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/gsi072.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi072-topicos_especiais_de_engenharia_de_software.pdf",
+    "sha256": "eac3b3ee361e574f21db5fd9b1efe6a789c6bc1dd99498d308ebad2fab4820fe",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/gsi073.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi073-topicos_especiais_de_inteligencia_artificial.pdf",
+    "sha256": "28e612877ebbbfeb01a6ee31e5485bea1f905182147347e3ad65980fd55b396f",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/gsi074.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi074-topicos_especiais_de_programacao_orientada_a_objetos.pdf",
+    "sha256": "06908f00798549b301ac3c83d0f9800ea1fa9b64c590a075f92361fef378a996",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/gsi075.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi075-topicos_especiais_de_programacao_para_internet.pdf",
+    "sha256": "aa84a720d2da08789dc85117041445ee14934e01520c315b0d3750e9b1f62346",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/gsi077.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi077-topicos_especiais_de_redes_de_computadores.pdf",
+    "sha256": "fa857a5ddb3b72057a07336957cb67478c657c138848fcb8ba8bd7c2fa9a5a4a",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/gsi078.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi078-topicos_especiais_de_seguranca_da_informacao.pdf",
+    "sha256": "44682edd044633475a4ef03f9df1bf25b948b007285b60a7ef21ec4950b42644",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/gsi079.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi079-topicos_especiais_em_algoritmos.pdf",
+    "sha256": "d5396a09da6ca2bf079b56a9d8ad50ba490f223a3cef4d29cac62e856d51f413",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/gsi083.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi083-topicos_especiais_em_gestao_de_projetos.pdf",
+    "sha256": "8046a16af59d61efaa4b0ecd2be1e981bc9b02d6e5df5e8e248fa37e56b90fb9",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/gsi084.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi084-topicos_especiais_em_logica.pdf",
+    "sha256": "a81e6d964454339fdeb27b0400e8ed93c580ae8fbcf655776511730ddf1dec5f",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/libras01.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/libras01-lingua_brasileira_de_sinais_-_libras_i.pdf",
+    "sha256": "8d70574f51da1d5bcda0673a28e1dab5a505c2774e794fa5fbbb03ac6f212d9f",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/grade_curricular_ppc_bsi-udi_vs_2022.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/grade_curricular_ppc_bsi-udi_vs_2022.pdf",
+    "sha256": "0f9a2e2479019dab12e6df1f06d3c6e762425fcc1c02ee27546940e589860e2d",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-2022-2/fluxograma_curricular_bsi.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/fluxograma_curricular_do_bacharelado_em_si_0.pdf",
+    "sha256": "c6073d1d23e7e671509ed00379395a81b3f5c0576c122d91ba67a1af56b0e804",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/fluxo_curricular_bcc_2023-1.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/fluxo_curricular_bcc_-_2023-1_1_0.pdf",
+    "sha256": "292b1fe15d454230d181563fc3ba50276d7bd09a233f83dbf09abc8132905556",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bia-2026-1/ppc_bia_13_11_2025.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/ppc_bia_13_11_2025.pdf",
+    "sha256": "e31e3a85d6e56b5fca2e9a711960312cd68af50233720475a98da262037ca8b1",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bia-2026-1/horario_bia_2026-1.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/horario_inteligencia_artificial_-_2026-1.pdf",
+    "sha256": "62c2ca225db5d66a36446431093f555a7186a4b938831d38552778e841b492b5",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bia-2026-1/fluxo_curricular_bia.jpg",
+    "url": "https://facom.ufu.br/system/files/conteudo/fluxo_curricular_bia-300dpi.jpg",
+    "sha256": "e82c693fd388c38422a48bd8a558d408b9a2fcd92d2c2e282823a3c2d3b3ddc9",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom33101.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33101-algoritmos-e-programacao-i.pdf",
+    "sha256": "bad2fbdc2b101f9597dc4301f273c2879bd35dc5f8879bfc6186c40db6eb96cb",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom33102.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33102-introducao-aos-sistemas-de-informacao.pdf",
+    "sha256": "e475760aa431d2ec97aae7a7ffefc3a945e668800a489e9eeda7d9d391575ae0",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/famat39114.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/famat39114-matematica-discreta.pdf",
+    "sha256": "e559560406bbf5ed6b2c9272319a0237380640546358ebc3dced501b07ff86a2",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/gsi505.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi505-logica-para-computacao.pdf",
+    "sha256": "693081ff9dc5a100bcb84c1e5243062643406648ea8bd3a910adf259c3b6dbb3",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/gsi509.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi509-profissao-em-sistemas-de-informacao_0.pdf",
+    "sha256": "c77b95cd6ba0d0a1db40a73d5048a5397368deb49c58a4124d9796059b2910df",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/gsi532.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi532-fundamentos-de-marketing_0.pdf",
+    "sha256": "e7fede090647988b0a3acb7c269e913e1d4de5083caae053558964b988ce2a90",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom33201.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33201-algoritmos-e-programacao-ii.pdf",
+    "sha256": "9ff5e1e62a4825ada9e93cfdeb972fe74990a5497ebc7d161606d2419b8418b4",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom33202.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33202-ace-informatica-e-sociedade.pdf",
+    "sha256": "5f8fa98ec1a5f3cba3330b46d0bb2ae159b768d9a65b6d758467e2145a835209",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom33203.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33203-sistemas-digitais.pdf",
+    "sha256": "0de802c32d92229af6905b931df15759c597141db58ce8752a2d1afa80c49089",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/famat39210.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/famat39210-calculo-diferencial-e-integral.pdf",
+    "sha256": "1bfbdd4abd0e30c5b71cd059c3cacd67e22fcf3b8849906be0a047f14cc0d266",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/gsi528.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi528-gestao-empresarial_0.pdf",
+    "sha256": "22da73fea374d1bfc2290f635a004c82ed991a19bcd0f30da7b82b30605b77b6",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/ieri39202.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/ieri39202-fundamentos-da-economia.pdf",
+    "sha256": "50888426a2ae4077688d1956243ff7b94ee3cccfacc9bc1133875de5f5c9bd3b",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom33303.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33303-arquitetura-e-organizacao-de-computadores.pdf",
+    "sha256": "22dc43def2c484946f5d7c1a92ba3394ebbc994bf78a26527c5a663e604bab94",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom33304.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33304-banco-de-dados-i.pdf",
+    "sha256": "63c1541add1459f83dd4b1e7393c1dc118c6430c59cb8169de1fa466bedc2676",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom33305.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33305-estrutura-de-dados-i.pdf",
+    "sha256": "a3e1b5c5cb423395a3a1fd49a5f87365c13f5b241e7b9bcd82e17fe65196916a",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom33306.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33306-fundamentos-de-engenharia-de-software.pdf",
+    "sha256": "2639ce4d7d74aa4704c9dd8827b236d78cc3c57cca55f5bf765c1c31bbb56252",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom33307.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33307-programacao-orientada-a-objetos-i.pdf",
+    "sha256": "3caebd8be8e247916d1666e537f4e189fe6015858428feadb2bfbff0aa4c4440",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/gsi517.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi517-estatistica_0.pdf",
+    "sha256": "155ddfdf824ffbd8243fa557674d084166bf7fac38d21db25fedb0acebc4fd1a",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom33403.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33403-programacao-para-web-i.pdf",
+    "sha256": "515e6164d5a4f0ef1a6a7e4defed2ba2bd5af058223dce39a06fae0cf85d14d1",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom33404.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33404-sistemas-operacionais.pdf",
+    "sha256": "8d984e50e1dad2adb82b327d4f8290eb4f3279678d737e6005a7091e009bd531",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom33405.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33405-testes-e-manutencao-de-software.pdf",
+    "sha256": "fafccdf61e53dda01d263763a44fb4cbca95633b08749733ac0c55fab18dde7a",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom33406.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33406-banco-de-dados-ii.pdf",
+    "sha256": "b49053cb8034ebab2bcf377f925d533bb7a50812917ee353f2d1aa05fb1157e6",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom33407.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33407-estrutura-de-dados-ii.pdf",
+    "sha256": "f08174761c23c1d06775cd39a5eb3aa3fe554c609b2ee0125603e153c204f08c",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/gsi551.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi551-inteligencia-artificial_0.pdf",
+    "sha256": "91a9f5b57b4ed0005b68c9269617a51110c5c22a540ac3e895c93426106d4a9c",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom33408.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33408-programacao-orientada-a-objetos-ii.pdf",
+    "sha256": "b854bf2a7888bbfed47bd438da10562f286729f0ed10c3635cdd29a08a3e66b2",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom33503.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33503-ace-popularizacao-de-ciencia-e-tecnologia.pdf",
+    "sha256": "35c9128ae079acfcb4bd2dea670d00b8d6ce373ab72be3dd7f492f0db070e7cf",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom33504.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33504-ciencia-de-dados.pdf",
+    "sha256": "a83f7e486bccccb88c1b9e97472d0dc6ad50edb9032f957d22b3bcfe8b2c5ede",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom33505.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33505-modelagem-de-dominio.pdf",
+    "sha256": "86de5503e61cf375a37647f8dc61047af73bbfab42d43531af0ab9de1acbe94f",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom33506.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33506-programacao-para-web-ii.pdf",
+    "sha256": "c87b965ef11f2566a05eabaa60e13c9460f196d73ad6f143f970f09542bd37b0",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom33507.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33507-redes-de-computadores.pdf",
+    "sha256": "95225edfd4b1eb54275a10080cca3a33d313b5f71cdac36f2526e74b81de93db",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/fagen33508.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/fagen33508-matematica-financeira-e-analise-de-investimentos.pdf",
+    "sha256": "e6403ad7f0f79d571a16e591cb0469d2163c1f5a9c9f44b059d5831229a6f05e",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/famat33304.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/famat33304-algebra-linear_0.pdf",
+    "sha256": "a14ef2bd5ddb3ebaacdb72fbc630b6b1e302c6debea22c1a2353e142fa69b9d1",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom33402.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33402-programacao-para-dispositivos-moveis_0.pdf",
+    "sha256": "5b88fe5e15c0362719cbdd37b9c7c72018d80d9cb7e075b8a70142ed81c7d8b8",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom33501.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33501-interacao-humano-computador_0.pdf",
+    "sha256": "1ed8830e447b992d119489a4aa2e93e66ad6dc2e8d5c63d437fd1456015a370c",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom33601.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33601-gerencia-de-projetos-de-tecnologia-da-informacao.pdf",
+    "sha256": "dd27260403a4e9da1a18cd81051c4d73df9d17ad41613e58369a3ac3f9dd2777",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom33602.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33602-recuperacao-da-informacao.pdf",
+    "sha256": "59a64f298b3ea62bebaed1b97db913e7748565c54c1d7e2e105050a4e044943d",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom33606.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33606-pesquisa-operacional.pdf",
+    "sha256": "f27d08c485e2c2490b9c3f874162d96913a3aef2174a7be4814fef10096c0296",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/gsi529.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi529-sistemas-distribuidos_0.pdf",
+    "sha256": "278dafd75c1cd7829842d5da5fc9f727e38b564b7eb4b95bd0920d518a2ab3a5",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom33603-ficha-2023-85h.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33603-ace-transformacao-digital-na-sociedade.pdf",
+    "sha256": "b6c86e3736cc1e425cec1a487e4d2af6c00ce7b07d0b7f6bb28d7f5420ea706a",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom33604.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33604-projeto-integrado-de-software.pdf",
+    "sha256": "179ff1dd3347bd64a854867855843f863fbd57beec7f0078709d040c06b51a0e",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom33701.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33701-trabalho-de-conclusao-de-curso-i.pdf",
+    "sha256": "880176383210d72cc97375fa55954a449958089c7e53c4ca4a4f8bbd2f890a97",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/gsi501.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi501-empreendedorismo-em-informatica.pdf",
+    "sha256": "b87bd52aeb661740551c0b1b64a3c83d3f63ab1c71480bac44d3816855460aa2",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/gsi536.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi536-auditoria-e-seguranca-da-informacao_0.pdf",
+    "sha256": "222aba7d267906235f4774b62e16d7937b60419c92910cb406b37b40ef137ae8",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/ieri39702.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/ieri39702-economia-da-inovacao-e-tecnologia.pdf",
+    "sha256": "5081723b20e844fa4ab76b39338eb9ae6b8709fa8560c9b38d106189ac677fba",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom33801.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33801-trabalho-de-conclusao-de-curso-ii.pdf",
+    "sha256": "6cc35f8292f9730d8f4c8fa4185dbc8e14f834e164b06d0f2f8b01652a223beb",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom39002.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39002-introducao-a-robotica_0.pdf",
+    "sha256": "049635e3b369e079bd275edf6fb80d95ca8fabdf7855e1f83d328e20b7fd5663",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom39003.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39003-administracao-e-gerenciamento-de-redes-de-computadores_0.pdf",
+    "sha256": "66f9f4849b2d7d1b90313110eee0b469159f72bf03f82dc23d3950bda30135e3",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom39007.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39007-topicos-especiais-em-banco-de-dados.pdf",
+    "sha256": "bace267bc4011cde9b1bf1a65d69ff872f60a58628786ca8731543e9d5ee7121",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom39008.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39008-topicos-especiais-em-engenharia-de-software.pdf",
+    "sha256": "9899cef282f6637d0aaaf756cdfb6f529d0a3bed4588f5b7613961bbb06ba71d",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom39009.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39009-topicos-especiais-em-programacao-para-internet.pdf",
+    "sha256": "4a7e54a6977850fa3039a486cbc33f8960ec927759452d8d272f83e326408e51",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom39010.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39010-topicos-especiais-em-projeto-de-software.pdf",
+    "sha256": "8337c2a1abc4b1e3bdbe55a7b3f61f51bc76c44b7e377c90fb270158dc0785d2",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom39013.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39013-introducao-ao-desenvolvimento-de-jogos.pdf",
+    "sha256": "5a6a1b6c828eb96314a07c22fcbecccdede2e466556ee0ecf7741bea359470a5",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom39014.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39014-resolucao-de-problemas.pdf",
+    "sha256": "73011dcba4ecfd8e86c9b04da2c5ace91de2c174c38039990cd1ca9c2bb818ed",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom39015.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39015-projeto-de-interfaces-de-sistemas-web.pdf",
+    "sha256": "c7efd95e0dcb6ca83bd7a3d5b2ee9328f6a51a4d2c220aca9c32c23c5ed3c264",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom39016.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39016-topicos-especiais-em-seguranca-da-informacao.pdf",
+    "sha256": "6fc4970d9c4b9c75f340940e3ee7f7d898de9e5b4636715f70356a39d3a171ba",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom39029.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39029-desenvolvimento-de-projetos-de-software.pdf",
+    "sha256": "231205ab49576ef1c2332c52b3255e537e8b40ff5f230f7b7ef0f90faf6acc2f",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom39030.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39030-processamento-digital-de-imagens.pdf",
+    "sha256": "e67455c904f60df4169fa859b8ceb420f5fcd0abb5ff8b27b5b84be03e9657aa",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom39031.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39031-topicos-especiais-em-ciencia-de-dados.pdf",
+    "sha256": "91c90a0046581be4f8bbc7440c4b0cda4f0200c0895070fd6d41db3041aceb79",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom39032.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39032-topicos-especiais-em-matematica.pdf",
+    "sha256": "b45aa9b27fbb75478b1de3076795b113e67b0f201eec0eb26f9c0b7dd9d16233",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom39033.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39033-topicos-especiais-em-computacao-i.pdf",
+    "sha256": "c30a038f009fbf9d567fef6842309808dbff9f1f76a8743aa2250cb4677cd291",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom39034.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39034-topicos-especiais-em-computacao-ii.pdf",
+    "sha256": "60a2dbfb6ed225bb3b7e92ab23d58c68c961dbfcb3549fc14883a1cb24db5d86",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom39035.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39035-topicos-especiais-em-computacao-iii.pdf",
+    "sha256": "5d83a6e0d10464c1ec1bc4b990560dc10fcbb815b33c5fb099bca6339df91a8e",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom39037.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39037-topicos-especiais-em-comercio-eletronico.pdf",
+    "sha256": "b4ad541666a9b4c4e9682107d42ee7590dec1eee041dedf7da04915b7c97e101",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom39038.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39038-topicos-especiais-em-inteligencia-artificial.pdf",
+    "sha256": "4cf873269ef0ae33f4bedc9a973f44a413f158eabd0a8540b3abae76ae29325f",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom39039.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39039-topicos-especiais-em-programacao-orientada-a-objetos.pdf",
+    "sha256": "ab496ddbc2291efbf833c839fd6c7a5161e3efeb11ff50c07e95dfa98ca771fb",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom39040.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39040-topicos-especiais-em-redes-de-computadores.pdf",
+    "sha256": "579064a6933dfacc319b3fec8ffae9ca32a1e1a8b82a76d430b61c86baa48328",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom39041.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39041-modelagem-de-processos-de-negocio.pdf",
+    "sha256": "013ffd0808e553db2cd315fb29d84e440d4dea3724678ec3f11ef1eeabb2faba",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/facom39506.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39506-programacao-funcional.pdf",
+    "sha256": "55252a1a886a0558b08f8f9266143d3ad4591cb09000f15ed58ddc5ea10f3cba",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/gsi542.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi542-analise-de-algoritmos_0.pdf",
+    "sha256": "1838d699f8dbd3210c57fbf23cdf2fb252b984b5dca565c6a052a759f3b62b49",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/gsi544.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi544-bioinformatica_0.pdf",
+    "sha256": "fdd9deb9ee80d6b279611f2010bb9913cf8b13489c28329dd2fa634482f78e38",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/gsi547.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi547-computacao-grafica_0.pdf",
+    "sha256": "61969d2d315976e024f50fc8f1bef379e002675d3c64170857f06d3fa7f54b6e",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/gsi549.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi549-data-warehouse_0.pdf",
+    "sha256": "8354bf936b752fb09875ef69152dbd91b995fd13585897c5572afa353e554e0c",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/gsi555.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi555-metodos-computacionais_0.pdf",
+    "sha256": "4f95a68cdc94d0812cad656f552831ca5e542d6fdd923a98c4b8362293c3a3bb",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/gsi561.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi561-programacao-paralela-e-distribuida.pdf",
+    "sha256": "74651bb25bad79e5d1f9f153021b902e4de8d8ca180ca57fa39c2a2709b96160",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/gsi568.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi568-teoria-da-computacao_0.pdf",
+    "sha256": "353a3a85d4b37fdc6fa2883d18443d3b1483d20d117792e69873875ab175085a",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/gsi569.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi569-teoria-dos-grafos_0.pdf",
+    "sha256": "a4a5e0ecf4c3eb5c9c78406643432f2fe269ab9496ccf8aaef029f8bf6700113",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/gsi581.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi581-topicos-especiais-em-algoritmos_0.pdf",
+    "sha256": "db267d3e4341ccd5a18bdff3052a4fb3aeffbfe6f83848b60093971958f6aa68",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/gsi585.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi585-topicos-especiais-em-gestao-de-projetos_0.pdf",
+    "sha256": "e6b5847d7e6a7f8264af8613f6c4387b70ce85c8cb816c6c838ccf8cd7c47843",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/gsi586.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi586-topicos-especiais-em-logica_0.pdf",
+    "sha256": "627a7f6aa5d1e253830dc41fecb9ca21eb57a81b951f4bbcf29ab3fd35389869",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/libras01-curriculo-2016-1.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/libras01-lingua-brasileira-de-sinais_-_libras-1.pdf",
+    "sha256": "f1f250e6fd579aa6a24d5878e503e874ad94a9665abb37f597bbd4ad64ca3db9",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bsi-mc/fluxo_curricular_bsi-mc_2022.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/fluxo_curricular_bsi-mc_2022.pdf",
+    "sha256": "55b6be825b07417a2490c18a530cf40d29dd418e0a16cdd6d94b8ac84550ae32",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2012-1/grade_2010-1.jpg",
+    "url": "https://facom.ufu.br/system/files/conteudo/grade_2010-1.jpg",
+    "sha256": "cac6a65c19b2328c1bd97f59f90599e8707a4207351a48e16fb65300d9946502",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/ppc_bcc_2023-1.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/ppc_2023-1_final_correcao_horas_-_tabela_2.pdf",
+    "sha256": "dc3c0cc723e515ba40b5b1fd7ec7e98034e815e7c2fad5d09f00890ccd6b7be9",
+    "coletadoEm": "2026-07-02"
+  },
+  {
+    "arquivo": "bcc-2023-1/horario_bcc_2026-1.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/horario_bcc_2026-1.pdf",
+    "sha256": "defa88049b9e9ebf3124e9ab7f4f93a6f029055193a8ba1be2925f51e944f03d",
+    "coletadoEm": "2026-07-03"
+  },
+  {
+    "arquivo": "bcc-2023-1/oferta_disciplinas_bcc_2026-1.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/oferta_disciplinas_-_bcc_-_2026-1.pdf",
+    "sha256": "aef45324282ddab27455a4bc9792e1740004f3841bd59b0d29e0f5ad611bcfcc",
+    "coletadoEm": "2026-07-03"
+  },
+  {
+    "arquivo": "bsi-2022-2/horarios_2026-1_curriculo_novo_v3_2.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/horarios_2026-1_curriculo_novo_v3_2.pdf",
+    "sha256": "72d752fbaa0b0bb5ea59692f1e17036601135ad96b2a19afc791d1347158827a",
+    "coletadoEm": "2026-07-03"
+  },
+  {
+    "arquivo": "bsi-2022-2/oferta_discipl_bsi_2026-1.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/oferta_discipl._bsi_2026-1.pdf",
+    "sha256": "abb21dfbb67ac527fed8a0a4a2bb87c0d094e0d774a497bb1bc7226d32a20659",
+    "coletadoEm": "2026-07-03"
+  },
+  {
+    "arquivo": "bsi-mc/atualizadohorarios_2026_1_v5.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/atualizadohorarios_2026_1_v5.pdf",
+    "sha256": "2aa34d3bcd2dd5f052df16920cd24e0955397732aab6e1562a3a0c2df9dd1403",
+    "coletadoEm": "2026-07-03"
+  },
+  {
+    "arquivo": "bcc-2012-1/famat31041.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/famat31041-estatistica-computacional.pdf",
+    "sha256": "de67f9c74b8fb52519a2fb6548fac492fda48028162aa4c097bafaa1b70b3c2e",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bcc-2012-1/gbc031.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gbc031-fisica-para-computacao_0.pdf",
+    "sha256": "c9a57ebf11508a1bc6b5a8b260e1e7c65b9525b26e38aec0ab4dbefedfad6432",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bcc-2012-1/gbc041.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gbc041.pdf",
+    "sha256": "a2a04a8079dbbdf6fc8cda215754e6ec28dfdd66cd7add310843e95eae5aa8b2",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bcc-2012-1/gbc072.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gbc072-projeto-de-graduacao-1.pdf",
+    "sha256": "d50f5118657b6fc6f44e621ed7e5f64f8f53a2b843b13b18d37f213b7e9ee139",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bcc-2012-1/gbc084.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gbc084-programacao-para-internet.pdf",
+    "sha256": "ddfeb12fb42bc18664936789e47f6b59fe772150b107f7a34e8044e61e7ba845",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bcc-2012-1/gbc095.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gbc095-estagio-supervisionado.pdf",
+    "sha256": "0b35d03319fd897f4b9295de801ca012295113e1537590369cbe6069f9f6a492",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bcc-2012-1/gbc217.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gbc217-programacao-de-microcomputadores.pdf",
+    "sha256": "df3d96b356d47b194717163c7f926b249f3e070c7a12141c542802ea5065fd59",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bcc-2012-1/gbc219.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gbc219-projeto-de-redes-de-computadores.pdf",
+    "sha256": "7fc67ae1e83fbb57e35de9e360e8dcefed3528f11f567c2b5046a2b950c9b740",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bcc-2012-1/libras01.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/libras01-faced-linguagem-brasileira-de-sinais_1.pdf",
+    "sha256": "5348708544db15d1c3d9b890771f2ec1ecf07125c21f6c5c83c4ed702664c982",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bcc-2012-1/libras02.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/libras02-faced-linguagem-brasileira-de-sinais_2.pdf",
+    "sha256": "a0a3cb3f829bd0b7129cab0f89596f4d21b737e55403db5f562b12cf1f1e12a9",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bcc-2012-1/ppc_cc-2010_facom.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/ppc_cc-2010_facom.pdf",
+    "sha256": "b66fece05c9ab9138d921a3f307dcf8cffe316344eb169356078eba997a6991f",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bcc-2012-1/congrad_41-2011-alteracao_curriculo_2010-2_bcc.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/congrad_41-2011-alteracao_curriculo_2010-2_bcc.pdf",
+    "sha256": "4b8318865a276b573036171c7d3e8db24fb9ff416d01debd9b5521890ee93c03",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bcc-2012-1/equivalencias_ppc_2012_-_bcc.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/equivalencias_ppc_2012_-_bcc.pdf",
+    "sha256": "534c9d6ec9e4616bf487e77cd74629be9ad07f11a5398098e413f2b70ca15673",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bcc-2023-1/equivalenicas_ppc_2023-1_-_bcc.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/equivalenicas_ppc_2023-1_-_bcc.pdf",
+    "sha256": "6d8f5b284bc6e8eabaf7fc6b5797d7f3f315052346ae1bbf349f6ee0beaed7c9",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855898_facom34103.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5S-ioqvsYTONpKm6sN08MjcBJLNOCFMurEqLmFXBQuElkX_4YUbBiBtCqxl6uZi0jH0fi6IzXkwyPhvuSeqCAZy",
+    "sha256": "c587ba83d7431b27fb61714d2650f62224e19d7ce130918e45cb21d5ebf846db",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855900_facom34101.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5SnMnCwjXdUUFQhlC0jIoGgLDuVC817uw22YjFucjNFuzQXS8H2_Fmr5JndcyEWfrW7iJPH96T8N1y07vSz1eJi",
+    "sha256": "9ae9facb2029c6aa86cc5260a32d768417807dd329ff8d7722f315db3737a452",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855902_facom34102.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5RPR09_iknBJGTOa3Cp54_QOIUMGiYoGoBeq6_tE2VZ9eYHH0o6wDHtpzKcHUUGo-f7ZuDEDSHs3P5IEP2O9OHB",
+    "sha256": "a2f8873203233ab33a85101143386c7f163247cb4b72f767be09dc4251b7535c",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855901_facom34104.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5SVv8hIWmfMFI4FjYVCsA7h-Sq6AdDOrEzWeiRofIiponOacDI5QasT3MldBFIXnExU9D9_NiYWN8es6gO06PAZ",
+    "sha256": "20f15b5e1290d83183d28a8aea76aa457f7149fdb6b95879ee2c4bc49b9c7d88",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855899_imema39101.html",
+    "url": "https://sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5Qc3KA35Aui1aOiHL6QjEwDTf1_Wi8NTTqmzphZ6Uw1W3-Lr5Frd3jJwPfsLypQB9EhTbIleIvJD1izLDykz6h4",
+    "sha256": "eb7ebaade18556b0bb18daa262c515d24a3e5a28668ec1edf099503d19c306b1",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6858468_facom34201.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5RyGKjwsKT2AhE6oT2aN6tAGUS8_KRg7EfHPVwpg4FhgfXvKpqv7crKC5CrcVsNbWVFvfN4RfSKGdHAAQrGStsK",
+    "sha256": "8dab6215355d705903dfec6467380df68caf57f28bcd253584355e271f8ef5cb",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855909_facom34202.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5SMFuUysnaA4ZoeM2RFpVxFlKkvW6SVKtPbLsf_W-M2DRWzg6tsqHrBBHSI5K_zpWpcLI1fP4uCxqbYnBWdSc1Z",
+    "sha256": "4413461114d80dd1e422f14d70e96581de2989d9b82f6445822a1a5c2e6ad66c",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855906_imema39201.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5SV7Cl4Ltyj6xW7LPj0IQGUewezE-7UJRvzYpbWw3e4dSWwwoCGcsfO-I9OUcJo6AtPoZmH8R-epTMxsdeHiItV",
+    "sha256": "4c789cb9b3dd739405043888e3742a506c1c85b57fa6b44e82fe8210591ca24d",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6858469_imema39202.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5Ryis7-GVxmngoD8_j9NwPTR6jDAOsdBEDymTwp89j1SQymjn0B9UiE7IxQkhrW2ZnzEKJMHXzUEs5J4TySLkRS",
+    "sha256": "ab87725bb0994168ade5b84511ae1e48e88175d1b4cf72b047673c564eba2329",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855908_facom34204.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5Sj46fAGWIBP71wYJFoAQDZrg5aXtS_kKUpp7bShwUyZ-Lj9mTFC0pWdnSu46AHGJQskbBIOwrvgpEriNRO1Pt8",
+    "sha256": "f9660b95971edb5eca94d369e5a9a521d7509412960b70c6d2d3b0f4ec02c5ea",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855907_facom34203.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5RfG_AaDuYm-NjP_FhC8eVWuP14S1dUMDT6UXaKkVmMaXt2Kru0M81mcA1c121zWABMns4tkTBDZs0cuUedzUyF",
+    "sha256": "1c57a64630d23d2490bf860141a38da9b072758cd61b5c0e91c7fb96cb22354c",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855913_arquitetura-e-organizacao-de-computadores.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5SeWECsVDL97BRom1umnCmjKiyMDkgRQfo9H8cYneNxe7xRNamGGE1PBWk6qY81qwV1lx50atRZyPBh9yknVDkh",
+    "sha256": "0a33a3a05c3ef1e3d9d7b7d67ce1e346d5d98f5f7b41d613d5dd2a9bfdd2cfdb",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6859164_banco-de-dados.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5Te0sZTGuBMJdSj75e0uk2QGXdKObWT0kC3WQOgrUh7HyuxMMfMLuey4a2UrlR4z8W0Q5TwoRiPsnwt_xtp2BR6",
+    "sha256": "6559f260acb721d9bc3123de86dc3113e15a01be632bb05de0c02f99fb9f344f",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855912_calculo-diferencial-e-integral-ii.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5RhcZzDobiQ4j0Vux5B5RKlVZTROOivXo259XHqEU45bfSfkyrrZOK45M-TK9c5CF-lz4Dvvc7ltfZfYHw4-fTn",
+    "sha256": "6bea6e549db9c6cbacf5a1f31efe8787b6c24d7efc6d192daadb33e484256d68",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855910_estrutura-de-dados-i.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5QEzxkgIHTfUaVHDIu3yFh_1-I5E3li-Y9YqoZ37s_ZRcbyvaRy51Emvjj5mi66GO3r19yvx3F_WH_WBAVF4Mmv",
+    "sha256": "e6cca3f3d1f8889bee2ae731e46b7dde7bf0675c89532c948fd0d189e95e90f0",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855911_programacao-orientada-a-objetos.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5QJD7RGTTcfY7tjNrdmGYXILvA2KlamL552JLoAzNg0HR2GC6Wx9BwCIBm1rXpnOP79LPcEecuHqkfx6PjaANvI",
+    "sha256": "1792825c4e8fb0c96d10017a0e963e327f5cc4f661f3c2d2b178109d58e3466d",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855917_algebra-linear.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5Qeoaenh5oUcgmHFAmhXrWAmZhoJ-AyZtDVOInWKnBZKC5MbsxIAHCBYfTuUSC-8kNvlgLQ-6uciyDZ37LPpB-g",
+    "sha256": "e6150e55fd28ba45fdc54c40e46ad17cf551d8386c0b0e5ed6e5b909cb3cb0d0",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855916_aprendizado-de-maquina-supervisionado.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5TYZ66lfbjGOB8dt_1QFn5iNx3PyVG4HEHavrPcVUsDh1jvYvmiecXvpS5CBeTfZOrsKlj3gnweikabjpi72auD",
+    "sha256": "67187291a5b6ff614223b1868d21102edaaf572f67913c1499d88b4c583f8f93",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855920_atividades-curriculares-de-extensao-popularizacao-de-ciencia.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5TAciryLOfGPW-VBf4ir5CBDavitxSNfC3DCqFWARa7PORLjRdCDg9q03yQGrpx92qWiWTHPoZqX0cfe_UG42jY",
+    "sha256": "4c1dccbf2c67891fc0e8d84b7f7498cdbc1d0b93fd621b12b7db46c58def01f4",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855915_estrutura-de-dados-ii.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5TsC1WpqsAgoc2U4cuyC2xPSS6FwRMu6nf5yIBFpDiezRjWwSlxLxSxR1QEZqecwpexUnuObIPVgdniZiQvt1r0",
+    "sha256": "0d1a32ac1d9ae7970ad2489804f589b60b6603c9bdebf6b6649cbf4ac4d3c9f6",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855919_sistemas-operacionais.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5QFjeA_g2ec6sKhe2ck8kxIr9HnVDNOhLNtYkO2JyEkdhqpmuA7d-T0p3XqOD3yOGHNOe0kFW5uZ3KGOliGe00r",
+    "sha256": "47e6799ea5c458fb2d87f2ad8882875b01af672b7f471c079220280033fd2eb7",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855922_aprendizado-de-maquina-nao-supervisionado.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5RGAIP1rnsrFYD5Az03esqDVqerzCdG_uEBcmSLS3lMt5hjeUpeYEaF3aOXICDCBPPFku7Ks0lmqx-ONVxpivwz",
+    "sha256": "dded2e42bb5c82bf2925633098541080f8ae9817c85f60daf85ab8c9d9d1caa5",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855924_calculo-numerico.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5Tk8vbQf5j7-nbpm7-tU5od_ZCEIUfrvbn10Jvq76pCN7YoV8SJys1YVUM1YAc9G8exo6gSw918qBOW_ambf0vg",
+    "sha256": "935ec840c7bb64341826d5a572421f8bad73541a831ddbd1d3031d5cf1021c9c",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855921_computacao-bioinspirada.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5SAZXyI7x_-2qTe5QKtkm7_pYBUADTGsm4Ve6Phh3DoTqL4auZn3JgYr9vjv92Dl0oAo59Ap498HQb0eKIUn3Yd",
+    "sha256": "3e200ab3a22b177bad14d790ee24e5eb1240e06866e7e9689a0ef668717aa820",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855925_inteligencia-artificial-simbolica.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5Sng2VokmAw7YClHTDjP9c-qzR3pBD-UWIYGJvnknJyrD72EgTSjN7LDpagh4NMb2WuqyaXNjwWQ6yhY-D63SOK",
+    "sha256": "07c45e4f5d68014aa87fa08e03f1aa17c5217f332210c5047986bdccb81be834",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855923_otimizacao-matematica.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5SL0BfeyIjk1uPV0LaVL7145ffeRw99LCzf7HFzeF2Gxd-HjZMSinDKYyDm__zq9AfKuCAbgaTF9eCmsle56hem",
+    "sha256": "493e0ee92637d53a7c387a87690dd111cd200b4075dd4958477e05fac091b9ac",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6859237_atividades-curriculares-de-extensao-transformacao-digital-na.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5QMqztSPws6-TsZwfmuWoZ6_YulSz54c6I2k0ARsSkojvs4rr3t4edr-3PTLqyskoPkNrzFvKs9JTSu4iwXkI94",
+    "sha256": "620dd73c121e20b79e9b2d22ea7d34afb8c62ef9081fb5b8d72a5aca2da5a9ec",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855928_engenharia-de-software.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5Q6Pxjsr_XYOhC6gK6JS6xLnxBiNa0MXeQUO5mrve_s7OBNg5bYRARbCf1OMlvY0drXNBBubiHIOGUEivG7DazO",
+    "sha256": "19b7557c3fecb63577934a7d305c79feb745edac1419acb60dca5fdbcbf42017",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855927_processamento-de-linguas-naturais.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5TfDieA1AfF1XZaEZ8ulxtwBxsQUIP8yGRG3UCZcvpwm-uM2DygLhnqjRufFCMmJVdOSh50VbSCfkqt94KXTbDu",
+    "sha256": "8bfb99b66649b37c5579207d2fd62956ad083e53e40dbf50cb6d69466c675765",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855929_redes-de-computadores.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5Tc3hZOBHZAhxfi7JtOcbTp8oULJOeaGghYFW5t-D3py3zyrz_HEJaG_wGg5VMvru98sH7ahIvo-P8WxIX0mzFl",
+    "sha256": "e115d77c8f2890de52de61c13e4687fe21e419a14db17f00c02a5110d556d085",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855926_redes-neurais-profundas.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5SvmhKNIneaiSduRE8X-73gdEBwyKh_earcsJ9snCWYlh9Y16On9DuzOUSFlE8yBaWiijJVcOrJXghQAovvtaCw",
+    "sha256": "cc0c4c06b80740f7a45c904daf170730cf51956453c30684a109c04916a74f4a",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855937_atividades-curriculares-de-extensao-inovacao-e-tecnologia.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5QPXb1WzpcGfDCI-1KUzKNIkR6SXPe81jiTncacwrAtxkvdvtK1Za3iCA0SWew-PWIIPnKI8R4QPyARwr4n8pIj",
+    "sha256": "2857ae8f43681e9039ba203c77853a9dd1e626751446c6a4b143a10afa347c73",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855932_ia-generativa-e-modelos-de-linguagem.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5TU9-lEm_qkbt2x4D9H7UbPuTVMxJZN9ocfW1sh1fCirYDHkXkhMhYgFTPMBZaFYFMvdsplxPsBY2ZMg3jS1Vk8",
+    "sha256": "22d47159f0064585724249acd2b94249a25c0e3974cd085dd49327cc9d7b5e4b",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855933_introducao-a-ciberseguranca.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5RMw6Laq7v7xMvN595PYe14BPQQXcEEdLakRwHf0uNqCv_IDO4unjaoIpPfm4fxkoUte2Yu3s8D4RgE8EH-Wz4-",
+    "sha256": "28d3099a83469e9d850e0379d8da95360c9483ddb030d9bb323a1960c72481e0",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855931_visao-computacional.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5Qv532PNJsa6LKCDV9K08m8G8nywbZpt0HwOR_iAKI_AdCeMWzRlBTyd7-eQSizj91PXjiB3hQr_5_ZKwzNzJuQ",
+    "sha256": "83c676a56e7b78e79741cccf57f3d57c0c5ca36600ef33574659c646a9edee17",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6858997_direito-e-legislacao.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5QP8rI-SR0VTfCbRYKaIC2HzILd1E_GL5Sj2ieViqcGVUiFU2me90pm6u4FCRWvhUDihf_rk0gb4L8sTD-qAYc5",
+    "sha256": "5f69a4ce57bb0dc6e62a6d06362a65d22f314377fa9fbba2e9b673f81ab84923",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855935_robotica-e-sistemas-autonomos.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5RcrIgC9ylcT8Xf-CoobCkzIt5oQAY1FN7NwPSx_MG1Kh0RgTZw6Spwnq5kBjPOx2cbL7jhAuSd-xVG5TVdak-4",
+    "sha256": "63b913f075b5a9502cdfcbb5a389d2bf5547b35c9afeb8fa8ae7a69b1757ab79",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855989_analise-de-algoritmos.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5RCdLzZOzeJztvuYh8dHK1f3NXW1mXZNi3iuvgLCBX68EucAfEzPFrhnrgelN8SBH55gDeuxkp-GbNdSWrYx3i3",
+    "sha256": "5ab9b33653d27be8df51321d6f4c676121c2446bad20773fd2efe91d431b0089",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855939_aprendizagem-de-maquina-para-series-temporais.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5R-n8JTlQgis-ShMRlEshfhanSvyCHk0dadn1IL8YTwMH_YfXifquMefop1ccKnCaxvZKDbLy2_ndJO6adpBn85",
+    "sha256": "bd303b6914da26aa16b2bb0cddc4bdc9c3038e93cf47a311e1ee4ae728d925bf",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855940_aprendizagem-de-maquina-quantica.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5R5lX4B-_bBw8SXAgH67Yrw1EneSUZ3OgdkOiMdzT7t3fXLRuy1CqpLHQi7TF-M4UecpGPQ10Xfcxk0rfOgv1wL",
+    "sha256": "f39d0b48c9ad494350ff76e8962ec3e3548f703fb79c092790224ff9006ca974",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855990_arquiteturas-de-redes-tcp-ip.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5ToxIr6HxPNYtpp3vlNJYJhmqsOIOsrsUNP8_KxadKfvZhMjPbPuali2eaW4bInqVkryP_P6IQGK-QEDPs03MG7",
+    "sha256": "fa67de0be3968a7d463f891f4ddda20eae125ab3254e8f87eca53cc3ff29135e",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855975_banco-de-dados-ii.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5QMj23AJXzqbrL66viRQ-aMzx00Yu7HQTyneqePu2TA8KEFeZUYDIHg7AwTGOlVQB8QXx22VZS2HXcLT2H5bVst",
+    "sha256": "8f8b19a3c25ce4fef1bc0ce5cf982c43a337e78d3cd8b37c32e261818ba815f2",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855943_bioinformatica.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5QKMyRZFrd38eAUzKl4CQSHTRc5XM3DXdcmGoAykRMBSJ2EjDU967uolmT43jmgsF3KnQxXOfKSpJGQqHjouvQ0",
+    "sha256": "e21126d12317c3616354583a5c732ab8c8754d6c3b724e7369ed7ec03ed47ff9",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855944_computacao-evolutiva.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5TZCBaZAj1tP4gGD0FmhWLNjpGkOb90zPGMkdDM_TxB1szG7rsGEqe-PO8e6zMc_9wY98sl4_h5vVvf3iwIQnSK",
+    "sha256": "0ff3e1abd37e8bc966f45af4d0cc4ad862337dce871e1dec69ad3a7fd63b362d",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855991_computacao-grafica.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5SuZyfgQiQBm4ulSRaPJSe31d-1aT84DUixQgkkUKN2PuoVsOd3V89O_Ce4SnWFat5FEdI5A90ckwfuORCOmbGT",
+    "sha256": "89f4dc3ac2101534573c09fc3f668bfc1380569c54e609b47e6816890774848a",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855992_construcao-de-compiladores.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5TgYSVXMDiZtlDtLNU61-dd7AJQeSy5nO75sIZQ9kIm0P7DOz7aVrCOZZD16bG3ubjfoGYM1MlcbwefmY8urh6A",
+    "sha256": "568697a6a279774fba45d8cd702c25091597c0339f4d9fa6872a3b16308c1b44",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855941_criptografia.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5Q9nJeHfabMmZ6wG9FqizaauFcTYd4Z6y3J-bAx5rWKXavzuzC_jtduHjRnusWP_zT7zcHlnirgcxo_fgBMW7Jj",
+    "sha256": "03bc42aac7550102ba26519611655554eb092d6bbe2f247bad58fad3ba371f6c",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855942_data-warehouse.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5QGpUo6iLKQPJVM2VDaxSCJIExp00SxWGnbtbGojZ9fIUf2vuM-nlrcR68NhlWWVz1xI9nWp7Cou95n3gTI3RMD",
+    "sha256": "a26db8a1d439ce7d7f2d16f49538d1103be29a550d873caf11c08d43eb968f99",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855976_desenvolvimento-web-i.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5RzECh6arxMzCt66C56Hc1eu3zWVYTfE9NR85_YSprNXNLfjaI6fZxPytMutSOU_rQ5VGY5G0N5zBIKVOabsvLk",
+    "sha256": "ed81805736abc527c21b4a48c7794b07f36fffd99fb0155db4fba967978b2857",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855977_desenvolvimento-web-ii.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5Sm1HEe5Ui8iSwGKw2TIndmjHgkOSZ1H26ca0a-GMCOIUq2NAiPAvAMQK8NfM2z1TZYazLrcMx26r41VTpzjoLI",
+    "sha256": "7054584d7d4467781140150821e8edfed81aa381f56a99fc5b19d04b875d8353",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855978_gerencia-de-projetos-em-ti.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5QX6uDkZTYDVRNgPz_SM54Encl1jr6zigI2JLBdIsBM_QuBkZWV1D6i7hjOYiF-G27lJHmOBMpKPY5hNRyocptm",
+    "sha256": "67034901cc52993e22285dd926ae8939667e4e20d46902677bf393aa6f6a6704",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855979_gestao-da-qualidade-de-software.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5TbPkjR9MLaXqeIT2tEMshXx8_rEd7zFTrv9L_Blt-7mscutJCCr0nX2ClX4eWP8yeys4Ttj9U0tvIgqCqFc1wO",
+    "sha256": "49788f6f2ac0a91f639a3ddfe846f639129d9e14af02cb94b9ab48d039acf3cb",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855980_gestao-empresarial.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5SvzaGXFbwY7GPvkoZzXhsDAb_AtpwkoIqiqv4YY9BzwLNjwL3BS1XUZEiNbkUb713q2c3HJXaazyU57TT-viNc",
+    "sha256": "d6007162e948c45f62a07dd049524bc9ff0b8d4688b43ac069e0908534af343f",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855938_inteligencia-artificial-aplicada-a-educacao.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5T2vh0P2EizYly-97AP0ZU7JgJRzXiTs2vnKC737Df0g1pOFQyI-ZKzLkSFVNbegshfLFnhIjZePXvT3IQcrioU",
+    "sha256": "72eed7d0ae439f941c9c639dcd70cb9ddc33c7cde6fd28a4f7492b23fa81bb80",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855981_inovacao-e-gestao-do-conhecimento.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5Q47WOveWmL1uBW6x1h40DlBenjKFG_bHyJ_We_lraZCBIvZZ9b1GiRmeaAbwRZ0F-4aCfb-IOxzkmjTs3mhtQw",
+    "sha256": "b67fd6838f85344b5bf38b2e4993d3eda9f58aa74b803131032eab7dbd695233",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855946_inteligencia-artificial-aplicada-aos-negocios.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5TLGFHK7Us-RAOC30SrM8RBiXX3JZ2T1ocVRvjf9x-VC4f9HUeVXFT_xkAs2oYeqqOzvTBm3rnatcqPrOj5OIhm",
+    "sha256": "4bc4d2703a11b346d4fece2d648d3378aca219c7cb07d9677cda569d4c1cab59",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855982_interacao-humano-computador.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5Q4VN96sjBi3k0ZlriwbblEonrlLuBba9IKltLolPTQTsElIhxxRzOUtl_MK9pLBJYutvbM6SuNngybYMI-H6CS",
+    "sha256": "69f59f97643748eae95cf49faaa9df79f641d34bd1ebce7f005b47c8720ce335",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6860283_lingua-brasileira-de-sinais-libras-i.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5Th2b-bT2Ke6BvQDT-VkX-mdj1uxdCCMfgUJ_bi5KiSsxxv_uyA9EMgyAtRTKO6z9cKLMWRy1EyZhwHreeWjpK1",
+    "sha256": "a7080411f4d36a20036b8c29d3a046462ea92fa2e8f1fe6a9e2fd51eedbef1fe",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6860285_lingua-brasileira-de-sinais-libras-ii.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5THggT-4StSwy7dAhxTswZ2UmL8Dz7iV1kseWLDmvfvhWOWQbmIzSUH1R6Gq2xNRZT1PeHdsH-OZsPT8j1951SX",
+    "sha256": "ce2e2ef94f6535872714d697c337fe081a34a50f230b7dba99f152a9b95ca911",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855993_linguagens-formais-e-automatos.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5RlICugrq3oFi8N9t0ODESb-sba_RGW_IsO6ITvLJKAQ5TEW0l_ZOIqdYLgcWMXnKSxfYQDWx-3x3Iib6oSZkaQ",
+    "sha256": "2c7adb5ae44677e3fbe22363e02df3fc139cf29ca5f8ecb8216eb83684399dba",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855949_modelagem-de-processos-de-negocios.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5QVqPubcmBhDj-RF6LfhWRZeFFJ5Vx55YbRRrQu7vMPBxRupxBmdEhOIaSNpPX8neBI6BWHRUMKpT06TEitzW2b",
+    "sha256": "3c5120d0552e54eb441925d91e7a80a214ce01af27a50765b7b308008057497c",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855995_modelagem-e-simulacao.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5R1P2HCWisqR1W6n1OSuP1ym_xFdx0BDlT1jR6B9nveSfLUzgkQprQc3nMb7Q2BMafVrMCkh5geEnHP0Y_fmD6w",
+    "sha256": "c0e4b2380568819db72da067e7d8133c11fd1fa8321f6cbd0545b299f3f2ed72",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855962_multimidia.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5QUyD_ajRLAxP1E6tODN0pMJNjnOouoX3nMuWXqfrMI1fptLB-jHkRAHkZZqEhKIc_L7kACTDUPaqzPIKNmwlOm",
+    "sha256": "5fcb32fb7cbfac327995b1294a54294bd6d20d898cd01fb79025f22ce3369660",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855961_recuperacao-da-informacao.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5SrXxE-xjWFmSNwC8iO0ArZBXC-gK__ceI4JzvaQACEwcyIbos8L7xSy-a0qqzlKQ_3EEL1jDkUgloIUod5lK-H",
+    "sha256": "5c1d867f0380ec65565c3f294b9540bef0d048e41b484b673ccbb2788217028f",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855985_pesquisa-operacional.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5QOFXiFvOxteDtep_HA_XiPUGEbI9c7RAhLm8DdyxBb4qjg092Ewg13Dgmuga9GhHXvjI9tOkzq6nDtRC12F66x",
+    "sha256": "cefae49f395858e8b13db74bc12a3215a8ddeaa5a561f00d7bb8131ebdbb8c9b",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6859761_principios-e-padroes-de-projetos.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5QjIZ2Au_SvgO56dV73FfKil0AvqJma7T7hUjoV3CYsd3G6dqXtyroOcfHUefefu1ZoyN0mUZsHhym6GCpnEls6",
+    "sha256": "11003b45f8c656159d4c51b30d7bdac12c42851e240b7166ff711b193eeb82f0",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855996_processamento-digital-de-imagens.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5Q2OA7s8ukSGTTUfx83YepfBq3zv8FKY9QRJFqjI0Qn4NIFwK9cMSL9R27A1wPNkdPtYIOe3xwnPJQCi-3u22uq",
+    "sha256": "9265d2689dc667ee6ab7438c544373b45eed8ea3aba23da0d9149e2c7f169423",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855960_processo-de-desenvolvimento-de-software.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5TLbNndLYU7x8hOTYmiuDe5qDHPbdXFlQCmuQJOEOhXHm_CgA1GDaPoF11AWdeUfm05ONKBqaVu4AQVxEsGIx10",
+    "sha256": "67af892256f069a9f8d0fd87813b2e4404b60953f1af2d2b949753f1496ef1d4",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6859807_programacao-funcional.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5R1JsBaPnP7Z-YAKeYGkPUBO7l3y4nF8sdLiKKaCbetSKmD4FIlRy-Jmb53Cctd6u3XaaUpKbDeGZLZWU2CMpQN",
+    "sha256": "82e24a57fed88b587c5ab45a2b53de6ee0b34cc594b55815d2c5f7ccf3b045f2",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6859822_programacao-logica.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5QZFhebZIi4N9nvnkUFcfo481sQ4G_ITFHdLHQWrRCqGHVJt-4iwF-rGo5wU9Z5bxXCpeEH9HtCVt7s8Ss44xRh",
+    "sha256": "493ffcc18491710bad8e71b573da73ea6eee82bf466894d8291021f489eb7570",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855987_programacao-para-dispositivos-moveis.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5QjI6lLS3OzkRBOdG82eAF3gcWE4xAku-K83UxB6hqBsOVgE-C298uBNVxBI20tLA78xLIDKNZQta0rQhTzkALO",
+    "sha256": "d040acebb2d16604e0c715fb9b1dd56b62573485d847c7733bf84882ed7e0db4",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855997_programacao-para-internet.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5TWiVt_wWI5kz0vuInnCkseXP9D8KSxct00mqpesf5WvkvG5ajizQKDPhht1QMgqrAfTTLQaKZ8AHM7xWk3qL2E",
+    "sha256": "610162faeb934e134553caae9191ada15fab514198758ef3a17e19535d98ce8d",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855954_programacao-paralela-e-distribuida.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5RD7z6_b45IkacrbwLZZ00gKL7w0SW4bE8DYS8fU3IV76YnXY-DO8gHZfllsMV4-GqQ_1rlZrqxOLuB8yQsRf6H",
+    "sha256": "f0dbe5dd21a5346850c736e41af300a1ef4a1a69bac4ddeb6f29317d3eed9c69",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855955_projeto-de-redes-de-computadores.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5TEmr7U3WbByzCrvHny9p-41h8PlZTOArhPNOYcoLRIbNZpucShesoOLJp40mIBVTlQM_Q9efpm-X5bi6p1BsYL",
+    "sha256": "cfdbcaa8cea61cce98a8b37663d820d7c70b16359bd33c49cb889a7c72057bdb",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855956_resolucao-de-problemas.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5Tc5fuSsOcxcd5Aj_gdCQrAGZdHrCqQbChnhmDU5MiNYcbB6c1VwIUk9vZns4Xg8bVwOJLv3bkuOtaxriukjR0o",
+    "sha256": "9b39ecf22898775b70407f6ddc5e157447b99b50aed1dbb8437b555aa748931f",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855957_sistemas-de-tempo-real.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5S4YJQXSImBnlNw2Hs4ivIvHIzhEk34xzAymjIvF8Jr7GAp38TYZKhCbY6Zf5l3YKSao1XV5OnGsPsDERZWQIkt",
+    "sha256": "ca28078597f5239d82b213abb776fb9f224220db32ae019296e158dc63c869bf",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855998_sistemas-distribuidos.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5Q7R5l0fZtzxRb6q-n8Z2-Y9JLcrx9mLja2-Qhyjx4GTbQsP7O2aC3EGsiT0BzYqBK_yr8IdF-n9AqFt9ojiFC1",
+    "sha256": "c9983159541b4d6908ad1e8dafa5fc83d54dbf3c0e039354e7002606ff4d0761",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855999_teoria-da-computacao.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5R5UOIlxsgaC2EqDxhyLl5g5Ra0cBTpIYRQX_BV4jyKdJEP_otqpE4Jf-zgPbAkmTkNLI_h9V0Km47IDvSDBW-O",
+    "sha256": "747e308cf032f16953ec57cf8e7223a40a47ae04174517393a1c3b9788531dd5",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6856000_teoria-dos-grafos.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5QM2HPAA0ObzeIwdNwS-4rHyl83tkBw2DllWT84nmeRrOT4hixF5LncSaZDG9grLrqHxLKiCHgORzkVZlbnYU_k",
+    "sha256": "b0f32fad03cb63a81747254b5b7a06211eef12831c6dcdff95799eff7b71617f",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855963_topicos-de-informatica-na-educacao.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5TnFpuXxmRRjOA9VCuT0110YokEBmhZj9-qFWHEGy7U5s3RJ3pCqfN8fjySZ6pnmZGGL6rUmDbYXOV4rbW3oVwJ",
+    "sha256": "c21ff726ab6cd355e87741ba5397bc942efce45c01ebc4affca06686f269434c",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855964_topicos-de-tecnologias-da-internet.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5TMzNu-_fn4b-vKnvps2eu4bXUoNcvI-WQjw0IZd698pVFnr9eIj-BdvBV_bp1alRwZiJMyW_x8oSRKZI_OBzaQ",
+    "sha256": "5656673d0cc90bf46d24c0a9a377ad9a92e4a4002b7de8f315c41822e7f66c44",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6856001_topicos-especiais-de-banco-de-dados.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5SVZIc_rTwfP5MjshA4TS45UHSg3Y5g8x6Ye1Qy_5fxupKwcvcLmwXHp63NoTkv6ePV4j8IxQ0ebPpMUT-1nxOC",
+    "sha256": "77b114482fa9e21e06051603b952b7fffc6668340d99fb326f543e712af41e8f",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6856002_topicos-especiais-de-comercio-eletronico.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5Q2h3_d3WskGi9mIcAQE5o2JnB7Jx9pcXJvn6uEDTiHSnsRx58pMYkahZsbYbPKZBOCC2SIHgo1Gg-23BpwRU1z",
+    "sha256": "a72f80b8f5da5481a34b37752a54d471b842db960cf58c4ab1fef042bfc000e8",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855966_topicos-especiais-em-computacao-inspirada-na-natureza.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5TJjvUepxzGV3dS0iVAo42KdgAKYYLAkGWrc8YbBiMALvITKGQIyMIlE0EqDDytMkudXeTgVsEoSjNdZddLyOqH",
+    "sha256": "82ec6e157c58ddaab4f78171644eff298a55e2e420ff601f31acd3c0bc1c6a0b",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6860303_topicos-especiais-em-startups-e-negocios-digitais.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5Tj5qfM77qVGdF0Q1QkdeyXsd7b5ARj-D4vZsTIUyM-VuMYqznezufxhcuEg809hsYGQkJgAX9lZkfd5HdgRsam",
+    "sha256": "c2af2dda388f91e29c0834535c054ea8dd461f05babf18779f27dfd9b3736fe3",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6856003_topicos-especiais-de-engenharia-de-software.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5QWxEF2D7qxhEULz1Ib_V5OJGgOpqH52XEowE0LI-czadZAG_nu6t9IBBXpCjBbr9zoIQUMClNssRZPK3M9gcMe",
+    "sha256": "7534616d54e17a8e0cabb9465b54d58101d7e57302f96ad5499a5b5bfb3d45de",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6856004_topicos-especiais-de-inteligencia-artificial.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5QeqdhRsjpwyIYZEZ4CxVVMLJ4DSMEYRgWeZC_M80POGGLVZ-ZjiBsjFsYE3pCJ6Gki7zz9iGJweZRAsen9TWgw",
+    "sha256": "dc6e59c88881962a44ae0a71888114dd99340e49fe7b33027fbf3c515dfdbdc1",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6856005_topicos-especiais-de-programacao-orientada-a-objetos.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5QOKO0CSpg9yMLNqOSG9wrobi6L_g_fBqBL4D0M1nDeAoE-d9hj4ED9PR113ONDuQkgF7D1vya1jFLElPggAYYt",
+    "sha256": "39d2c8fb8ce10c790f1485633e3978e0c810196f4d09990575a5b547effb138a",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6856007_topicos-especiais-de-programacao-para-internet.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5SI-5Syscgvo_SpFxbpxcZufSgGwb_OMgFURiLA45G5j_Y3_x9P-UOl-OpmtJaWOvgmh5sqr0Aw9BvfgEoVZxgl",
+    "sha256": "585577973fc2c11740601bab235d53d6fd9eacc04212e23c31fb2771077e395f",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6856008_topicos-especiais-de-projeto-de-software.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5TXwz4l2fgpu6L_bWH9Z5Ak6aFoXrBTGO3RlbStd0xH0KH_TpFhLEPE4MVO_r1FHAnf3DeZSsHCGiRgSRZiX_g4",
+    "sha256": "e5e31e9e01264e0c0962cb1ea61955f582c49abd98bce9600d7db8df16301f87",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6856009_topicos-especiais-de-redes-de-computadores.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5RJlksF-n3sr2e8ZvDKNjEJy-L8kK7F5eL6an-Xw3RrXU3C_n984CBo7J7TNiCjcT7aprPiCs6uFb5zz58a3ZcY",
+    "sha256": "acc9dae9307773303761b06ac75566990eaa31352460b705c59a1645092fa40a",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6856010_topicos-especiais-de-seguranca-da-informacao.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5RMyB75oMnJjuS5TarjA8xgvtYaBMaiV8I-pSCc-F-tD33n-TNtp5qC1DsYQ3F41J-lkk5kAFV3-a2tVApnl82p",
+    "sha256": "6d537c75b9c6a786831cc507aa7167577bcb8eb77a08151dd718753074cee330",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855965_topicos-especiais-em-aprendizado-de-maquina.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5SqJllojfh40-GUUCPSaTwYSt3k7e2ZZfEpqNKznOJwJbMSOyLVlzbQGETHnTvH5NEtPoN1vlKJZdz4sNyYHl30",
+    "sha256": "fdd40a564a128e018ee8bf0978f933e485746786174f55970c81013c45a3334d",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855968_topicos-especiais-em-inteligencia-artificial-aplicada-a-cien.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5S7mfKknAaMGQ9V7R3G2bUQ0N90z6J-mavefTfPM6Rfcc21oRJfzrR_v50ywMYBluwO2KNoIH7Vt_3gMmKJ3UmM",
+    "sha256": "6eb71f05dbf22464be566842945b12dac090c47aa2ecffd0460ac3b3642f31db",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855969_topicos-especiais-em-inteligencia-artificial-generativa.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5SnQadfKqJouVjDMbQALCagTfgeTw6VPLJjRbRf792WqH6EK0kamFB6SFU7ildIq4Jvb432YuydkRo4BDFV_LI0",
+    "sha256": "38619216b6e3c477e61c1ddc717ae3a306df8c21c5660c5b3809385e7f8ef6cb",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855970_topicos-especiais-em-processamento-de-linguas-naturais.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5QRYx4zIIxEDOgQEx28po_UKgSeOmMblBwGBV-k1PF8HWySxlvd1N0fuGFrxGu5dKK6DszHuhagrEcC0Q5sMcTw",
+    "sha256": "c8e2fd52e38f9c2dad3d1d035a617061f722121f6907bc6a545cb02bf348d5d2",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855971_topicos-especiais-em-redes-neurais-artificiais-e-aprendizado.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5QG7iYiZ3IFIzc9ynTEdBdcKmUxuIh70l4SL3PQRWqSVedM8PQLUVjjBYDMJ_9kkPfsFQfscDNiC_pu-fvcqGGE",
+    "sha256": "92d64b949d47492fdf053cefa323c5a45ff04dee938fa079aa1805b567d5064c",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6855973_topicos-especiais-em-visao-computacional.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5SgJGhOrE9-xGmFuoGeZ5qeryawApa2QA6vG-tZZSLrlgC2NF56DKDV2Du-XrDO-u-GbtIaXGIrh45EtyU_PnDi",
+    "sha256": "0e3c69408972319706adccda480ae5cab4af333950bf906d8d7564b5ae443860",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei/6859318_visualizacao-de-dados.html",
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5SUvLb9NF2aA39pv8A3J4iSRlCxo4oWtTTw41SibSyBlbhpXtM6JQrN5jaCCVeFcP-pS4-Kn58RZhGv6b-7yYKL",
+    "sha256": "01987abdb98974d45745c53bd7ee65c4b10ac754e9485d05fab07b5b1002b16e",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/oferta_-_sala_de_aula_-_bia_2026-1.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/oferta_-_sala_de_aula_-_bia_2026-1.pdf",
+    "sha256": "2dde38296405c465be6dc2abb8aaf4d60a7c47b60097ee3b80c68bda818e6a9c",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/oferta_disciplinas_-_bia_-_2026-2.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/oferta_disciplinas_-_bia_-_2026-2.pdf",
+    "sha256": "711326f8e7b84f7f28f0915ce12581595c8f853ae237d099b4e296ce07d80991",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/horario_bia_2026-2.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/horario_bia_2026-2.pdf",
+    "sha256": "37acfd6709f6cff76a060744aea7cc9abef4f6a3e4af3c431da9793b3cb40263",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/sei_6895557_resolucao_120.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_6895557_resolucao_120.pdf",
+    "sha256": "b84591c376d4ddc5d7d0ccefb1f915530b695afbbacaa0ccc2e0f84a5e06e641",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/resolucao_confacom_30.2026_-_normas_de_estagio_-_bacharelado_em_inteligencia_artificial.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/resolucao_confacom_30.2026_-_normas_de_estagio_-_bacharelado_em_inteligencia_artificial.pdf",
+    "sha256": "a981bac07774ab51bd73ac625c87ee78fdbcc661a2674d2dda2067d6c7037819",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bia-2026-1/_pagina-fichas.html",
+    "url": "https://facom.ufu.br/graduacao/inteligencia-artificial-campus-santa-monica/fichas-de-disciplinas",
+    "sha256": "33edff90430d86cbd96e1defa945d8ebc6b38f25762e3f78b6111a6c86803c2c",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/_pagina-fichas.html",
+    "url": "https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2016-1",
+    "sha256": "2efa1fa46e427ae5b9b7551664a4942c9b2b3fd404151fde83f6c19a1fbfaf37",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi001.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi001.pdf",
+    "sha256": "c186d96ecf687048b8a416d8d59a9dded7315dbe6bdb3c44b6efb0b402a96666",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi002.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi002.pdf",
+    "sha256": "408b1c753a3ea8afe1fd69098b3796b4f4edbb6ef1d8ffa09a874f1e8e8e0a8e",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi003.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi003.pdf",
+    "sha256": "a1e99a36e909d68c78758fb48f6fce01e641613952ddf5c28300b5d6697dc98d",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi004.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi004.pdf",
+    "sha256": "237b27ffa75604053d9eee51f2b8689677e433b9c50aadab0252c8d1925a7331",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi005.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi005.pdf",
+    "sha256": "75be1d16ad7f825d6602dad1da07f0a83b7e0cc04213bf1aef84b6b76c1a16cb",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi006.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi006-estrutura-de-dados-1.pdf",
+    "sha256": "9c8ae9d04a81c2b0093640175b66ba7086d39f6298563d186644fc2ad7fb5ef6",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi007.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi007-matematica-1.pdf",
+    "sha256": "43ea604835bf6a180dbc9afaddd7913c7c60f8968d651be57136c4d09f785193",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi008.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi008-sistemas-digitais.pdf",
+    "sha256": "326bd7a2ed53a14be46ad56dd25ac8ec8811266a6b9a9fb4a7495b0263a36647",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi009.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi009-profissao-em-sistemas-de-informacao.pdf",
+    "sha256": "f438e001023cb12d912de67dc7226e0bdc48ee593af939042b18cfe26f149833",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi010.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi010-programacao-logica.pdf",
+    "sha256": "7e28e3a9e8ae74d97999e49a0eae5c3ac9aff5eaa45f8200ebc1c10c79864e96",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi011.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi011-estrutura-dados-2.pdf",
+    "sha256": "7e53fb065f86bf89874ff5a4bb780b116eb1ee40b0cdb5e63f85039c2542647f",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi012.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi012-matematica-2.pdf",
+    "sha256": "fa258373438ab6b7d3213baa04bd6ca79021a21313a38d6b7050a028971d66e7",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi013.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi013-arquitetura-organizacao-computadores.pdf",
+    "sha256": "e4d82db3b7d52e7eaeb3a1213bb896814a70956a3f54499e851683534ad46ad2",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi014.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi014-matematica-ciencia-computacao.pdf",
+    "sha256": "c3e3790f78b2e973aeb2566c3740295d194e6e49702117b0153effda4895a2ec",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi015.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi015-programacao-orientada-objetos-1.pdf",
+    "sha256": "f985297295be136e68f8cb11f8ef84ee8f8d7febeb70e1df02b5ce8426b7b639",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi016.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi016-banco-dados-1.pdf",
+    "sha256": "5b7e68fddb67fa162907cdfa1e754e984ef296214162740f8d52f9fd28ddaf67",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi017.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi017-estatistica.pdf",
+    "sha256": "d37ed0dafc5b63735dd64c9f84f0c6a67f9626b8e5e9e6f251862b9f8bb39704",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi018.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi018-sistemas-operacionais.pdf",
+    "sha256": "a03b82ad4109bccd2fdc2d581b16b395a51195ffc10d1c5c90edc3f4bea0f427",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi019.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi019-programacao-para-internet.pdf",
+    "sha256": "5c4ae13ebb2e0c1f101141df6f852b8d5774607342c58c79b122d20cc4aac065",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi020.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi020-programacao-orientada-objetos-2.pdf",
+    "sha256": "29a6b95febe79a6078efe355fd3ac8c1ae26b63e2a41c28c2eb8ee362adc923b",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi021.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi021-banco-dados-2.pdf",
+    "sha256": "49be79125e3b67c971d69ef67276dc08afeb8e16626a0eddb08352cc60e02627",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi022.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi022-matematica-financeira-analise-investimentos.pdf",
+    "sha256": "a3affba92fd6331b3194ea108f21aab393b35cf3449982c20df2be6e306c8afd",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi023.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi023-redes-computadores.pdf",
+    "sha256": "e101b6ed076a113094acb3f928427d011f369cc4914b7b0e9290e103ffdde709",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi024.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi024-organizacao-recuperacao-informacao.pdf",
+    "sha256": "dd99528ae0bfd73ca3ef728523cb758b1199b7d3a441ce3e570b9cc7048596a8",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi025.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi025-modelagem-de-software.pdf",
+    "sha256": "daace96bcd663fe94983cf4d20ba253b97669f13768acb0247a72a11cc1c4796",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi026.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi026-gestao-empresarial.pdf",
+    "sha256": "4da53feee012a18937b71fec395409f716e767b5f2591b8a1e34e350f1c0e3dd",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi027.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi027-otimizacao.pdf",
+    "sha256": "094f86eab23c9ad0e31dea2335551aead349029ad48b3fa6177d5234531af7d8",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi028.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi028-sistemas-distribuidos.pdf",
+    "sha256": "edb41632a2a93d50164f036bddcd01781b0ca189e3e87eea6059b735e7a2f455",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi029.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi029-contabilidade-analise-balancos.pdf",
+    "sha256": "0455e3a7b3259a7188664efdc4739cd2fa155abcf0d657d8877faf1940ce7e32",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi030.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi030-engenharia-software.pdf",
+    "sha256": "51d8568d1c4ba44d8917e5354ecf6e7de1bb1ec5b65caa46ffd9c75a76ec8b65",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi031.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi031-economia.pdf",
+    "sha256": "a154c6117b2306b16d0d51a5e2ba2a00977d9f0ccb1e305449f111e023647002",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi032.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi032-fundamentos-de-marketing.pdf",
+    "sha256": "620c409bee9490c5fac08e904c98f8715dafedba4afabd9b1c8b6087a7445926",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi033.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi033-gerencia-de-projetos-de-tecnologia-informacao.pdf",
+    "sha256": "8316d0f23f02e7b22bdad820c6738164e2929e39cf790849037a994f4348136e",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi034.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi034-projeto-desenvolvimento-sistemas-informacao-1.pdf",
+    "sha256": "6307f1dcecf094ca09238fd884b8903f209f2d8546f66677e60a0f08349559e9",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi039.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi039_-_trabalho_de_conclusao_de_curso.pdf",
+    "sha256": "28903d47a8de14c5f4b5f9ee5a2252a4bfff489cf87554baf64c0c1af2b14e66",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi035.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi035-auditoria-e-seguranca-informacao.pdf",
+    "sha256": "cbe611254a4be51b02fb0bb24c3a976d0d8da2a72469cc745b92a94951696a30",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi036.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi036-direito-e-legislacao.pdf",
+    "sha256": "4100245f8dadae6dcf70cbe9f13027f189836d5154b327730a9ed9a3dae2a381",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi037.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi037-interacao-humano-computador.pdf",
+    "sha256": "1011b2bac97f912333a5b010358ba514ab308f1e047cb0a52a666af3651969c7",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi038.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi038-projeto-e-desenvolvimento-sistemas-informacao-2.pdf",
+    "sha256": "b924718115f487fb9da58c486b6d75b297cc186fd570d7150d209cf79e69e5cd",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi040.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi040.pdf",
+    "sha256": "fa69930f0055d707614ad577cfd83c14f9c43cf4e1db9b25efc15af05ba77c8c",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi041.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi041-analise-de-algoritmos.pdf",
+    "sha256": "a47c49060d8fd4fe6b940f83517953614690eea241f0f59161592d632f416117",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi042.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi042-bioinformatica.pdf",
+    "sha256": "a66cd7cad35bedec5c44a1f82f12859289de9fe81a2e1ccac98db8c55141e7c1",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi043.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi043-comercio-eletronico-portais-corporativos.pdf",
+    "sha256": "fc941938d300d83df3b77f34fef98e0069950d139c2bf7b3531d7ccc213de2c2",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi044.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi044-compiladores.pdf",
+    "sha256": "48db36dafa0df8979a5ef8311499aed1ef094fde91bba98eeed41a04bd17afc6",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi045.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi045-computacao-grafica.pdf",
+    "sha256": "c2eefb462307e40abb322d6620f7a0c0fb4080f47f71a4acb44939cc8651b82e",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi046.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi046-computacao-movel.pdf",
+    "sha256": "7e7c8b8c1b595b092cfbdbb6a5385f9d5036c05036f63d651f97e23bc7602656",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi047.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi047-criptografia.pdf",
+    "sha256": "cd8d1c6867899f8c05b75e3cda322b652805dfbec1329d82e986762a79b95b30",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi048.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi048-datawarehouse.pdf",
+    "sha256": "bf926be3f68ce194aebf8fe85ce89507b1b2376a0fd89887bf17ebdb5d9aca0c",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi049.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi049-estruturas-algebricas-e-teoria-das-categorias.pdf",
+    "sha256": "337f6ca901b1a1ff6078bc4dcf36c0b1f360ef5e91887912fc69d125f67fd405",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi050.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi050-inteligencia-artificial.pdf",
+    "sha256": "691cf3a7822d57309bbaf818d9b79f1b4c2344f4da10f100e4c64bbf52494f3e",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi051.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi051-inteligencia-artificial-aplicada-aos-negocios.pdf",
+    "sha256": "fd33f9ffe783c7c686146c86c95fb76f5cb0c52c7645425e2395f0b19f2c1e40",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi052.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi052-linguagens-comerciais.pdf",
+    "sha256": "c0aafd787dd35d1f854e6ccd4b0bc99715843386af3d03e78acd1c6a70dc7c05",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi053.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi053-linguagens-formais-e-automatos.pdf",
+    "sha256": "dee8caab66c8b757d172c35b7e71c6b7e1de3061a425a4d455f19402ecad8e13",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi054.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi054-metodos-computacionais.pdf",
+    "sha256": "0bf9bcb19af4ee5882feca06e63b87b6e5fb03fd8af6a0e4e899546acaf3c277",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi055.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi055-mineracao-de-dados.pdf",
+    "sha256": "a03df4b2c96c72098ad34630f3575d4c01d675a5c43b336db393540d816f0c71",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi056.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi056-modelagem-de-processos-de-negocios.pdf",
+    "sha256": "93a51e06b0e0966b7d22fdd2b135a68f4856fa450f34c6f41b0065de71778965",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi057.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi057-multimidia.pdf",
+    "sha256": "85dae608e4a0ae7912803516680f2ecba07656487b0d7ff7f8bd2a18f7d77b68",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi058.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi058-processamento-digital-de-imagens.pdf",
+    "sha256": "7fce445ca980b1ca1226bcc10045c4ad730037285877635d08948e6972f9927c",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi059.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi059-programacao-paralela-e-distribuida.pdf",
+    "sha256": "9661da1b3d5436822a6eeb4619974a4393622eeea77f16e0b417d6b91fa410ed",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi060.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi060-projeto-de-interface-de-software.pdf",
+    "sha256": "c3db0670dc41ae5d88bcc487d8fe1ac9216295b59da9a53496cde142eca5aee8",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi061.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi061-projeto-de-protocolos-de-comunicacao.pdf",
+    "sha256": "062fd3edac6aa1acae7d50c41067c507b6c6a0e76bfd9490276d92be33ab00b7",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi062.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi062-projeto-de-redes-de-computadores.pdf",
+    "sha256": "200b61286b6b96996405a71e93c8a0fb0cc44122fb2e48498e803a7cc4255947",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi063.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi063-redes-locais-industriais.pdf",
+    "sha256": "3547b71207d03ba0e29539d387806dd6ca7df84286716e6d27d822b43fc8567b",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi064.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi064-resolucao-de-problemas.pdf",
+    "sha256": "2af6b588e5b288bf01dd2874fa727dee255b601477c463d609695d19c3c75f39",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi065.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi065-simulacao.pdf",
+    "sha256": "7d8232f159a798c1bc7936f0310e6aa88042ed99660a62647e6492a1f5f80921",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi066.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi066-teoria-da-computacao.pdf",
+    "sha256": "c5d1f0819d72d773abde93d24c3516f77906a600b0eb3dd0dfe5f7692b7760f0",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi067.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi067-teoria-dos-grafos.pdf",
+    "sha256": "a71fd1a891ea8ec733dcef420ea4809196594f786b9a458481cd30101e0cb4c7",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi068.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi068-topicos-informatica-na-educacao.pdf",
+    "sha256": "e59a1e716d03f5ea0907b591de9e15f00ad05425a0389e4a1812f4a2947f84d7",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi069.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi069-topicos-tecnologia-da-internet.pdf",
+    "sha256": "2c2c4a0fcd0379dec99aee394bcf3c2049c94e947fc214f33882363b5d36523e",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi070.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi070-topicos-especiais-banco-de-dados.pdf",
+    "sha256": "5bd233568489c8ad937c3f46d095f580175b25e461ea7390ac4450c4b9fc1997",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi071.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi071-topicos-especiais-de-comercio-eletronico.pdf",
+    "sha256": "19ca4fe2da03a5626359c21dd4f9d84676afac2fee2327c402aa4c7dacc8c498",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi072.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi072-topicos-especiais-de-engenharia-de-software.pdf",
+    "sha256": "f9e51d9d60aa2e2779758a1cb0e58556cfc21a092685556e346a2b80cc17b882",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi073.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi073-topicos-especiais-de-inteligencia-artificial.pdf",
+    "sha256": "cf069552f4cec56de9e91be4310422a05e847c29658fa2a1775aec89f4539053",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi074.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi074-topicos-especiais-de-programacao-orientada-a-objetos.pdf",
+    "sha256": "8a68a4bfd10ddc10ad737ff1960b43ec0ef19383cb24a443cb682837577b3466",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi075.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi075-topicos-especiais-de-programacao-para-internet.pdf",
+    "sha256": "81ecbfba3348a0f5b525df8b6a35b203ebb2280be06f6338056d9c840afea8db",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi076.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi076-topicos-especiais-de-projeto-de-software.pdf",
+    "sha256": "2e23d723c39e180e6d77928320fc6e33c1d933791c3ebfabc02e4fb54dde3fb7",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi077.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi077-topicos-especiais-de-redes-de-computadores.pdf",
+    "sha256": "2302e59be133783043644105c55260c92d80e4c95eb6452daf34587b426b95e7",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi078.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi078-topicos-especiais-de-seguranca-da-informacao.pdf",
+    "sha256": "58acb60f9269fbe114e28f0d0a1c2f09ade1d2508c8af93e4aa739391d2c72ee",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi079.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi079-topicos-especiais-em-algoritmos.pdf",
+    "sha256": "6970078e1556820003fa6d18375ae561321e48522035b98114f70b1a5c8e5b2a",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi080.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi080-topicos-especiais-em-computacao-1.pdf",
+    "sha256": "503f45593e3ef9354601c00fea266418f12b0b0f00705b58e7b0542eae0431fd",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi081.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi081-topicos-especiais-em-computacao-2.pdf",
+    "sha256": "6a553f3d2cb9e41ffc5593dd8ecc5baaa097e6a4463bc9abbfd02faebf86efb6",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi082.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi082-topicos-especiais-em-computacao-3.pdf",
+    "sha256": "a65f643df20073327b3ffbb07f7f2c4f29a1f922dbe11f997f2c35c713f6b8b9",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi083.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi083-topicos-especiais-em-gestao-de-projetos.pdf",
+    "sha256": "7706d8fb4acb558931ba31dc4ba7e3519090468ec74190ae84ddee6135642161",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi084.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi084-topicos-especiais-em-logica.pdf",
+    "sha256": "8a51c75e51c272d3eedcfc843364da827adb9bd0e440bad4de6f49d3852664e8",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi086.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi086-libras-1.pdf",
+    "sha256": "fda8048fa015630819e3f2921336996381926260c1bf8beb90a272431e324cc4",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/gsi087.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi087-libras-2.pdf",
+    "sha256": "eccddde4ece05878e2934216a858ba98909dbc45573dd210ef1a378f72303beb",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/final_projeto_pedagogico_si-2012_para_2015.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/final_projeto_pedagogico_si-2012_para_2015.pdf",
+    "sha256": "9d8422302742f81070f11fe0fc3b82907431fcf774facee42f4f4eebdc9eac39",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/resolucaocongrad-2015-16_-_alteratpo_curricular.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/resolucaocongrad-2015-16_-_alteratpo_curricular.pdf",
+    "sha256": "6b53349cbbdb9ca8b5bccf377578c07d4bb5b9d91fde42daacb28ce1187e6803",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+    "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+    "sha256": "7a15e2c7621f5b7500af5a302f0caf7b1f8ffb045902c0210f139d4ba88aab8c",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+    "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+    "sha256": "03183e687681b0f02673b07c60848518f307c2d219865ee8ac429b043b77aaaf",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/ppc_bsi2022_2022_10_.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/ppc_bsi2022_2022_10_.pdf",
+    "sha256": "e9541b39b564075590169c89479749cd7816181ca292175937592b560407b999",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-2016-1/horarios_2026-2_curriculo_antigo_v1_1.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/horarios_2026-2_curriculo_antigo_v1_1.pdf",
+    "sha256": "9d0bc449b0a13058203f0ad33a6524a0fe8266c098783819ac271dd17cedb2e8",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc/projeto_pedagogico_bsi_mc_2022.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/projeto_pedagogico_bsi_mc_2022.pdf",
+    "sha256": "7eb93bda6dcf88f2209ece938ca1dc59bb4c57755b8dad9aa85a1f38f52bd6a2",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc/resolucao_congrad_79-2022.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/resolucao_congrad_79-2022.pdf",
+    "sha256": "a4e8a03be6d2a481231cbe427a9716b7c1594468b94c644e6a1ccb4cbfc3df2d",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc/colcobsimc_02_11_2022_normas_estagio_bsi_mc.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/colcobsimc_02_11_2022_normas_estagio_bsi_mc.pdf",
+    "sha256": "aa15796889557a69144d8a422813c0a7af22de8ad9abe808fafbc9640efe5524",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc/libras01.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/libras01-lingua-brasileira-de-sinais-libras-i.pdf",
+    "sha256": "5fc6b4f0c848178dd688a8c0901d4569e57c5e015d21e19fc8446fbf5c83e27c",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc/facom33603.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/atividades_curriculares_de_extensao_-_transformacao_digital_na_sociedade.pdf",
+    "sha256": "6b4d8075694f1771ada4396dde73d79e826f6d1b880cc2c1905cf23912cea83d",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi501.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/empreendedorismo_em_informatica.pdf",
+    "sha256": "e6c07bdc39e56418276c00e4051472cdf7fda837c939e468e5f6184f3b6825d7",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi502.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/introducao_a_programacao_de_computadores.pdf",
+    "sha256": "9b7081f7971ba463613c0eaa78d63244f8565320615b373f93ae572a77dde1c0",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi503.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/introducao_aos_sistemas_de_informacao_1.pdf",
+    "sha256": "12ed4b374f3f6c9a4296534f987a132a8376b410cf1efd06ee899f161ee257ef",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi505.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/logica_para_computacao.pdf",
+    "sha256": "91aeffc4e6bb1ee9df0f151b3f93687eb2c5fb05bee9a2fc4dbc55eb3aef8292",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi506.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/matematica_1.pdf",
+    "sha256": "d009f8043291d2c999c193c3b4f3d9a4fce0f17166e92f9b6bd92c9450130923",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/famat33205.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/famat33205_2020.pdf",
+    "sha256": "4572856ba8fde33aff65462ed70b22956fa3db1546f729f37318a86035a29ef7",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi508.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi508-estrutura-de-dados-1.pdf",
+    "sha256": "349da6b8dc63093fc81bf4947f05c58bbf487c9aa749699079ed1ec307993e7d",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi509.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi509-profissao-em-sistemas-de-informacao.pdf",
+    "sha256": "3e1776022709191a565534edda00476e69f3443787dadda39940f7efe5635ef0",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi510.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi510-sistemas-digitais.pdf",
+    "sha256": "d7c319174507e0e7387a4d375e2bee31144ce5a0c8f5fc6a16b394698a3ac45b",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi511.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi511-programacao-orientada-a-objetos-1.pdf",
+    "sha256": "2ea81c4349a1f5dd60d919eda2d21f2ca3c44c3006712839e2a9b4907d40060e",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi528.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi528-gestao-empresarial.pdf",
+    "sha256": "f43d05aa50dff03e5f7fdef4711be8a38f5580bb42a943202fe28ba714485bd2",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/famat33304.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/famat33304-algebra-linear.pdf",
+    "sha256": "6e1c1ec5752867d00aae78d2d0ada74ab56a82f46d8f18219bf011e073154319",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi512.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi512-estruturas-de-dados-2.pdf",
+    "sha256": "1416e848e45d6ab276dc9bb67673710754cc814d7c37c990ec68203294b5318f",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi514.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi514-arquitetura-e-organizacao-de-computadores.pdf",
+    "sha256": "75b1c085fec1be953393c151a11c2cd6722dccb04013f2d89dd46c40af5200b8",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi516.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi516-programacao-orientada-a-objetos-2.pdf",
+    "sha256": "dacd1dca779c5b3239d70f55437f91fd377d84979f74f5ded1bedb050fbad205",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi520.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi520-banco-de-dados-1.pdf",
+    "sha256": "cef3df67c8205396f0011baa607988a05f6c80f4fb4e44538fdff10f9603e124",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/facom33302.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33302-programacao-para-internet-1.pdf",
+    "sha256": "ad22d709b1e23644dd07a488b9ba045221667aea6d72ae05e9be46993cb39408",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi517.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi517-estatistica.pdf",
+    "sha256": "1906ba7c7370a88cb9c29c93c4370760e88b8d267c030bc9a3b7f102c685bb08",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi519.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi519-sistemas-operacionais.pdf",
+    "sha256": "6b6939a7f6e0794c096200135cd5d1b8b5ea8e60c893ca74ead95072db708d44",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi522.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi522-modelagem-de-software.pdf",
+    "sha256": "8166e7d1976390bc63824761d1de2b1ed6cd97cbd8d90335ef5ec41d7024008e",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi523.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi523-banco-de-dados-2.pdf",
+    "sha256": "b2bbbebb8fe456919561f47420c0201146cba8f7aaba73a25a328d1bcb83caae",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/facom33401.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33401-programacao-para-internet-2.pdf",
+    "sha256": "ad85e2dfbe6552a5e64e08a1899e990823ea850512b9fd731aff188ac78fc66c",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/facom33402.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33402-programacao-para-dispositivos-moveis.pdf",
+    "sha256": "edcc8fd25f9599285d888af271507a26f64d4c99e102ade78c6ed1858a69c471",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi521.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi521-organizacao-e-recuperacao-da-informacao.pdf",
+    "sha256": "61a3904f9b1505f249cbe1a54c5a8d0996f0edb1345a0f6ccb8ae56974d30783",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi524.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi524-rede-de-computadores.pdf",
+    "sha256": "23397734a12ca9f7bc82affe578d4421400b43876b3bb5236e7a8cd8c54ee873",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi525.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi525-matematica-financeira-e-analise-de-investimentos.pdf",
+    "sha256": "19054e55a09fce97a1852059277f153cec5b3d78b652a747502323f39db144f3",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi526.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi526-engenharia-de-software.pdf",
+    "sha256": "01af4fa8f30638c871a391e2a21d48ca31a0a3f73443a2d565ff1aa23e1e62ad",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi556.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi556-mineracao-de-dados.pdf",
+    "sha256": "1ac3371d3115e96303c06a3f558f5f53b9d3e2dddf9fe7d409cef4c82a05d874",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/facom33501.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33501-interacao-humano-computador.pdf",
+    "sha256": "f1893b0e381072d542b07872c4373f1efb971e3aa494f0532414eeabe97f2e96",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi529.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi529-sistemas-distribuidos.pdf",
+    "sha256": "01a1d600e732f1a80b617e0bb7ce158e8480a4b940a798c50431f159c931020e",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi530.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi530-otimizacao.pdf",
+    "sha256": "2872e54177550d636d40940e0eefa669b3edd1b4be1a035265626680ab8adcd1",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi532.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi532-fundamentos-de-marketing.pdf",
+    "sha256": "d9eb78bf7aa5bd24ca512f84d21a5f7f96e72ec69435881b267f14c4aeaa0aff",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi533.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi533-projeto-e-desenvolvimento-de-sistemas-de-informacao-1.pdf",
+    "sha256": "006273355f0806a6e156ba9bc44a502024218f3fdc7bf33e6926efb43ff4aa13",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi534.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi534-gerencia-de-projetos-de-tecnologia-da-informacao.pdf",
+    "sha256": "fdbcbb35f428684d4d332d2889f799d0d1218209ea12c1b0505f8dcabc2d547e",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/ieufu39601.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/ieufu39601-economia-aplicada-1.pdf",
+    "sha256": "5d021f72fde36ce241880b31b833d3c986d8f1bf579960ea389d4b28c81a582d",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi536.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi536-auditoria-e-seguranca-da-informacao.pdf",
+    "sha256": "a91aa0f8296d3169114eb525fd5fda5d74348a7f42c9ddb5128fb8581b9333cf",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi538.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi538-projeto-e-desenvolvimento-de-sistemas-de-informacao-2.pdf",
+    "sha256": "e7288664d18ac7b691889324b45ec2e587eaeeafa50b60f515045e129cddd02d",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/facom31703.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom31703-trabalho-de-conclusao-de-curso-1.pdf",
+    "sha256": "f44cba1bfe053d9bd9d0f2a0ab067a91b9ad322e0126e79555672559a6658529",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/ieufu39602.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/ieufu39602-economia-aplicada-2.pdf",
+    "sha256": "635da93d6da25acbe77ee15f3a066ab02c38ef7c92fb9a721a7d4ca3a6a6ee04",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/facom31804.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom31804-trabalho-de-conclusao-de-curso-2.pdf",
+    "sha256": "e61f66bab1599a45bf8f8218e9831c329c9075599f59e2d180aeabce00904d5e",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi541.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi541-estagio-curricular.pdf",
+    "sha256": "79a7980c51d6bea9e7a3cded4d5bf673e8a4974da7a0effdfc90f081848c2f29",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/facom39002.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39002-introducao-a-robotica.pdf",
+    "sha256": "ee4c39e81067b87b49c142927b40bec27a662f65c85e585fbf20c0fa56811a26",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/facom39003.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39003-administracao-e-gerenciamento-de-redes-de-computadores.pdf",
+    "sha256": "abb952002250e093116dde42d164f8bcb4b41d9cee00b32afc9eedf25d26b11c",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/facom39004.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39004-teste-de-software.pdf",
+    "sha256": "da40a36ba7aca725554c3706cff54714bb148182fb6e8f6026315f2a122935d9",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/facom39005.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39005-processamento-digital-de-imagens.pdf",
+    "sha256": "b60a958d2fe4eb5c427b4bfa094f5ce26f53fadbe798f597303dc8e4ed24e556",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/facom39006.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39006-topicos-especiais-em-computacao-3_realidade-virtual-e-aumentada.pdf",
+    "sha256": "f03026451b632e489ce5cca7bd9f0bdc7104a70d6dd962b7290960a28f4fdcb9",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/facom39007.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39007_-_topicos-especiais-em-banco-de-dados.pdf",
+    "sha256": "833ef1cd4f8fd538044f3b676fe5f3f06201b78000e3490a963dfbd677dea35d",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/facom39008.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39008_-_topicos-especiais-em-engenharia-de-software.pdf",
+    "sha256": "77246ff16fae8d1bca1a38ce78704acc7922da9d078f174451f66b30e92ea981",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/facom39009.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39009_-_topicos-especiais-em-programacao-para-internet.pdf",
+    "sha256": "3e183c7b3384bc7b23e48bda6fb4cfe0f3d198502ba1ee966421fe5ece4b1056",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/facom39010.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39010_-_topicos-especiais-em-projeto-de-software.pdf",
+    "sha256": "5cecd86fd909088abf4e13f1720ef829dd13327ce42d5d39a1096761bb36fc83",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/facom39011.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39011_-_programacao-logica.pdf",
+    "sha256": "82973857e3795e0ce2cc4781990fa40664313ecfd04b3bf65d424cdea30900a6",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/facom39012.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39012_-_topicos-especiais-em-computacao-2_resolucao-de-problemas-algoritmicos.pdf",
+    "sha256": "08d6db51232d44ab790a74e4f954cd3c189114dd6cb9435a94dc3428bfee9186",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/facom39013.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39013_-_introducao-ao-desenvolvimento-de-jogos.pdf",
+    "sha256": "5e6368377c0e8b742f40879bad4e61eb73fb2d3e066c94fc35141ac710ce3347",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/facom39014.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39014_-_resolucao-de-problemas.pdf",
+    "sha256": "c8147fed8f54ab1568a72e4c0746901625dd1e416d06adeec80a199c911d00b7",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/facom39015.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39015_-_projetos-de-interfaces-de-sistemas-web.pdf",
+    "sha256": "3bbfdad8b14a7727801e804524312606a950bd03360c66888f68ebf3409bd63e",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/facom39016.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39016_-_topicos-especiais-em-seguranca-da-informacao.pdf",
+    "sha256": "b4161b238b4cd5e3fee688ad08c6851d9f312b7b92060dc094ab777eb68b30fc",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/facom39506.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39506_-_programacao-funcional.pdf",
+    "sha256": "c7d9f3224475cd3c5c3d97afba782e43b772c0d35b49dc8a91edbac8b1823e0e",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/famat39011.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/famat39011_-_topicos-especiais-em-computacao-1_matematica-basica.pdf",
+    "sha256": "73cdcffc3bf2b25b68f088b86118c3b4d5d078e2a36e562b4184bdd8da1f159f",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi513.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi513-matematica-2.pdf",
+    "sha256": "ab5d8bd5038a84936ac79c66f28ab706f152632e52ea023371a1a0565a2ec1b7",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi542.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi542-analise-de-algoritmos.pdf",
+    "sha256": "a4884a6d06cbc3db8da99ea4cf7139b2b1bf55ba8546659fc8fb7c1843abfade",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi544.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi544-bioinformatica.pdf",
+    "sha256": "5f3618b446d2fb286b8f31b3c4235dec5d284987ff48e8dc3411a89a7af55d7d",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi547.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi547-computacao-grafica.pdf",
+    "sha256": "456d0c83bdcc90d78b379a5d77d66385fa92636c58668d66d19be4b395882088",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi549.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi549-data-warehouse.pdf",
+    "sha256": "3ae543cc0c148cb2768a2d6dd50e467b7802c015f8cbe3774c4da8edce6c8bb2",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi551.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi551-inteligencia-artificial.pdf",
+    "sha256": "bc340704c8c594d0da2e5dca1cd3eeae9c773327f1f2dcf68d5cfd84cc1529ba",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi555.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi555-metodos-computacionais.pdf",
+    "sha256": "cf1d492c969ec2de590ce7517fff284fed8cae755acff1d150c8af7216e32d64",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi557.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi557-modelagem-de-processos-de-negocio.pdf",
+    "sha256": "556460f9778b7c8ffdb6d7756895e7f594c91e5091d6da09d757d49068b82787",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi561.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi561-programacao-pararela-e-distribuida.pdf",
+    "sha256": "85055292512622605962eb979e9a892e3a63b97c807f03710ce7bc01d890db25",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi568.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi568-teoria-da-computacao.pdf",
+    "sha256": "5ab549345be81ec77420a3f941bf6b3ac7a3d2a0052e401e907b08b561e2b518",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi569.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi569-teoria-dos-grafos.pdf",
+    "sha256": "06000fe18d60f7299ca9d2abd4900fa27fad6c68fc3d7e381abe0d1aed57cc4c",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi573.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi573-topicos-especiais-em-comercio-eletronico.pdf",
+    "sha256": "2d1aff1eb68d3773cdf552a5d6443c589e5b6857a35e6125862851afd1c4183c",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi575.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi575-topicos-especiais-em-inteligencia-artificial.pdf",
+    "sha256": "e0e4ab75dee19f6dde74d05b6370be9c235124ae9451efb94b1daf440f0a2789",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi576.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi576-topicos-especiais-de-programacao-orientada-a-objetos.pdf",
+    "sha256": "c4ec5b84c3805344235d40cdcc5bcae287beb07adabedebf8ec1b09e8f35c7f8",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi579.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi579-topicos-especiais-em-redes-de-computadores.pdf",
+    "sha256": "7f513f7325dc336b50ae10ee9b85160f40dddf650ec4a821ec30cacd6c63b085",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi581.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi581-topicos-especiais-em-algoritmos.pdf",
+    "sha256": "0af4c61fc388a9c6ddc6325992c47a4d8ee0fc75fa28542d5f0629c5eba24b65",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi582.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi582-topicos-especiais-em-computacao-1.pdf",
+    "sha256": "6706d51fa9b5852677a50102859235ac86c73eab9e1a9eff93297ddafe90e945",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi583.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi583-topicos-especiais-em-computacao-2.pdf",
+    "sha256": "af7b6618c8615c66f5865996c8d4b9ce04b266cf834dc8cb4b4191075472968f",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi584.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi584-topicos-especiais-em-computacao-3.pdf",
+    "sha256": "3539b0fe268e456573be81c23ff9860f3c5ba65a82d6ec41c60a88c4bd6ce667",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi585.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi585-topicos-especiais-em-gestao-de-projetos.pdf",
+    "sha256": "b11a537c9feaff6af924c4a7c048abc1e6f3bf7408c0883955dd2085f3b242d7",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/gsi586.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi586-topicos-especiais-em-logica.pdf",
+    "sha256": "51c51cc59ca24cdacb0f2e49fc74fcfb85ab797a0927c2e2c3e6fccd5eaf89ab",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/libras01.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/libras01-lingua-brasileira-de-sinais_-_libras-1.pdf",
+    "sha256": "f1f250e6fd579aa6a24d5878e503e874ad94a9665abb37f597bbd4ad64ca3db9",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/projeto-pedagogico-2016_v3.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/projeto-pedagogico-2016_v3.pdf",
+    "sha256": "8f628fb7c6b531c024773b44dc939541e3d1bada886a3ad9c60c9905351159fd",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/resolucaocongrad-2014-7.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/resolucaocongrad-2014-7.pdf",
+    "sha256": "6ca42957b108572effcf98fd44f39da96fd4259ab3a7290d053331d17fe3d643",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/resolucaocongrad-2015-16_-_alteratpo_curricular.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/resolucaocongrad-2015-16_-_alteratpo_curricular.pdf",
+    "sha256": "6b53349cbbdb9ca8b5bccf377578c07d4bb5b9d91fde42daacb28ce1187e6803",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/fluxo_curricular_bsimc_2016.pdf",
+    "url": "https://facom.ufu.br/system/files/conteudo/fluxo_curricular_bsimc_2016.pdf",
+    "sha256": "fcab3a085bef351158abd382dd34827fa8f2a05d2f4f1a05e15b241b29ed2e93",
+    "coletadoEm": "2026-10-20"
+  },
+  {
+    "arquivo": "bsi-mc-2016-1/_pagina-fichas.html",
+    "url": "https://facom.ufu.br/graduacao/bsi-montecarmelo/fichas-de-disciplinas",
+    "sha256": "7d39811f53f6d602997d373abecd9b8d8756d308434cd1b89f1f2f9fef673879",
+    "coletadoEm": "2026-10-20"
+  }
+]

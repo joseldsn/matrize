@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC031",
+  "versao": "bcc-2012-1",
+  "nome": "Física para Computação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Básico",
+  "preRequisitosTexto": "Livre (PPC 2010-2, Tabela 1). Optativas só depois da aprovação em todas as disciplinas dos três primeiros períodos (PPC 2010-2, Integralização Curricular).",
+  "coRequisitosTexto": "Não há (ficha da disciplina).",
+  "ementa": null,
+  "objetivos": null,
+  "programa": null,
+  "bibliografiaBasica": null,
+  "bibliografiaComplementar": null,
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": null,
+  "observacoesColeta": "A ficha ligada na página do Currículo 2012-1 é a versão do currículo 2010-2: INFIS, 3º período, obrigatória, 60/00/60, núcleo Básico, pré e correquisitos 'não há' (a Tabela 1 do PPC também diz INFIS e 3º período). A Resolução CONGRAD 41/2011 (art. 1º, II) a tornou optativa oferecida pela FACOM: adotados tipo OPTATIVA e unidade FACOM da resolução, que é posterior à ficha.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gbc031-fisica-para-computacao_0.pdf",
+    "documento": "Ficha de disciplina GBC031, BCC Currículo 2012-1 (página oficial de fichas)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

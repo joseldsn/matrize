@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC205",
+  "versao": "bcc-2023-1",
+  "nome": "Computação Móvel",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Integralização de todas as disciplinas até o terceiro (3º) período (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Introdução à computação móvel. Arquiteturas e plataformas de dispositivos móveis.\nMarket share das plataformas populares. Ambientes e ferramentas de\ndesenvolvimento para dispositivos móveis. Desenvolvimento de softwares\naplicativos para o sistema Android. Introdução ao desenvolvimento de softwares\naplicativos para plataforma alternativa. Tecnologias e ferramentas para\ndesenvolvimento multiplataforma.",
+  "objetivos": "Geral\nDiscutir sobre computação móvel e tecnologias associadas, e desenvolver\nsoftwares aplicativos voltados para dispositivos móveis tais como smartphones e\ntablets.\nEspecíficos\nUtilizar as plataformas móveis mais populares e respectivas arquiteturas.\nUtilizar ferramentas e ambientes de desenvolvimento voltados para\ndispositivos móveis.\nDesenvolver softwares aplicativos para dispositivos móveis envolvendo\ninterfaces gráficas, conectividade, aspectos de segurança, armazenamento\npersistente de dados e programação concorrente.\nUtilizar ferramentas e frameworks para desenvolvimento de softwares aplicativos\nmultiplataformas.",
+  "programa": "1) Introdução ao desenvolvimento para dispositivos móveis\na) Breve histórico\nb) Fundamentos\nc) Arquiteturas e plataformas\nd) Market share das principais plataformas\n2) Desenvolvimento nativo para o sistema Android\na) Introdução ao desenvolvimento para Android\ni) Ambiente de desenvolvimento\nii) Criação de um aplicativo simples\niii) Execução em emulador e em dispositivo real\niv) Estrutura de um projeto Android\nv) Suporte a diferentes dispositivos e versões de plataforma\nb) Criação de interfaces gráficas\ni) Activities e Fragments\nii) Android e Arquitetura MVC\niii) Layouts e Widgets\niv) Outros elementos de interface (listas, diálogos, menus, botões)\nv) Melhores práticas\nc) Aspectos de segurança\ni) Procedimento de autenticação (sign-in)\nii) Permissões do sistema\niii) Privacidade do usuário\nd) Android e programação concorrente\ni) Processos, threads e tarefas assíncronas\nii) Execução de serviços em segundo plano\niii) Melhores práticas sobre desempenho\ne) Outros recursos e funcionalidades\ni) Conectividade e serviços de localização\nii) Utilização da câmera e outros sensores\niii) Armazenamento persistente de dados\niv) Publicação dos aplicativos\n3) Desenvolvimento para plataforma móvel alternativa\na) Introdução à plataforma\nb) Linguagem de programação associada\nc) Desenvolvimento de aplicativos simples para a plataforma\n4) Ferramentas para desenvolvimento multiplataforma",
+  "bibliografiaBasica": "1. OLIVEIRA, Diego B. et al. Desenvolvimento para dispositivos móveis. Porto\nAlegre: SAGAH, 2019. 246p. E-book. Disponível em:\nhttps://www.sistemas.ufu.br/biblioteca-gateway/minhabiblioteca/9788595029408.\nAcesso em: 26 dez. 2023.\n2. LECHETA, Ricardo R. Google Android: aprenda a criar aplicações para\ndispositivos móveis com o Android SDK. 4. ed. São Paulo: Novatec, 2015.\n3. DEITEL, Paul J. A. Android para programadores: uma abordagem baseada em\naplicativos. 2. ed. Porto Alegre: Bookman, 2015.",
+  "bibliografiaComplementar": "1. SILVA, Maurício Samy. jQuery Mobile: desenvolva aplicações web para\ndispositivos móveis com HTML5, CSS3, AJAX, jQuery e jQuery UI. São Paulo: Novatec,\n2012.\n2. OEHLMAN, Damon. Aplicativos Web pro Android: desenvolvimento Pro Android\nusando HTML5, CSS3 & JavaScript. Rio de Janeiro: Ciência Moderna, 2012.\n3. BURNETTE, Ed. Hello, Android: introducing Goggle's mobile development\nplatform. 3. ed. Raleigh: Pragmatic Programmers, 2010.\n4. HORSTMANN, Cay S. Core Java 2: volume 1: fundamentos. São Paulo: Pearson\nEducation do Brasil, 2003.\n5. RHEE, Man Young. Mobile communication systems and security. Hoboken:\nIEEE Press, 2009. E-book. Disponível em:\nhttps://ieeexplore.ieee.org/xpl/bkabstractplus.jsp?bkn=5628362. Acesso em: 26 dez.\n2023.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 30 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5133818_ficha_de_componente_curricular_gbc205.pdf",
+    "documento": "Ficha de componente curricular GBC205, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

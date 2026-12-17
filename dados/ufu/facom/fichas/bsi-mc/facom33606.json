@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM33606",
+  "versao": "bsi-mc",
+  "nome": "Pesquisa Operacional",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Álgebra Linear (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Introdução à Pesquisa Operacional; Programação linear; Dualidade; Introdução a teoria dos\njogos; Problemas de transporte e suas variantes; Otimização em Redes; Otimização em problemas\nintratáveis.",
+  "objetivos": "Geral: Ao término da disciplina, o aluno deve estar apto a corretamente aplicar os métodos, técnicas e\nferramentas da pesquisa operacional na modelagem e solução de problemas relacionados a sistemas de\ninformação.\nEspecíficos:\nEstudar Programação Linear e suas aplicações em diferentes problemas do mundo real;\nApresentar uma introdução a Teoria dos Jogos com o estudo de diversos exemplos;\nApresentar o problema de transporte, designação, transbordo e suas aplicações;\nEstudar Otimização em Redes e algumas aplicações, e Otimização em problemas intratáveis.",
+  "programa": "1. Introdução à Pesquisa Operacional\n1. Resolução de problemas com modelos matemáticos\n2. Modelagem, análise e inferência\n2. Programação Linear\n1. Características gerais de um problema de programação linear\n2. Estrutura algébrica de um problema de programação linear (PL)\n3. Problemas típicos de PL\n4. Solução gráfica de um PL\n5. Método simplex\n6. Solução algébrica de um PL\n7. O algoritmo simplex\n3. Dualidade\n1. O modelo dual de um PL\n2. Analogia entre as soluções primal e dual\n4. Introdução a teoria dos jogos\n1. Jogos de soma zero com duas pessoas\n2. Solução ótima de estratégia única\n3. Solução de estratégia mista\n5. Problemas de transporte e suas variantes\n1. Algoritmo para o problema de transporte\n2. O problema de designação\n3. O problema de transbordo\n6. Otimização em Redes\n1. Aplicações dos algoritmos da árvore geradora mínima e problema do caminho mínimo\n2. Problema do fluxo máximo\n7. Otimização em problemas intratáveis\n1. Heurísticas\n2. Meta-heurísticas",
+  "bibliografiaBasica": "ARENALES, M. et al. Pesquisa operacional. Rio de Janeiro: Elsevier, 2007.\nGOLDBARG, Marco C.; LUNA, Henrique P. L. Otimização combinatória e programação linear: modelos e\nalgoritmos. 2. ed. Rio de Janeiro: Campus, 2005.\nTAHA, Hamdy A. Pesquisa operacional. 8. ed. São Paulo: Prentice Hall, 2008.",
+  "bibliografiaComplementar": "COLIN, Emerson C. Pesquisa operacional: 170 aplicações em estratégias, finanças, logística, produção,\nmarketing e vendas. Rio de Janeiro: LTC, 2007.\nLACHTERMACHER, Gerson. Pesquisa operacional na tomada de decisões. 4. ed. São Paulo: Prentice Hall.\n2009.\nPAPADIMITRIOU, Christos H.; STEIGLITZ, Kenneth. Combinatorial optimization: algorithms and\ncomplexity. Mineola: Dover, 1998.\nPIZZOLATO, Nelio D.; GANDOLPHO, André A. Técnicas de otimização. Rio de Janeiro: LTC, 2009.\nTRIVEDI, Kishor S. Probability and Statistics with reliability, queuing, and computer Science applications.\n2nd. ed. New York: John Wiley & Sons, 2002.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33606-pesquisa-operacional.pdf",
+    "documento": "Ficha de componente curricular FACOM33606 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

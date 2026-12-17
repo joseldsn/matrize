@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39015",
+  "versao": "bsi-mc",
+  "nome": "Projeto de Interfaces de Sistemas Web",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Apresentar e discutir o processo de criação de interfaces para sistemas Web; Introdução ao Design Web\ncom HTML e CSS; Processo de construção de interfaces e páginas Web; Metáforas e Storyboards;\nArquitetura da Informação; Marcação e estruturação de páginas com HTML; Layout e Design com CSS;\nAplicações de Estilos e Técnicas CSS; Projetando com esquemas de cores; Design envolvendo elementos\ndinâmicos com JavaScript; Transições, Transformações e Animações; Técnicas de Design Centrado no\nUsuário; Personas; Projeto da Navegação; Acessibilidade; Usabilidade; Ferramentas, frameworks e\npadrões Web.",
+  "objetivos": "Geral: Fornecer subsídios conceituais, métodos e técnicas para a concepção de interfaces de sistemas\nWeb. Abordar conhecimentos de design gráfico, organização do conteúdo, criação de metáforas, projeto\ncentrado no usuário, técnicas e tecnologias relacionadas. Capacitar o aluno a entender todas as etapas\nbásicas envolvidas no projeto de interfaces de sistemas para Web. Desenvolver no aluno senso crítico\nsobre o design gráfico e desenvolvimento de interfaces, considerando conceitos envolvidos no processo e\nas tendências tecnológicas envolvidas.\nEspecíficos:\nConhecimentos sobre Interfaces de Sistemas Web;\nTécnicas e Tecnologias sobre Interfaces Web",
+  "programa": "1. Introdução ao Design Web\n1. HTML e CSS\n2. Passos para a construção de páginas web\n3. Metáforas e Storyboards\n2. Arquitetura da Informação\n1. Marcação e estruturação de páginas com HTML\n3. Elementos básicos: Imagens, Gráficos, Hyperlinks, Tabelas, Formulários\n1. Layout e Design\n2. Formatação Visual\n3. Aplicações de Estilos e Técnicas CSS\n4. Estilizando elementos das páginas: Links, Listas e Barras de Navegação, Formulários e\nTabelas, Texto, planos de fundo\n5. Posicionamento e flutuação\n6. Trabalhando com caixas\n4. Problemas típicos com CSS\n1. Projetando com esquemas de cores\n2. Paletas de cores\n3. Cores e Planos de Fundo\n4. Design com elementos dinâmicos\n5. JavaScript\n1. Transições, Transformações e Animações\n6. Design Centrado no Usuário\n1. Personas\n2. Projeto da Navegação\n3. Acessibilidade\n4. Usabilidade\n7. Ferramentas, frameworks e padrões Web",
+  "bibliografiaBasica": "ALVES, William Pereira. Projetos de sistemas Web: conceitos, estruturas, criação de banco de dados e\nferramentas de desenvolvimento. São Paulo: Erica, 2019. Livros. (1 recurso online). (Eixos. Informação e\ncomunicação).\nISBN\n9788536532462.\nDisponível\nem:\nhttps://www.sistemas.ufu.br/biblioteca-\ngateway/minhabiblioteca/9788536532462. Acesso em: 21 out. 2022.\nBUDD, Andy; MOLL, Cameron; COLLISON, Simon. Criando páginas Web com CSS: soluções avançadas\npara padrões web. São Paulo: Prentice Hall, 2007.\nWATRALL, Ethan; SIARTO, Jeff. Use a cabeça!: web design. Rio de Janeiro: Alta Books, 2009.",
+  "bibliografiaComplementar": "COOPER, Alan; REIMANN, Robert; CRONIN, Dave. About face 3: the essentials of interaction design. 3. ed.\nIndianápolis: John Wiley & Sons, 2007\nDUCKETT, Jon. HTML & CSS: design and build websites. Indianópolis: John Wiley & Sons, 2011.\nGOODWIN, Kim. Designing for the digital age: how to create human-centered products and services.\nIndianápolis: John Wiley & Sons, 2009.\nJOHNSON, Jeff. Designing with the mind in mind: simple guide to understanding user interface design\nrules. Boston: Morgan Kaufmann, 2010.\nMACHADO, Rodrigo Prestes; FRANCO, Márcia Islabão; BERTAGNOLLI, Silvia de Castro. Desenvolvimento\nde software, v.3: programação de sistemas web orientada a objetos em Java. Porto Alegre: Bookman,\n2016.\nLivros.\n(1\nrecurso\nonline).\n(Tekne).\nISBN\n9788582603710.\nDisponível\nem:\nhttps://www.sistemas.ufu.br/biblioteca-gateway/minhabiblioteca/9788582603710. Acesso em: 21 out.\n2022.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39015-projeto-de-interfaces-de-sistemas-web.pdf",
+    "documento": "Ficha de componente curricular FACOM39015 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

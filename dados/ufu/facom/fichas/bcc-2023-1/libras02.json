@@ -1,0 +1,26 @@
+{
+  "codigo": "LIBRAS02",
+  "versao": "bcc-2023-1",
+  "nome": "Língua Brasileira de Sinais - LIBRAS II",
+  "unidadeOfertante": "FACED",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Integralização de todas as disciplinas até o terceiro (3º) período (PPC 2023-1, Tabela 1). A ficha SEI registra como requisito básico ter concluído LIBRAS I.",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Fundamentos fonológicos, morfológicos, sintáticos, semânticos, pragmáticos e sócio-\nlingüísticos da Língua Brasileira de Sinais – Libras. Prática de conversação.",
+  "objetivos": "Geral:\nCompreender os fundamentos fonológicos, morfológicos, sintáticos,\nsemânticos, pragmáticos e sócio-lingüísticos da Língua Brasileira de Sinais – Libras.\nEspecíficos:\n- Utilizar os conhecimentos básicos da Língua Brasileira de Sinais (Libras)\nem contextos escolares e não escolares.\n- Desenvolver a conversação em Libras.\n- Requisito básico: ter concluído a disciplina LIBRAS I.",
+  "programa": "1. Os cinco parâmetros: configuração de mãos; orientação das palmas; pontos de\narticulação; movimento; expressões faciais e não manuais.\n2. A Libras como um sistema lingüístico:\n· O aspecto fonético e fonológico do léxico em sinais: frases em libras e prática\nde tradução de texto em Língua Portuguesa para Libras;\n· O aspecto morfológico: a composição e os significados dos sinais;\n· O aspecto sintático: a estrutura gramatical em Libras\n· Os aspectos semânticos: metáforas\n· O aspecto pragmático: tradução cultural\n3. Prática de conversação.",
+  "bibliografiaBasica": "1. CAPOVILLA, F. C. (org.). Enciclopédia da língua de sinais brasileira: o mundo\ndo surdo em Libras. São Paulo, SP: Edusp, 2004.\n2. GESSER, A. LIBRAS? que língua é essa?: crenças e preconceitos em torno da\nlíngua de sinais e da realidade surda. São Paulo: Parábola Editorial, 2009.\n3. QUADROS, R. M.; KARNOPP, L. B. Língua de sinais brasileira: estudos\nlingüísticos. Porto Alegre. Artes Médicas. 2004.",
+  "bibliografiaComplementar": "1. DERRIDA, Jacques. A escritura e a diferença. São Paulo: Perspectiva, 2002.\n2. DIDEROT, D. Carta sobre os surdos-mudos para uso dos que ouvem e\nfalam. São Paulo: Editora Nova Alexandria, 1993.\n3. LANE, H. A máscara de benevolência: a comunidade surda amordaçada.\nLisboa: Instituto de Piaget, 1992.\n4. SKLIAR, Carlos (org). Atualidade da educação bilíngüe para surdos. Porto\nAlegre: Mediação, 1999.\n5. SKLIAR, C. Educação e exclusão: abordagens sócio-antropológicas em Educação\nEspecial. Porto Alegre: Mediação, 2013.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 30 do PDF; as arestas estão no arquivo da grade). DIVERGÊNCIA DE UNIDADE: a Tabela 5 do PPC 2023-1 (p. 32-33 do PDF) dá FACOM; a Tabela 1 (p. 30) e a ficha dão FACED, mantida. DIVERGÊNCIA DE REQUISITO: o texto da ficha ('Requisito básico: ter concluído a disciplina LIBRAS I') não vira aresta, porque a Tabela 1 do PPC (mais forte para estrutura) dá como requisito a integralização até o 3º período. Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134407_ficha_de_componente_curricular_libras02.pdf",
+    "documento": "Ficha de componente curricular LIBRAS02, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

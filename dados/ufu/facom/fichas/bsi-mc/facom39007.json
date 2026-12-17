@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39007",
+  "versao": "bsi-mc",
+  "nome": "Tópicos Especiais em Banco de Dados",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "A ementa será definida pelo professor responsável pela disciplina no momento em que esta for ofertada.",
+  "objetivos": "Apresentar e discutir tópicos relativos à Banco de Dados e capacitar o aluno a resolver problemas em\nBanco de Dados.",
+  "programa": "O programa será definido pelo professor responsável por ministrar a disciplina no momento em que esta\nfor ofertada.",
+  "bibliografiaBasica": "ELMASRI, Ramez; NAVATHE, Shamkant B. Sistemas de banco de dados: fundamentos e aplicações. 3. ed.\nRio de Janeiro: LCT, 2002.\nRAMAKRISHNAN, Raghu; GEHRICE, Johannes. Sistemas de gerenciamento de banco de dados. 3. ed. São\nPaulo: McGraw Hill, 2008. E-book. Disponível em: https://www.sistemas.ufu.br/biblioteca-\ngateway/minhabiblioteca/9788563308771. Aceso em: 18 ago. 2022.\nSILBERSCHATZ, Abraham; KORTH, Henry F.; SUDARSCHAN, S. Sistema de banco de dados. 6. ed. Rio de\nJaneiro: Elsevier, 2012.",
+  "bibliografiaComplementar": "GOLFARELLI, Matteo; RIZZI, Stefano. Data warehouse design: modern principles and methodologies. New\nYork: McGraw-Hill, 2009.\nGUIMARÃES, Célio C. Fundamentos de bancos de dados: modelagem, projeto e linguagem SQL.\nCampinas: Ed. da UNICAMP, 2003.\nSADALAGE, Pramod J.; FOWLER, Martin. NoSQL essencial: um guia conciso para o mundo emergente da\npersistência poliglota. São Paulo: Novatec, 2013.\nSANTOS, Roger B. et al. Fundamentos de big data. Porto Alegre: SAGAH, 2021. E-book. Disponível em:\nhttps://www.sistemas.ufu.br/biblioteca-gateway/minhabiblioteca/9786556901749. Acesso em: 18 ago.\n2022.\nTEOREY, Toby J.; LIGHTSTONE, Sam; NADEAU, Tom. Projeto e modelagem de bancos de dados. 4. ed. Rio\nde Janeiro: Campus, 2007.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39007-topicos-especiais-em-banco-de-dados.pdf",
+    "documento": "Ficha de componente curricular FACOM39007 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

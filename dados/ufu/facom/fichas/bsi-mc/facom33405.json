@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM33405",
+  "versao": "bsi-mc",
+  "nome": "Testes e Manutenção de Software",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Programação Orientada a Objetos I; Fundamentos de Engenharia de Software (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Introdução a testes e manutenção de software; Testes de Software; Manutenção e Evolução de Software;\nQualidade no Desenvolvimento de Software.",
+  "objetivos": "Geral: Apresentar ao aluno conceitos e práticas fundamentais para o desenvolvimento de software\nmoderno com qualidade, por meio de técnicas, princípios e fundamentos associados às atividades de\ntestes e manutenção de software.\nEspecíficos:\nConhecer princípios e boas práticas para testes, manutenção e evolução do software;\nEntender a importância e motivações para realização de testes de software;\nConhecer os tipos de testes e como incorporá-los no processo de desenvolvimento de software;\nConhecer e empregar técnicas, metodologias, ferramentas modernas e consolidadas para teste e\nmanutenção de software;\nEntender os diferentes tipos de atividades para manutenção, bem como a terminologia envolvida;\nConsolidar os conceitos e conteúdo programático por meio de atividades práticas.",
+  "programa": "1. Introdução a Testes e Manutenção de Software\n1.1 Conceitos básicos: Testes, Manutenção, Evolução e Qualidade de Software;\n1.2 Histórico e evolução das técnicas e ferramentas para testes e manutenção de software.\n2. Testes de Software\n2.1. Fundamentos e terminologia;\n2.2. Planejamento e tipos de testes;\n2.3. Princípios, técnicas e metodologias para teste de software;\n2.4. Desenvolvimento orientado a testes (TDD);\n2.5. Automação e Frameworks para testes.\n3. Manutenção e Evolução de Software\n3.1 Conceitos básicos, terminologias e atividades associadas à manutenção e evolução de software;\n3.2 Controle de versões;\n3.3 Depuração (ou Debugging);\n3.4 Refatoração;\n3.5 Gerenciamento de dependências e construção de software;\n3.6 Integração contínua;\n3.7 Conceitos de DevOps;\n3.8 Software legado;\n3.9 Ferramentas de apoio à manutenção de software.\n4. Qualidade no Desenvolvimento de Software\n4.1 Conceitos e terminologias;\n4.2 Princípios, padrões e boas práticas de desenvolvimento.",
+  "bibliografiaBasica": "DELAMARO, Márcio E.; MALDONADO, José C.; JINO, Mario (org.). Introdução ao teste de software. Rio de\nJaneiro: Campus, 2007.\nFREEMAN, Steve; PRYCE, Nat. Desenvolvimento de software orientado a objetos guiado por testes. Rio\nde Janeiro: Alta Books, 2012.\nMARTIN, Robert C. et al. Código limpo: habilidades práticas do Agile Software. Rio de Janeiro: Alta Books,\n2009.",
+  "bibliografiaComplementar": "CRISPIN, Lisa; GREGORY, Janet. Agile testing: a practical guide for testers and agile teams. Upper Saddle\nRiver: Addison-Wesley Professional, 2009.\nDUVALL, Paul M.; MATYAS, Steve; GLOVER, Andrew. Continuous integration: improving software quality\nand reducing risk. Upper Saddle River: Addison-Wesley, 2007.\nFEATHERS, Michael C. Working effectively with legacy code. Upper Saddle River: Prentice Hall\nProfessional Technical Reference, 2005.\nFOWLER, Martin. Refactoring: improving the design of existing code. Reading: Addison-Wesley, 1999.\nHUNT, Andrew; THOMAS, David. O programador pragmático: de aprendiz a mestre. Porto Alegre:\nBookman,\n2010.\nE-book.\nDisponível\nem:\nhttps://www.sistemas.ufu.br/biblioteca-\ngateway/minhabiblioteca/9788577807345. Acesso em: 13 jul. 2022.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. AVISO DE EXTRAÇÃO: Nome no PDF (\"Testes e Manutenção de So ware\") difere da página de fichas (\"Testes e Manutenção de Software\"). Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom33405-testes-e-manutencao-de-software.pdf",
+    "documento": "Ficha de componente curricular FACOM33405 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

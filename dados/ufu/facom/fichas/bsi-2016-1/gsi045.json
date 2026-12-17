@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI045",
+  "versao": "bsi-2016-1",
+  "nome": "Computação Gráfica",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Introdução à Computação Gráfica; Geração de Primitivas Gráficas; Algoritmos de Recorte; Transformações geométricas; Pipeline de exibição – malhas de polígonos; Processamento de sólidos; Cores; Rendering: Remoção de linhas e superfícies ocultas, Modelos de Iluminação, Modelos de Tonalização, Modelos globais de iluminação.",
+  "objetivos": "Apresentar aos alunos os tópicos essenciais para a compreensão dos conceitos de Computação Gráfica. Apresentação dos principais algoritmos da área, das estruturas de dados e de modelos de representação de objetos, iluminação e tonalização, a fim de demonstrar o uso dessas técnicas para a geração de imagens com realismo (rendering).",
+  "programa": "Descrição do Programa:\n1. Introdução à Computação Gráfica\n• Conceito de Computação Gráfica\n• Histórico e Aplicações\n• Equipamentos para Computação Gráfica\n• Equipamentos de entrada e saída\n2. Geração de Primitivas Gráficas\n• Geração de linhas\n• Geração de circunferências\n• Preenchimento de polígonos\n3. Algoritmos de Recorte\n• Algoritmo de Cohen-Sutherland\n• Algoritmo de ponto médio\n• Recorte de polígonos\n4. Transformações geométricas\n• Transformações em 2D\n• Coordenadas homogêneas\n• Escala, translação e rotação\n• Matriz de transformação geométrica\n• Transformação em 3D\n5. Pipeline de exibição\n• Câmera sintética e passos na visualização 3D\n• Projeções perspectivas e paralelas\n• Modelos poliedrais e malhas de polígonos.\n6. Processamento de sólidos\n• Modelagem de sólidos\n• Sólidos R-set\n• Esquemas de representação de sólidos\n7. Cores\n• Diagrama cromático CIE\n• Modelos de cor: RGB, CMY, HSV\n8. Rendering: Remoção de linhas e superfícies ocultas\n• Algoritmo de Depth-Buffer\n• Algoritmo Z-Buffer\n• Algoritmo Scan-Line\n9. Rendering: Modelos de Iluminação\n• Reflexão difusa e luz ambiente\n• Reflexão especular\n• Modelo de Phong\n• Múltiplas fontes de luz\n10. Rendering: Modelos de Tonalização\n• Constante (Flat Shading)\n• Interpolado\n• Gouraud\n• Phong\n• Aplicação de Texturas e sombras\n11. Modelos globais de iluminação\n• Ray tracing, radiosity e modelos híbridos.",
+  "bibliografiaBasica": "FOLEY, J. D. et al. Computer graphics: principles and practice. Addison-Wesley. 1994.\nHEARN, D.; BAKER, M. Computer Graphics. Prentice Hall, 2nd Edition, 1994.",
+  "bibliografiaComplementar": "AZEVEDO, E.; CONCI, A. Computação Gráfica – Teoria e Prática, Editora Campus, 2003.\nANGEL, E. Interactive Computer Graphics: a top-down approach with OpenGL. 2nd ed. Addison-Wesley. 2000.\nGOMES, J.; VELHO, L. Computação Gráfica. vol. I. IMPA 1998.\nSCHROEDER,W.; MARTIN, K; LORENSEN, B. The Visualization Toolkit. Kitware Inc. 3rd Edition, 2004.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 3 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, quadro de optativas sugeridas da Formação Tecnológica, pp. 23 e 24); a ficha não tem esse campo. A ementa do Anexo 1 do PPC 2016-1 (p. 52) tem outra redação; adotada a da ficha.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi045-computacao-grafica.pdf",
+    "documento": "Ficha de disciplina GSI045 do BSI, Currículo 2016-1 (PDF escaneado, 3 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

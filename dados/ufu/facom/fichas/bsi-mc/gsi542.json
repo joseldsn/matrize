@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI542",
+  "versao": "bsi-mc",
+  "nome": "Análise de Algoritmos",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Elementos de análise assintótica (notações assintóticas O, Ω e θ). Solução de somas e recorrências.\nAnálise do desempenho de algoritmos iterativos. Análise do desempenho de algoritmos recursivos.\nAnálise de pior caso e análise probabilística (caso médio). Algoritmos de busca e ordenação. Algoritmos\nde programação dinâmica. Algoritmos gulosos. Algoritmos para problemas em grafos. Algoritmos\nAproximados.",
+  "objetivos": "Geral: Analisar a eficiência computacional de algoritmos utilizando formalismo apropriado; Aplicar\ntécnicas de projeto de algoritmos; e Projetar algoritmos eficientes de acordo com a técnica mais\nadequada ao problema.\nEspecíficos:\nAprender as técnicas de análise de algoritmos\nCalcular a eficiência dos algoritmos desenvolvidos",
+  "programa": "1. Introdução\n1. Conceitos de Algoritmo, Análise, Modelo de Computação\n2. Análise de Algoritmos Iterativos\n3. Fundamentos Matemáticos\n1. Recorrência, Somas e Notação Assintótica\n2. Relação entre Recorrências e Notação Assintótica\n3. Relação entre Somas e Notação Assintótica\n4. Classes de Comportamento\n5. Operações com Notação Assintótica\n2. Análise de Algoritmos Recursivos\n1. Algoritmos de Ordenação: Mergesort, Quicksort e Heapsort\n2. Algoritmos para Estatísticas Ordenadas\n3. Programação Dinâmica\n1. Princípios Básicos para Programação Dinâmica\n2. Exemplos de Aplicação da técnica\n4. Algoritmos Gulosos\n1. Princípios Básicos da Técnica\n2. Exemplos de Aplicação da técnica\n5. Algoritmos em Grafos\n1. Algoritmos para Árvore Geradora de Custo Mínimo\n2. Algoritmo do Menor Caminho\n6. Algoritmos Aproximados\n1. Definição\n2. Exemplos utilizando as técnicas anteriores.",
+  "bibliografiaBasica": "CORMEN, Thomas et al. Algoritmos: teoria e prática. 3. ed. Rio de Janeiro: Elsevier, 2012. E-book.\nDisponível\nem:\nhttps://www.sistemas.ufu.br/biblioteca-gateway/minhabiblioteca/9788595158092.\nAcesso em: 11 ago. 2022.\nMANBER, Udi. Introduction to algorithms: a creative approach. Reading: Addison-Wesley, 1989.\nSEDGEWICK, Robert; WAYNE, Kevin. Algorithms. 4th. ed. Upper Saddle River: Addison-Wesley, 2011.",
+  "bibliografiaComplementar": "SEDGEWICK, Robert. Algorithms in C, Parts 1-4: Fundamentals, Data Structures, Sorting, Searching. 3rd.\ned. Boston: Addison-Wesley, 1998.\nSEDGEWICK, Robert. Algorithms in C, Part 5: Graph Algorithms. 3rd. ed. Boston: Addison-Wesley\nProfessional, 2001.\nSEDGEWICK, Robert. Algorithms in JAVA, Parts 1-4: Fundamentals, Data Structures, Sorting, Searching.\n3rd. ed. Boston: Addison-Wesley, 2003.\nSEDGEWICK, Robert. Algorithms in JAVA, Part 5: Graph Algorithms. 3rd. ed. Boston: Addison-Wesley,\n2003.\nWEISS, Mark A. Data structures and algorithm analysis in Java. 3rd. ed. Upper Saddle River: Pearson,\n2011.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi542-analise-de-algoritmos_0.pdf",
+    "documento": "Ficha de componente curricular GSI542 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

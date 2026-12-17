@@ -1,0 +1,2565 @@
+{
+  "cursoOrigem": "bsi-udi",
+  "itens": [
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI001"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FAGEN39050"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 11, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI002"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32102"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 21, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI003"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32101"
+        },
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32104"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 25, coluna Curso: \"BSI-2022-2\". As disciplinas juntas (célula do código: \"FACOM32101 E FACOM32104\").",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI005"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32105"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 33, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI006"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32201"
+        },
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32302"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 37, coluna Curso: \"BSI-2022-2\". As disciplinas juntas (célula do código: \"FACOM32201 E FACOM32302\").",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI007"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FAMAT39214"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 51, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI009"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32101"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 60, coluna Curso: \"BSI-2022-1\". O rótulo diz BSI-2022-1, mas o código é da grade 2022-2.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI011"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32402"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 70, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI013"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32303"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 81, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI014"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FAMAT32401"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 86, coluna Curso: \"BSI-2022-2 / BCC-2023-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI015"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32305"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 94, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI016"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32401"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 101, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI017"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FAMAT39505"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 111, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI018"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32404"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 118, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI019"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32603"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 124, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI021"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32304"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 133, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI023"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32504"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 148, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI024"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32605"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 152, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI026"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FAGEN39531"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 165, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI027"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32705"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 171, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI028"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32606"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 174, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI029"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACIC39102"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 178, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI030"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32403"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 186, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI032"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FAGEN31102"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 194, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI033"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32604"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 200, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "FACOM31701"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32703"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 202, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI035"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32804"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 205, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI036"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FADIR39802"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 207, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI037"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32704"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 210, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI041"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39045"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 215, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI042"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39042"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 218, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI043"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39046"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 220, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI044"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39043"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 222, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI045"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39047"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 225, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI046"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32503"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 228, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI046"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39048"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 229, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI047"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39044"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 230, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI048"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39049"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 233, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI050"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39050"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 238, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI053"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39054"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 242, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI055"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32602"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 246, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI056"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39051"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 248, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI057"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39052"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 252, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI058"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39053"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 256, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI066"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39055"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 269, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI067"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39056"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 272, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI070"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39057"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 277, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI072"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32502"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 283, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI076"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39058"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 294, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI080"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39059"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 303, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI081"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39060"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 306, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI082"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39061"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 310, coluna Curso: \"BSI-2022-2\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "LIBRAS01"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "LIBRAS01"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 315, coluna Curso: \"Fac Educação\". Componente da FACED que é optativa da grade 2022-2. O quadro grafa GSI086, o código da página de fichas; no SIE (versão 2016-1C) o componente é LIBRAS01, o código adotado na grade.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "LIBRAS02"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACED39020"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026), linha 318, coluna Curso: \"Fac Educação\". Componente da FACED que é optativa da grade 2022-2. O quadro grafa GSI087, o código da página de fichas; no SIE (versão 2016-1C) o componente é LIBRAS02, o código adotado na grade.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias_-bsi-curriculo_antigo-23jul2026_1.xlsx",
+        "documento": "Quadro de Disciplinas Equivalentes - Curriculo Antigo - 2016-1 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2016/1\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACIC39102"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI029"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 6, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32102"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI002"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 11, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32101"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI009"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 25, coluna Curso: \"BCC-2016-1\". O código GSI009 vem com o nome \"Profissão em Computação e Informática\" e o curso \"BCC-2016-1\", que não são os de GSI009 (Profissão em Sistemas de Informação, BSI 2016-1); o par GSI009 e FACOM32101 também está no quadro do currículo 2016-1 (linha 60).",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32101"
+        },
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32104"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI003"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linhas 26 e 27, coluna Curso: \"BSI-2016-1\". GSI003 aproveita juntos os 2 componentes de origem (célula mesclada nas linhas 26 e 27 do quadro). Observação do quadro: \"GSI003 equivale a FACOM32101 e FACOM32104 juntas\". O relatório SIE 11.02.01.99.13 da versão 2022-2 lista GSI003 entre as equivalências de FACOM32101, mas não entre as de FACOM32104.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32105"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI005"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 38, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FAGEN31102"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI032"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 40, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FAGEN39531"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI026"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 48, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FAMAT39214"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI007"
+        },
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI012"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 56, coluna Curso: \"BSI-2016-1\". As disciplinas juntas (célula do código: \"GSI007 GSI012\").",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32302"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI006"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 63, coluna Curso: \"BSI-2016-1\". Observação do quadro: \"GSI006 - Estrutura de Dados I equivale a FACOM32302 - Estruturas de Dados I  OU FACOM32201 - Algoritmos e Programação II\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32303"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI013"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 68, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32305"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI015"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 76, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FAGEN39050"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI001"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 81, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32401"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI016"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 93, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32402"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI011"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 100, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32403"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI030"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 107, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32404"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI018"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 112, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FAMAT32401"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI014"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 116, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32304"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI021"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 120, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32502"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI072"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 122, coluna Curso: \"BSI-2016-1\". Observação do quadro: \"Optativa\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32503"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI046"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 125, coluna Curso: \"BSI-2016-1\". Observação do quadro: \"Optativa\". O relatório SIE 11.02.01.99.13 da versão 2022-2 não lista GSI046 entre as equivalências de FACOM32503; lista GSI046 para FACOM39048, par que está no quadro do currículo 2016-1 (linha 229).",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32504"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI023"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 130, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FAMAT39505"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI017"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 138, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32603"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI019"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 149, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32604"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI033"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 154, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32605"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI024"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 158, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32606"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI028"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 161, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32704"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI037"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 166, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32705"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI027"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 175, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32703"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "FACOM31701"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 178, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32804"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI035"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 181, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FADIR39802"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI036"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 183, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32803"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "FACOM31802"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 185, coluna Curso: \"BSI-2016-1\". A célula do nome traz, em segunda linha, \"Artigo publicado QUALIS/CAPES\", sem código; essa condição não foi representada.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39042"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI042"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 190, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39043"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI044"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 193, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39044"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI047"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 195, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39045"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI041"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 196, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39046"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI043"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 199, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39047"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI045"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 202, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39049"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI048"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 206, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39050"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI050"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 208, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39051"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI056"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 212, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39052"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI057"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 215, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39053"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI058"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 217, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39054"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI053"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 221, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39055"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI066"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 223, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39056"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI067"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 226, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39057"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI070"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 232, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39058"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI076"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 233, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39059"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI080"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 237, coluna Curso: \"BSI-2016-1\". O relatório SIE 11.02.01.99.13 da versão 2022-2 não lista GSI080 entre as equivalências de FACOM39059.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39060"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI081"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 240, coluna Curso: \"BSI-2016-1\". O relatório SIE 11.02.01.99.13 da versão 2022-2 não lista GSI081 entre as equivalências de FACOM39060.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM39061"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI082"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), linha 243, coluna Curso: \"BSI-2016-1\".",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    },
+    {
+      "tipo": "TOTAL",
+      "origem": [
+        {
+          "grade": "bsi-2022-2",
+          "codigo": "FACOM32201"
+        }
+      ],
+      "equivalentes": [
+        {
+          "grade": "bsi-2016-1",
+          "codigo": "GSI006"
+        }
+      ],
+      "cargaHoraria": null,
+      "observacoes": "Quadro de equivalências do currículo 2022-2 (XLSX de 23/07/2026), observação da linha 63: \"GSI006 - Estrutura de Dados I equivale a FACOM32302 - Estruturas de Dados I  OU FACOM32201 - Algoritmos e Programação II\". A linha só lista FACOM32302; este item é a segunda alternativa da observação.",
+      "statusValidacao": "PENDENTE_CONFERENCIA",
+      "fonte": {
+        "url": "https://facom.ufu.br/system/files/conteudo/quadro_equivalencias-bsi-curriculo_novo-23jul2026_1.xlsx",
+        "documento": "Quadro de equivalências BSI Currículo Novo 2022-2 (FACOM, planilha XLSX de 23/07/2026, link \"Quadro de equivalências- currículo 2022/2\" da página https://facom.ufu.br/graduacao/sistemas-de-informacao-campus-santa-monica/fichas-de-disciplina; lida digitalmente célula a célula)",
+        "coletadoEm": "2026-10-20",
+        "metodo": "pdf-texto"
+      }
+    }
+  ]
+}

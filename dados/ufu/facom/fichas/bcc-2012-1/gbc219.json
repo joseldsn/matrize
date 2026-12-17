@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC219",
+  "versao": "bcc-2012-1",
+  "nome": "Projeto de Redes de Computadores",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 45,
+  "chPratica": 15,
+  "chTotal": 60,
+  "nucleoFormacao": "Tecnológica / Profissional",
+  "preRequisitosTexto": "Livre (PPC 2010-2, Tabela 4). Optativas só depois da aprovação em todas as disciplinas dos três primeiros períodos (PPC 2010-2, Integralização Curricular).",
+  "coRequisitosTexto": "Não há (ficha da disciplina).",
+  "ementa": null,
+  "objetivos": null,
+  "programa": null,
+  "bibliografiaBasica": null,
+  "bibliografiaComplementar": null,
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": null,
+  "observacoesColeta": "Ficha: FACOM, optativa, 30/30/60, pré e correquisitos 'não há'. DIVERGÊNCIA: as Tabelas 4 e 7 do PPC 2010-2 trazem 45/15/60 (o PPC 2023-1 e a ficha SEI do currículo 2023-1 também). Até 28/10/2026 valia a ficha (atributo: ficha > PPC); desde então vale 45/15/60, que também é o do relatório 11.02.01.99.13 do SIE, versão 2012-1B, gerado em 23/10/2026 (p. 25): o SIE é o que a matrícula usa.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gbc219-projeto-de-redes-de-computadores.pdf",
+    "documento": "Ficha de disciplina GBC219, BCC Currículo 2012-1 (página oficial de fichas)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

@@ -1,0 +1,95 @@
+@startuml
+skinparam dpi 220
+skinparam defaultFontName Arial
+skinparam defaultFontSize 12
+skinparam monochrome true
+skinparam shadowing false
+skinparam linetype ortho
+skinparam ranksep 45
+hide circle
+hide stereotype
+
+entity "Usuario" as Usuario {
+  * id : String <<PK>>
+  --
+  * email : String <<UQ>>
+  * senhaHash : String
+  * nome : String
+  * role : Role
+  cursoAtualId : String? <<FK>>
+  matrizCurricularId : String? <<FK>>
+  anoIngresso : Int?
+  * ativo : Boolean
+  emailVerificadoEm : DateTime?
+  primeirosPassosEm : DateTime?
+  * senhaProvisoria : Boolean
+}
+entity "EmailVerificationToken" as EmailVerificationToken {
+  * id : String <<PK>>
+  --
+  * usuarioId : String <<FK>>
+  * token : String <<UQ>>
+  * expiraEm : DateTime
+  usadoEm : DateTime?
+}
+entity "PasswordResetToken" as PasswordResetToken {
+  * id : String <<PK>>
+  --
+  * usuarioId : String <<FK>>
+  * token : String <<UQ>>
+  * expiraEm : DateTime
+  usadoEm : DateTime?
+}
+entity "LimiteTentativa" as LimiteTentativa {
+  * chave : String <<PK>>
+  --
+  * inicio : DateTime
+  * tentativas : Int
+}
+entity "CoordenacaoCurso" as CoordenacaoCurso {
+  * id : String <<PK>>
+  --
+  * usuarioId : String <<FK>>
+  * cursoId : String <<FK>>
+  * ativa : Boolean
+  ..
+  {field} UQ (usuarioId, cursoId)
+}
+entity "AuditoriaLog" as AuditoriaLog {
+  * id : String <<PK>>
+  --
+  * usuarioId : String <<FK>>
+  * role : Role
+  * acao : String
+  * entidade : String
+  * entidadeId : String
+  cursoId : String?
+  valorAnterior : Json?
+  valorNovo : Json?
+}
+entity "ImportacaoLote" as ImportacaoLote {
+  * id : String <<PK>>
+  --
+  * dataset : String
+  * versao : String
+  * executadoEm : DateTime
+  executor : String?
+  * resumo : Json
+}
+entity "Curso" as Curso <<outra área>> #line.dashed {
+  * id : String <<PK>>
+}
+entity "MatrizCurricular" as MatrizCurricular <<outra área>> #line.dashed {
+  * id : String <<PK>>
+}
+
+Usuario }o--o| Curso
+Usuario }o--o| MatrizCurricular
+EmailVerificationToken }o--|| Usuario
+PasswordResetToken }o--|| Usuario
+CoordenacaoCurso }o-right-|| Usuario
+CoordenacaoCurso }o--|| Curso
+AuditoriaLog }o--|| Usuario
+Usuario -[hidden]down- LimiteTentativa
+Usuario -[hidden]down- ImportacaoLote
+@enduml

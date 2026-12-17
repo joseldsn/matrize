@@ -1,0 +1,26 @@
+{
+  "codigo": "FAMAT39210",
+  "versao": "bsi-mc",
+  "nome": "Cálculo Diferencial e Integral",
+  "unidadeOfertante": "FAMAT",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Conceitos básicos; Limites; Derivação; Integração.",
+  "objetivos": "Geral: O objetivo geral é introduzir os conceitos de derivada e integral para funções reais e explorar suas\ninúmeras aplicações, como por exemplo, no esboço de gráficos e no cálculo de áreas, assim como\napresentar as aplicações mais diretamente relacionadas com a computação.\nEspecíficos:\nIntroduzir a noção de limite;\nEstudar os resultados dos teoremas de Weierstrass e o Teorema Fundamental do Cálculo;\nEntender que toda função contínua em um intervalo fechado e limitado assume um valor máximo\nabsoluto e um valor mínimo absoluto;\nAprender o teorema do valor médio;\nRelacionar integral à derivada;\nFornecer um método eficiente de cálculo de derivadas e integrais.",
+  "programa": "1. Conceitos Básicos\n1. Números reais e suas propriedades\n2. Módulo, desigualdades\n3. Função, domínio, imagem e gráfico Inversão de funções e outras operações\n4. Funções trigonométricas e suas inversas\n5. Funções: exponencial e logarítmica\n2. Limites e Derivação\n1. Limites, continuidade e derivação\n2. Regras de derivação\n3. Derivadas trigonométricas\n4. Reta tangente e aproximação linear\n5. A regra da cadeia e derivada da inversa\n6. O teorema do valor médio, crescimento e decrescimento\n7. Pontos de inflexão e concavidade\n8. Assíntotas, esboço de gráficos\n9. Weierstrass, Cauchy e L'Hospital\n10. Aplicações de Extremos locais e Extremos absolutos\n3. Integração\n1. Integral indefinida, mudança de variável ou substituição\n2. Integração por partes\n3. Somas de Riemann e integral definida\n4. O Teorema Fundamental do Cálculo",
+  "bibliografiaBasica": "GONÇALVES, Miriam B.; FLEMMING, Diva M. Cálculo A: funções, limite, derivação, integração. 6. ed. São\nPaulo: Prentice Hall, 2006.\nLEITHOLD, Louis. Cálculo com geometria analítica. 3. ed. São Paulo: Harbra, 1994. v.1.\nSTEWART, James. Cálculo. 7. ed. São Paulo: Cengage Learning, 2014. v. 1.",
+  "bibliografiaComplementar": "BOULOS, Paulo. Cálculo diferencial e integral. São Paulo: Makron Books, 1999. v. 1.\nGUIDORIZZI, Hamilton L. Um curso de cálculo. 5. ed. Rio de Janeiro: LTC, 2002. v.1.\nKREYSZIG, Erwin. Matemática superior. Rio de Janeiro: LTC, 1969. v. 1.\nMUNEM, Mustafa, FOULIS, David J. Cálculo. Rio de Janeiro: Guanabara Koogan, 1982. v. 1.\nTHOMAS, George B. Cálculo. 10. ed. São Paulo: Pearson Education do Brasil, 2006. v. 1.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/famat39210-calculo-diferencial-e-integral.pdf",
+    "documento": "Ficha de componente curricular FAMAT39210 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

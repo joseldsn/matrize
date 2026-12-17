@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI044",
+  "versao": "bsi-2016-1",
+  "nome": "Compiladores",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Gramáticas. Autômatos. Análise léxica. Análise sintática. Geração de código. Recuperação de erros. Meta-compiladores.",
+  "objetivos": "Ao final do curso, o aluno deverá ser capaz de definir gramáticas concretas e implementar uma linguagem de programação simples contendo declarações de variáveis globais e de procedimentos e funções com contexto local usando as técnicas estabelecidas de construção de compiladores.",
+  "programa": "1. Visão Geral do Curso\n2. Gramáticas Regulares, Expressões Regulares e Análise Léxica\n3. Gramáticas Livres de Contexto e Análise Sintática\na. Transformações em gramáticas\nb. Algumas propriedades importantes de gramáticas: First e Follow\nc. Análise Top-Down\ni. Método LL(1)\nii.com Descida Recursiva\nd. Análise Bottom-UP (ou Shift-Reduce)\ni. Método LR(0)\nii.Método SLR(1)\niii. Método LR(1)\niv. Método LALR(1)\ne. Tratamento de erros sintáticos\n4. Tradução dirigida por sintaxe e Análise Semântica\na. Construção de árvore de sintaxe abstrata\nb. Construção da tabela de símbolos\nc. Verificação de tipos\n5. Ambientes de Execução e Geração de código\na. Pilha de execução\nb. Máquinas de execução\ni. Máquinas de registradores\nii.Máquinas de pilha\n1. Máquina TAM\nc. Geração de código intermediário\nd. Geração de código\n6. Tópicos Especiais e Revisões\na. Geradores de analisadores/tradutores dirigidos por sintaxe\ni. JFlex / Cup (Lex / Yacc)\nb. Alocação de registradores\nc. Otimização de código",
+  "bibliografiaBasica": "AHO, A., et al. Compiladores: Princípios, Técnicas e Ferramentas. Pearson – Addison-Wesley. 2007. 2ª. ed.\nLOUDEN, K. Compiladores: Princípios e Práticas. Thomson Pioneira. 2004.\nGRUNE, D., et al. Projeto Moderno de Compiladores: implementação e aplicações . Campus, 2001.",
+  "bibliografiaComplementar": "APPEL, A. W. Modern Compiler Implementation in Java , Cambridge University Press, 2002. 2ª.ed.\nWATT, D., BROWN, D. Programming Language Processors in Java: compilers and interpreters. Prentice Hall. 2000.\nMÁRCIO DELAMARO. Como construir um compilador utilizando ferramentas Java. Novatec. 2004.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, quadro de optativas sugeridas da Formação Tecnológica, pp. 23 e 24); a ficha não tem esse campo.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi044-compiladores.pdf",
+    "documento": "Ficha de disciplina GSI044 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

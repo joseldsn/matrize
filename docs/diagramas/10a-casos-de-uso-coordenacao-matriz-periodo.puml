@@ -1,0 +1,38 @@
+@startuml
+skinparam dpi 220
+skinparam defaultFontName Arial
+skinparam defaultFontSize 12
+skinparam monochrome true
+skinparam shadowing false
+skinparam actorStyle awesome
+left to right direction
+
+actor "Coordenação\nde curso" as C
+
+rectangle "MATRIZE" {
+  package "Matriz curricular" {
+    usecase "RF016 Criar a matriz" as RF016
+    usecase "RF017 Editar e publicar a matriz" as RF017
+    usecase "RF018 Arquivar, excluir ou copiar a matriz" as RF018
+    usecase "RF019 Importar a matriz do relatório Currículo dos Cursos" as RF019
+    usecase "RF020 Marcar dados importados como conferidos" as RF020
+  }
+  package "Período letivo" {
+    usecase "RF021 Manter os períodos letivos" as RF021
+    usecase "RF022 Manter as ofertas e os horários" as RF022
+    usecase "RF023 Ver conflitos de sala e de professor" as RF023
+    usecase "RF024 Importar a oferta e publicar o período" as RF024
+  }
+}
+
+C -- RF016
+C -- RF017
+C -- RF018
+C -- RF019
+C -- RF020
+C -- RF021
+C -- RF022
+C -- RF023
+C -- RF024
+RF024 .> RF023 : <<include>>
+@enduml

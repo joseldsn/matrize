@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI528",
+  "versao": "bsi-mc",
+  "nome": "Gestão Empresarial",
+  "unidadeOfertante": "FAGEN",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Conceitos básicos de administração de empresas. Estrutura Organizacional. Departamentalização.\nConceito bens e serviços, objetivos de desempenho. A função Produção e sua inter-relação com a\nestrutura da empresa. Administração sinérgica; conceitos de liderança. Sistemas de Gestão integrada;\nplanos de gestão. Administração por objetivos; conceitos de visão, missão políticas e indicadores de\ndesempenho. Administração participativa. Visão sistêmica da empresa. Tecnologia da informação e\nempresas modernas. Administração estratégica; planejamento empresarial.",
+  "objetivos": "Geral: Capacitar o estudante a identificar as formas de administração, bem como administrar estas\norganizações.\nEspecíficos:\nPromover ao futuro profissional de Sistema de Informação os conhecimentos básicos de gestão\nempresarial,\nPossibilitar ao futuro profissional de Sistema de Informação compreender as estruturas\norganizacionais,\nProporcionar ao futuro profissional de Sistema de Informação conhecer as formas de\nadministração,\nPermitir ao futuro profissional de Sistema de Informação perceber as formas de avaliação de seu\ndesempenho através do gerenciamento de indicativos financeiros, relativos a cliente e de\nqualidade e produtividade.",
+  "programa": "1. A administração de empresa – conceitos\n1. Conceitos básicos\n2. Premissas básicas das escolas de administração\n2. Estrutura Organizacional\n1. Tipos principais de organogramas\n2. Componentes, condicionantes, níveis de influência e de abrangência\n3. Administração da produção\n1. Entradas e saídas principais e secundárias da organização, seus bens e serviços\n2. Os 5 objetivos de desempenho da operação empresarial - rapidez, flexibilidade, qualidade,\nconfiabilidade e custo\n4. Administração por objetivos\n1. Conceitos e origem\n2. Características, fixação de objetivos e ciclo da APO\n3. O conceito de cliente-fornecedor interno\n5. A gestão da qualidade\n1. O gerenciamento da qualidade\n2. O conceito de cliente-fornecedor interno\n6. Administração estratégica\n1. Planejamento estratégico\n2. Planejamento empresarial\n3. Unidades estratégicas de negócios\n7. Administração participativa\n1. Concepções de participação\n2. Co-gestão\n8. As decisões na empresa e a utilização de indicadores de desempenho (financeiro, qualidade e\nprodutividade)\n1. Balanced Scorecard\n2. Indicadores financeiros\n9. Plano de gestão integrada\n1. Conceito de ERP\n2. Tipos de ERP",
+  "bibliografiaBasica": "CHIAVENATO, Idalberto. Introdução à teoria geral da administração. 8. ed. Rio de Janeiro: Elsevier, 2011.\nOLIVEIRA, Djalma de P. R. de. Planejamento estratégico: conceitos, metodologia e práticas. 31. ed. São\nPaulo: Atlas, 2013.\nSOBRAL, Filipe; PECI, Alketa. Administração: teoria e prática no contexto brasileiro. São Paulo: Prentice\nHall do Brasil, 2008.",
+  "bibliografiaComplementar": "CALDEIRA, Jorge. 100 Indicadores da Gestão - Key Performance Indicators. São Paulo: Grupo Almedina,\n2018. E-book. Disponível em: https://www.sistemas.ufu.br/biblioteca-\ngateway/minhabiblioteca/9789896940379. Acesso em: 19 jan. 2023.\nCAMPOS, Vicente F. TQC: controle da qualidade total (no estilo japonês). 8. ed. Nova Lima, MG: INDG\nTecs, 2004.\nHEIL, Gary; BENNIS, Warren; STEPHENS, Deborah C. Douglas McGregor em foco: gerenciando o lado\nhumano da empresa. Rio de Janeiro: Qualitymark, 2002.\nOLIVEIRA, Djalma de P. R. Sistemas, organização e métodos: uma abordagem gerencial. 21. ed. São\nPaulo: Atlas, 2013. E-book. Disponível em: https://www.sistemas.ufu.br/biblioteca-\ngateway/minhabiblioteca/9788522482115. Acesso em: 08 ago. 2022.\nSLACK, Nigel; CHAMBERS, Stuart; JOHNSTON, Robert. Administração da produção. 3. ed. São Paulo:\nAtlas, 2009.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi528-gestao-empresarial_0.pdf",
+    "documento": "Ficha de componente curricular GSI528 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

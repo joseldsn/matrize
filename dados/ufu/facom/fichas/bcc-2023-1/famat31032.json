@@ -1,0 +1,26 @@
+{
+  "codigo": "FAMAT31032",
+  "versao": "bcc-2023-1",
+  "nome": "Cálculo Numérico",
+  "unidadeOfertante": "FAMAT",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Zeros de Funções; Sistemas de Equações Lineares; Ajuste de Curvas usando o\nMétodo dos Quadrados Mínimos; Interpolação Polinomial; Integração Numérica;\nSolução Numérica de Equações Diferenciais Ordinárias.",
+  "objetivos": "Explicar os fundamentos dos principais métodos numéricos e utilizá-los com senso\ncrítico, na simulação computacional de problemas físicos. Em todas as unidades que\ncompõem a ementa, o objetivo é apresentar as técnicas mais utilizadas, estudar a\nconvergência e possibilitar a escolha do método mais adequado a cada situação\natravés da comparação dos diversos métodos estudados.",
+  "programa": "1. ZEROS DE FUNÇÕES\n1.1 Introdução\n1.2 Isolamento das Raízes\n1.3 Método da Bisseção\n1.4 Método da Iteração Linear\n1.5 Método de Newton Raphson\n2. SISTEMAS DE EQUAÇÕES LINEARES\n2.1 Introdução\n2.2 Métodos Iterativos\n2.3 Estudo da Convergência dos Métodos Iterativos\n2.4 Método de Gauss-Jacobi e Método de Gauss-Seidel\n3. AJUSTE DE CURVAS - MÉTODO DOS QUADRADOS MÍNIMOS\n3.1 Caso Discreto: Linear e Não-linear\n3.2 Análise do resultado: coeficiente de correlação\n4. INTERPOLAÇÃO POLINOMIAL\n4.1 Estudo da existência e unicidade do polinômio interpolador\n4.2 Polinômio de Lagrange\n4.3 Fórmula de Newton com Diferenças Divididas\n4.4 Estudo do erro da interpolação polinomial\n4.5 Interpolação Inversa\n5. INTEGRAÇÃO NUMÉRICA\n5.1 Introdução\n5.2 Método de Newton-Cotes\n5.3 Regra dos Trapézios\n5.4 Regra 1/3 de Simpson\n5.5 Estudo do erro da integração numérica\n6. EQUAÇÕES DIFERENCIAIS ORDINÁRIAS\n6.1 Introdução\n6.2 Métodos da Série de Taylor\n6.3 Método de Euler\n6.4 Métodos de Runge-Kutta\n6.5 Métodos de Passo Múltiplo\n6.6 Equações Diferenciais de ordem superior",
+  "bibliografiaBasica": "1. BARROS, S. V. R. et al. Curso de cálculo numérico. 2. ed. Rio de Janeiro: LTC,\n1980.\n2. MASSARANI, G. Introdução ao cálculo numérico. Rio de Janeiro: Ao Livro\nTécnico, 1970.\n3. RUGGIERO, M. A. G.; LOPES, V. L. R. Cálculo numérico: aspectos teóricos e\ncomputacionais. 2. ed. São Paulo: Makron Books, 1996.",
+  "bibliografiaComplementar": "1. BARROS, I. Q. Introdução ao cálculo numérico. São Paulo: E. Blucher, 1972.\n2. CARNAHAM, B.; LUTHER, H. A.; WILKES, J. O. Applied numerical methods. Nova\nYork: J. Wiley, 1969.\n3. CHAPRA, S. C.; CANALE, R. P. Métodos numéricos para engenharia. 7. ed.\nPorto Alegre: McGraw Hill, 2016.\n4. FRANCO, N. B. Cálculo numérico. São Paulo: Prentice Hall, 2006.\n5. MORAES, C. D.; MARINS, J. M. Cálculo numérico computacional: teoria e\nprática. São Paulo: Atlas, 1994.\n6. FREITAS, R. O.; CORRÊA, R. I. L.; VAZ, P. M. S. Cálculo numérico. Porto Alegre:\nSAGAH, 2019. E-book. Disponível em: https://www.sistemas.ufu.br/biblioteca-\ngateway/minhabiblioteca/9788595029453. Acesso em: 10 jul. 2023.\n7. DORNELLES FILHO, A. A. Fundamentos de cálculo numérico. Porto Alegre:\nBookman, 2016. E-book. Disponível em: https://www.sistemas.ufu.br/biblioteca-\ngateway/minhabiblioteca/9788582603857. Acesso em: 10 jul. 2023.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 29 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5114806_ficha_de_componente_curricular_famat31032.pdf",
+    "documento": "Ficha de componente curricular FAMAT31032, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

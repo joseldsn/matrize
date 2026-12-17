@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM34204",
+  "versao": "bia-2026-1",
+  "nome": "Metodologia Científica em Computação e Informática",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 0,
+  "chTotal": 30,
+  "nucleoFormacao": "Núcleo de Formação Humanística",
+  "preRequisitosTexto": "Livre (PPC, Quadro 9, p. 23; Res. CONSUN 120/2025, Art. 2º, p. 2)",
+  "coRequisitosTexto": "Livre (PPC, Quadro 9, p. 23; Res. CONSUN 120/2025, Art. 2º, p. 2)",
+  "ementa": "Preparação de um projeto - Desenvolvimento do projeto- Planejamento da coleta de dados- Análise dos resultados. Avaliação de trabalhos científicos. Questões éticas em pesquisa. Divulgação de trabalhos científicos: técnicas de redação e de apresentação oral.",
+  "objetivos": "Objetivo Geral:\nPropor, conduzir, descrever e apresentar um trabalho de pesquisa científica, a partir de técnicas para guiá-lo nas diversas fases de um projeto: descrição da proposta, método a ser utilizado no desenvolvimento da proposta, avaliação da proposta, análise dos resultados, apresentação dos resultados em forma escrita e oral.\nObjetivos Específicos:\n1. Entender os conceitos básicos de pesquisa científica;\n2. Elaborar um projeto de pesquisa com tema, problema e objetivos definidos;\n3. Aplicar métodos e técnicas de coleta e análise de dados;\n4. Interpretar e discutir os resultados da pesquisa;\n5. Desenvolver o trabalho científico seguindo normas acadêmicas.",
+  "programa": "1. Estilos de pesquisa em Ciência da Computação.\n2. Diretrizes para pesquisa teórica, observacional, experimental.\n3. Formulação de hipóteses e técnicas de testes e validação.\n4. Técnicas de amostragem e coleta de dados.\n5. Preparação de um trabalho científico: escolha do tema, do problema, revisão bibliográfica, delimitação dos objetivos e metas a serem alcançados, descrição do método.\n6. Ética: plágio, autoplágio, autoria, confidencialidade e conflitos de interesse.\n7. Avaliação de trabalhos de pesquisa científica.\n8. Técnicas de redação de artigos científicos.\n9. Técnicas de apresentação de artigos científicos",
+  "bibliografiaBasica": "1. WAZLAWICK, Raul Sidnei. Metodologia de Pesquisa para Ciência da Computação. Rio de Janeiro: Elsevier, c2009.\n2. ZOBEL, Justin. Writing for Computer Science. 2nd ed. London: Springer, c2005.\n3. POPPER, Karl Raimund. A Lógica da Pesquisa Científica. 2. ed. São Paulo: Cultrix, c1972.",
+  "bibliografiaComplementar": "1. MARCONI, Marina de Andrade. Fundamentos de metodologia científica. 7. ed. São Paulo: Atlas, 2010.\n2. KÖCHE, José Carlos. Fundamentos de Metodologia Científica: teoria da ciência e iniciação à pesquisa. 21. ed. Petrópolis: Vozes, 2002.\n3. LAKATOS, Eva Maria. Fundamentos de Metodologia Científica. 4. ed. rev. e ampl. São Paulo: Atlas, 2001.\n4. CERVO, Amado Luiz; BERVIAN, Pedro Alcino; SILVA, Roberto da. Metodologia Científica. 6. ed. São Paulo: Prentice Hall, c2007.\n5. BIANCHETTI, Lucídio; MACHADO, Ana Maria Netto (org.). A Bússola do Escrever: desafios e estratégias na orientação de teses e dissertações. Florianópolis: Ed. da UFSC, 2002.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Código FACOM34204 pelo relatório SIE 11.02.03.99.02 (Oferta de Disciplinas por Curso, curso 1723413BM) de 2026-2 (24/08/2026), com Período Ideal 2, e pelo quadro de horários 2026-2. O campo CÓDIGO da ficha SEI está vazio. CH, unidade e conteúdo (objetivos, ementa, programa e bibliografias) da Ficha de Componente Curricular SEI nº 6855908 (Processo 23117.081361/2025-01, assinada em 12/11/2025), transcritos do HTML da consulta pública do SEI. A numeração das listas em objetivos, programa, bibliografia básica, bibliografia complementar foi reconstruída da estrutura de listas aninhadas do HTML (o SEI desenha os números, não os grava no texto); itens de lista sem número aparecem com \"•\". CH da ficha confere com o SIE e com o PPC (Quadro 9). Núcleo de formação pelo PPC (Quadro 1, p. 16, e Quadro 5, p. 18). Páginas do PPC são as do PDF.",
+  "fonte": {
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5Sj46fAGWIBP71wYJFoAQDZrg5aXtS_kKUpp7bShwUyZ-Lj9mTFC0pWdnSu46AHGJQskbBIOwrvgpEriNRO1Pt8",
+    "documento": "Ficha de Componente Curricular SEI nº 6855908 (Processo 23117.081361/2025-01), Bacharelado em Inteligência Artificial, ligada na página de fichas do curso; código FACOM34204 pelo relatório SIE 11.02.03.99.02",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pagina-web"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI523",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Banco de Dados II",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Banco de Dados I e Introdução a Programação de Computadores (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Características do SGBD: tipos de objetos, armazenamento de dados; Linguagem de descrição e\nmanipulação de objetos (inserção, alteração, exclusão, consulta), comandos para controle de integridade e de\nsegurança dos dados aplicadas a um SGBD; Linguagem procedural no servidor (funções e gatilhos);\nComunicação entre a aplicação (“front-end”) e o SGBD.",
+  "objetivos": "Ao final do curso o aluno estará apto a implementar sistemas de informação utilizando um gerenciador de\nbanco de dados que inclua as principais tecnologias disponíveis na área, por exemplo, integridade\nreferencial, controle concorrência, recuperação de falhas, funções, gatilhos e objetos complexos.",
+  "programa": "1. Interação com um SGBD\n2. Revisão: Modelo Entidade-Relacionamento e mapeamento para o modelo relacional.\n3. Ferramenta de modelagem de dados\n4. Criação de banco de dados usando a linguagem de descrição de dados de um SGBD\n5. Implementação de restrições de integridade e índices\n6. Linguagem de manipulação de dados: inserção e carga de um banco de dados\n7. Linguagem de manipulação de dados: consultas simples\n8. Linguagem de manipulação de dados: consultas aninhadas\n9. Linguagem de manipulação de dados: funções agregadas e agrupamentos\n10. Implementação de visões\n11. Linguagem procedural no servidor: funções\n12. Linguagem procedural no servidor: gatilhos\n13. Segurança e controle de acesso\n14. Transação e recuperação de falhas\n15. Implementação de objetos usando um SGBD\n16. Linguagem de manipulação de dados e interação com linguagens de desenvolvimento de aplicações",
+  "bibliografiaBasica": "ELMASRI, R.; NAVATHE, S. B. Sistemas de Banco de Dados: fundamentos e aplicações. 4. ed.\nSão Paulo: Addison Wesley, 2005.\nRAMAKRISHNAN, R.; GEHRICE, J. Sistemas de Gerenciamento de Banco de Dados. 3. ed.\nSão Paulo: McGraw Hill, 2008.\nSILBERSCHATZ, A.; KORTH, H.; SUDARSCHAN, S. Sistema de Banco de Dados. 5. ed. Rio de Janeiro:\nElsevier, 2006.",
+  "bibliografiaComplementar": "BEIGHLEY, L. Use a Cabeça - SQL. Rio de Janeiro: Alta Books, 2008.\nDATE, C.J. Introdução a Sistemas de Bancos de Dados. 8. ed. Rio de Janeiro: Campus, 2004.\nELMASRI, R.; NAVATHE, S. B. Fundamentals of database systems. 5. ed. New York: Addison Wesley,\n2006.\nGUIMARAES, C. C. Fundamentos de Banco de Dados. Campinas: Unicamp, 2003.\nTEOREY, T. J.; LIGHTSTONE, S.; NADEAU, T. Projeto e modelagem de bancos de dados. 4. ed. Rio de\nJaneiro: Campus, 2010.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Grafia conferida na imagem escaneada em 2026-10-20 e restaurada onde a coleta ou a camada de OCR a tinham mudado: aspas retas por aspas curvas, como na imagem (1 par). Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'Fundamentais of database' por 'Fundamentals of database'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi523-banco-de-dados-2.pdf",
+    "documento": "Ficha de componente curricular GSI523, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

@@ -1,0 +1,37 @@
+@startuml
+skinparam dpi 220
+skinparam defaultFontName Arial
+skinparam defaultFontSize 12
+skinparam maxMessageSize 150
+skinparam monochrome true
+skinparam shadowing false
+skinparam actorStyle awesome
+hide footbox
+autonumber
+
+actor "Aluno" as AL
+participant "Tela\nHorários" as T
+participant "Ações de\nservidor" as A
+participant "Serviços aluno e\nplanejamentos" as S
+database "Banco de\ndados" as DB
+
+AL -> T : abre Horários
+T -> S : carregarHorarios():\nofertas e semana\ndo aluno
+S -> DB : ofertaDisciplina,\nplanejamentoAluno
+T -> T : montarSemana(),\nconflitoComSemana()
+T --> AL : semana e ofertas,\ncom "Conflita com"
+AL -> T : pede "Adicionar"
+T -> A : adicionarTurmaAction()
+A -> S : adicionarOfertaNaSemana()\ncom ofertaParaSemana(),\ncarregarPlano() e\nconferirLugar()
+alt período não publicado, turma inativa ou disciplina já na semana
+  A --> T : { ok: false, erro }
+else turma aceita
+  S -> DB : create do vínculo;\nauditar()
+  T --> AL : "Adicionada à sua\nsemana." ou\n"Adicionada, em\nconflito com [...]."
+end
+AL -> T : no conflito, "Trocar"
+T -> A : trocarTurmaAction()
+A -> S : trocarNaSemana()
+S -> DB : $transaction: delete\ne create do vínculo;\nauditar()
+T --> AL : "Trocada para a\nturma [...]." e, após\nrecarregar() e\nmontarSemana(),\n"Conflito resolvido."
+@enduml

@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39034",
+  "versao": "bsi-mc",
+  "nome": "Tópicos Especiais em Computação II",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Entende-se que o campo da computação é formado por áreas de conhecimento específicas, com seus\nrespectivos conteúdos, que podem ser distribuídas em diversas matérias. O corpo de conhecimento da\ncomputação, segundo ACM/IEEE Computing Curricula (2001):\n1. Estruturas discretas\n2. Fundamentos de programação\n3. Algoritmos e complexidade\n4. Linguagens de programação\n5. Arquitetura e organização\n6. Sistemas operacionais\n7. Computação centrada-em-redes\n8. Interação humano-computador\n9. Computação gráfica e visual\n10. Sistemas inteligentes\n11. Gerenciamento da informação\n12. Engenharia de software\n13. Aspectos sociais e profissionais\n14. Métodos numéricos e ciência computacional\nA disciplina apresenta ementa variável, fazendo uma abordagem de tópicos genéricos e/ou específicos\nsobre computação, conforme aprovação do Colegiado de Curso, considerando o corpo de conhecimento\nda computação.",
+  "objetivos": "Cobrir um tema de computação com mais profundidade ou mesmo para abordar um assunto novo na\nárea. À medida que uma disciplina de tópicos especiais em computação se consagra em audiência e\ninteresse, ela é incorporada ao currículo como optativa com ementa definida, recebendo código próprio.",
+  "programa": "Programa a ser definido a partir da definição da ementa, ambos conforme aprovação do Colegiado de\nCurso.",
+  "bibliografiaBasica": "CORMEN, Thomas H. et al. Algoritmos: teoria e prática. Rio de Janeiro: Campus, 2002.\nMILANI, André. Construindo aplicações web com PHP e MySQL. São Paulo: Novatec, 2010.\nTURBAN, Efraim; RAINER JUNIOR, R. Kelly; POTTER, Richard E. Introdução a sistemas de informação: uma\nabordagem gerencial. Rio de Janeiro: Campus, 2007.",
+  "bibliografiaComplementar": "DAVIS, Michele E.; PHILIPS, Jon A. Aprendendo PHP e MySQL. 2. ed. Rio de Janeiro: Alta Books, 2008.\nDEITEL, Paul J.; DEITEL, Harvey. Java: como programar. 8. ed. São Paulo: Prentice Hall, 2010.\nHUNT, Andrew; THOMAS, David. O Programador pragmático. Porto Alegre: Bookman, 2010. E-book.\nDisponível\nem:\nhttps://www.sistemas.ufu.br/biblioteca-gateway/minhabiblioteca/9788577807345.\nAcesso em: 09 ago. 2022.\nMARTIN, Robert C. et al. Código Limpo: habilidades práticas do Agile Software. Rio de Janeiro: Alta Books,\n2009.\nMEDEIROS, Adelardo A. D. et al. Robótica móvel. Rio de Janeiro: LTC, 2014. E-book. Disponível em:\nhttps://www.sistemas.ufu.br/biblioteca-gateway/minhabiblioteca/978-85-216-2642-8. Acesso em: 09\nago. 2022",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39034-topicos-especiais-em-computacao-ii.pdf",
+    "documento": "Ficha de componente curricular FACOM39034 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

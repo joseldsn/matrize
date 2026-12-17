@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI073",
+  "versao": "bsi-2022-2",
+  "nome": "Tópicos Especiais de Inteligência Artificial",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Abordagem de tópicos genéricos e/ou específicos sobre Inteligência Artificial, conforme aprovação do\nColegiado de Curso.",
+  "objetivos": "Aplicação de técnicas de Inteligência Artificial para resolver problemas práticos complexos.",
+  "programa": "1. Inteligência Artificial Aplicada aos Jogos\n2. Inteligência Artificial Aplicada à Criptografia\n3. Inteligência Artificial Aplicada à Educação\n4. Inteligência Artificial Aplicada à automação de Sistemas\n5. Inteligência Artificial Aplicada ao Processamento de Linguagem Natural",
+  "bibliografiaBasica": "ARARIBÓIA, G. Inteligência artificial: um curso prático. Rio de Janeiro: LTC, 1988.\nBITTENCOURT, G. Inteligência artificial: ferramentas e teorias. Campinas: Ed. da Unicamp, 1996.\nREZENDE, S. O. (org.). Sistemas inteligentes: fundamentos e aplicações. Barueri: Manole, 2005.\nRUSSELL, S. J.; NORVIG, P. Artificial intelligence: a Modern Approach. 3. ed. Noida: Dorling Kindersley,\nc2014.",
+  "bibliografiaComplementar": "HAYKIN, S. S. Redes neurais: princípios e prática. 2. ed. Porto Alegre: Bookman, 2001.\nLINDEN, R. Algoritmos genéticos: uma importante ferramenta da inteligência computacional. 2. ed. São\nPaulo: Brasport, 2008.\nSIMÕES, M. G.; SHAW, I. S. Controle e modelagem Fuzzy. 2. ed. São Paulo: Blucher, 2007.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. AVISO DE EXTRAÇÃO: Nome no PDF (\"Tópicos Especiais de Inteligência Ar fi cial\") difere da página de fichas (\"Tópicos Especiais de Inteligência Artificial\"). Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi073-topicos_especiais_de_inteligencia_artificial.pdf",
+    "documento": "Ficha de componente curricular GSI073 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

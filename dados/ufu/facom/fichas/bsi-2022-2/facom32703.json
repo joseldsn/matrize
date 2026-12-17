@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM32703",
+  "versao": "bsi-2022-2",
+  "nome": "Projeto de Graduação I",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 15,
+  "chPratica": 90,
+  "chTotal": 105,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "1695 horas",
+  "coRequisitosTexto": null,
+  "ementa": "Normas e aspectos de uma pesquisa. Estrutura e planejamento da pesquisa: Tema, formulação do\nproblema, objetivos e justificativas. Hipóteses, Referencial teórico, Citações, Artigo, Monografia.\nElaboração de projeto de Trabalho de Conclusão de Curso (TCC). Desenvolvimento da primeira parte\ndoTCC.",
+  "objetivos": "Objetivos Gerais: Iniciar o aluno em trabalho de pesquisa, estimulando sua capacidade investigativa e\nprodutiva, contribuindo para sua formação básica, profissional e científica. Objetivos Específicos:\nCapacitar o aluno a utilizar métodos de pesquisa para melhor compreender e expordeterminados\naspectos do aprendizado. Elaborar e desenvolver o primeiro momento de um Trabalho de Conclusão de\nCurso.",
+  "programa": "O desenvolvimento do TCC observará os princípios e formatos de apresentação de um trabalho científico,\ncom finalidade de habituar o aluno às normas técnicas, regras de pesquisa e apresentação de trabalhos\ncientíficos. O TCC deverá ser desenvolvido sob a orientação de um professor de carreira do magistério\nsuperior da UFU, e abordará, de modo sistemático, um tema específico, não necessariamente inédito, de\ninteresse da futura atividade profissional do aluno e vinculado à área de Sistemas de Informação. É\nesperado que a conclusão definitiva deste trabalho seja realizada na disciplina Trabalho de Conclusão de\nCurso II.",
+  "bibliografiaBasica": "BEZZON, L. C. Guia Prático de Monografias, Dissertações e Teses: Elaboração e Apresentação.\nCampinas: Alinea, 2004.\nECO, U. Como se faz uma Tese. São Paulo: Perspectiva, 2002 .\nLUCKESI, C. C. Fazer universidade e uma proposta metodológica. São Paulo: Cortez, 1997.",
+  "bibliografiaComplementar": "ECO, U. Como se faz uma tese. São Paulo: Editora Perspecti va, 1983.\nGIL, A. C. Como Elaborar Projetos de Pesquisa. São Paulo: Atlas, 1996.\nLUNA, S. V. Planejamento de Pesquisa: Uma introdução: elementos para uma análise metodológica.\nSãoPaulo: EDUC, 1996.\nSEVERINO, A. J. Metodologia do trabalho científico. São Paulo: Cortez, 1986.\nSILVA, A. M. et al. Guia para normalização de trabalhos técnico-científicos: projetos de pesquisa,\nmonografias, dissertacões e teses. Uberlândia: UFU, 2000.\nTHIOLLENT, M. Metodologia da Pesquisa - Ação. 7. ed. São Paulo: Cortez, 1996.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Pré-requisito pelo PPC 2022 (Quadro 10, p. 28: \"1695 horas\"; nota *** na p. 29: \"Para cursar Projeto de Graduação I, o discente deverá ter integralizado, no mínimo, 1695 horas em componentes curriculares.\"); o relatório SIE registra Carga Horária Vencida 1695. Requisito sem aresta na grade. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32703-projeto_de_graduacao_i.pdf",
+    "documento": "Ficha de componente curricular FACOM32703 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

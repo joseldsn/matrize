@@ -1,0 +1,40 @@
+@startuml
+skinparam dpi 220
+skinparam defaultFontName Arial
+skinparam defaultFontSize 12
+skinparam monochrome true
+skinparam shadowing false
+skinparam actorStyle awesome
+skinparam maxMessageSize 150
+hide footbox
+autonumber
+
+actor "Coordenação\nde curso" as C
+participant "Telas\nde horários" as T
+participant "Ações de\nservidor" as A
+participant "Serviços de\noferta e período" as S
+database "Banco de\ndados" as DB
+
+C -> T : envia o PDF da\noferta da UFU
+T -> A : previaOfertasAction(\nformData)
+A -> S : gerarPreviaOfertas():\nlê o PDF e consulta\ncurso e período
+alt arquivo ou relatório recusado
+  A --> T : { ok: false, erro,\noQueFazer }
+else Oferta de Disciplinas UFU reconhecida
+  C -> T : revisa a prévia\ne aplica
+  T -> A : importarOfertas\nAction(formData)
+  A -> S : aplicarImportacao\nOfertas()
+  S -> DB : $transaction: período,\nofertas e horários;\nauditar()
+  C -> T : confere Conflitos e\npede "Publicar"
+  T -> A : prepararPublicacao\nPeriodoAction(id)
+  A -> S : prepararPublicacao\nPeriodo(): conflitos\ne recusa
+  alt recusa: publicado, arquivado, sem oferta ativa\nou com oferta ativa de matriz em rascunho
+    T --> C : "Não é possível\npublicar" e o motivo
+  else sem recusa
+    T -> A : publicarAction(id),\nconfirmado o diálogo
+    A -> S : publicarPeriodo(\nid, usuarioId)
+    S -> DB : periodoLetivo.update(\nPUBLICADO); auditar()
+    T --> C : "Período publicado.\nOs alunos já podem\nconsultar."
+  end
+end
+@enduml

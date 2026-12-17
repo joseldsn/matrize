@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI035",
+  "versao": "bsi-2016-1",
+  "nome": "Auditoria e Segurança da Informação",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Fundamentos de Auditoria de Sistemas de Informações. Auditoria de Sistemas de Informações e de Sistemas em Desenvolvimento. Auditoria de Segurança. Padrões COBIT e ITIL. Controles gerais em ambiente de Tecnologia de Informações. Auditoria de segurança em ambiente de redes e Internet. Certificação de sistemas e de software. Introdução à Segurança da informação, Planejamento de Contingência e Continuidade de Negócios, Políticas e Normas em Segurança e Auditoria da Informação, Segurança em Aplicações, Segurança de Operações, Segurança de Redes e Telecomunicações.",
+  "objetivos": "Ao término do curso o aluno estará apto a propor ações necessárias para dotar os sistemas de informação de mecanismos de segurança que permitam garantir a integridade e recuperação de informações armazenadas em meio eletrônico. Para tal devem ser desenvolvidas as habilidades:\n- conhecimento dos fundamentos de auditoria de sistemas e TIC, conceitos e metodologias para planejar e realizar atividades regulares de mensuração e avaliação de processos, dados, sistemas, infra-estrutura e projetos de TIC;\n- capacidade de identificar evidências, causas e conseqüências de problemas encontrados;\n- capacidade de avaliar e recomendar ações de melhoria contínua, com ênfase em controles internos, qualidade e segurança da informação;\n- capacidade de descrever e tratar situações reais de trabalhos de auditoria no ambiente de TIC;\n- capacidade de fundamentar e apresentar conclusões em relatórios concisos e objetivos de auditoria;\n- capacidade de observar responsabilidades, atitudes e requisitos de ética e conduta do auditor de sistemas.",
+  "programa": "Conceitos Básicos.\nAmeaças e riscos nos sistemas de informação;\nNecessidade de uma Política de Segurança de Informações.\nSegurança de Informações.\nDefinição de uma Política de Segurança de Informações;\nControles de acesso lógico;\nControles de acesso físico;\nControles ambientais;\nPlanos de Contingência e Continuidade dos serviços de informática.\nAuditoria da Tecnologia da Informação.\nOrigem, evolução e visões de Auditoria;\nConceitos e princípios de Auditoria;\nGovernança e Valor de TIC;\nAbordagens em Auditoria de Sistemas;\nAuditoria e a Segurança da Informação;\nAuditoria e a Continuidade de Negócios e Serviços;\nAtribuições e perfil do Auditor de Sistemas;\nMetodologia de Auditoria\nCiclo e Metodologia de Auditoria de Sistemas;\nTécnicas e Ferramentas para auditar e monitorar controles;\nNormas e procedimentos de Auditoria de Sistemas;\nEstruturas de controle, frameworks e padrões de referência;\nAplicações de COBIT 4.1, ITIL V3 e ISO/IEC 20000 e 27000;\nProcesso de Auditoria\nPlanejamento anual de atividades;\nAvaliação de riscos e vulnerabilidades;\nAvaliação de maturidade de processos;\nAtividades de pré-auditoria;\nObjetivos e escopo de auditorias de sistemas;\nExecução e monitoramento de atividades;\nTestes e avaliação de controles;\nComunicação de resultados e conclusão;\nDesenvolvimento de plano de ação;\nAcompanhamento de recomendações;\nEstudos de caso.\nAuditoria da Informação e Segurança em Aplicações e Redes.",
+  "bibliografiaBasica": "LYRA, MAURICIO ROCHA; Segurança e auditoria em Sistemas de Informação; Ciência Moderna, 2008.\nDIAS, Cláudia. Segurança e auditoria da tecnologia da informação. Axcel Books, 2000.\nONOME, Joshua. Auditoria de Sistemas de Informações Rio de Janeiro,Atlas, 2008.",
+  "bibliografiaComplementar": "MOREIRA, Nilton Stringasci. Segurança mínima: uma visão corporativa da segurança de informações. Rio de Janeiro, Axcel Books, 2001.\nSCHMIDT, Paulo; SANTOS, Jose Luiz dos; ARIMA, Carlos Hideo. Fundamentos de Auditoria de Sistemas Rio de Janeiro, Atlas , 2006.\nCAMPOS, A.L.N. Sistema de Segurança da Informação: Controlando os Riscos. Visual Books, 2005.\nMARTINS, José Carlos Cordeiro. Gestão de projetos de segurança da informação. Rio de Janeiro, Brasport, 2003.\nTHOMPSON, M. A. Proteção e segurança na internet. Ed. Erica. 2002.\nPANTULLO, V. L. Estelionato eletrônico – Segurança na Internet. Ed. Juruá. 2003.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 3 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, p. 23); a ficha não tem esse campo.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi035-auditoria-e-seguranca-informacao.pdf",
+    "documento": "Ficha de disciplina GSI035 do BSI, Currículo 2016-1 (PDF escaneado, 3 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI561",
+  "versao": "bsi-mc",
+  "nome": "Programação Paralela e Distribuída",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Conceitos básicos de concorrência e paralelismo; conceitos básicos de avaliação de desempenho;\nmodelos de programação paralela; ferramentas de avaliação e depuração de programas paralelos.",
+  "objetivos": "O objetivo geral é introduzir conceitos de programação paralela, através do aprendizado de conceitos de\nparalelismo e de paradigmas de programação paralela. Bibliotecas de programação paralela auxiliam no\ncontato com atividades práticas, possibilitando a utilização dos conceitos abordados em situações reais.",
+  "programa": "1. Conceitos Básicos\n1. Conceitos de Thread e Processos.\n2. Concorrência e paralelismo.\n2. Avaliação de desempenho.\n1. Medidas de Desempenho (Speedup, eficiência, Lei de Amdahl)\n2. Escalanilidade\n3. Granularidade\n3. Modelos de programação paralela.\n1. Modelos de programação por troca de mensagens.\n1. Programação utilizando PVM.\n2. Programação utilizando MPI.\n3. Exemplos.\n2. Modelos de programação com Memória Compartilhada.\n1. Primitivas de Sincronização em memória compartilhada.\n2. Algoritmos paralelos com memória compartilhada.\n3. Programação utilizando bibliotecas OpenMP e Pthreads.\n4. Ferramentas de avaliação e depuração de programas paralelos.",
+  "bibliografiaBasica": "GEIST, Al et al. PVM parallel Virtual machine: a user's guide and tutorial for network parallel computing.\nCambridge: MIT Press, 1994.\nGROPP, William; LUSK, Ewing; THAKUR, Rajeev. Using MPI-2: advanced features of the message-passing\ninterface. Cambridge: The MIT Press, 1999.\nPACHECO, Peter S. Parallel programming with MPI. San Francisco: Morgan Kaufmann, 1997.",
+  "bibliografiaComplementar": "ANDREWS, Gregory R. Foundations of multithreaded, parallel and distributed programming. Reading:\nAddison-Wesley, 2000.\nBUTENHOF, David R. Programming with POSIX threads. Reading: Addison-Wesley, 1997.\nCHANDRA, Rohit et al. Parallel programming in OpenMP. San Francisco: Morgan Kaufman, 2001.\nNICHOLAS, Bradford; BUTLAR, Dick; FARELL, Jacqueline P. Pthreads programming. Sebastopol: O'Reilly &\nAssoc., 1996.\nTOKHI, M. O. Parallel computing for real-time signal processing and control. London: Springer, 2003.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi561-programacao-paralela-e-distribuida.pdf",
+    "documento": "Ficha de componente curricular GSI561 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

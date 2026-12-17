@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM31705",
+  "versao": "bcc-2023-1",
+  "nome": "Atividades Curriculares de Extensão - Transformação Digital na Sociedade",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 0,
+  "chPratica": 105,
+  "chTotal": 105,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Iniciativas inovadoras advindas da transformação digital nos diversos setores da\nsociedade. Desenvolvimento de ações extensionistas em temáticas que envolvem\nos avanços tecnológicos . Avaliação de resultados das ações extensionistas\ndesenvolvidas.",
+  "objetivos": "Objetivo Geral\nDesenvolver ações extensionistas visando apoiar e assessorar o emprego e\nacompanhamento da transformação digital por meio da computação e dos avanços\ntecnológicos de informática nos diferentes setores da sociedade.\nObjetivos Específicos\nCapacitar o discente no desenvolvimento e implementação de ações\nextensionistas voltadas ao apoio e assessoramento do emprego e\nacompanhamento da transformação digital na sociedade.\nProporcionar uma formação cidadã aos estudantes, tornando-os agentes de\ntransformação social;\nParticipar de ações extensionistas promovidas pela Faculdade de Computação\ncomo forma de compartilhamento de conhecimentos entre a Universidade e a\nSociedade;\nEfetivar a missão de ação integral da Universidade – ensino, pesquisa e\nextensão",
+  "programa": "1. Iniciativas inovadoras resultantes da aplicação de informática nos diversos\nsetores da sociedade\n2. Desenvolvimento de ações extensionistas em temáticas que envolvam o\nemprego de informática e que podem transformar a vida das pessoas\n3. Avaliação de resultados dos projetos de extensão desenvolvidos\n3.1 Construção de apresentações e relatórios\n3.2. Divulgação dos resultados",
+  "bibliografiaBasica": "1. MASIERO, P. C. Ética em computação. São Paulo: Edusp, 2000.\n2. ONÇA, Luciano Alves; CAMARGO, Eder dos Santos; PINHEIRO Alexandre. Cultura\ne extensão universitária: democratização do conhecimento, São João Del-Rei :\nMalta, 2010.\n3. TURBAN, E.; RAINER JUNIOR, R. K.; POTTER, R. E. Introdução a sistemas de\ninformação: uma abordagem gerencial. Rio de Janeiro: Elsevier, 2007.",
+  "bibliografiaComplementar": "1. FONSECA, M. V. et al. Relações étnico-raciais e educação no Brasil. Belo\nHorizonte: Man, 2011.\n2. FRANCIS, David George; GONÇALVES, Rogério; PESSÔA, Vera Lúcia Salazar.\nComunicação profissional: o ensino, a extensão e a pesquisa como práticas de\nconstrução do conhecimento, Uberlândia: UNIMINAS, 2004.\n3. MACIEL, Alderlandia da Silva. A universidade e o princípio da\nindissociabilidade: entre ensino, pesquisa e extensão: utopia ou realidade? Rio\nBranco: EDUFAC, 2018.\n4. NOGUEIRA, Maria das Dores Pimentel. Extensão universitária: diretrizes\nconceituais e políticas, Belo Horizonte: Ed. da UFMG, 2000.\n5. BATISTA, Sueli Soares dos S.; FREIRE, Emerson. Sociedade e tecnologia na era\ndigital. São Paulo: Érica, 2014. E-book. Disponível em:\nhttps://www.sistemas.ufu.br/biblioteca-gateway/minhabiblioteca/9788536522531.\nAcesso em: 10 jul. 2023",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 29 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5129085_ficha_de_componente_curricular_facom31705.pdf",
+    "documento": "Ficha de componente curricular FACOM31705, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

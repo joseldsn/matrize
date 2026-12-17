@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC234",
+  "versao": "bcc-2023-1",
+  "nome": "Tópicos Especiais em Redes de Computadores",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Integralização de todas as disciplinas até o terceiro (3º) período (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Abordagem de tópicos avançados sobre Redes de Computadores: Simulação de\nRedes; Redes Sem Fio; Redes Ópticas; Redes Ambientes; Serviços Web;\nGerenciamento de Redes; Computação Autonômica; Arquiteturas de Redes P2P;\nGrades Computacionais; Segurança em Redes TCP/IP.",
+  "objetivos": "Fornecer ao aluno conhecimento aprofundado sobre tópico(s) avançado(s) em redes\nde computadores.",
+  "programa": "Simulação de Redes\nRedes Sem Fio\nRedes Ópticas\nRedes Ambientes\nServiços Web\nGerenciamento de Redes\nComputação Autonômica\nArquiteturas de Redes P2P\nGrades Computacionais\nSegurança em Redes TCP/IP",
+  "bibliografiaBasica": "1. BOUKERCHE, Azzedine. Algorithms and protocols for wireless and mobile\nad hoc networks. Hoboken: IEEE Press, 2009. E-books. Disponı́vel em:\nhttp://ieeexplore.ieee.org/servlet/opac?bknumber=5361019. Acesso em: 12 jul.\n2022.\n2. BURBANK, Jack L. An introduction to network modeling and simulation for\nthe practicing engineer. Piscataway: IEEE Press, c2011. Disponı́vel em:\nhttps://ieeexplore.ieee.org/book/6078483. Acesso em:26 dez. 2023..\n3. DANTAS, Mario. Tecnologias de redes de comunicação e computadores . Rio\nde Janeiro: Axcel Books do Brasil, c2002.\n4. DESPREZ, R. Advanced optical wireless communication systems.\nCambridge: Cambridge University Press, 2012.\n5. TOH, C. K. Ad hoc mobile wireless networks: protocols and systems. Upper\nSaddle River: Prentice Hall PTR, c2002.",
+  "bibliografiaComplementar": "1. BUYYA, Rajkumar. Cloud computing: principles and paradigms. Hoboken: John\nWiley & Sons, 2011.\n2. MEANDZIJA, B. Integrated network management. Amsterdam: North-Holland,\n1989.\n3. SOSINSKY, Barrie A. Cloud computing bible. Indianápolis: John Wiley & Sons,\n2011.\n4. DAVIDSON, Robert P. Internetworking LANs: operation, design, and\nmanagement. Boston: Artech House, 1992.\n5. VASSEUR, Jean-Philippe; DUNKELS, Adam. Interconnecting smart objects with\nIP: the next Internet. Burlington: Morgan Kaufmann, c2010.\n6. KIZZA, Joseph Migga. Computer network security and cyber ethics. 3rd ed.\nJefferson: McFarland, c2011.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 30 do PDF; as arestas estão no arquivo da grade). Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134900_ficha_de_componente_curricular_gbc234.pdf",
+    "documento": "Ficha de componente curricular GBC234, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

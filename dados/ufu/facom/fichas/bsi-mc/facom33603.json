@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM33603",
+  "versao": "bsi-mc",
+  "nome": "Atividades Curriculares de Extensão: Transformação Digital na Sociedade",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 0,
+  "chPratica": 90,
+  "chTotal": 90,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Iniciativas inovadoras advindas da transformação digital nos diversos setores da sociedade.\nDesenvolvimento de ações extensionistas em temáticas que envolvem os avanços tecnológicos. Avaliação\nde resultados dos projetos de extensão desenvolvidos.",
+  "objetivos": "Geral: Desenvolver ações extensionistas visando apoiar e assessorar o emprego e acompanhamento da\ntransformação digital por meio da computação e dos avanços tecnológicos nos diferentes setores da\nsociedade.\nEspecíficos:\nCapacitar o discente no desenvolvimento e implementação de atividades extensionistas voltadas ao\napoio e assessoramento do emprego e acompanhamento da transformação digital na sociedade;\nProporcionar uma formação cidadã aos estudantes, tornando-os agentes de transformação social;\nParticipar de ações extensionistas promovidas pela Faculdade de Computação como forma de\ncompartilhamento de conhecimentos entre a universidade e a sociedade;\nEfetivar a missão de ação integral da Universidade – ensino, pesquisa e extensão.",
+  "programa": "1. Iniciativas inovadoras advindas da transformação digital nos diversos setores da sociedade\n2. Desenvolvimento de ações extensionistas, sejam programas, projetos, cursos/oficinas, eventos, ou\nprestação de serviços, em temáticas que envolvem os avanços tecnológicos\n3. Avaliação de resultados dos projetos de extensão desenvolvidos\n1. Construção de apresentações e relatórios\n2. Divulgação dos resultados",
+  "bibliografiaBasica": "MASIERO, Paulo C. Ética em computação. São Paulo: EDUSP, 2000.\nONÇA, Luciano A.; CAMARGO, Eder S.; PINHEIRO Alexandre (org.). Cultura e extensão\nuniversitária: democratização do conhecimento. São João del-Rei: Malta, 2010.\nTURBAN, Efraim; RAINER JUNIOR, R. Kelly; POTTER, Richard E. Introdução a sistemas de informação: uma\nabordagem gerencial. 4. ed. Rio de Janeiro: Campus, 2007.",
+  "bibliografiaComplementar": "FONSECA, Marcus V. et al. (org.). Relações étnico-raciais e educação no Brasil. Belo Horizonte: Mazza,\n2011.\nFRANCIS, David G.; GONÇALVES, Rogério; PESSÔA, Vera L. S. Comunicação profissional: o ensino, a\nextensão e a pesquisa como práticas de construção do conhecimento. Uberlândia: UNIMINAS, 2004.\nMACIEL, Alderlândia S. A universidade e o princípio da indissociabilidade: entre ensino, pesquisa e\nextensão: utopia ou realidade?. Rio Branco: EDUFAC, 2018.\nNOGUEIRA, Maria D. P. (org.). Extensão universitária: diretrizes conceituais e políticas. Belo Horizonte: Ed.\nda UFMG, 2000.\nTOSCANO, Geovânia da S. Extensão universitária e formação cidadã. João Pessoa: Editora da UFPB, 2015.\nE-book. Disponível em:\nhttp://www.editora.ufpb.br/sistema/press5/index.php/UFPB/catalog/view/552/426/1873-1. Acesso em:\n23 jan. 2023.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído em 2026-10-20 da ficha SEI 6706793 (assinada em 24/09/2025), publicada na seção Currículo 2022-2 da página oficial de fichas, com a lógica de scripts/coleta-facom/extrair-ficha-pdf.ts; aguardando conferência humana contra o PDF. A mesma seção traz outra ficha do componente, SEI 4067951 (assinada em janeiro de 2023), com CH 0/85/85 e o mesmo texto; adotada a de 2025, que bate com a Resolução CONGRAD nº 79/2022 e a Tabela 16 do PPC (0/90/90). A versão de 2026-07-02 deste arquivo vinha da ficha de 2023 e usava o nome curto da página. Linhas de cabeçalho de impressão do SEI removidas e ligaduras 'fi' partidas juntadas. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/atividades_curriculares_de_extensao_-_transformacao_digital_na_sociedade.pdf",
+    "documento": "Ficha de componente curricular FACOM33603, BSI Monte Carmelo, currículo 2022-2 (SEI/UFU 6706793)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

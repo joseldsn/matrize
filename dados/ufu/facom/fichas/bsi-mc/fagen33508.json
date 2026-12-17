@@ -1,0 +1,26 @@
+{
+  "codigo": "FAGEN33508",
+  "versao": "bsi-mc",
+  "nome": "Matemática Financeira e Análise de Investimento",
+  "unidadeOfertante": "FAGEN",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "Juros Simples e Compostos; Formas de descontos dos vários títulos; Sistemas de Amortização de\nFinanciamento; Critérios de Avaliação Econômica; Tributos e Custos de Financiamentos; Técnicas de\nAnálise de Investimentos; Relação entre as Técnicas de Análise de Investimentos; Críticas às Técnicas de\nAnálise de Investimentos; Inflação e Taxas de Juros.",
+  "objetivos": "Geral:\nA disciplina de Matemática Financeira e Análise de Investimentos visa dar ao aluno o conhecimento de\nmétodos e conceitos a serem aplicados na área administrativa com o objetivo de desenvolver suas\naplicações no reconhecimento, análise e solução de problemas organizacionais.\nEspecíficos:\nPromover ao futuro profissional de Sistema de Informação a capacidade de aplicar a matemática\nfinanceira como instrumento que auxiliam o processo decisório\nPossibilitar ao futuro profissional de Sistema de Informação a escolha da melhor alternativa numa\neconomia de escassez e\nOrientar o futuro profissional de Sistema de Informação para uma análise mais clara nas áreas\nespecíficas e para tomada de decisões.",
+  "programa": "1. Juros Simples\n1. Conceitos\n2. Uso e Definições\n3. Simbologia\n4. Cálculo de Juro e do Montante\n5. Taxas\n6. Descontos\n7. Equivalência de Capitais\n2. Juros Compostos\n1. Conceitos\n2. Cálculo de Juro e Montante\n3. Taxas\n4. Descontos\n5. Equivalência de Capitais\n6. Séries de Pagamentos\n7. Taxa Interna de Juros de um Fluxo de Caixa\n3. Sistemas de Amortização\n1. Sistema Francês\n2. Tabela Price\n3. Metodologia para determinação saldo devedor\n4. Sistema Americano\n5. Sistema de Amortização Constante\n4. Investimentos\n1. Conceito\n2. Definições\n3. Composição\n4. Classificação\n5. Métodos de Análise de Investimentos\n1. Não sofisticadas\n2. Pay-Back Descontado\n3. Índice de Rentabilidade\n4. Sofisticadas\n5. Valor Presente Líquido – VPL\n6. Taxa Interna de Retorno – TIR\n7. Benefício custo",
+  "bibliografiaBasica": "CASAROTO FILHO, Nelson; KOPITTKE, Bruno H. Análise de investimentos: matemática financeira,\nengenharia econômica, tomada de decisão, estratégia empresarial. 11. ed. São Paulo: Atlas, 2010.\nPUCCINI, A. L. Matemática financeira: objetiva e aplicada. 9. ed. São Paulo: Elsevier, 2011.\nVIEIRA SOBRINHO, José D. Matemática financeira. 7. ed. São Paulo: Atlas, 2000.",
+  "bibliografiaComplementar": "ASSAF NETO, Alexandre. Matemática financeira e suas aplicações. 12. ed. São Paulo: Atlas, 2012.\nFAMÁ, Rubens; BRUNI, Adriano L. As decisões de investimento. 3. ed. São Paulo: Atlas, 2012.\nFARO, Clovis de; LACHTERMACHER, Gerson. Introdução à matemática financeira. Rio de Janeiro: Ed. da\nFGV, 2012.\nMATHIAS, Washington F.; GOMES, José M. Matemática financeira: com + de 600 exercícios resolvidos e\npropostos. 6. ed. São Paulo: Atlas, 2009.\nMENDONÇA, Luís G. et al. Matemática financeira. 10. ed. Rio de Janeiro: Ed. da FGV, 2010.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. AVISO DE EXTRAÇÃO: Nome no PDF (\"Matemá ca Financeira e Análise de Inves mento\") difere da página de fichas (\"Matemática Financeira e Análise de Investimentos\"). Nome corrigido em 2026-10-20 para o da ficha e do PPC (antes 'Matemática Financeira e Análise de Investimentos', a ficha e o PPC usam o singular). Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/fagen33508-matematica-financeira-e-analise-de-investimentos.pdf",
+    "documento": "Ficha de componente curricular FAGEN33508 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

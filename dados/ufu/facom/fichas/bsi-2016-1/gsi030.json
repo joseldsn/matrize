@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI030",
+  "versao": "bsi-2016-1",
+  "nome": "Engenharia de Software",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Básica",
+  "preRequisitosTexto": "Modelagem de Software",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Introdução à engenharia de software. Requesitos, engenharia de requesitos. Métricas. Gestão do processo de desenvolvimento de software. Projeto da Interface com o usuário. Teste de programas. Qualidade de software. Documentação de software.",
+  "objetivos": "Ao final da disciplina o aluno estará apto a desenvolver as principais atividades relacionadas a verificação e validação de software e testes de software, bem como discutir as principais responsabilidades de um gerente de projetos no contexto de um processo de desenvolvimento de software. A disciplina objetiva ainda discutir temas relacionados a gerência de projetos, estimativas e métricas, melhoria de processos, projeto de interface com o usuário, aspectos de qualidade e documentação de software e a evolução desses sistemas.",
+  "programa": "1. Introdução\n1.1. Produto e processo de software\n1.2. Visão geral da Engenharia de Software\n1.3. Princípios: formalidade, abstração, decomposição, generalização e flexibilização\n2. Paradigmas de Desenvolvimento de Software\n2.1. Modelos de processo: clássico, prototipação e evolucionários\n2.2. Aspectos gerais das etapas do processo de desenvolvimento\n2.3. Ferramentas de apoio à automatização do processo de desenvolvimento\n3. Gestão de Projetos de Software\n3.1. Espectro da gestão\n3.2. Planejamento e acompanhamento do projeto\n3.3. Métricas de processo e projeto de software\n4. Requisitos de Software\n4.1. Processo de engenharia de requisitos\n4.2. Técnicas de elicitação de requisitos\n4.3. Gerenciamento de requisitos\n5. Análise e Projeto de Software\n5.1. Conceitos de projeto\n5.2. Projeto estruturado\n5.3. Projeto orientado à objetos\n5.4. Projeto arquitetural\n5.5. Projeto de interfaces\n5.6. Projeto de componentes\n5.7. Projeto de sistemas de tempo real\n5.8. Padrões de Projeto e Arquitetura\n6. Verificação e Validação de Software\n6.1. Planejamento de verificação e validação\n6.2. Estratégias de teste de software\n6.3. Técnicas de teste de software\n7. Aplicações da Engenharia de Software\n7.1. Engenharia de Software baseada em padrões\n7.2. Engenharia de Software cliente-servidor\n7.3. Engenharia de Software para web\n7.4. Reengenharia de software\n7.5. Desenvolvimento baseado em componentes\n8. Disponibilização de software\n8.1. Evolução e manutenção de software\n8.2. Gerenciamento de configuração de software\n9. Qualidade de Software\n9.1. Conceito de qualidade de software\n9.2. Normas de qualidade do produto de software\n9.3. Normas de qualidade do processo de software\n9.4. Melhoria de processo de software\n10. Documentação de software",
+  "bibliografiaBasica": "Blaha, Michael; RUMBAUGH, James. Modelagem e projetos baseados em objetos com UML 2. Elsevier: Campus. 2006\nMALDONADO, José Carlos; DELAMARO, Márcio; JINO, Mario. Introdução ao Teste de Software. Campus, 2007.\nGuedes, Gileanes, T.A. UML 2 – Uma abordagem prática. Novatec. 2009\nLOWE, DAVID e PRESSMAN, ROGER S. Engenharia Web; LTC, 2009.",
+  "bibliografiaComplementar": "Furlan, José Davi. Modelagem de Objetos através UML. Makron Books, 1998.\nLairman, Craig. Utilizando UML e Padrões. Ed. Bookman. ISBN : 85.730.7651-8\nOestereich, Bernd; Weilkiens, Tim. UML 2 Certification Guide. MORGAN KAUFMANN, 2006.\nPender, Tom, UML – A Bíblia. Elsevier: Campus. 2004.\nPressman, Roger S. Engenharia de Software. MCGRAW HILL BRASIL , 2006.\nSommerville, Ian. Engenharia de Software. Editora Pearson / Addison Wesley, 2003\nBooch, Grady; JACOBSON, Ivar e RUMBAUCH,James. UML: Guia do Usuário. Campus, 2006.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 3 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, p. 22); a ficha não tem esse campo.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi030-engenharia-software.pdf",
+    "documento": "Ficha de disciplina GSI030 do BSI, Currículo 2016-1 (PDF escaneado, 3 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

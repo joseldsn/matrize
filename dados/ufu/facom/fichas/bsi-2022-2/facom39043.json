@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39043",
+  "versao": "bsi-2022-2",
+  "nome": "Compiladores",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Gramáticas. Autômatos. Análise léxica. Análise sintática. Geração de código. Recuperação de erros. Meta-\ncompiladores.",
+  "objetivos": "Ao final do curso, o aluno deverá ser capaz de definir gramáticas concretas e implementar uma linguagem\nde programação simples contendo declarações de variáveis globais e de procedimentos e funções com\ncontexto local usando as técnicas estabelecidas de construção de compiladores.",
+  "programa": "1. Visão geral do curso\n2. Gramáticas regulares, expressões regulares e análise léxica\n3. Gramáticas livres de contexto e análise sintática\n3.1. Transformações em gramáticas\n3.2. Algumas propriedades importantes de gramáticas: First e Follow\n3.3. Análise top-down\n3.3.1. Método LL(1)\n3.3.2. Com descida recursiva\n3.4. Análise bottom-up (ou shift-reduce)\n3.4.1. Método LR(0)\n3.4.2. Método SLR(1)\n3.4.3. Método LR(1)\n3.4.4. Método LALR(1)\n3.5. Tratamento de erros sintáticos\n4. Tradução dirigida por sintaxe e análise semântica\n4.1. Construção de árvore de sintaxe abstrata\n4.2. Construção da tabela de símbolos\n4.3. Verificação de tipos\n5. Ambientes de execução e geração de código\n5.1. Pilha de execução\n5.2. Máquinas de execução\n5.2.1. Máquinas de registradores\n5.2.2. Máquinas de pilha\n5.2.2.1. Máquina TAM\n5.3. Geração de código intermediário\n5.4. Geração de código\n6. Tópicos especiais e revisões\n6.1. Geradores de analisadores/tradutores dirigidos por sintaxe\n6.1.1. JFlex / Cup (Lex / Yacc)\n6.2. Alocação de registradores\n6.3. Otimização de código",
+  "bibliografiaBasica": "AHO, A. et al. Compiladores: princípios, técnicas e ferramentas. 2. ed. São Paulo: Addison-Wesley, 2007\nGRUNE, D. et al. Projeto moderno de compiladores: implementação e aplicações. Rio de Janeiro:\nCampus, 2001.\nLOUDEN, K. C. Compiladores: princípios e práticas. São Paulo: Pioneira, 2004.",
+  "bibliografiaComplementar": "APPEL, A. W. Modern compiler implementation in Java. 2. ed. Cambridge; New York: Cambridge\nUniversity Press, c2002.\nDELAMARO, M. E. Como construir um compilador utilizando ferramentas Java. São Paulo:\nNovatec, 2004.\nWATT, D. A.; BROWN, D. F. Programming language processors in Java: compilers and interpreters.\nHarlow: Prentice Hall, 2000.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39043-compiladores.pdf",
+    "documento": "Ficha de componente curricular FACOM39043 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

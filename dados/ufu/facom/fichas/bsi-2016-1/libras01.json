@@ -1,0 +1,26 @@
+{
+  "codigo": "LIBRAS01",
+  "versao": "bsi-2016-1",
+  "nome": "Língua Brasileira de Sinais - LIBRAS 1",
+  "unidadeOfertante": "FACED",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": "HUMANISTICA",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Conceito de Libras, Fundamentos históricos da educação de surdos. Legislação específica. Aspectos Lingüísticos da Libras.",
+  "objetivos": "Geral:\nCompreender os principais aspectos da Língua Brasileira de Sinais – Libras, língua oficial da comunidade surda brasileira, contribuindo para a inclusão educacionais dos alunos surdos.\nEspecíficos:\n· Utilizar a Língua Brasileira de Sinais (Libras) em contextos escolares e não escolares.\n· Reconhecer a importância, utilização e organização gramatical da Libras nos processos educacionais dos surdos;\n· Compreender os fundamentos da educação de surdos;\n· Estabelecer a comparação entre Libras e Língua Portuguesa, buscando semelhanças e diferenças;\n· Utilizar metodologias de ensino destinadas à educação de alunos surdos, tendo a Libras como elemento de comunicação, ensino e aprendizagem.",
+  "programa": "1– A Língua Brasileira de Sinais e a constituição dos sujeitos surdos.\nHistória das línguas de sinais.\nAs línguas de sinais como instrumentos de comunicação, ensino e avaliação da aprendizagem em contexto educacional dos sujeitos surdos;\nA língua de sinais na constituição da identidade e cultura surdas\n2 – Legislação específica: a Lei nº 10.436, de 24/04/2002 e o Decreto nº 5.626, de 22/12/2005.\n3 – Introdução a Libras:\nCaracterísticas da língua, seu uso e variações regionais.\nNoções básicas da Libras: configurações de mão, movimento, locação, orientação da mão, expressões não-manuais, números; expressões socioculturais positivas: cumprimento, agradecimento, desculpas, expressões socioculturais negativas: desagrado, verbos e pronomes, noções de tempo e de horas.\n4 – Prática introdutória em Libras:\nDiálogo e conversação com frases simples\nExpressão viso-espacial.",
+  "bibliografiaBasica": "BARBOZA, H. H. e MELLO, A.C.P. T. O surdo, este desconhecido. Rio de Janeiro, Folha Carioca, 1997.\nBRASIL. Lei nº 10.436, de 24/04/2002.\nBRASIL. Decreto nº 5.626, de 22/12/2005.\nBOTELHO, Paula. Segredos e Silêncios na Educação dos Surdos. Belo Horizonte: Autêntica.1998.\nCAPOVILLA, Fernando César; RAPHAEL, Walkíria Duarte. Dicionário Enciclopédico Ilustrado Trilíngüe da Língua de Sinais Brasileira, Volume I: Sinais de A a L. 3 ed. São Paulo: Editora da Universidade de São Paulo, 2001.\nFELIPE, Tanya. LIBRAS em contexto: curso básico (livro do estudante). 2.ed. ver. MEC/SEESP/FNDE. Vol I e II. Kit: livro e fitas de vídeo.\nHALL, Stuart. Da diáspora: identidades e mediações culturais. Org. Liv Sovik, tradução de Adelaide La G. Resende. (et al). Belo Horizonte: Editora UFMG; Brasília: Representação da UNESCO no Brasil, 2003.\nHALL, Stuart. A Centralidade da Cultura: notas sobre as revoluções culturais do nosso tempo. In Revista Educação e Realidade: Cultura, mídia e educação. V 22, no. 3, jul-dez 1992.\nLUNARDI, Márcia Lise. Cartografando os Estudos Surdos: currículo e relação de poder.IN.\nQUADROS, R. M. de & KARNOPP, L. B. Língua de sinais brasileira: Estudos lingüísticos. Porto Alegre. Artes Médicas. 2004..",
+  "bibliografiaComplementar": null,
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha publicada como GSI086 (Língua Brasileira de Sinais - LIBRAS 1) na página de fichas do Currículo 2016-1, com o código GSI086 impresso. Código adotado: LIBRAS01, o da lista de optativas do fluxograma do currículo emitido pelo portal do estudante da UFU (relatório do SIE, versão 2016-1C, 20/10/2026), que traz \"Língua Brasileira de Sinais - Libras I\" com 30 h teóricas e 30 h práticas e não tem GSI086; o quadro de equivalências do currículo 2016-1 (XLSX de 23/07/2026, linha 315) dá LIBRAS01 e FACED39019 como equivalentes de GSI086. Vale o nome da ficha. Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação impresso na ficha (\"NÚCLEO DE FORMAÇÃO: HUMANISTICA\", no lugar do campo OBS); o PPC 2016-1 (Núcleos de Formação, p. 24) lista Libras 1 e 2 entre as optativas da Formação Tecnológica. Adotada a ficha. A ficha traz uma lista única de bibliografia, sem divisão em básica e complementar; registrada em bibliografiaBasica. O Anexo 1 do PPC 2016-1 (Ementário) não tem entrada para esta disciplina.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi086-libras-1.pdf",
+    "documento": "Ficha de disciplina GSI086 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1; código adotado LIBRAS01, o do SIE",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

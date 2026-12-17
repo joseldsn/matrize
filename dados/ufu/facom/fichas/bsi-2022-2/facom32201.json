@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM32201",
+  "versao": "bsi-2022-2",
+  "nome": "Algoritmos e Programação II",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Ponteiros. Alocação Dinâmica. Funções. Passagem de parâmetro por valor e referência. Recursão.\nArquivos.",
+  "objetivos": "Ao final do curso o estudante deverá ser capaz de:\n1. Desenvolver programas em linguagens procedimentais, empregando adequadamente os recursos\nbásicos e avançados oferecidos por estas linguagens;\n2. Implementar aplicações sob o paradigma de programação estruturada",
+  "programa": "1. Ponteiros\n1.1. Conceitos Básicos\n1.2. Ponteiros variáveis e os operadores de endereço & e *\n1.3. Operações com ponteiros\n1.4. Ponteiros, vetores e matrizes\n1.5. Ponteiros para estruturas e o operador seta\n1.6. Ponteiro genérico\n1.7. Ponteiro para ponteiros\n2. Alocação Dinâmica\n2.1. Definições Básicas\n2.2. Funções de alocação: malloc, calloc, realloc\n2.3. Liberando a memória: free\n2.4. O operador sizeof\n2.5. Alocando vetores, matrizes e estruturas\n3. Modularização: Funções\n3.1. Definição e estrutura de funções\n3.2. Escopo de Variáveis\n3.3. Passagem de parâmetro por valor\n3.4. Passagem de parâmetro por referência\n3.5. Vetores e Matrizes como argumento de funções (passagem por referência)\n3.6. Estruturas como argumento de funções: por valor e por referência\n3.7. Funções recursivas\n4. Arquivos\n4.1. Definição de arquivos\n4.2. Arquivo texto e arquivo binário\n4.3. Abertura de arquivos para leitura e gravação\n4.4. Fechamento de arquivos\n4.5. Gravação de dados formatados\n4.6. Gravação de caracteres e strings\n4.7. Gravação de blocos de bytes\n4.8. Fim do arquivo: EOF e feof\n4.9. Organização de arquivos.\n4.10. Campos e registros de tamanho fixo e variável",
+  "bibliografiaBasica": "BACKES, A. R. Linguagem C: completa e descomplicada. Rio de Janeiro: Elsevier, 2013.\nCORMEN, T. H. et al. Algoritmos: teoria e prática. 3. ed. Rio de Janeiro: Campus, 2012.\nMIZRAHI, V. V. Treinamento em linguagem C. 2. ed. São Paulo: Prentice Hall, 2008.\nSCHILDT, H. C completo e total. 3. ed. São Paulo: Makron Books, 1997.",
+  "bibliografiaComplementar": "FEOFILOFF, P. Algoritmos em linguagem C. Rio de Janeiro: Campus, 2009.\nKERNIGHAN, B. W.; RITCHIE, D. M. C, a linguagem de programação: padrão ANSI. Rio de Janeiro: Campus,\n1989.\nLOPES, A.; GARCIA, G. Introdução à programação: 500 algoritmos resolvidos. Rio de Janeiro: Campus,\n2002.\nMOKARZEL, F.; SOMA, N. Introdução à Ciência da Computação. Rio de Janeiro: Elsevier, 2008.\nSEBESTA, R. W. Conceitos de Linguagens de Programação. Porto Alegre: Bookman, 2011.\nSEDGEWICK, R. Algorithms in C. 3. ed. Boston: Addison-Wesley, c1998-2002.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom32201-algoritmos_e_programacao_ii.pdf",
+    "documento": "Ficha de componente curricular FACOM32201 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

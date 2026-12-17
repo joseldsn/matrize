@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39009",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Tópicos Especiais em Programação para Internet",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Abordagem de tópicos genéricos e/ou específicos sobre Programação para Internet, conforme\naprovação do Colegiado de Curso.",
+  "objetivos": "Capacitar o aluno a desenvolver sistemas complexos para internet.",
+  "programa": "I - Desenvolvimento de portais\n2 - Programação de banco de dados baseada em web\n3 - Componentes interativos para web\n4 - Ferramentas para Colaboração",
+  "bibliografiaBasica": "Livros e artigos a serem definidos a partir da definição da ementa e programa, conforme aprovação\ndo Colegiado de Curso.",
+  "bibliografiaComplementar": "Livros e artigos a serem definidos a partir da definição da ementa e programa, conforme aprovação\ndo Colegiado de Curso.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'intemet' por 'internet'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39009_-_topicos-especiais-em-programacao-para-internet.pdf",
+    "documento": "Ficha de componente curricular FACOM39009, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

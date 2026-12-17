@@ -1,0 +1,107 @@
+@startuml
+skinparam dpi 220
+skinparam defaultFontName Arial
+skinparam defaultFontSize 12
+skinparam monochrome true
+skinparam shadowing false
+skinparam nodesep 20
+skinparam ranksep 40
+hide circle
+hide methods
+hide empty fields
+hide empty members
+
+class Curso #line.dashed
+class Disciplina #line.dashed
+class MatrizCurricular #line.dashed
+class PeriodoLetivo #line.dashed
+class OfertaDisciplina #line.dashed
+
+class Equivalencia {
+  tipo : TipoEquivalencia
+  escopo : EscopoEquivalencia
+  status : StatusEquivalencia
+  cargaHoraria
+  parecer
+  observacoes
+  ativa
+}
+
+class EquivalenciaItem {
+  lado : LadoEquivalencia
+}
+
+class InstituicaoExterna {
+  nome
+  sigla
+  cidade
+  estado
+}
+
+class CursoExterno {
+  nome
+  grau
+}
+
+class DisciplinaExterna {
+  codigo
+  nome
+  cargaHoraria
+  ementa
+  anoReferencia
+}
+
+class EquivalenciaDoSie {
+  conjunto
+  bloco
+  campus
+  motivo : MotivoEquivalenciaDoSie
+  coletadoEm
+}
+
+class EquivalenciaDoSieItem {
+  codigo
+  nome
+}
+
+class ImportacaoLote {
+  dataset
+  versao
+  executadoEm
+  executor
+}
+
+Curso "1" -- "0..*" Equivalencia : é dono de >
+Equivalencia "1" *-- "2..*" EquivalenciaItem : reúne >
+EquivalenciaItem "0..*" -- "0..1" Disciplina
+EquivalenciaItem "0..*" -- "0..1" DisciplinaExterna
+InstituicaoExterna "1" -- "0..*" CursoExterno : oferece >
+CursoExterno "1" -- "0..*" DisciplinaExterna : tem >
+Disciplina "1" *-- "0..*" EquivalenciaDoSie : é origem de >
+EquivalenciaDoSie "1" *-- "1..*" EquivalenciaDoSieItem : reúne >
+MatrizCurricular "0..*" -- "0..1" ImportacaoLote
+Disciplina "0..*" -- "0..1" ImportacaoLote
+PeriodoLetivo "0..*" -- "0..1" ImportacaoLote
+OfertaDisciplina "0..*" -- "0..1" ImportacaoLote
+Equivalencia "0..*" -- "0..1" ImportacaoLote
+EquivalenciaDoSie "0..*" -- "0..1" ImportacaoLote
+
+note bottom of EquivalenciaItem
+  Aponta uma Disciplina ou uma
+  DisciplinaExterna, nunca as duas.
+  Item externo só no lado EQUIVALENTE.
+end note
+
+note bottom of ImportacaoLote
+  Lote de importação de dados oficiais.
+  O registro importado guarda também
+  statusValidacao, fonte e data da coleta,
+  exceto a EquivalenciaDoSie, que guarda
+  só a data da coleta (coletadoEm).
+end note
+note as Tracejado
+  Tracejado: classe mostrada com
+  os atributos na outra parte do
+  modelo de domínio.
+end note
+@enduml

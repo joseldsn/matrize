@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI532",
+  "versao": "bsi-mc-2016-1",
+  "nome": "Fundamentos de Marketing",
+  "unidadeOfertante": "FAGEN",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 07/2014, art. 2º, na redação da Resolução CONGRAD nº 16/2015).",
+  "ementa": "Definição e conceituação de Marketing. Definição e conceituação de Administração Mercadológica.\nComposto Mercadológico. O ambiente de Marketing. Funções de Marketing. Segmentação de Mercado. O\ncomportamento do consumidor institucional e final",
+  "objetivos": "Propiciar ao aluno o conhecimento do conceito de marketing, estimulando o seu raciocínio no sentido de\nentender toda sua filosofia mercadológica, possibilitando-o entender os principais variáveis mercadológicos\nenvolvidos, bem como os seus conceitos pertinentes.",
+  "programa": "1 - Introdução à Mercadologia.\n1.1 - Apresentação do conceito de Marketing.\n1.2 - Apresentação do filme “Descomplicando o Marketing”.\n1.3 - Discussão sobre o filme para abertura de idéias e reflexões pertinentes.\n1.4 - Definição do conceito de Marketing, sua evolução e estudo de caso.\n1.5 - Apresentação do Marketing x Vendas.\n1.6 - Apresentação do conceito de Miopia em Marketing.\n1.7 - Discussão, mediante estudo de texto: O Marketing cria hábitos de consumo?\n2 - O processo do planejamento e análise do ambiente de Marketing.\n2.1 - Identificação dos públicos da empresa e suas relações.\n2.2 - Definição do conceito de oportunidade de mercado e apresentação das classes de crescimento.\n2.3 - Apresentação dos 4Ps.\n2.4 - Apresentação dos 4As.\n3 - Segmentação de Mercado.\n3.1 - Conceito de Segmentação de Mercado.\n3.2 - Objetivos de mercado.\n3.3 - Exigências para uma segmentação eficaz.\n3.4 - Procedimento e bases para a segmentação de mercado.\n4 - Comportamento do Consumidor e do Comprador Organizacional.\n4.1 - Modelos de Comportamento do Consumidor.\n4.2 - Estágios do processo de compra.\n4.3 - Comportamento do comprador organizacional.",
+  "bibliografiaBasica": "COBRA, M.. Administração de marketing no Brasil. Rio de Janeiro: Campus, 2009.\nKOTLER, P. Marketing essencial. São Paulo: Prentice Hall, 2005.\nKOTLER, P.; KELLER, K. L. Administração de marketing. São Paulo: Pearson Brasil, 2013.",
+  "bibliografiaComplementar": "CHURCHIL JUNIOR, G. A.; PETER, J. P. Marketing. São Paulo: Saraiva, 2013.\nDIAS, S. R. Gestão de marketing. São Paulo: Saraiva, 2011.\nFREITAS FILHO, F. L. Gestão da inovação. São Paulo: Atlas, 2013.\nLAS CASAS, A. L. Administração de marketing. São Paulo: Atlas, 2006.\nURDAN, F. T.; URDAN, A. Gestão do composto de marketing. São Paulo: Atlas, 2013.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Ficha da seção Currículo 2016-1 da página oficial de fichas do BSI-MC: PDF digitalizado, com camada de texto gerada por OCR no próprio arquivo. Unidade e CH conferidas visualmente no cabeçalho em 2026-10-20 e iguais ao quadro da Resolução CONGRAD nº 07/2014 (redação da Res. 16/2015); nome do cabeçalho da ficha, salvo nota abaixo. Seções de texto tiradas da camada OCR, com normalizações automáticas (sílabas e sobrenomes partidos como 'informaçã o', 'S oftware' e 'PRES S MAN', espaço antes de ponto e vírgula, variantes de '[S. l.]' e 'et al', numeração de página e resíduos de carimbo e rubrica removidos); os demais erros de OCR permanecem e pedem conferência humana. Correções pontuais de OCR conferidas na imagem: ''<ELLER' por 'KELLER'. Grafia conferida na imagem escaneada em 2026-10-20 e restaurada onde a coleta ou a camada de OCR a tinham mudado: aspas retas por aspas curvas, como na imagem (1 par). Erros de leitura do OCR corrigidos em 2026-10-20, cada um conferido na imagem escaneada desta ficha: 'Mereadológica' por 'Mercadológica'; 'mereadológicos' por 'mercadológicos'; 'A resentação dos 4Ps' por 'Apresentação dos 4Ps'; 'RETER, J. P.' por 'PETER, J. P.'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi532-fundamentos-de-marketing.pdf",
+    "documento": "Ficha de componente curricular GSI532, BSI Monte Carmelo, currículo 2016-1 (PDF digitalizado com camada de texto OCR do próprio arquivo)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pdf-texto"
+  }
+}

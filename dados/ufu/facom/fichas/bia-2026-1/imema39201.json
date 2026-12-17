@@ -1,0 +1,26 @@
+{
+  "codigo": "IMEMA39201",
+  "versao": "bia-2026-1",
+  "nome": "Cálculo Diferencial e Integral I",
+  "unidadeOfertante": "IME",
+  "chTeorica": 90,
+  "chPratica": 0,
+  "chTotal": 90,
+  "nucleoFormacao": "Núcleo de Formação matemática",
+  "preRequisitosTexto": "Matemática para Ciência da Computação (PPC, Quadro 9, p. 23; Res. CONSUN 120/2025, Art. 2º, p. 2)",
+  "coRequisitosTexto": "Livre (PPC, Quadro 9, p. 23; Res. CONSUN 120/2025, Art. 2º, p. 2)",
+  "ementa": "Funções reais de uma variável real; limites e continuidade; derivadas; integral indefinida.",
+  "objetivos": "Discutir a linguagem, conceitos e ideias relacionadas ao estudo de limite, continuidade, diferenciação e integração indefinida e definida de funções de uma variável real, que são conhecimentos fundamentais no estudo das ciências básicas e tecnológicas.",
+  "programa": "1. UNIDADE I - Números Reais e Funções\n1.1. Desigualdades e valor absoluto\n1.2. Funções: paridade, composição, inversibilidade\n1.3. Funções elementares (afins, modulares, quadráticas, potências, exponenciais, logarítmicas e trigonométricas) e seus gráficos.\n2. UNIDADE II - Limites e Continuidade\n2.1. Definição de limite e suas propriedades\n2.2. Limites laterais\n2.3. Limites no infinito\n2.4. Limites infinitos\n2.5. Teorema de confronto e limites fundamentais\n2.6. Continuidade em um ponto e um intervalo\n3. UNIDADE III – Derivadas\n3.1. Derivada: definição, significados geométrico e físico, derivabilidade e continuidade\n3.2. Regras de derivação\n3.3. Derivada da função composta (regra da cadeia) e da inversa de uma função\n3.4. Derivadas de ordem superior\n3.5. A diferencial de uma função\n4. UNIDADE IV - Aplicações da Derivada\n4.1. Teoremas de Rolle e do valor médio\n4.2. Funções crescentes e decrescentes\n4.3. Máximos e mínimos relativos e absolutos\n4.4. Testes das derivadas primeira e segunda para extremos relativos\n4.5. Regra de L’Hôpital\n4.6. Assíntotas horizontais e verticais\n4.7. Concavidade e pontos de inflexão\n4.8. Esboço de gráficos de funções\n4.9. Problemas de otimização\n5. UNIDADE V - Integral Indefinida e Técnicas de Integração\n5.1. Primitiva de uma função: definição e propriedades\n5.2. Integrais imediatas\n5.3. Integração por substituição\n5.4. Integração por partes",
+  "bibliografiaBasica": "1. THOMAS, G. B. Cálculo. 10. ed. São Paulo: Addisson Wesley, 2003. v.1.\n2. STEWART, J. Cálculo. 6. ed. São Paulo: Cengage Learnming, 2009. v.1.\n3. MUNEM, M. ; FOULIS, D. J. Cálculo. Rio de Janeiro: Guanabara Koogan,1982. v.1",
+  "bibliografiaComplementar": "1. SWOKOWSKI, E. W. Cálculo com geometria analítica. 2. ed. São Paulo: Makron Books, 1994. v.1.\n2. LEITHOLD, L.; O Cálculo com geometria analítica. 3. ed. São Paulo: Harbra, 1990. v.1.\n3. GUIDORIZZI, H. L. Um curso de cálculo. Rio de Janeiro: LTC, 1987. v.1.\n4. BOULOS, P.; Cálculo diferencial e integral. São Paulo: Makron Books, 1999. v.1.\n5. GONÇALVES, M. B. ; FLEMMING, D. M. Cálculo A: funções, limite, derivação, integração. 6. ed. rev. e ampl. São Paulo: Makron Books, 2007.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Código IMEMA39201 pelo relatório SIE 11.02.03.99.02 (Oferta de Disciplinas por Curso, curso 1723413BM) de 2026-2 (24/08/2026), com Período Ideal 2, e pelo quadro de horários 2026-2. O campo CÓDIGO da ficha SEI está vazio. CH, unidade e conteúdo (objetivos, ementa, programa e bibliografias) da Ficha de Componente Curricular SEI nº 6855906 (Processo 23117.081361/2025-01, assinada em 12/11/2025 e 14/11/2025), transcritos do HTML da consulta pública do SEI. A numeração das listas em programa, bibliografia básica, bibliografia complementar foi reconstruída da estrutura de listas aninhadas do HTML (o SEI desenha os números, não os grava no texto); itens de lista sem número aparecem com \"•\". CH da ficha confere com o SIE e com o PPC (Quadro 9). Núcleo de formação pelo PPC (Quadro 1, p. 16, e Quadro 2, p. 16). Páginas do PPC são as do PDF.",
+  "fonte": {
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5SV7Cl4Ltyj6xW7LPj0IQGUewezE-7UJRvzYpbWw3e4dSWwwoCGcsfO-I9OUcJo6AtPoZmH8R-epTMxsdeHiItV",
+    "documento": "Ficha de Componente Curricular SEI nº 6855906 (Processo 23117.081361/2025-01), Bacharelado em Inteligência Artificial, ligada na página de fichas do curso; código IMEMA39201 pelo relatório SIE 11.02.03.99.02",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pagina-web"
+  }
+}

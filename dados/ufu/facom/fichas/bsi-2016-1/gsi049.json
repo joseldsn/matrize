@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI049",
+  "versao": "bsi-2016-1",
+  "nome": "Estruturas Algébricas e Teoria das Categorias",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": "Formação Tecnológica",
+  "preRequisitosTexto": "NÃO HÁ",
+  "coRequisitosTexto": "NÃO HÁ",
+  "ementa": "Elementos da teoria dos conjuntos. Relações e funções. Estruturas algébricas. Definição e exemplos de categorias; morfismos; produtos e coprodutos; ; funtores; . Aplicações.",
+  "objetivos": "Ao final do curso, o aluno deverá ser capaz de discutir sobre os conceitos envolvidos em teoria de categorias, bem como ser capaz de aplicar adequamente esta teoria na formalização da especificação de sistemas.",
+  "programa": "1. Elementos da teoria dos conjuntos.\n2. Relações e funções. Conjunto parcialmente ordenados\n3. Estruturas algébricas.\na. Assinaturas, álgebras, Variáveis e Equações.\nb. Grupos, semi-grupos, monóides.\n4. Definição e exemplos de categorias.\na. Diagramas\n5. Morfismos.\na. Tipos de morfismos.\nb. Objetos Especiais.\n6. Produtos e coprodutos.\na. Aplicação como combinadores de sistemas.\n7. Funtores.\na. Transformações naturais\nb. Adjunções.\n8. Aplicações: modelagem de computação, autômatos e redes de Petri, modelagem de arquitetura de sistemas.",
+  "bibliografiaBasica": "MENEZES, P.B. & HAEUSLER, E.H. Teoria das Categorias para Ciência da Computação. 2ª. Ed. Bookman. 2009.\nM. BARR & C. WELLS, Category Theory for Computing Science, Prentice-Hall, 1991.",
+  "bibliografiaComplementar": "DOMINGUES, H. H. e IEZZI, G. Álgebra Moderna. Atual,1979.\nMONTEIRO, JACY L. H. Elementos de Álgebra. LTC, 2ª Ed. Rio de janeiro, 1978.\nFIADEIRO, J.L. Categories for Software Engineering. Springer. 2005;\nPIERCE, B. Basic Category Theory for Computer Scientists. MIT Press,Cambridge, MA 1991.\nA. ASPERTI & G. LONGO, Categories, Types and Structures: an introduction to category theory for the working computer scientist, The MIT Press, 1991.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Transcrição visual feita por IA a partir das imagens das 2 páginas do PDF escaneado (sem camada de texto), modelo FICHA DE DISCIPLINA, em 2026-10-20; aguardando conferência humana contra o PDF. Núcleo de formação pelo PPC 2016-1 (Núcleos de Formação, quadro de optativas sugeridas da Formação Tecnológica, pp. 23 e 24); a ficha não tem esse campo. A ementa do Anexo 1 do PPC 2016-1 (p. 56) tem outra redação; adotada a da ficha. Conferida em 2026-10-20 contra uma segunda leitura independente da imagem (OCR do Windows); a transcrição tinha corrigido erro de digitação do próprio PDF, e o trecho voltou a ficar como no original: 'aplicar adequadamente esta teoria' por 'aplicar adequamente esta teoria'.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi049-estruturas-algebricas-e-teoria-das-categorias.pdf",
+    "documento": "Ficha de disciplina GSI049 do BSI, Currículo 2016-1 (PDF escaneado, 2 p.), ligada na página oficial de fichas do Currículo 2016-1",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

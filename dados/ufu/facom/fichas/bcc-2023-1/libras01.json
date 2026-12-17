@@ -1,0 +1,26 @@
+{
+  "codigo": "LIBRAS01",
+  "versao": "bcc-2023-1",
+  "nome": "Língua Brasileira de Sinais - LIBRAS I",
+  "unidadeOfertante": "FACED",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Integralização de todas as disciplinas até o terceiro (3º) período (PPC 2023-1, Tabela 1)",
+  "coRequisitosTexto": "Não há (PPC 2023-1, Tabela 1)",
+  "ementa": "Conceito de Libras, Fundamentos históricos da educação de surdos. Legislação\nespecífica. Aspectos Linguísticos da Libras.",
+  "objetivos": "Geral:\nCompreender os principais aspectos da Língua Brasileira de Sinais – Libras, língua\noficial da comunidade surda brasileira, contribuindo para a inclusão educacional dos\nalunos surdos.\nEspecíficos:\n· Utilizar a Língua Brasileira de Sinais (Libras) em contextos escolares e não\nescolares.\n· Reconhecer a importância, utilização e organização gramatical da Libras nos\nprocessos educacionais dos surdos;\n· Compreender os fundamentos da educação de surdos;\n· Estabelecer a comparação entre Libras e Língua Portuguesa, buscando\nsemelhanças e diferenças;\n· Utilizar metodologias de ensino destinadas à educação de alunos surdos, tendo a\nLibras como elemento de comunicação, ensino e aprendizagem.",
+  "programa": "1. A Língua Brasileira de Sinais e a constituição dos sujeitos surdos.\n· História das línguas de sinais.\n· As línguas de sinais como instrumentos de comunicação, ensino e avaliação\nda aprendizagem em contexto educacional dos sujeitos surdos;\n· A língua de sinais na constituição da identidade e cultura surdas\n2. Legislação específica: a Lei nº 10.436, de 24/04/2002 e o Decreto nº 5.626, de\n22/12/2005.\n3. Introdução à Libras:\n· Características da língua, seu uso e variações regionais.\n· Noções básicas da Libras: configurações de mão, movimento, locação,\norientação da mão, expressões não-manuais, números; expressões\nsocioculturais positivas: cumprimento, agradecimento, desculpas, expressões\nsocioculturais negativas: desagrado, verbos e pronomes, noções de tempo e de\nhoras.\n4. Prática introdutória em Libras:\n· Diálogo e conversação com frases simples.\n· Expressão viso-espacial.",
+  "bibliografiaBasica": "1. FALCÃO, L. A. B. Aprendendo a LIBRAS e reconhecendo as diferenças: um\nolhar reflexivo sobre a inclusão: estabelecendo novos diálogos. Recife: Ed. do Autor,\n2007.\n2. LODI, A. C. B. (org.) Letramento e minorias. Porto Alegre: Mediação, 2014.\n3. SKLIAR, C. Educação e exclusão: abordagens sócio-antropológicas em Educação\nEspecial. Porto Alegre: Mediação, 2013.",
+  "bibliografiaComplementar": "1. CAPOVILLA, Fernando César; RAPHAEL, Walkíria Duarte. Dicionário\nenciclopédico ilustrado trilíngüe da língua de sinais brasileira: sinais de A a\nL. 3. ed. São Paulo: Editora da Universidade de São Paulo, 2001. v. 1.\n2. GESSER, A. LIBRAS? que língua é essa?: crenças e preconceitos em torno da\nlíngua de sinais e da realidade surda. São Paulo: Parábola Editorial, 2009.\n3. HALL, Stuart. Da diáspora: identidades e mediações culturais. Belo Horizonte:\nEditora UFMG; Brasília: Representação da UNESCO no Brasil, 2003.\n4. QUADROS, R. M. de; KARNOPP, L. B. Língua de sinais brasileira: estudos\nlingüísticos. Porto Alegre: Artes Médicas. 2004.\n5. SACKS, Oliver. Vendo vozes: uma jornada pelo mundo dos surdos. Rio de Janeiro:\nImago, 1990.\n6. SKLIAR, Carlos (org). Atualidade da educação bilíngue para surdos. Porto\nAlegre: Mediação, 1999.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré e correquisitos transcritos em 2026-10-20 da Tabela 1 do PPC 2023-1, p. 30 do PDF; as arestas estão no arquivo da grade). DIVERGÊNCIA DE UNIDADE: a Tabela 5 do PPC 2023-1 (p. 32-33 do PDF) dá FACOM; a Tabela 1 (p. 30) e a ficha dão FACED, mantida. Espaçamento de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (espaço antes de pontuação e no meio de palavra, rodapé do SEI, sufixo de edição sobrescrito); nenhuma outra letra mudou.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/sei_5134314_ficha_de_componente_curricular_libras01.pdf",
+    "documento": "Ficha de componente curricular LIBRAS01, currículo bcc-2023-1 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "GSI060",
+  "versao": "bsi-2022-2",
+  "nome": "Projeto de Interface de Software",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": null,
+  "coRequisitosTexto": null,
+  "ementa": "Apresentar e discutir o processo de criação de interfaces Web segundo os passos:\ni. Obtenção e classificação dos elementos gráficos.\nii. Conceitos e técnicas de layout.\niii. Montagem de interface na Web com uso de ferramentas computacionais.",
+  "objetivos": "Fornecer subsídios conceituais, métodos e técnicas para a concepção de interfaces do usuário na\nWeb.\nAbordar conhecimentos de design gráfico, conceitos, criação de metáforas, tecnologias e por fim a\nimplementação.\nCapacitar o aluno a entender todas as etapas básicas de um design gráfico para Web.\nDesenvolver no aluno senso crítico sobre o desenvolvimento de design gráfico na Web,\nconsiderando conceitos do processo de design gráfico e as tendências tecnológicas envolvidas.",
+  "programa": "1. Importância do layout\nO que é layout\nComo construir um layout\nAplicações do layout\n2. Princípios de design/técnicas visuais\nPrincípios de design\nOrientação e exercícios\nTécnicas visuais e exercícios\n3. Conceito de diagramação\n4. Análise visual de sítios\nAnálise e proposta de design de diagramação da interface Web\nReconhecimento das áreas e os elementos de um sítio\nCriação de layouts para um sítio\n5. Introdução ao uso de uma ferramenta de montagem de página Web\nNoções básicas das funcionalidades da ferramenta\nUso de tabelas/ferramentas\nUso de frames\n6. Edição\nImagens\nComo elaborar grelha\nDiagrama\n7. Links e âncoras\n8. Estilos (CSS)\n9. Desenvolvimento de uma aplicação\nDesign de um sítio\nImplementação por meio de ferramentas",
+  "bibliografiaBasica": "HICKSON, R. Projeto de Sistemas WEB Orientados a Interface. Rio de Janeiro: Campus, 2003.\nOLIVEIRA NETTO, A. A. IHC: Modelagem e Gerência de Interfaces com o Usuário. Florianópolis:\nVisual Books, 2008.\nORTH. A. I. Interface Homem-Máquina. Porto Alegre: AIO, 2005.\nROCHA, H.; BARANAUSKAS, M. Design e Avaliação de Interfaces Humano Computador. Campinas:\nNIED/UNICAMP, 2003.",
+  "bibliografiaComplementar": "BENYON, D. Interação humano-computador. São Paulo: Pearson, 2011. 442 p.\nCAIRNS, P; COX, A. Research Methods for Human-Computer Interaction. 1a. ed. Cambridge\nUniversity Press, 2008.\nDIX, A.; et al. Human-Computer Interaction, 3a ed. Prentice Hall, 2003.\nJACKO, J. A. (ed.) The Human-Computer Interaction Handbook: fundamentals, evolving\ntechnologies and emerging applications. 3rd ed. Boca Raton: CRC Press, 2012. 1452 p.\nROGERS, Y. Design de interação: além da interação humano-computador. 3a ed. Porto Alegre:\nBookman, 2013. 585 p.\nSHNEIDERMAN, B. Designing the user interface: strategies for effective human-computer\ninteraction. 4th ed. Boston: Addison-Wesley, 2005. 652 p.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito/có-requisito/núcleo de formação (pré-requisitos constam no fluxo curricular oficial, registrados no arquivo da grade). AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gsi060-projeto_de_interface_de_software.pdf",
+    "documento": "Ficha de componente curricular GSI060 — currículo bsi-2022-2 (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

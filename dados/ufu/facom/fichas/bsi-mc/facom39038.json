@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39038",
+  "versao": "bsi-mc",
+  "nome": "Tópicos Especiais em Inteligência Artificial",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "A ementa será definida pelo professor responsável pela disciplina no momento em que esta for ofertada.",
+  "objetivos": "Apresentar e discutir tópicos relativos à Inteligência Artificial.",
+  "programa": "O programa será definido pelo professor responsável por ministrar a disciplina no momento em que esta\nfor ofertada.",
+  "bibliografiaBasica": "GOLDBERG, David E. Genetic algorithms in search, optimization and machine learning. Reading:\nAddison-Wesley, 1989.\nMITCHELL, Tom M. Machine learning. New York: McGraw-Hill, 1997.\nRUSSEL, Stuart; NORVIG, Peter. Inteligência artificial. 3. ed. Rio de Janeiro: Campus, 2013.",
+  "bibliografiaComplementar": "BISHOP, Christopher M. Pattern recognition and machine learning. New York: Springer, 2006.\nBRACHMAN, Ronald J.; LEVESQUE, Hector J. Knowledge representation and reasoning. Amsterdam:\nMorgan Kaufmann, 2004.\nFLOREANO, Dario; MATTIUSSI, Claudio. Bio-inspired artificial intelligence: theories, methods, and\ntechnologies. Cambridge: MIT Press, 2008.\nHASTIE, Trevor; FRIEDMAN, Jerome; TIBSHIRANI, Robert. The elements of statistical learning: data\nmining, inference and prediction. 2. ed. New York: Springer, 2009.\nHAYKIN, Simon. Neural networks and learning machines. 3. ed. New York: Prentice Hall, 2009.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. AVISO DE EXTRAÇÃO: Nome no PDF (\"Tópicos Especiais em Inteligência Ar fi cial\") difere da página de fichas (\"Tópicos Especiais em Inteligência Artificial\"). Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39038-topicos-especiais-em-inteligencia-artificial.pdf",
+    "documento": "Ficha de componente curricular FACOM39038 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}

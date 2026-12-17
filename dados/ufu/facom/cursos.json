@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "bcc-udi",
+    "nome": "Ciência da Computação",
+    "codigo": "1452BI",
+    "grau": "Bacharelado",
+    "turno": "Integral",
+    "campus": "Santa Mônica",
+    "observacoesColeta": "Código do curso no sistema acadêmico (cd_curso_sie 1452BI) e turno Integral do CSV de oferta de vagas iniciais do dados.ufu.br; os mesmos valores estão no cabeçalho do relatório 11.02.03.99.02 do BCC (oferta_disciplinas_bcc_2026-2.pdf) e na portaria de vagas 2026 (código e-MEC 1452). É o código que o Histórico Validável traz, e o app casa o curso por ele.",
+    "fonte": {
+      "url": "https://dados.ufu.br/sites/default/files/03_oferta_de_vagas_iniciais_para_ingresso_nos_cursos_de_graduacao.csv",
+      "documento": "dados.ufu.br: oferta de vagas iniciais para ingresso nos cursos de graduação (cd_curso_sie, campus, turno, grau)",
+      "coletadoEm": "2026-10-20",
+      "metodo": "pagina-web"
+    }
+  },
+  {
+    "slug": "bsi-udi",
+    "nome": "Sistemas de Informação",
+    "codigo": "115728BN",
+    "grau": "Bacharelado",
+    "turno": "Noturno",
+    "campus": "Santa Mônica",
+    "observacoesColeta": "Código do curso no sistema acadêmico (cd_curso_sie 115728BN) e turno Noturno do CSV de oferta de vagas iniciais do dados.ufu.br; a portaria de vagas 2026 confirma o turno (código e-MEC 115728).",
+    "fonte": {
+      "url": "https://dados.ufu.br/sites/default/files/03_oferta_de_vagas_iniciais_para_ingresso_nos_cursos_de_graduacao.csv",
+      "documento": "dados.ufu.br: oferta de vagas iniciais para ingresso nos cursos de graduação (cd_curso_sie, campus, turno, grau)",
+      "coletadoEm": "2026-10-20",
+      "metodo": "pagina-web"
+    }
+  },
+  {
+    "slug": "bsi-mc",
+    "nome": "Sistemas de Informação (Monte Carmelo)",
+    "codigo": "1137717BI",
+    "grau": "Bacharelado",
+    "turno": "Integral",
+    "campus": "Monte Carmelo",
+    "observacoesColeta": "Nome desambiguado com o sufixo '(Monte Carmelo)' porque Curso tem UNIQUE (universidadeId, nome) e o BSI de Santa Mônica usa o nome oficial. Código do curso no sistema acadêmico (cd_curso_sie 1137717BI) e turno Integral do CSV de oferta de vagas iniciais do dados.ufu.br.",
+    "fonte": {
+      "url": "https://dados.ufu.br/sites/default/files/03_oferta_de_vagas_iniciais_para_ingresso_nos_cursos_de_graduacao.csv",
+      "documento": "dados.ufu.br: oferta de vagas iniciais para ingresso nos cursos de graduação (cd_curso_sie, campus, turno, grau)",
+      "coletadoEm": "2026-10-20",
+      "metodo": "pagina-web"
+    }
+  },
+  {
+    "slug": "bia-udi",
+    "nome": "Inteligência Artificial",
+    "codigo": "1723413BM",
+    "grau": "Bacharelado",
+    "turno": "Matutino",
+    "campus": "Santa Mônica",
+    "observacoesColeta": "Curso novo (currículo 2026-1). Código do curso no sistema acadêmico (1723413BM) do cabeçalho do relatório 11.02.03.99.02 do BIA 2026-2; turno Matutino da portaria de vagas 2026 do dados.ufu.br (código e-MEC 1723413). O curso ainda não aparece no CSV de oferta de vagas iniciais.",
+    "fonte": {
+      "url": "https://facom.ufu.br/system/files/conteudo/oferta_disciplinas_-_bia_-_2026-2.pdf",
+      "documento": "Relatório 11.02.03.99.02 (Oferta de Disciplinas UFU por Curso), BIA 2026-2, cabeçalho do curso; turno da portaria de vagas 2026 (dados.ufu.br/sites/default/files/portaria_vagas_2026_0.csv)",
+      "coletadoEm": "2026-10-20",
+      "metodo": "pdf-texto"
+    }
+  }
+]

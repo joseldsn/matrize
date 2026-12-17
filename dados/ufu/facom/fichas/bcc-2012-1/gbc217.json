@@ -1,0 +1,26 @@
+{
+  "codigo": "GBC217",
+  "versao": "bcc-2012-1",
+  "nome": "Programação de Microcontroladores",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 30,
+  "chPratica": 30,
+  "chTotal": 60,
+  "nucleoFormacao": "Tecnológica / Profissional",
+  "preRequisitosTexto": "Livre (PPC 2010-2, Tabela 4); a ficha da disciplina indica Sistemas Digitais. Optativas só depois da aprovação em todas as disciplinas dos três primeiros períodos (PPC 2010-2, Integralização Curricular).",
+  "coRequisitosTexto": "Não há (ficha da disciplina).",
+  "ementa": null,
+  "objetivos": null,
+  "programa": null,
+  "bibliografiaBasica": null,
+  "bibliografiaComplementar": null,
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": null,
+  "observacoesColeta": "Ficha: FACOM, optativa, 30/30/60, pré-requisito 'Sistemas Digitais'. A Tabela 4 do PPC 2010-2 traz 30/30/60 e pré-requisito 'Livre'; a Tabela 7 traz 60/00/60. DIVERGÊNCIA de pré-requisito: prevalece o PPC (estrutura: PPC > ficha), sem aresta; o texto da ficha fica registrado em preRequisitosTexto.",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/gbc217-programacao-de-microcomputadores.pdf",
+    "documento": "Ficha de disciplina GBC217, BCC Currículo 2012-1 (página oficial de fichas)",
+    "coletadoEm": "2026-10-20",
+    "metodo": "transcricao-manual"
+  }
+}

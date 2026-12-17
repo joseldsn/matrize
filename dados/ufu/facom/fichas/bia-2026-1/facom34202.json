@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM34202",
+  "versao": "bia-2026-1",
+  "nome": "Atividades Curriculares de Extensão: Informática e Sociedade",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 0,
+  "chPratica": 80,
+  "chTotal": 80,
+  "nucleoFormacao": "Extensão",
+  "preRequisitosTexto": "Livre (PPC, Quadro 9, p. 23; Res. CONSUN 120/2025, Art. 2º, p. 2)",
+  "coRequisitosTexto": "Livre (PPC, Quadro 9, p. 23; Res. CONSUN 120/2025, Art. 2º, p. 2)",
+  "ementa": "Iniciativas de ações extensionistas que promovam o conhecimento da informática existente em diversos serviços de apoio aos cidadãos. Desenvolvimento de ações extensionistas em temáticas que promovam o conhecimento da informática existente em serviços de apoio aos cidadãos. Avaliação de resultados das ações de extensão desenvolvidas.",
+  "objetivos": "Objetivo Geral:\nDesenvolver ações extensionistas visando ampliar a interação entre os estudantes do curso e sociedade em geral, por meio da troca de conhecimentos e práticas, da participação e do contato com as questões complexas contemporâneas presentes no contexto social relacionadas à informática.\nObjetivos Específicos:\n• Capacitar o discente no desenvolvimento e implementação de ações extensionistas voltadas ao conhecimento da informática pelos cidadãos;\n• Proporcionar uma formação cidadã aos estudantes, tornando-os agentes de transformação social;\n• Participar de ações extensionistas promovidas pela Faculdade de Computação como forma de compartilhamento de conhecimentos entre a Universidade e a Sociedade;\n• Efetivar a missão de ação integral da Universidade – ensino, pesquisa e extensão.",
+  "programa": "1. Iniciativas de ações extensionistas que promovam o conhecimento da informática existente em diversos serviços de apoio aos cidadãos tais como:\n• Informática e Educação\n• Informática e Comunicação\n• Informática e Saúde\n• Informática aplicada à geração de trabalho e renda\n• Informática aplicada ao esporte e lazer\n2. Desenvolvimento de ações extensionistas em temáticas que promovam o conhecimento da informática em serviços tais como aqueles explicitados no item 1.\n3. Avaliação de resultados dos projetos de extensão desenvolvidos\n3.1. Construção de apresentações e relatórios\n3.2. Divulgação dos resultados",
+  "bibliografiaBasica": "• MASIERO, P. C. Ética em Computação. São Paulo: Edusp, 2000.\n• ONÇA, Luciano Alves; CAMARGO, Eder dos Santos; PINHEIRO Alexandre. Cultura e extensão universitária: democratização do conhecimento, São João Del-Rei: Malta, 2010.\n• TURBAN, E.; RAINER JUNIOR, R. K.; POTTER, R. E. Introdução a Sistemas de Informação: uma abordagem gerencial. Rio de Janeiro: Elsevier, 2007.",
+  "bibliografiaComplementar": "• BATISTA, Sueli Soares dos S.; FREIRE, Emerson. Sociedade e tecnologia na era digital. São Paulo: Érica, 2014. E-book. Disponível em: https://mb.ufu.br/9788536522531. Acesso em: 11 nov. 2025.\n• FONSECA, M. V. et al. Relações étnico-raciais e educação no Brasil. Belo Horizonte: Man, 2011.\n• FRANCIS, David George; GONÇALVES, Rogério; PESSÔA, Vera Lúcia Salazar. Comunicação profissional: o ensino, a extensão e a pesquisa como práticas de construção do conhecimento, Uberlândia: UNIMINAS, 2004.\n• MACIEL, Alderlandia da Silva. A universidade e o princípio da indissociabilidade: entre ensino, pesquisa e extensão: utopia ou realidade? Rio Branco: EDUFAC, 2018.\n• NOGUEIRA, Maria das Dores Pimentel. Extensão universitária: diretrizes conceituais e políticas. Belo Horizonte: Ed. da UFMG, 2000.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Código FACOM34202 pelo relatório SIE 11.02.03.99.02 (Oferta de Disciplinas por Curso, curso 1723413BM) de 2026-2 (24/08/2026), com Período Ideal 2, e pelo quadro de horários 2026-2. O campo CÓDIGO da ficha SEI está vazio. CH, unidade e conteúdo (objetivos, ementa, programa e bibliografias) da Ficha de Componente Curricular SEI nº 6855909 (Processo 23117.081361/2025-01, assinada em 12/11/2025), transcritos do HTML da consulta pública do SEI. CH da ficha confere com o SIE e com o PPC (Quadro 9). No SIE a Estrutura Curricular é \"Atividades Curriculares de Extensão\"; nota ** do Quadro 9: o estudante deve integralizar no mínimo 320 horas em ACE. Núcleo de formação pelo PPC (Quadro 1, p. 16, e Quadro 11, p. 31). Páginas do PPC são as do PDF.",
+  "fonte": {
+    "url": "https://www.sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5SMFuUysnaA4ZoeM2RFpVxFlKkvW6SVKtPbLsf_W-M2DRWzg6tsqHrBBHSI5K_zpWpcLI1fP4uCxqbYnBWdSc1Z",
+    "documento": "Ficha de Componente Curricular SEI nº 6855909 (Processo 23117.081361/2025-01), Bacharelado em Inteligência Artificial, ligada na página de fichas do curso; código FACOM34202 pelo relatório SIE 11.02.03.99.02",
+    "coletadoEm": "2026-10-20",
+    "metodo": "pagina-web"
+  }
+}

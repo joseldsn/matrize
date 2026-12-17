@@ -1,0 +1,26 @@
+{
+  "codigo": "FACOM39008",
+  "versao": "bsi-mc",
+  "nome": "Tópicos Especiais em Engenharia de Software",
+  "unidadeOfertante": "FACOM",
+  "chTeorica": 60,
+  "chPratica": 0,
+  "chTotal": 60,
+  "nucleoFormacao": null,
+  "preRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "coRequisitosTexto": "Livre (Resolução CONGRAD nº 79/2022, art. 2º; PPC BSI-MC 2022, Tabela 16).",
+  "ementa": "A ementa será definida pelo professor responsável pela disciplina no momento em que esta for ofertada.",
+  "objetivos": "O objetivo desta disciplina é aprofundar em temas relacionados com a área de Engenharia de Software,\ntais como, Modelagem de Sistemas, Projeto de Software, Teste de Software, Manutenção de Software.",
+  "programa": "O programa será definido pelo professor responsável por ministrar a disciplina no momento em que esta\nfor ofertada.",
+  "bibliografiaBasica": "MARTIN, Robert C. Desenvolvimento ágil limpo: de volta às origens. Rio de Janeiro: Alta Books, 2020. E-\nbook. Disponível em: https://www.sistemas.ufu.br/biblioteca-gateway/minhabiblioteca/9788550816890.\nAcesso em: 18 ago. 2022.\nPRESSMAN, Roger S. Engenharia de software: uma abordagem profissional. 7. ed. Porto Alegre: McGraw-\nHill, 2011.\nREINEHR, Sheila. Engenharia de requisitos. Porto Alegre: SAGAH, 2020. E-book. Disponível em:\nhttps://www.sistemas.ufu.br/biblioteca-gateway/minhabiblioteca/9786556900674. Acesso em: 18 ago.\n2022.",
+  "bibliografiaComplementar": "BOOCH, Grady; RUMBAUGH, James; JACOBSON, Ivar. UML: guia do usuário. Rio de Janeiro: Campus,\n2012.\nCOHN, Mike. Desenvolvimento de software com Scrum. Porto Alegre: Bookman, 2011. E-book.\nDisponível em: https://www.sistemas.ufu.br/biblioteca-gateway/minhabiblioteca/9788577808199.\nAcesso em: 18 ago. 2022.\nGUEDES, Gilleanes T. A. UML 2: uma abordagem prática. 2. ed. São Paulo: Novatec, 2011.\nSOMMERVILLE, Ian. Engenharia de software. São Paulo: Prentice Hall, 2011.\nWIEGERS, Karl E.; BEATTY, Joy. Software Requirements. 3rd. ed. Redmond: Microsoft Press, 2013.",
+  "statusValidacao": "PENDENTE_CONFERENCIA",
+  "statusValidacaoConteudo": "PENDENTE_CONFERENCIA",
+  "observacoesColeta": "Extraído automaticamente do PDF SEI em 2026-07-02 (scripts/coleta-facom/extrair-ficha-pdf.ts); aguardando conferência humana contra o PDF. O modelo SEI desta ficha não traz campos de pré-requisito, correquisito e núcleo de formação; pré e correquisitos incluídos em 2026-10-20 a partir do quadro do art. 2º da Resolução CONGRAD nº 79/2022, igual à Tabela 16 do PPC BSI-MC 2022. AVISO DE EXTRAÇÃO: Texto com perda de ligaduras tipográficas do PDF de origem (ex.: 'é ca' = 'ética', 'fi nal' = 'final') — revisão humana necessária. AVISO DE EXTRAÇÃO: Nome no PDF (\"Tópicos Especiais em Engenharia de So ware\") difere da página de fichas (\"Tópicos Especiais em Engenharia de Software\"). Texto de ementa, objetivos, programa e bibliografias corrigido em 2026-10-20 pelo texto que o PyMuPDF extrai do mesmo PDF (ligaduras ti, fi e fl e linhas de impressão do SEI).",
+  "fonte": {
+    "url": "https://facom.ufu.br/system/files/conteudo/facom39008-topicos-especiais-em-engenharia-de-software.pdf",
+    "documento": "Ficha de componente curricular FACOM39008 — currículo bsi-mc (SEI/UFU)",
+    "coletadoEm": "2026-07-02",
+    "metodo": "pdf-texto"
+  }
+}
